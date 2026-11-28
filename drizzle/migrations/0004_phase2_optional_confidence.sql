@@ -1,0 +1,3 @@
+CREATE OR REPLACE FUNCTION public.submit_practice_response(p_question uuid,p_selected integer,p_seconds integer,p_attempt uuid,p_confidence integer DEFAULT NULL) RETURNS jsonb LANGUAGE sql SECURITY INVOKER SET search_path=public AS $$ SELECT public.submit_practice_answer(p_question,p_selected,p_seconds,p_confidence,p_attempt); $$;
+REVOKE ALL ON FUNCTION public.submit_practice_response(uuid,integer,integer,uuid,integer) FROM PUBLIC,anon;
+GRANT EXECUTE ON FUNCTION public.submit_practice_response(uuid,integer,integer,uuid,integer) TO authenticated;

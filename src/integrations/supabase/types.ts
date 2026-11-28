@@ -14,6 +14,48 @@ export type Database = {
   }
   public: {
     Tables: {
+      card_reviews: {
+        Row: {
+          card_id: string
+          created_at: string
+          due_at: string
+          id: string
+          rating: number
+          user_id: string
+        }
+        Insert: {
+          card_id: string
+          created_at?: string
+          due_at: string
+          id?: string
+          rating: number
+          user_id: string
+        }
+        Update: {
+          card_id?: string
+          created_at?: string
+          due_at?: string
+          id?: string
+          rating?: number
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "card_reviews_card_id_fkey"
+            columns: ["card_id"]
+            isOneToOne: false
+            referencedRelation: "review_cards"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "card_reviews_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       edital_items: {
         Row: {
           block_name: string
@@ -103,6 +145,147 @@ export type Database = {
         }
         Relationships: []
       }
+      error_notebook: {
+        Row: {
+          cause: string
+          correction: string
+          description: string
+          edital_code: string
+          id: string
+          last_error_at: string
+          occurrences: number
+          question_id: string | null
+          reference: string
+          resolved: boolean
+          subject: string
+          topic: string
+          user_id: string
+        }
+        Insert: {
+          cause?: string
+          correction?: string
+          description: string
+          edital_code?: string
+          id?: string
+          last_error_at?: string
+          occurrences?: number
+          question_id?: string | null
+          reference?: string
+          resolved?: boolean
+          subject: string
+          topic?: string
+          user_id: string
+        }
+        Update: {
+          cause?: string
+          correction?: string
+          description?: string
+          edital_code?: string
+          id?: string
+          last_error_at?: string
+          occurrences?: number
+          question_id?: string | null
+          reference?: string
+          resolved?: boolean
+          subject?: string
+          topic?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "error_notebook_question_id_fkey"
+            columns: ["question_id"]
+            isOneToOne: false
+            referencedRelation: "practice_questions"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "error_notebook_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      practice_questions: {
+        Row: {
+          board: string
+          correct_index: number
+          created_at: string
+          difficulty: string
+          edital_code: string
+          edital_item_id: string | null
+          exam_year: number | null
+          explanation: string
+          id: string
+          options: string[]
+          prompt: string
+          question_type: string
+          rights: string
+          source: string
+          subject: string
+          tags: string[]
+          topic: string
+          user_id: string
+        }
+        Insert: {
+          board?: string
+          correct_index: number
+          created_at?: string
+          difficulty?: string
+          edital_code?: string
+          edital_item_id?: string | null
+          exam_year?: number | null
+          explanation?: string
+          id?: string
+          options: string[]
+          prompt: string
+          question_type?: string
+          rights: string
+          source: string
+          subject: string
+          tags?: string[]
+          topic?: string
+          user_id: string
+        }
+        Update: {
+          board?: string
+          correct_index?: number
+          created_at?: string
+          difficulty?: string
+          edital_code?: string
+          edital_item_id?: string | null
+          exam_year?: number | null
+          explanation?: string
+          id?: string
+          options?: string[]
+          prompt?: string
+          question_type?: string
+          rights?: string
+          source?: string
+          subject?: string
+          tags?: string[]
+          topic?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "practice_questions_edital_item_id_fkey"
+            columns: ["edital_item_id"]
+            isOneToOne: false
+            referencedRelation: "edital_items"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "practice_questions_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       profiles: {
         Row: {
           active_edital_code: string
@@ -120,6 +303,9 @@ export type Database = {
           preparation_phase: string
           previous_exams_count: number
           privacy_consent_at: string | null
+          review_daily_limit: number
+          review_max_interval: number
+          review_retention: number
           strong_subjects: string[]
           study_mode: string
           target_exam: string
@@ -144,6 +330,9 @@ export type Database = {
           preparation_phase?: string
           previous_exams_count?: number
           privacy_consent_at?: string | null
+          review_daily_limit?: number
+          review_max_interval?: number
+          review_retention?: number
           strong_subjects?: string[]
           study_mode?: string
           target_exam?: string
@@ -168,6 +357,9 @@ export type Database = {
           preparation_phase?: string
           previous_exams_count?: number
           privacy_consent_at?: string | null
+          review_daily_limit?: number
+          review_max_interval?: number
+          review_retention?: number
           strong_subjects?: string[]
           study_mode?: string
           target_exam?: string
@@ -177,6 +369,147 @@ export type Database = {
           weekly_hours_goal?: number
         }
         Relationships: []
+      }
+      question_attempts: {
+        Row: {
+          confidence: number | null
+          created_at: string
+          duration_seconds: number
+          id: string
+          is_correct: boolean
+          question_id: string
+          selected_index: number
+          user_id: string
+        }
+        Insert: {
+          confidence?: number | null
+          created_at?: string
+          duration_seconds?: number
+          id: string
+          is_correct: boolean
+          question_id: string
+          selected_index: number
+          user_id: string
+        }
+        Update: {
+          confidence?: number | null
+          created_at?: string
+          duration_seconds?: number
+          id?: string
+          is_correct?: boolean
+          question_id?: string
+          selected_index?: number
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "question_attempts_question_id_fkey"
+            columns: ["question_id"]
+            isOneToOne: false
+            referencedRelation: "practice_questions"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "question_attempts_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      question_favorites: {
+        Row: {
+          question_id: string
+          user_id: string
+        }
+        Insert: {
+          question_id: string
+          user_id: string
+        }
+        Update: {
+          question_id?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "question_favorites_question_id_fkey"
+            columns: ["question_id"]
+            isOneToOne: false
+            referencedRelation: "practice_questions"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "question_favorites_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      review_cards: {
+        Row: {
+          back: string
+          created_at: string
+          due_at: string
+          favorite: boolean
+          front: string
+          fsrs_card: Json | null
+          id: string
+          question_id: string | null
+          subject: string
+          tags: string[]
+          topic: string
+          user_id: string
+          version: number
+        }
+        Insert: {
+          back: string
+          created_at?: string
+          due_at?: string
+          favorite?: boolean
+          front: string
+          fsrs_card?: Json | null
+          id?: string
+          question_id?: string | null
+          subject: string
+          tags?: string[]
+          topic?: string
+          user_id: string
+          version?: number
+        }
+        Update: {
+          back?: string
+          created_at?: string
+          due_at?: string
+          favorite?: boolean
+          front?: string
+          fsrs_card?: Json | null
+          id?: string
+          question_id?: string | null
+          subject?: string
+          tags?: string[]
+          topic?: string
+          user_id?: string
+          version?: number
+        }
+        Relationships: [
+          {
+            foreignKeyName: "review_cards_question_id_fkey"
+            columns: ["question_id"]
+            isOneToOne: false
+            referencedRelation: "practice_questions"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "review_cards_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
       }
       study_sessions: {
         Row: {
@@ -330,12 +663,42 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
+      complete_card_review: {
+        Args: {
+          p_card: string
+          p_due: string
+          p_rating: number
+          p_state: Json
+          p_version: number
+        }
+        Returns: boolean
+      }
       has_role: {
         Args: {
           _role: Database["public"]["Enums"]["app_role"]
           _user_id: string
         }
         Returns: boolean
+      }
+      submit_practice_answer: {
+        Args: {
+          p_attempt: string
+          p_confidence: number
+          p_question: string
+          p_seconds: number
+          p_selected: number
+        }
+        Returns: Json
+      }
+      submit_practice_response: {
+        Args: {
+          p_attempt: string
+          p_confidence?: number
+          p_question: string
+          p_seconds: number
+          p_selected: number
+        }
+        Returns: Json
       }
     }
     Enums: {

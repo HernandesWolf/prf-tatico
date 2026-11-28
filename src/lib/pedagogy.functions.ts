@@ -1,0 +1,54 @@
+import { createServerFn } from '@tanstack/react-start';
+import { z } from 'zod';
+import { requireSupabaseAuth } from '@/integrations/supabase/auth-middleware';
+import { answerSchema, questionSchema, cardSchema, errorSchema, reviewSettingsSchema } from './pedagogy-schemas';
+import { scheduleReview } from './review-engine';
+export const loadPedagogy = createServerFn({ method: 'POST' }).middleware([requireSupabaseAuth]).handler(async ({ context }) => {
+ const db = context.supabase;
+ const results = await Promise.all([db.from('practice_questions').select('*').order('created_at',{ascending:false}), db.from('question_attempts').select('*').order('created_at',{ascending:false}), db.from('question_favorites').select('*'), db.from('error_notebook').select('*').order('last_error_at',{ascending:false}), db.from('review_cards').select('*').order('due_at'), db.from('card_reviews').select('*').order('created_at',{ascending:false}), db.from('edital_items').select('*'), db.from('edital_references').select('*').order('year',{ascending:false})]);
+ for (const r of results) if (r.error) throw new Error('Não foi possível carregar seus estudos. Tente novamente.');
+ return { questions: results[0].data ?? [], attempts: results[1].data ?? [], favorites: results[2].data ?? [], errors: results[3].data ?? [], cards: results[4].data ?? [], reviews: results[5].data ?? [], items: results[6].data ?? [], references: results[7].data ?? [] };
+});
+export const createQuestion = createServerFn({method:'POST'}).middleware([requireSupabaseAuth]).inputValidator((v: unknown) => questionSchema.parse(v)).handler(async ({data, context}) => {
+ if (data.edital_item_id) {
+  const {data:item} = await context.supabase.from('edital_items').select('subject_name,edital_references(code)').eq('id',data.edital_item_id).single();
+  if (!item || item.subject_name !== data.subject || item.edital_references?.code !== data.edital_code) throw new Error('O tópico deve pertencer à disciplina e ao edital selecionados.');
+ }
+ const {error} = await context.supabase.from('practice_questions').insert({...data,user_id:context.userId});
+ if(error) throw new Error('Não foi possível cadastrar a questão.');
+ return true;
+});
+export const submitAnswer = createServerFn({method:'POST'}).middleware([requireSupabaseAuth]).inputValidator((v:unknown)=>answerSchema.parse(v)).handler(async ({data,context}) => {
+ const {data:result,error}=await context.supabase.rpc('submit_practice_response',{p_question:data.question_id,p_selected:data.selected_index,p_seconds:data.duration_seconds,...(data.confidence === null ? {} : {p_confidence:data.confidence}),p_attempt:data.attempt_id});
+ if(error) throw new Error('Não foi possível registrar a resposta. Tente novamente.');
+ return result;
+});
+export const saveError = createServerFn({method:'POST'}).middleware([requireSupabaseAuth]).inputValidator((v:unknown)=>z.object({id:z.uuid().nullable(),values:errorSchema,resolved:z.boolean()}).parse(v)).handler(async ({data,context})=>{
+ const {error} = data.id ? await context.supabase.from('error_notebook').update({...data.values,resolved:data.resolved}).eq('id',data.id).eq('user_id',context.userId) : await context.supabase.from('error_notebook').insert({...data.values,user_id:context.userId,resolved:data.resolved});
+ if(error) throw new Error('Não foi possível salvar o erro.'); return true;
+});
+export const saveCard = createServerFn({method:'POST'}).middleware([requireSupabaseAuth]).inputValidator((v:unknown)=>cardSchema.parse(v)).handler(async ({data,context})=>{
+ const {error}=await context.supabase.from('review_cards').insert({...data,user_id:context.userId});
+ if(error) throw new Error(error.code==='23505'?'Essa questão já possui um flashcard.':'Não foi possível criar o cartão.'); return true;
+});
+export const reviewCard = createServerFn({method:'POST'}).middleware([requireSupabaseAuth]).inputValidator((v:unknown)=>z.object({id:z.uuid(),rating:z.union([z.literal(1),z.literal(2),z.literal(3),z.literal(4)])}).parse(v)).handler(async ({data,context})=>{
+ const {data:card,error}=await context.supabase.from('review_cards').select('*').eq('id',data.id).eq('user_id',context.userId).single();
+ if(error || !card) throw new Error('Cartão indisponível.');
+ const {data:profile}=await context.supabase.from('profiles').select('review_retention,review_max_interval').eq('id',context.userId).single();
+ const next=scheduleReview(card.fsrs_card,data.rating,new Date(),Number(profile?.review_retention??.9),profile?.review_max_interval??365);
+ const {error:saveError}=await context.supabase.rpc('complete_card_review',{p_card:card.id,p_version:card.version,p_rating:data.rating,p_due:next.due_at,p_state:next.fsrs_card});
+ if(saveError) throw new Error('Cartão atualizado ou ainda não disponível. Recarregue a fila.'); return next.due_at;
+});
+export const editCard = createServerFn({method:'POST'}).middleware([requireSupabaseAuth]).inputValidator((v:unknown)=>z.object({id:z.uuid(),values:cardSchema.omit({question_id:true})}).parse(v)).handler(async({data,context})=>{
+ const {error}=await context.supabase.from('review_cards').update(data.values).eq('id',data.id).eq('user_id',context.userId);if(error)throw new Error('Não foi possível editar o cartão.');return true;
+});
+export const saveReviewSettings = createServerFn({method:'POST'}).middleware([requireSupabaseAuth]).inputValidator((v:unknown)=>reviewSettingsSchema.parse(v)).handler(async ({data,context})=>{
+ const {error}=await context.supabase.from('profiles').update(data).eq('id',context.userId); if(error) throw new Error('Não foi possível salvar as preferências.'); return true;
+});
+export const toggleFavorite = createServerFn({method:'POST'}).middleware([requireSupabaseAuth]).inputValidator((v:unknown)=>z.object({id:z.uuid(),kind:z.enum(['question','card']),value:z.boolean()}).parse(v)).handler(async({data,context})=>{
+ const {error}=data.kind==='card' ? await context.supabase.from('review_cards').update({favorite:data.value}).eq('id',data.id).eq('user_id',context.userId) : data.value ? await context.supabase.from('question_favorites').insert({user_id:context.userId,question_id:data.id}) : await context.supabase.from('question_favorites').delete().eq('question_id',data.id).eq('user_id',context.userId);
+ if(error) throw new Error('Não foi possível atualizar o favorito.'); return true;
+});
+export const deleteStudyEntry = createServerFn({method:'POST'}).middleware([requireSupabaseAuth]).inputValidator((v:unknown)=>z.object({id:z.uuid(),kind:z.enum(['error','card'])}).parse(v)).handler(async({data,context})=>{
+ const {error}=await context.supabase.from(data.kind==='error'?'error_notebook':'review_cards').delete().eq('id',data.id).eq('user_id',context.userId); if(error) throw new Error('Não foi possível excluir.'); return true;
+});

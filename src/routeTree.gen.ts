@@ -18,8 +18,12 @@ import { Route as TermosRouteImport } from './routes/termos'
 import { Route as UsoDeIaRouteImport } from './routes/uso-de-ia'
 import { Route as AuthenticatedDashboardRouteImport } from './routes/_authenticated/dashboard'
 import { Route as AuthenticatedEditalRouteImport } from './routes/_authenticated/edital'
+import { Route as AuthenticatedErrosRouteImport } from './routes/_authenticated/erros'
+import { Route as AuthenticatedFlashcardsRouteImport } from './routes/_authenticated/flashcards'
 import { Route as AuthenticatedOnboardingRouteImport } from './routes/_authenticated/onboarding'
 import { Route as AuthenticatedPerfilRouteImport } from './routes/_authenticated/perfil'
+import { Route as AuthenticatedQuestoesRouteImport } from './routes/_authenticated/questoes'
+import { Route as AuthenticatedRevisoesRouteImport } from './routes/_authenticated/revisoes'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -65,6 +69,16 @@ const AuthenticatedEditalRoute = AuthenticatedEditalRouteImport.update({
   path: '/edital',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
+const AuthenticatedErrosRoute = AuthenticatedErrosRouteImport.update({
+  id: '/erros',
+  path: '/erros',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedFlashcardsRoute = AuthenticatedFlashcardsRouteImport.update({
+  id: '/flashcards',
+  path: '/flashcards',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
 const AuthenticatedOnboardingRoute = AuthenticatedOnboardingRouteImport.update({
   id: '/onboarding',
   path: '/onboarding',
@@ -73,6 +87,16 @@ const AuthenticatedOnboardingRoute = AuthenticatedOnboardingRouteImport.update({
 const AuthenticatedPerfilRoute = AuthenticatedPerfilRouteImport.update({
   id: '/perfil',
   path: '/perfil',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedQuestoesRoute = AuthenticatedQuestoesRouteImport.update({
+  id: '/questoes',
+  path: '/questoes',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedRevisoesRoute = AuthenticatedRevisoesRouteImport.update({
+  id: '/revisoes',
+  path: '/revisoes',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
 
@@ -85,8 +109,12 @@ export interface FileRoutesByFullPath {
   '/uso-de-ia': typeof UsoDeIaRoute
   '/dashboard': typeof AuthenticatedDashboardRoute
   '/edital': typeof AuthenticatedEditalRoute
+  '/erros': typeof AuthenticatedErrosRoute
+  '/flashcards': typeof AuthenticatedFlashcardsRoute
   '/onboarding': typeof AuthenticatedOnboardingRoute
   '/perfil': typeof AuthenticatedPerfilRoute
+  '/questoes': typeof AuthenticatedQuestoesRoute
+  '/revisoes': typeof AuthenticatedRevisoesRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -97,8 +125,12 @@ export interface FileRoutesByTo {
   '/uso-de-ia': typeof UsoDeIaRoute
   '/dashboard': typeof AuthenticatedDashboardRoute
   '/edital': typeof AuthenticatedEditalRoute
+  '/erros': typeof AuthenticatedErrosRoute
+  '/flashcards': typeof AuthenticatedFlashcardsRoute
   '/onboarding': typeof AuthenticatedOnboardingRoute
   '/perfil': typeof AuthenticatedPerfilRoute
+  '/questoes': typeof AuthenticatedQuestoesRoute
+  '/revisoes': typeof AuthenticatedRevisoesRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -111,8 +143,12 @@ export interface FileRoutesById {
   '/uso-de-ia': typeof UsoDeIaRoute
   '/_authenticated/dashboard': typeof AuthenticatedDashboardRoute
   '/_authenticated/edital': typeof AuthenticatedEditalRoute
+  '/_authenticated/erros': typeof AuthenticatedErrosRoute
+  '/_authenticated/flashcards': typeof AuthenticatedFlashcardsRoute
   '/_authenticated/onboarding': typeof AuthenticatedOnboardingRoute
   '/_authenticated/perfil': typeof AuthenticatedPerfilRoute
+  '/_authenticated/questoes': typeof AuthenticatedQuestoesRoute
+  '/_authenticated/revisoes': typeof AuthenticatedRevisoesRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -125,8 +161,12 @@ export interface FileRouteTypes {
     | '/uso-de-ia'
     | '/dashboard'
     | '/edital'
+    | '/erros'
+    | '/flashcards'
     | '/onboarding'
     | '/perfil'
+    | '/questoes'
+    | '/revisoes'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -137,8 +177,12 @@ export interface FileRouteTypes {
     | '/uso-de-ia'
     | '/dashboard'
     | '/edital'
+    | '/erros'
+    | '/flashcards'
     | '/onboarding'
     | '/perfil'
+    | '/questoes'
+    | '/revisoes'
   id:
     | '__root__'
     | '/'
@@ -150,8 +194,12 @@ export interface FileRouteTypes {
     | '/uso-de-ia'
     | '/_authenticated/dashboard'
     | '/_authenticated/edital'
+    | '/_authenticated/erros'
+    | '/_authenticated/flashcards'
     | '/_authenticated/onboarding'
     | '/_authenticated/perfil'
+    | '/_authenticated/questoes'
+    | '/_authenticated/revisoes'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -229,6 +277,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedEditalRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
+    '/_authenticated/erros': {
+      id: '/_authenticated/erros'
+      path: '/erros'
+      fullPath: '/erros'
+      preLoaderRoute: typeof AuthenticatedErrosRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/flashcards': {
+      id: '/_authenticated/flashcards'
+      path: '/flashcards'
+      fullPath: '/flashcards'
+      preLoaderRoute: typeof AuthenticatedFlashcardsRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
     '/_authenticated/onboarding': {
       id: '/_authenticated/onboarding'
       path: '/onboarding'
@@ -243,21 +305,43 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedPerfilRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
+    '/_authenticated/questoes': {
+      id: '/_authenticated/questoes'
+      path: '/questoes'
+      fullPath: '/questoes'
+      preLoaderRoute: typeof AuthenticatedQuestoesRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/revisoes': {
+      id: '/_authenticated/revisoes'
+      path: '/revisoes'
+      fullPath: '/revisoes'
+      preLoaderRoute: typeof AuthenticatedRevisoesRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
   }
 }
 
 interface AuthenticatedRouteRouteChildren {
   AuthenticatedDashboardRoute: typeof AuthenticatedDashboardRoute
   AuthenticatedEditalRoute: typeof AuthenticatedEditalRoute
+  AuthenticatedErrosRoute: typeof AuthenticatedErrosRoute
+  AuthenticatedFlashcardsRoute: typeof AuthenticatedFlashcardsRoute
   AuthenticatedOnboardingRoute: typeof AuthenticatedOnboardingRoute
   AuthenticatedPerfilRoute: typeof AuthenticatedPerfilRoute
+  AuthenticatedQuestoesRoute: typeof AuthenticatedQuestoesRoute
+  AuthenticatedRevisoesRoute: typeof AuthenticatedRevisoesRoute
 }
 
 const AuthenticatedRouteRouteChildren: AuthenticatedRouteRouteChildren = {
   AuthenticatedDashboardRoute: AuthenticatedDashboardRoute,
   AuthenticatedEditalRoute: AuthenticatedEditalRoute,
+  AuthenticatedErrosRoute: AuthenticatedErrosRoute,
+  AuthenticatedFlashcardsRoute: AuthenticatedFlashcardsRoute,
   AuthenticatedOnboardingRoute: AuthenticatedOnboardingRoute,
   AuthenticatedPerfilRoute: AuthenticatedPerfilRoute,
+  AuthenticatedQuestoesRoute: AuthenticatedQuestoesRoute,
+  AuthenticatedRevisoesRoute: AuthenticatedRevisoesRoute,
 }
 
 const AuthenticatedRouteRouteWithChildren =

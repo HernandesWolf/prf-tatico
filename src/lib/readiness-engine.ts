@@ -443,6 +443,26 @@ export function computeNextStrategicAction(params: {
   };
 }
 
+export function calculatePedagogyMetrics(data: {
+  attempts: Array<{ is_correct: boolean; duration_seconds: number }>;
+  errors: Array<{ resolved: boolean; occurrences: number }>;
+  cards: Array<{ due_at: string }>;
+  reviews: Array<{ rating: number }>;
+}, now = new Date()) {
+  const correct = data.attempts.filter(a => a.is_correct).length;
+  return {
+    answered: data.attempts.length,
+    correct,
+    accuracy: data.attempts.length ? Math.round(correct / data.attempts.length * 100) : null,
+    seconds: data.attempts.reduce((sum, a) => sum + a.duration_seconds, 0),
+    openErrors: data.errors.filter(e => !e.resolved).length,
+    recurringErrors: data.errors.filter(e => e.occurrences > 1 && !e.resolved).length,
+    dueCards: data.cards.filter(c => new Date(c.due_at) <= now).length,
+    reviewed: data.reviews.length,
+    recall: data.reviews.length ? Math.round(data.reviews.filter(r => r.rating >= 3).length / data.reviews.length * 100) : null,
+  };
+}
+
 export function generateInitialStrategy(input: OnboardingStrategyInput): GeneratedInitialStrategy {
   const safeWeeklyHours = Math.max(4, Math.min(60, Number(input.weeklyHoursGoal) || 20));
   const daysCount = Math.max(1, Math.min(7, input.availableDays.length || 5));

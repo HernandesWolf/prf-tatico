@@ -10,3 +10,10 @@
 - [x] Edital Verticalizado (`/_authenticated/edital`) com seletor de referência histórica/ciclo 2027+, filtros avançados e progresso persistente
 - [x] Perfil, metas, segurança e exportação/exclusão LGPD (`/_authenticated/perfil`)
 - [x] Testes unitários do motor de prontidão/prioridades/estratégia (5/5 passando) + verificação de renderização, rotas públicas e proteção de rota autenticada no navegador
+
+## Fase 2 — Core Pedagógico
+- [ ] Banco de questões próprias com filtros, resolução, favoritos e histórico persistente
+- [ ] Correção segura, caderno de erros automático/manual e vínculo com edital/desempenho
+- [ ] Flashcards manuais e a partir de questões, revisão espaçada adaptativa e histórico
+- [ ] Navegação, indicadores pedagógicos e exportação dos novos dados
+- [ ] Testes de regras, isolamento de dados e fluxo logado completo em computador/celular

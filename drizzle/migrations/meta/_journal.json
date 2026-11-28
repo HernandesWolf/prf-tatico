@@ -15,6 +15,27 @@
       "when": 1795888107869,
       "tag": "0001_multi_edital_2027_support",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1795891224992,
+      "tag": "0002_phase2_pedagogy",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1795891267763,
+      "tag": "0003_phase2_review_preferences",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1795891350134,
+      "tag": "0004_phase2_optional_confidence",
+      "breakpoints": true
     }
   ]
 }
