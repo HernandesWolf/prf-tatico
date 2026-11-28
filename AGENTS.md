@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Architecture Decisions
+
+- **Deterministic analytics boundary**: Keep all readiness, coverage, mastery, accuracy, and priority-action calculations in `src/lib/readiness-engine.ts` so metrics remain verifiable, unit-tested, and independent of external AI availability.
+- **Multi-cycle edital model**: Store exam cycles in `public.edital_references` (`cycle_type`: `historico` vs. `ciclo_futuro`) with items in `public.edital_items` and per-user tracking in `public.user_edital_progress`, allowing new official editais (2027+) to be added without losing historical progress.
+- **Authenticated route boundary**: Gate all student operational views under `src/routes/_authenticated/route.tsx` (`ssr: false`) using `supabase.auth.getUser()`, while keeping landing, auth, password recovery, and legal/transparency routes public and SSR-enabled.

@@ -1,0 +1,373 @@
+import { createFileRoute, useNavigate } from "@tanstack/react-router";
+import { useQuery, useQueryClient } from "@tanstack/react-query";
+import { useServerFn } from "@tanstack/react-start";
+import { useEffect, useState, type FormEvent } from "react";
+import { Download, KeyRound, Loader2, Save, ShieldAlert, Trash2 } from "lucide-react";
+import { toast } from "sonner";
+import {
+  AlertDialog,
+  AlertDialogAction,
+  AlertDialogCancel,
+  AlertDialogContent,
+  AlertDialogDescription,
+  AlertDialogFooter,
+  AlertDialogHeader,
+  AlertDialogTitle,
+  AlertDialogTrigger,
+} from "@/components/ui/alert-dialog";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
+import { supabase } from "@/integrations/supabase/client";
+import { deleteOwnAccount } from "@/lib/account.functions";
+import {
+  editalProgressQueryOptions,
+  editalReferencesQueryOptions,
+  profileQueryOptions,
+  queryKeys,
+  studySessionsQueryOptions,
+} from "@/lib/queries";
+import { useTheme } from "@/lib/theme";
+
+export const Route = createFileRoute("/_authenticated/perfil")({
+  head: () => ({
+    meta: [
+      { title: "Perfil, Metas e Privacidade — PRF TÁTICO" },
+      { name: "description", content: "Gerencie suas metas, segurança de acesso e dados LGPD." },
+      { property: "og:title", content: "Perfil e Configurações — PRF TÁTICO" },
+      { property: "og:description", content: "Configurações da conta PRF TÁTICO." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
+    ],
+  }),
+  component: PerfilPage,
+});
+
+function PerfilPage() {
+  const queryClient = useQueryClient();
+  const navigate = useNavigate();
+  const { theme, setTheme } = useTheme();
+  const runDeleteAccount = useServerFn(deleteOwnAccount);
+
+  const { data: profile, isLoading } = useQuery(profileQueryOptions());
+  const { data: references = [] } = useQuery(editalReferencesQueryOptions());
+  const { data: progressList = [] } = useQuery(editalProgressQueryOptions());
+  const { data: sessions = [] } = useQuery(studySessionsQueryOptions());
+
+  const [fullName, setFullName] = useState("");
+  const [objective, setObjective] = useState("");
+  const [examDate, setExamDate] = useState("");
+  const [weeklyHours, setWeeklyHours] = useState("20");
+  const [activeEditalCode, setActiveEditalCode] = useState("PRF-2027-BASE");
+  const [studyMode, setStudyMode] = useState("ciclos");
+  const [savingProfile, setSavingProfile] = useState(false);
+
+  const [currentPassword, setCurrentPassword] = useState("");
+  const [newPassword, setNewPassword] = useState("");
+  const [savingPassword, setSavingPassword] = useState(false);
+  const [deleting, setDeleting] = useState(false);
+
+  useEffect(() => {
+    if (!profile) return;
+    setFullName(profile.full_name ?? "");
+    setObjective(profile.objective ?? "");
+    setExamDate(profile.exam_date ?? "");
+    setWeeklyHours(String(profile.weekly_hours_goal ?? 20));
+    setActiveEditalCode(profile.active_edital_code ?? "PRF-2027-BASE");
+    setStudyMode(profile.study_mode ?? "ciclos");
+  }, [profile]);
+
+  async function handleSaveProfile(e: FormEvent) {
+    e.preventDefault();
+    const hoursNum = Number(weeklyHours);
+    if (!Number.isFinite(hoursNum) || hoursNum < 4 || hoursNum > 60) {
+      toast.error("Meta semanal deve ficar entre 4 e 60 horas.");
+      return;
+    }
+    setSavingProfile(true);
+    try {
+      const {
+        data: { user },
+      } = await supabase.auth.getUser();
+      if (!user) throw new Error("Sessão expirada.");
+
+      const { error } = await supabase
+        .from("profiles")
+        .update({
+          full_name: fullName.trim() || null,
+          objective: objective.trim() || null,
+          exam_date: examDate || null,
+          weekly_hours_goal: hoursNum,
+          active_edital_code: activeEditalCode,
+          study_mode: studyMode,
+          theme_preference: theme,
+        })
+        .eq("id", user.id);
+      if (error) throw error;
+
+      await queryClient.invalidateQueries({ queryKey: queryKeys.profile });
+      toast.success("Perfil e metas atualizados.");
+    } catch (err) {
+      toast.error(err instanceof Error ? err.message : "Erro ao salvar perfil.");
+    } finally {
+      setSavingProfile(false);
+    }
+  }
+
+  async function handlePasswordChange(e: FormEvent) {
+    e.preventDefault();
+    if (newPassword.length < 6) {
+      toast.error("A nova senha deve ter no mínimo 6 caracteres.");
+      return;
+    }
+    setSavingPassword(true);
+    try {
+      const { error } = await supabase.auth.updateUser({
+        password: newPassword,
+        ...(currentPassword ? { current_password: currentPassword } : {}),
+      } as Parameters<typeof supabase.auth.updateUser>[0]);
+      if (error) throw error;
+      setCurrentPassword("");
+      setNewPassword("");
+      toast.success("Senha atualizada com segurança.");
+    } catch (err) {
+      toast.error(err instanceof Error ? err.message : "Não foi possível alterar a senha.");
+    } finally {
+      setSavingPassword(false);
+    }
+  }
+
+  function handleExportData() {
+    const payload = {
+      exported_at: new Date().toISOString(),
+      platform: "PRF TÁTICO 2.0",
+      profile,
+      edital_progress: progressList,
+      study_sessions: sessions,
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = `prf-tatico-dados-${new Date().toISOString().slice(0, 10)}.json`;
+    link.click();
+    URL.revokeObjectURL(url);
+    toast.success("Exportação JSON gerada com seus dados reais.");
+  }
+
+  async function handleDeleteAccount() {
+    setDeleting(true);
+    try {
+      await runDeleteAccount();
+      await queryClient.cancelQueries();
+      queryClient.clear();
+      await supabase.auth.signOut();
+      toast.success("Conta e dados excluídos permanentemente.");
+      navigate({ to: "/", replace: true });
+    } catch (err) {
+      toast.error(err instanceof Error ? err.message : "Falha ao excluir conta.");
+    } finally {
+      setDeleting(false);
+    }
+  }
+
+  if (isLoading) {
+    return (
+      <div className="flex min-h-[60vh] items-center justify-center">
+        <Loader2 className="h-6 w-6 animate-spin text-primary" />
+      </div>
+    );
+  }
+
+  return (
+    <div className="mx-auto max-w-3xl space-y-6">
+      <div>
+        <p className="font-tabular text-xs font-medium tracking-[0.18em] text-primary uppercase">
+          Perfil & Governança
+        </p>
+        <h1 className="font-display mt-1 text-2xl font-bold tracking-tight sm:text-3xl">
+          Configurações, Metas e Privacidade
+        </h1>
+      </div>
+
+      <form onSubmit={handleSaveProfile} className="space-y-4 rounded-xl border border-border bg-card p-6">
+        <h2 className="font-display text-lg font-semibold">Dados do Candidato e Metas</h2>
+        <div className="grid gap-4 sm:grid-cols-2">
+          <div className="space-y-1.5">
+            <Label htmlFor="pf-name">Nome completo</Label>
+            <Input id="pf-name" value={fullName} onChange={(e) => setFullName(e.target.value)} />
+          </div>
+          <div className="space-y-1.5">
+            <Label>E-mail da conta</Label>
+            <Input value={profile?.email ?? ""} disabled />
+          </div>
+        </div>
+
+        <div className="grid gap-4 sm:grid-cols-2">
+          <div className="space-y-1.5">
+            <Label>Ciclo / Edital Ativo</Label>
+            <Select value={activeEditalCode} onValueChange={setActiveEditalCode}>
+              <SelectTrigger>
+                <SelectValue />
+              </SelectTrigger>
+              <SelectContent>
+                {references.map((r) => (
+                  <SelectItem key={r.code} value={r.code}>
+                    {r.code} ({r.year})
+                  </SelectItem>
+                ))}
+              </SelectContent>
+            </Select>
+          </div>
+          <div className="space-y-1.5">
+            <Label htmlFor="pf-hours">Meta semanal (horas)</Label>
+            <Input
+              id="pf-hours"
+              type="number"
+              min={4}
+              max={60}
+              value={weeklyHours}
+              onChange={(e) => setWeeklyHours(e.target.value)}
+            />
+          </div>
+        </div>
+
+        <div className="grid gap-4 sm:grid-cols-3">
+          <div className="space-y-1.5">
+            <Label htmlFor="pf-date">Data prevista da prova</Label>
+            <Input
+              id="pf-date"
+              type="date"
+              value={examDate}
+              onChange={(e) => setExamDate(e.target.value)}
+            />
+          </div>
+          <div className="space-y-1.5">
+            <Label>Formato de estudo</Label>
+            <Select value={studyMode} onValueChange={setStudyMode}>
+              <SelectTrigger>
+                <SelectValue />
+              </SelectTrigger>
+              <SelectContent>
+                <SelectItem value="ciclos">Ciclos de Estudo</SelectItem>
+                <SelectItem value="cronograma">Cronograma Semanal</SelectItem>
+              </SelectContent>
+            </Select>
+          </div>
+          <div className="space-y-1.5">
+            <Label>Tema visual</Label>
+            <Select value={theme} onValueChange={(v) => setTheme(v as "dark" | "light")}>
+              <SelectTrigger>
+                <SelectValue />
+              </SelectTrigger>
+              <SelectContent>
+                <SelectItem value="dark">Escuro Tático</SelectItem>
+                <SelectItem value="light">Claro (Leitura)</SelectItem>
+              </SelectContent>
+            </Select>
+          </div>
+        </div>
+
+        <div className="space-y-1.5">
+          <Label htmlFor="pf-obj">Objetivo</Label>
+          <Input id="pf-obj" value={objective} onChange={(e) => setObjective(e.target.value)} />
+        </div>
+
+        <div className="flex justify-end pt-2">
+          <Button type="submit" disabled={savingProfile}>
+            {savingProfile ? (
+              <Loader2 className="mr-2 h-4 w-4 animate-spin" />
+            ) : (
+              <Save className="mr-2 h-4 w-4" />
+            )}
+            Salvar alterações
+          </Button>
+        </div>
+      </form>
+
+      <form onSubmit={handlePasswordChange} className="space-y-4 rounded-xl border border-border bg-card p-6">
+        <div className="flex items-center gap-2">
+          <KeyRound className="h-4 w-4 text-primary" />
+          <h2 className="font-display text-lg font-semibold">Alterar Senha</h2>
+        </div>
+        <div className="grid gap-4 sm:grid-cols-2">
+          <div className="space-y-1.5">
+            <Label htmlFor="cur-pw">Senha atual</Label>
+            <Input
+              id="cur-pw"
+              type="password"
+              value={currentPassword}
+              onChange={(e) => setCurrentPassword(e.target.value)}
+              placeholder="Necessária para contas com senha"
+            />
+          </div>
+          <div className="space-y-1.5">
+            <Label htmlFor="new-pw">Nova senha</Label>
+            <Input
+              id="new-pw"
+              type="password"
+              minLength={6}
+              value={newPassword}
+              onChange={(e) => setNewPassword(e.target.value)}
+              required
+            />
+          </div>
+        </div>
+        <div className="flex justify-end">
+          <Button type="submit" variant="outline" disabled={savingPassword}>
+            {savingPassword && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
+            Atualizar senha
+          </Button>
+        </div>
+      </form>
+
+      <section className="space-y-4 rounded-xl border border-border bg-card p-6">
+        <div className="flex items-center gap-2">
+          <ShieldAlert className="h-4 w-4 text-primary" />
+          <h2 className="font-display text-lg font-semibold">Privacidade e Dados (LGPD)</h2>
+        </div>
+        <p className="text-sm text-muted-foreground">
+          Você controla integralmente seus dados. Exporte seu histórico completo em JSON ou exclua
+          sua conta de forma permanente.
+        </p>
+        <div className="flex flex-wrap items-center gap-3">
+          <Button type="button" variant="outline" onClick={handleExportData}>
+            <Download className="mr-2 h-4 w-4" />
+            Exportar meus dados (JSON)
+          </Button>
+
+          <AlertDialog>
+            <AlertDialogTrigger asChild>
+              <Button type="button" variant="destructive">
+                <Trash2 className="mr-2 h-4 w-4" />
+                Excluir conta permanentemente
+              </Button>
+            </AlertDialogTrigger>
+            <AlertDialogContent>
+              <AlertDialogHeader>
+                <AlertDialogTitle>Confirmar exclusão definitiva?</AlertDialogTitle>
+                <AlertDialogDescription>
+                  Esta ação remove permanentemente sua conta, seu progresso no edital verticalizado e
+                  todas as sessões de estudo registradas. Não é possível desfazer.
+                </AlertDialogDescription>
+              </AlertDialogHeader>
+              <AlertDialogFooter>
+                <AlertDialogCancel>Cancelar</AlertDialogCancel>
+                <AlertDialogAction onClick={handleDeleteAccount} disabled={deleting}>
+                  {deleting ? "Excluindo..." : "Sim, excluir minha conta"}
+                </AlertDialogAction>
+              </AlertDialogFooter>
+            </AlertDialogContent>
+          </AlertDialog>
+        </div>
+      </section>
+    </div>
+  );
+}

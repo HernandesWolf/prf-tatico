@@ -1,0 +1,473 @@
+export type Json =
+  | string
+  | number
+  | boolean
+  | null
+  | { [key: string]: Json | undefined }
+  | Json[]
+
+export type Database = {
+  // Allows to automatically instantiate createClient with right options
+  // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
+  __InternalSupabase: {
+    PostgrestVersion: "17.1"
+  }
+  public: {
+    Tables: {
+      edital_items: {
+        Row: {
+          block_name: string
+          created_at: string
+          display_order: number
+          edital_id: string
+          id: string
+          subject_code: string
+          subject_name: string
+          subtopic_title: string | null
+          topic_code: string
+          topic_title: string
+          weight_priority: number
+        }
+        Insert: {
+          block_name: string
+          created_at?: string
+          display_order: number
+          edital_id: string
+          id?: string
+          subject_code: string
+          subject_name: string
+          subtopic_title?: string | null
+          topic_code: string
+          topic_title: string
+          weight_priority?: number
+        }
+        Update: {
+          block_name?: string
+          created_at?: string
+          display_order?: number
+          edital_id?: string
+          id?: string
+          subject_code?: string
+          subject_name?: string
+          subtopic_title?: string | null
+          topic_code?: string
+          topic_title?: string
+          weight_priority?: number
+        }
+        Relationships: [
+          {
+            foreignKeyName: "edital_items_edital_id_fkey"
+            columns: ["edital_id"]
+            isOneToOne: false
+            referencedRelation: "edital_references"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      edital_references: {
+        Row: {
+          board: string
+          code: string
+          created_at: string
+          cycle_type: string
+          disclaimer: string
+          id: string
+          institution: string
+          is_historical_reference: boolean
+          title: string
+          year: number
+        }
+        Insert: {
+          board: string
+          code: string
+          created_at?: string
+          cycle_type?: string
+          disclaimer: string
+          id?: string
+          institution: string
+          is_historical_reference?: boolean
+          title: string
+          year: number
+        }
+        Update: {
+          board?: string
+          code?: string
+          created_at?: string
+          cycle_type?: string
+          disclaimer?: string
+          id?: string
+          institution?: string
+          is_historical_reference?: boolean
+          title?: string
+          year?: number
+        }
+        Relationships: []
+      }
+      profiles: {
+        Row: {
+          active_edital_code: string
+          available_days: string[]
+          avatar_url: string | null
+          created_at: string
+          email: string | null
+          exam_date: string | null
+          experience_level: string
+          full_name: string | null
+          id: string
+          initial_strategy: Json | null
+          objective: string | null
+          onboarding_completed: boolean
+          preparation_phase: string
+          previous_exams_count: number
+          privacy_consent_at: string | null
+          strong_subjects: string[]
+          study_mode: string
+          target_exam: string
+          theme_preference: string
+          updated_at: string
+          weak_subjects: string[]
+          weekly_hours_goal: number
+        }
+        Insert: {
+          active_edital_code?: string
+          available_days?: string[]
+          avatar_url?: string | null
+          created_at?: string
+          email?: string | null
+          exam_date?: string | null
+          experience_level?: string
+          full_name?: string | null
+          id: string
+          initial_strategy?: Json | null
+          objective?: string | null
+          onboarding_completed?: boolean
+          preparation_phase?: string
+          previous_exams_count?: number
+          privacy_consent_at?: string | null
+          strong_subjects?: string[]
+          study_mode?: string
+          target_exam?: string
+          theme_preference?: string
+          updated_at?: string
+          weak_subjects?: string[]
+          weekly_hours_goal?: number
+        }
+        Update: {
+          active_edital_code?: string
+          available_days?: string[]
+          avatar_url?: string | null
+          created_at?: string
+          email?: string | null
+          exam_date?: string | null
+          experience_level?: string
+          full_name?: string | null
+          id?: string
+          initial_strategy?: Json | null
+          objective?: string | null
+          onboarding_completed?: boolean
+          preparation_phase?: string
+          previous_exams_count?: number
+          privacy_consent_at?: string | null
+          strong_subjects?: string[]
+          study_mode?: string
+          target_exam?: string
+          theme_preference?: string
+          updated_at?: string
+          weak_subjects?: string[]
+          weekly_hours_goal?: number
+        }
+        Relationships: []
+      }
+      study_sessions: {
+        Row: {
+          created_at: string
+          duration_minutes: number
+          edital_item_id: string | null
+          id: string
+          notes: string | null
+          questions_answered: number
+          questions_correct: number
+          session_type: string
+          studied_at: string
+          subject_name: string
+          user_id: string
+        }
+        Insert: {
+          created_at?: string
+          duration_minutes: number
+          edital_item_id?: string | null
+          id?: string
+          notes?: string | null
+          questions_answered?: number
+          questions_correct?: number
+          session_type?: string
+          studied_at?: string
+          subject_name: string
+          user_id: string
+        }
+        Update: {
+          created_at?: string
+          duration_minutes?: number
+          edital_item_id?: string | null
+          id?: string
+          notes?: string | null
+          questions_answered?: number
+          questions_correct?: number
+          session_type?: string
+          studied_at?: string
+          subject_name?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "study_sessions_edital_item_id_fkey"
+            columns: ["edital_item_id"]
+            isOneToOne: false
+            referencedRelation: "edital_items"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "study_sessions_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      user_edital_progress: {
+        Row: {
+          created_at: string
+          edital_item_id: string
+          id: string
+          last_studied_at: string | null
+          material_reference: string | null
+          next_review_at: string | null
+          notes: string | null
+          priority_override: string | null
+          questions_answered: number
+          questions_correct: number
+          revisions_count: number
+          status: string
+          study_minutes: number
+          updated_at: string
+          user_id: string
+        }
+        Insert: {
+          created_at?: string
+          edital_item_id: string
+          id?: string
+          last_studied_at?: string | null
+          material_reference?: string | null
+          next_review_at?: string | null
+          notes?: string | null
+          priority_override?: string | null
+          questions_answered?: number
+          questions_correct?: number
+          revisions_count?: number
+          status?: string
+          study_minutes?: number
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          created_at?: string
+          edital_item_id?: string
+          id?: string
+          last_studied_at?: string | null
+          material_reference?: string | null
+          next_review_at?: string | null
+          notes?: string | null
+          priority_override?: string | null
+          questions_answered?: number
+          questions_correct?: number
+          revisions_count?: number
+          status?: string
+          study_minutes?: number
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "user_edital_progress_edital_item_id_fkey"
+            columns: ["edital_item_id"]
+            isOneToOne: false
+            referencedRelation: "edital_items"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "user_edital_progress_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      user_roles: {
+        Row: {
+          created_at: string
+          id: string
+          role: Database["public"]["Enums"]["app_role"]
+          user_id: string
+        }
+        Insert: {
+          created_at?: string
+          id?: string
+          role?: Database["public"]["Enums"]["app_role"]
+          user_id: string
+        }
+        Update: {
+          created_at?: string
+          id?: string
+          role?: Database["public"]["Enums"]["app_role"]
+          user_id?: string
+        }
+        Relationships: []
+      }
+    }
+    Views: {
+      [_ in never]: never
+    }
+    Functions: {
+      has_role: {
+        Args: {
+          _role: Database["public"]["Enums"]["app_role"]
+          _user_id: string
+        }
+        Returns: boolean
+      }
+    }
+    Enums: {
+      app_role: "admin" | "moderator" | "user"
+    }
+    CompositeTypes: {
+      [_ in never]: never
+    }
+  }
+}
+
+type DatabaseWithoutInternals = Omit<Database, "__InternalSupabase">
+
+type DefaultSchema = DatabaseWithoutInternals[Extract<keyof Database, "public">]
+
+export type Tables<
+  DefaultSchemaTableNameOrOptions extends
+    | keyof (DefaultSchema["Tables"] & DefaultSchema["Views"])
+    | { schema: keyof DatabaseWithoutInternals },
+  TableName extends (DefaultSchemaTableNameOrOptions extends {
+    schema: keyof DatabaseWithoutInternals
+  }
+    ? keyof (DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"] &
+        DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Views"])
+    : never) = never,
+> = DefaultSchemaTableNameOrOptions extends {
+  schema: keyof DatabaseWithoutInternals
+}
+  ? (DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"] &
+      DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Views"])[TableName] extends {
+      Row: infer R
+    }
+    ? R
+    : never
+  : DefaultSchemaTableNameOrOptions extends keyof (DefaultSchema["Tables"] &
+        DefaultSchema["Views"])
+    ? (DefaultSchema["Tables"] &
+        DefaultSchema["Views"])[DefaultSchemaTableNameOrOptions] extends {
+        Row: infer R
+      }
+      ? R
+      : never
+    : never
+
+export type TablesInsert<
+  DefaultSchemaTableNameOrOptions extends
+    | keyof DefaultSchema["Tables"]
+    | { schema: keyof DatabaseWithoutInternals },
+  TableName extends (DefaultSchemaTableNameOrOptions extends {
+    schema: keyof DatabaseWithoutInternals
+  }
+    ? keyof DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"]
+    : never) = never,
+> = DefaultSchemaTableNameOrOptions extends {
+  schema: keyof DatabaseWithoutInternals
+}
+  ? DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"][TableName] extends {
+      Insert: infer I
+    }
+    ? I
+    : never
+  : DefaultSchemaTableNameOrOptions extends keyof DefaultSchema["Tables"]
+    ? DefaultSchema["Tables"][DefaultSchemaTableNameOrOptions] extends {
+        Insert: infer I
+      }
+      ? I
+      : never
+    : never
+
+export type TablesUpdate<
+  DefaultSchemaTableNameOrOptions extends
+    | keyof DefaultSchema["Tables"]
+    | { schema: keyof DatabaseWithoutInternals },
+  TableName extends (DefaultSchemaTableNameOrOptions extends {
+    schema: keyof DatabaseWithoutInternals
+  }
+    ? keyof DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"]
+    : never) = never,
+> = DefaultSchemaTableNameOrOptions extends {
+  schema: keyof DatabaseWithoutInternals
+}
+  ? DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"][TableName] extends {
+      Update: infer U
+    }
+    ? U
+    : never
+  : DefaultSchemaTableNameOrOptions extends keyof DefaultSchema["Tables"]
+    ? DefaultSchema["Tables"][DefaultSchemaTableNameOrOptions] extends {
+        Update: infer U
+      }
+      ? U
+      : never
+    : never
+
+export type Enums<
+  DefaultSchemaEnumNameOrOptions extends
+    | keyof DefaultSchema["Enums"]
+    | { schema: keyof DatabaseWithoutInternals },
+  EnumName extends (DefaultSchemaEnumNameOrOptions extends {
+    schema: keyof DatabaseWithoutInternals
+  }
+    ? keyof DatabaseWithoutInternals[DefaultSchemaEnumNameOrOptions["schema"]]["Enums"]
+    : never) = never,
+> = DefaultSchemaEnumNameOrOptions extends {
+  schema: keyof DatabaseWithoutInternals
+}
+  ? DatabaseWithoutInternals[DefaultSchemaEnumNameOrOptions["schema"]]["Enums"][EnumName]
+  : DefaultSchemaEnumNameOrOptions extends keyof DefaultSchema["Enums"]
+    ? DefaultSchema["Enums"][DefaultSchemaEnumNameOrOptions]
+    : never
+
+export type CompositeTypes<
+  PublicCompositeTypeNameOrOptions extends
+    | keyof DefaultSchema["CompositeTypes"]
+    | { schema: keyof DatabaseWithoutInternals },
+  CompositeTypeName extends (PublicCompositeTypeNameOrOptions extends {
+    schema: keyof DatabaseWithoutInternals
+  }
+    ? keyof DatabaseWithoutInternals[PublicCompositeTypeNameOrOptions["schema"]]["CompositeTypes"]
+    : never) = never,
+> = PublicCompositeTypeNameOrOptions extends {
+  schema: keyof DatabaseWithoutInternals
+}
+  ? DatabaseWithoutInternals[PublicCompositeTypeNameOrOptions["schema"]]["CompositeTypes"][CompositeTypeName]
+  : PublicCompositeTypeNameOrOptions extends keyof DefaultSchema["CompositeTypes"]
+    ? DefaultSchema["CompositeTypes"][PublicCompositeTypeNameOrOptions]
+    : never
+
+export const Constants = {
+  public: {
+    Enums: {
+      app_role: ["admin", "moderator", "user"],
+    },
+  },
+} as const
