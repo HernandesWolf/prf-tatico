@@ -8,17 +8,19 @@
 <p align="center">
   <img src="https://img.shields.io/badge/status-em%20desenvolvimento-orange?style=for-the-badge" alt="Status: em desenvolvimento"/>
   <img src="https://img.shields.io/badge/foco-PRF%202027-red?style=for-the-badge" alt="Foco: PRF 2027"/>
-  <img src="https://img.shields.io/badge/idioma-Portugu%C3%AAs%20(BR)-green?style=for-the-badge" alt="Idioma: Português do Brasil"/>
+  <img src="https://img.shields.io/badge/React-19-149eca?style=for-the-badge&logo=react&logoColor=white" alt="React 19"/>
+  <img src="https://img.shields.io/badge/TypeScript-5-blue?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Bun-1.4-f9f1e1?style=for-the-badge&logo=bun&logoColor=black" alt="Bun"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/HernandesWolf/prf-tatico">Repositório</a>
   ·
-  <a href="#-visão-do-produto">Visão do produto</a>
+  <a href="#-visão-do-produto">Produto</a>
   ·
   <a href="#-tecnologias">Tecnologias</a>
   ·
-  <a href="#-execução-local">Execução local</a>
+  <a href="#-execução-local">Instalação</a>
   ·
   <a href="#-roadmap">Roadmap</a>
 </p>
@@ -27,9 +29,9 @@
 
 ## 🧭 Visão do produto
 
-O **PRF TÁTICO** é uma plataforma de apoio à preparação para concursos da Polícia Rodoviária Federal. A proposta é transformar uma rotina de estudos dispersa em um processo organizado, mensurável e orientado por prioridades.
+O **PRF TÁTICO** é uma plataforma independente de apoio à preparação para concursos da Polícia Rodoviária Federal. Seu propósito é transformar uma rotina de estudos dispersa em um processo organizado, mensurável e orientado por prioridades.
 
-Em vez de apenas reunir materiais, o projeto busca conectar planejamento, acompanhamento de desempenho e execução diária em um único ambiente.
+A plataforma busca conectar planejamento, conteúdo programático, execução diária e acompanhamento de desempenho em um único ambiente.
 
 **Princípio central:** estudar com estratégia, medir a evolução e ajustar o plano com base em evidências.
 
@@ -38,12 +40,12 @@ Em vez de apenas reunir materiais, o projeto busca conectar planejamento, acompa
 - Organizar o conteúdo programático em uma estrutura de acompanhamento.
 - Dar visibilidade à evolução e à consistência dos estudos.
 - Apoiar a definição de prioridades e próximos passos.
-- Construir uma base para recursos pedagógicos, revisões e análise de desempenho.
-- Manter uma arquitetura que permita evoluir o produto sem depender do ambiente visual em que ele foi inicialmente desenvolvido.
+- Oferecer uma base para questões, revisões, flashcards e análise de erros.
+- Permitir uma evolução técnica independente do ambiente visual em que o projeto foi inicialmente concebido.
 
 ## 🖥️ Produto e módulos
 
-O escopo do PRF TÁTICO está organizado em módulos que evoluem por fases:
+O produto está organizado em módulos que evoluem de forma incremental:
 
 | Módulo | Propósito |
 |---|---|
@@ -51,53 +53,51 @@ O escopo do PRF TÁTICO está organizado em módulos que evoluem por fases:
 | **Edital Verticalizado** | Organização do conteúdo por disciplinas e tópicos, com acompanhamento. |
 | **Planejamento** | Estruturação de ciclos, metas e rotina de estudos. |
 | **Acompanhamento** | Registro e leitura da evolução ao longo do tempo. |
-| **Núcleo Pedagógico** | Base para questões, revisões, flashcards e análise de erros. |
-| **Perfil e acesso** | Experiência individual e recursos associados à conta do usuário. |
+| **Núcleo Pedagógico** | Questões, tentativas, favoritos, revisões, flashcards e caderno de erros. |
+| **Perfil e acesso** | Autenticação e recursos associados à conta do usuário. |
 
-> O projeto está em desenvolvimento. A tabela representa o escopo funcional e não significa que todos os módulos estejam concluídos ou disponíveis em produção.
+> O projeto está em desenvolvimento. Esta lista descreve o escopo do produto e não significa que todos os módulos estejam concluídos ou disponíveis em produção.
 
 ## 🧱 Tecnologias
 
-Tecnologias identificadas na base atual do projeto:
-
 <p>
   <img src="https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white" alt="React 19"/>
-  <img src="https://img.shields.io/badge/TypeScript-blue?logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/TypeScript-5-blue?logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/TanStack_Start-1-ff4154" alt="TanStack Start"/>
   <img src="https://img.shields.io/badge/Vite-8-646cff?logo=vite&logoColor=white" alt="Vite 8"/>
   <img src="https://img.shields.io/badge/Tailwind_CSS-4-06b6d4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS 4"/>
-  <img src="https://img.shields.io/badge/Supabase-Backend-3ecf8e?logo=supabase&logoColor=white" alt="Supabase"/>
-  <img src="https://img.shields.io/badge/Drizzle_ORM-ORM-c5f74f" alt="Drizzle ORM"/>
-  <img src="https://img.shields.io/badge/Vitest-Tests-6e9f18?logo=vitest&logoColor=white" alt="Vitest"/>
+  <img src="https://img.shields.io/badge/Supabase-2-3ecf8e?logo=supabase&logoColor=white" alt="Supabase"/>
+  <img src="https://img.shields.io/badge/Vitest-4-6e9f18?logo=vitest&logoColor=white" alt="Vitest"/>
 </p>
 
-- React 19 e TypeScript
-- TanStack Start / TanStack Router
-- Vite 8
-- Tailwind CSS 4
-- Supabase
-- Drizzle ORM
-- TanStack Query
-- React Hook Form e Zod
-- ts-fsrs
-- Vitest
-- Componentes Radix UI
+| Camada | Tecnologias |
+|---|---|
+| Interface | React 19, TypeScript, Tailwind CSS 4, Radix UI |
+| Aplicação e rotas | TanStack Start, TanStack Router |
+| Build e desenvolvimento | Vite 8, Bun |
+| Dados e autenticação | Supabase, Supabase JS |
+| Estado e formulários | TanStack Query, React Hook Form, Zod |
+| Revisão espaçada | ts-fsrs |
+| Qualidade | ESLint, Prettier, Vitest, Testing Library |
 
-As dependências e os serviços externos podem mudar durante a evolução da arquitetura.
+As dependências instaladas são a referência definitiva da stack. O projeto continua sujeito a ajustes durante a evolução.
 
-## 🗺️ Visão de arquitetura
+## 🗺️ Arquitetura em alto nível
 
-O diagrama abaixo representa uma visão conceitual dos principais blocos da aplicação — não substitui o mapeamento técnico detalhado do código.
+O diagrama representa a organização conceitual da aplicação. Não substitui a documentação técnica detalhada nem implica que todos os fluxos estejam concluídos.
 
 ```mermaid
 flowchart TD
-    U[Usuário] --> UI[Interface web]
-    UI --> APP[Aplicação React / TypeScript]
-    APP --> ROUTES[Rotas e módulos]
-    ROUTES --> PLAN[Planejamento e edital]
-    ROUTES --> DASH[Central de Comando]
-    ROUTES --> PED[Núcleo Pedagógico]
-    APP --> DATA[Camada de dados]
-    DATA --> DB[(Serviços e banco de dados)]
+    USER[Usuário] --> WEB[Interface React]
+    WEB --> APP[TanStack Start]
+    APP --> AUTH[Autenticação]
+    APP --> MODULES[Módulos de estudo]
+    MODULES --> DASH[Central de Comando]
+    MODULES --> EDITAL[Edital e Planejamento]
+    MODULES --> PED[Questões e Revisões]
+    AUTH --> SB[(Supabase)]
+    MODULES --> DATA[Camada de dados]
+    DATA --> SB
 ```
 
 ## 💻 Execução local
@@ -105,80 +105,117 @@ flowchart TD
 ### Pré-requisitos
 
 - Git
-- Node.js em versão compatível com as dependências do projeto
-- Bun (recomendado; o repositório mantém `bun.lock`)
+- [Bun](https://bun.sh/) — versão utilizada no desenvolvimento: 1.4.x
+- Projeto no [Supabase](https://supabase.com/) com as configurações de ambiente necessárias
 
-### Instalação
-
-Clone o repositório:
+### 1. Clonar o repositório
 
 ```bash
 git clone https://github.com/HernandesWolf/prf-tatico.git
 cd prf-tatico
 ```
 
-Instale as dependências e atualize o lockfile:
+### 2. Instalar as dependências
 
 ```bash
 bun install
 ```
 
-Crie sua configuração local a partir do modelo:
+### 3. Configurar o Supabase
 
+Crie o arquivo local de ambiente a partir do modelo:
+
+**Windows PowerShell**
+```powershell
+Copy-Item .env.example .env
+```
+
+**Linux / macOS**
 ```bash
 cp .env.example .env
 ```
 
-Preencha `.env` com a URL e a chave publicável do seu projeto Supabase. Não use chaves `service_role` no navegador.
+Preencha as quatro variáveis abaixo com os dados do mesmo projeto Supabase:
 
-Inicie o ambiente de desenvolvimento:
+```env
+SUPABASE_URL=https://SEU-PROJETO.supabase.co
+SUPABASE_PUBLISHABLE_KEY=sua-chave-publicavel
+VITE_SUPABASE_URL=https://SEU-PROJETO.supabase.co
+VITE_SUPABASE_PUBLISHABLE_KEY=sua-chave-publicavel
+```
+
+- `SUPABASE_URL` e `SUPABASE_PUBLISHABLE_KEY`: configuração utilizada no ambiente do servidor.
+- `VITE_SUPABASE_URL` e `VITE_SUPABASE_PUBLISHABLE_KEY`: configuração exposta ao cliente pelo Vite.
+- Os pares devem apontar para o mesmo projeto e usar a mesma chave publicável.
+- A chave publicável (ou anon, em projetos que ainda usam o formato legado) pode ser usada no cliente quando as políticas de segurança do banco estiverem corretamente configuradas.
+- **Nunca** coloque uma chave `service_role`, chave secreta, senha ou token em variáveis `VITE_*), no navegador ou no Git.
+
+O arquivo `.env` é local e está listado no `.gitignore`. O arquivo versionado é apenas o `.env.example`, sem credenciais reais.
+
+### 4. Iniciar a aplicação
 
 ```bash
 bun run dev
 ```
 
-Os comandos disponíveis e os requisitos de ambiente devem ser conferidos no `package.json` e na configuração atual do projeto. A execução completa também pode depender de variáveis de ambiente e serviços externos.
+Abra o endereço informado pelo Vite, normalmente:
 
-### Configuração de ambiente
+```text
+http://localhost:5173/
+```
 
-Não coloque chaves, tokens, senhas ou credenciais reais no Git.
+## 🧰 Comandos disponíveis
 
-Antes de executar a aplicação, confira quais variáveis são efetivamente exigidas pelo código e pelos serviços configurados. Quando houver configuração local, mantenha os valores em um arquivo ignorado pelo Git e disponibilize apenas um modelo sem segredos (por exemplo, `.env.example`).
+Os scripts abaixo estão definidos no `package.json`:
 
-**Atenção:** a configuração atual de serviços externos ainda precisa ser revisada para documentar uma execução independente e reproduzível fora do ambiente de origem.
+| Comando | Finalidade |
+|---|---|
+| `bun run dev` | Inicia o servidor de desenvolvimento. |
+| `bun run build` | Gera a build de produção. |
+| `bun run build:dev` | Gera uma build usando o modo development. |
+| `bun run preview` | Serve localmente a build gerada. |
+| `bun run lint` | Executa o ESLint. |
+| `bun run test` | Executa os testes com Vitest. |
+| `bun run test:watch` | Executa os testes em modo de observação. |
+| `bun run format` | Formata os arquivos com Prettier. |
+
+A existência de um script não significa que todos os testes ou verificações tenham sido executados com sucesso em cada alteração. Registre os resultados reais durante o desenvolvimento.
 
 ## 🧪 Qualidade e validação
 
-A validação deve acompanhar cada alteração. Os scripts disponíveis podem ser consultados em `package.json`; entre os comandos previstos no projeto estão:
+Antes de integrar mudanças relevantes, a sequência recomendada é:
 
 ```bash
-bun run build
 bun run lint
 bun run test
+bun run build
 ```
 
-Execute apenas os scripts existentes na versão local do repositório. A presença de um comando neste documento não significa que a validação já tenha sido executada nesta cópia.
+Investigue falhas e avisos antes de considerar uma entrega validada. Avisos de APIs obsoletas, por exemplo, devem ser acompanhados e corrigidos de forma planejada.
 
 ## 🧭 Roadmap
 
-O desenvolvimento é organizado em fases incrementais:
+O desenvolvimento segue uma estratégia incremental:
 
-- [x] Fundação inicial da plataforma — conforme o roadmap atual do projeto.
-- [ ] Evolução dos módulos e fluxos da Fase 2.
-- [ ] Consolidação do núcleo pedagógico.
-- [ ] Revisão da arquitetura e configuração independente dos serviços.
+- [x] Preservação da base inicial do produto no repositório independente.
+- [x] Fundação de execução local com Bun e configuração Vite/TanStack Start independente.
+- [x] Remoção das dependências de autenticação e configuração específicas do ambiente Lovable.
+- [x] Modelo de variáveis de ambiente com `.env.example` e proteção do `.env` pelo Git.
+- [ ] Revisão e consolidação dos fluxos de autenticação e persistência no Supabase.
+- [ ] Evolução e integração dos módulos de estudo.
 - [ ] Ampliação da cobertura de testes e validação dos fluxos críticos.
-- [ ] Preparação para uma versão estável de uso contínuo.
+- [ ] Preparação de uma versão estável para uso contínuo.
 
-O roadmap será atualizado conforme cada entrega for implementada e validada.
+O roadmap registra a direção do projeto. Itens concluídos representam entregas de fundação e não equivalem, por si só, a uma versão de produção.
 
 ## 🔐 Segurança e transparência
 
-- Nunca publique arquivos de ambiente com credenciais.
-- Use variáveis de ambiente para configurações sensíveis.
-- Revise permissões e políticas de acesso dos serviços externos.
-- Documente o que está implementado, em desenvolvimento e validado.
-- Não considere funcionalidades planejadas como entregues sem evidência no código e testes.
+- Não versionar `.env`, tokens, senhas ou credenciais.
+- Manter no repositório somente modelos de configuração sem segredos.
+- Nunca expor chaves secretas ou `service_role` no frontend.
+- Revisar políticas RLS e permissões do Supabase para proteger os dados de cada usuário.
+- Validar autenticação e autorização também no servidor.
+- Distinguir funcionalidades planejadas, implementadas e efetivamente testadas.
 
 ## ⚖️ Aviso institucional
 
@@ -188,7 +225,7 @@ Editais, cronogramas, conteúdos e regras oficiais devem sempre ser conferidos n
 
 ## 👨‍💻 Desenvolvimento
 
-Projeto mantido por **Hernandes**.
+Projeto idealizado e mantido por **Hernandes**.
 
 - GitHub: [@HernandesWolf](https://github.com/HernandesWolf)
 - Repositório: [HernandesWolf/prf-tatico](https://github.com/HernandesWolf/prf-tatico)
