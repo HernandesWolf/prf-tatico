@@ -2,7 +2,6 @@ import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useEffect, useState, type FormEvent } from "react";
 import { motion } from "framer-motion";
 import { ArrowLeft, CheckCircle2, Loader2, MailCheck } from "lucide-react";
-import { LovableMark } from "@lovable.dev/cloud-auth-js/react";
 import { toast } from "sonner";
 import { BrandMark } from "@/components/BrandMark";
 import { ThemeToggle } from "@/components/ThemeToggle";
@@ -10,7 +9,6 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { supabase } from "@/integrations/supabase/client";
-import { lovable } from "@/integrations/lovable/index";
 import { useTheme } from "@/lib/theme";
 
 type AuthMode = "login" | "signup" | "forgot";
@@ -55,7 +53,7 @@ function AuthPage() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [loading, setLoading] = useState(false);
-  const [oauthLoading, setOauthLoading] = useState<"google" | "lovable" | null>(null);
+  const [oauthLoading, setOauthLoading] = useState<"google" | null>(null);
   const [confirmationSent, setConfirmationSent] = useState(false);
   const [resetSent, setResetSent] = useState(false);
 
@@ -138,22 +136,20 @@ function AuthPage() {
     }
   }
 
-  async function handleOAuth(provider: "google" | "lovable") {
+  async function handleOAuth(provider: "google") {
     setOauthLoading(provider);
     try {
       const target = sanitizeRedirect(search.redirect);
       if (target !== "/dashboard") {
         window.sessionStorage.setItem("prf_post_auth_redirect", target);
       }
-      const result = await lovable.auth.signInWithOAuth(provider, {
-        redirect_uri: window.location.origin,
+      const { error } = await supabase.auth.signInWithOAuth({
+        provider,
+        options: { redirectTo: `${window.location.origin}${target}` },
       });
-      if (result.error) {
-        toast.error(result.error.message || "Falha no login social.");
-        return;
+      if (error) {
+        toast.error(error.message || "Falha no login social.");
       }
-      if (result.redirected) return;
-      navigate({ to: target, replace: true });
     } finally {
       setOauthLoading(null);
     }
@@ -281,22 +277,6 @@ function AuthPage() {
                     )}
                     Continuar com Google
                   </Button>
-
-                  <Button
-                    type="button"
-                    variant="outline"
-                    disabled={oauthLoading !== null}
-                    onClick={() => handleOAuth("lovable")}
-                    className="h-10 w-full justify-center gap-2.5 px-3 text-sm font-medium"
-                  >
-                    {oauthLoading === "lovable" ? (
-                      <Loader2 className="h-4 w-4 animate-spin" />
-                    ) : (
-                      <LovableMark className="h-[18px] w-[18px]" />
-                    )}
-                    Continuar com Lovable
-                  </Button>
-
                   <div className="relative my-5">
                     <div className="absolute inset-0 flex items-center">
                       <span className="w-full border-t border-border" />
