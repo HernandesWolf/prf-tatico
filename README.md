@@ -106,7 +106,7 @@ flowchart TD
 
 - Git
 - Node.js em versão compatível com as dependências do projeto
-- npm
+- Bun (recomendado; o repositório mantém `bun.lock`)
 
 ### Instalação
 
@@ -117,16 +117,24 @@ git clone https://github.com/HernandesWolf/prf-tatico.git
 cd prf-tatico
 ```
 
-Instale as dependências:
+Instale as dependências e atualize o lockfile:
 
 ```bash
-npm install
+bun install
 ```
+
+Crie sua configuração local a partir do modelo:
+
+```bash
+cp .env.example .env
+```
+
+Preencha `.env` com a URL e a chave publicável do seu projeto Supabase. Não use chaves `service_role` no navegador.
 
 Inicie o ambiente de desenvolvimento:
 
 ```bash
-npm run dev
+bun run dev
 ```
 
 Os comandos disponíveis e os requisitos de ambiente devem ser conferidos no `package.json` e na configuração atual do projeto. A execução completa também pode depender de variáveis de ambiente e serviços externos.
@@ -144,9 +152,9 @@ Antes de executar a aplicação, confira quais variáveis são efetivamente exig
 A validação deve acompanhar cada alteração. Os scripts disponíveis podem ser consultados em `package.json`; entre os comandos previstos no projeto estão:
 
 ```bash
-npm run build
-npm run lint
-npm run test
+bun run build
+bun run lint
+bun run test
 ```
 
 Execute apenas os scripts existentes na versão local do repositório. A presença de um comando neste documento não significa que a validação já tenha sido executada nesta cópia.
