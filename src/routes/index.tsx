@@ -76,10 +76,10 @@ const PLATFORM_PILLARS = [
   {
     icon: Target,
     title: "Banco de Questões & Caderno de Erros",
-    phase: "Fase 2 — Roadmap",
-    active: false,
+    phase: "Fase 2 ativa",
+    active: true,
     description:
-      "Resolução com filtros avançados, registro automático de erros por causa-raiz, flashcards e revisão espaçada adaptativa.",
+      "Questões próprias e autorizadas, respostas com histórico, registro automático de erros, flashcards e revisão espaçada adaptativa.",
   },
   {
     icon: Crosshair,
@@ -141,7 +141,7 @@ const FAQ_ITEMS = [
   },
   {
     q: "Quais módulos já estão funcionais nesta versão?",
-    a: "Esta é a Fase 1 (Fundação): conta real com autenticação segura, onboarding estratégico, Central de Comando com registro de sessões, Edital Verticalizado Multi-Ciclos persistente, perfil/metas e exportação de dados (LGPD).",
+    a: "As Fases 1 e 2 estão ativas: conta, estratégia, Central de Comando, Edital Multi-Ciclos, questões próprias e autorizadas, histórico de respostas, caderno de erros, flashcards e revisão espaçada. O acervo histórico depende de materiais autorizados; não usamos questões inventadas como provas oficiais.",
   },
 ];
 
@@ -466,7 +466,7 @@ function Index() {
             Estruture sua preparação com rigor operacional
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-base text-muted-foreground">
-            Crie sua conta gratuita da Fase 1, calibre seu diagnóstico no onboarding e assuma o
+            Crie sua conta, calibre seu diagnóstico no onboarding e assuma o
             controle real do edital rumo aos concursos de 2027 em diante.
           </p>
           <div className="mt-8 flex justify-center gap-3">

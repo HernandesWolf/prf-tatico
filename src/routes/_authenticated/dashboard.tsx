@@ -25,6 +25,7 @@ import {
 } from "recharts";
 import { toast } from "sonner";
 import { LogStudySessionDialog } from "@/components/LogStudySessionDialog";
+import { PedagogyDashboard } from "@/components/pedagogy/PedagogyDashboard";
 import { Button } from "@/components/ui/button";
 import {
   Dialog,
@@ -192,6 +193,8 @@ function DashboardPage() {
           <LogStudySessionDialog items={items} />
         </div>
       </div>
+
+      <PedagogyDashboard />
 
       {/* Next Strategic Action + Readiness Gauge */}
       <div className="grid gap-5 lg:grid-cols-12">

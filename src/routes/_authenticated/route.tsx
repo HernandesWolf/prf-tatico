@@ -13,6 +13,9 @@ import {
   Compass,
   FileCheck2,
   Gauge,
+  Layers,
+  RefreshCw,
+  CircleAlert,
   Lock,
   LogOut,
   Menu,
@@ -46,13 +49,15 @@ export const Route = createFileRoute("/_authenticated")({
 const ACTIVE_NAV = [
   { to: "/dashboard" as const, label: "Central de Comando", icon: Gauge },
   { to: "/edital" as const, label: "Edital Verticalizado", icon: FileCheck2 },
+  { to: "/questoes" as const, label: "Banco de Questões", icon: BookOpen },
+  { to: "/erros" as const, label: "Caderno de Erros", icon: CircleAlert },
+  { to: "/flashcards" as const, label: "Flashcards", icon: Layers },
+  { to: "/revisoes" as const, label: "Revisão Espaçada", icon: RefreshCw },
   { to: "/onboarding" as const, label: "Estratégia & Ciclo", icon: Compass },
   { to: "/perfil" as const, label: "Perfil & Metas", icon: Settings },
 ];
 
 const UPCOMING_MODULES = [
-  { label: "Banco de Questões", phase: "Fase 2" },
-  { label: "Caderno de Erros", phase: "Fase 2" },
   { label: "Simulados CEBRASPE", phase: "Fase 3" },
   { label: "Biblioteca & Mentor IA", phase: "Fases 5–6" },
 ];
@@ -90,7 +95,7 @@ function AuthenticatedLayout() {
 
         <div className="px-3 py-5">
           <p className="font-tabular px-2.5 text-[10px] font-semibold tracking-[0.18em] text-muted-foreground uppercase">
-            Operação · Fase 1
+            Operação · Fases 1–2
           </p>
           <nav className="mt-2 space-y-1">
             {ACTIVE_NAV.map((item) => {

@@ -27,6 +27,7 @@ import {
 } from "@/components/ui/select";
 import { supabase } from "@/integrations/supabase/client";
 import { deleteOwnAccount } from "@/lib/account.functions";
+import { loadPedagogy } from "@/lib/pedagogy.functions";
 import {
   editalProgressQueryOptions,
   editalReferencesQueryOptions,
@@ -55,6 +56,8 @@ function PerfilPage() {
   const navigate = useNavigate();
   const { theme, setTheme } = useTheme();
   const runDeleteAccount = useServerFn(deleteOwnAccount);
+  const runLoadPedagogy = useServerFn(loadPedagogy);
+  const [exporting, setExporting] = useState(false);
 
   const { data: profile, isLoading } = useQuery(profileQueryOptions());
   const { data: references = [] } = useQuery(editalReferencesQueryOptions());
@@ -144,13 +147,17 @@ function PerfilPage() {
     }
   }
 
-  function handleExportData() {
+  async function handleExportData() {
+    setExporting(true);
+    try {
+    const pedagogy = await runLoadPedagogy();
     const payload = {
       exported_at: new Date().toISOString(),
       platform: "PRF TÁTICO 2.0",
       profile,
       edital_progress: progressList,
       study_sessions: sessions,
+      pedagogy,
     };
     const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
     const url = URL.createObjectURL(blob);
@@ -160,6 +167,11 @@ function PerfilPage() {
     link.click();
     URL.revokeObjectURL(url);
     toast.success("Exportação JSON gerada com seus dados reais.");
+    } catch {
+      toast.error("Não foi possível exportar seus dados. Tente novamente.");
+    } finally {
+      setExporting(false);
+    }
   }
 
   async function handleDeleteAccount() {
@@ -338,9 +350,9 @@ function PerfilPage() {
           sua conta de forma permanente.
         </p>
         <div className="flex flex-wrap items-center gap-3">
-          <Button type="button" variant="outline" onClick={handleExportData}>
+          <Button type="button" variant="outline" onClick={handleExportData} disabled={exporting}>
             <Download className="mr-2 h-4 w-4" />
-            Exportar meus dados (JSON)
+            {exporting ? "Preparando exportação…" : "Exportar meus dados (JSON)"}
           </Button>
 
           <AlertDialog>
