@@ -236,3 +236,8 @@ Projeto idealizado e mantido por **Hernandes**.
   <strong>PRF TÁTICO</strong><br/>
   Estratégia. Consistência. Evolução.
 </p>
+
+
+## Direção do produto
+
+A visão funcional e técnica de evolução para uma plataforma adaptativa e multi-concurso está documentada no [Master Plan do Produto](docs/MASTER-PLAN-PRODUTO.md). Ele orienta a biblioteca documental, ingestão de provas, banco de questões, simulados, PDFs, inteligência de banca, acompanhamento adaptativo e mentor IA.
