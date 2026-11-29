@@ -88,6 +88,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content: "PREPARAÇÃO ESTRATÉGICA. INTELIGÊNCIA. DESEMPENHO. RESULTADO.",
       },
       { property: "og:type", content: "website" },
+      { name: "theme-color", content: "#080d14" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
@@ -101,7 +102,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
     ],
   }),
   shellComponent: RootShell,
