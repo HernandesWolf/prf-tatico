@@ -117,8 +117,7 @@ export function LogStudySessionDialog({
             study_minutes: (existing?.study_minutes ?? 0) + Math.round(mins),
             questions_answered: (existing?.questions_answered ?? 0) + Math.round(qTotal),
             questions_correct: (existing?.questions_correct ?? 0) + Math.round(qRight),
-            revisions_count:
-              (existing?.revisions_count ?? 0) + (sessionType === "revisao" ? 1 : 0),
+            revisions_count: (existing?.revisions_count ?? 0) + (sessionType === "revisao" ? 1 : 0),
             last_studied_at: new Date().toISOString(),
           },
           { onConflict: "user_id,edital_item_id" },

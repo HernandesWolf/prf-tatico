@@ -415,9 +415,9 @@ function Index() {
                   Fontes oficiais, integridade e rastreabilidade
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  A arquitetura da Biblioteca Documental (Fase 5) prioriza fontes oficiais,
-                  controle de versões legislativas e organização dos materiais autorizados do
-                  próprio candidato, sem distribuição indevida de conteúdo protegido.
+                  A arquitetura da Biblioteca Documental (Fase 5) prioriza fontes oficiais, controle
+                  de versões legislativas e organização dos materiais autorizados do próprio
+                  candidato, sem distribuição indevida de conteúdo protegido.
                 </p>
               </div>
 
@@ -466,8 +466,8 @@ function Index() {
             Estruture sua preparação com rigor operacional
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-base text-muted-foreground">
-            Crie sua conta, calibre seu diagnóstico no onboarding e assuma o
-            controle real do edital rumo aos concursos de 2027 em diante.
+            Crie sua conta, calibre seu diagnóstico no onboarding e assuma o controle real do edital
+            rumo aos concursos de 2027 em diante.
           </p>
           <div className="mt-8 flex justify-center gap-3">
             <Button asChild size="lg" className="h-12 px-8 font-semibold">
