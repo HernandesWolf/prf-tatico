@@ -84,7 +84,7 @@ export const editalItemsQueryOptions = (editalCode = "PRF-2027-BASE") =>
         .maybeSingle();
       if (refErr) throw refErr;
 
-      let targetEditalId = ref?.id;
+      const targetEditalId = ref?.id;
       if (targetEditalId) {
         const { data: items, error } = await supabase
           .from("edital_items")

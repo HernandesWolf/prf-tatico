@@ -150,23 +150,23 @@ function PerfilPage() {
   async function handleExportData() {
     setExporting(true);
     try {
-    const pedagogy = await runLoadPedagogy();
-    const payload = {
-      exported_at: new Date().toISOString(),
-      platform: "PRF TÁTICO 2.0",
-      profile,
-      edital_progress: progressList,
-      study_sessions: sessions,
-      pedagogy,
-    };
-    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
-    const url = URL.createObjectURL(blob);
-    const link = document.createElement("a");
-    link.href = url;
-    link.download = `prf-tatico-dados-${new Date().toISOString().slice(0, 10)}.json`;
-    link.click();
-    URL.revokeObjectURL(url);
-    toast.success("Exportação JSON gerada com seus dados reais.");
+      const pedagogy = await runLoadPedagogy();
+      const payload = {
+        exported_at: new Date().toISOString(),
+        platform: "PRF TÁTICO 2.0",
+        profile,
+        edital_progress: progressList,
+        study_sessions: sessions,
+        pedagogy,
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = `prf-tatico-dados-${new Date().toISOString().slice(0, 10)}.json`;
+      link.click();
+      URL.revokeObjectURL(url);
+      toast.success("Exportação JSON gerada com seus dados reais.");
     } catch {
       toast.error("Não foi possível exportar seus dados. Tente novamente.");
     } finally {
@@ -209,7 +209,10 @@ function PerfilPage() {
         </h1>
       </div>
 
-      <form onSubmit={handleSaveProfile} className="space-y-4 rounded-xl border border-border bg-card p-6">
+      <form
+        onSubmit={handleSaveProfile}
+        className="space-y-4 rounded-xl border border-border bg-card p-6"
+      >
         <h2 className="font-display text-lg font-semibold">Dados do Candidato e Metas</h2>
         <div className="grid gap-4 sm:grid-cols-2">
           <div className="space-y-1.5">
@@ -304,7 +307,10 @@ function PerfilPage() {
         </div>
       </form>
 
-      <form onSubmit={handlePasswordChange} className="space-y-4 rounded-xl border border-border bg-card p-6">
+      <form
+        onSubmit={handlePasswordChange}
+        className="space-y-4 rounded-xl border border-border bg-card p-6"
+      >
         <div className="flex items-center gap-2">
           <KeyRound className="h-4 w-4 text-primary" />
           <h2 className="font-display text-lg font-semibold">Alterar Senha</h2>
@@ -366,8 +372,8 @@ function PerfilPage() {
               <AlertDialogHeader>
                 <AlertDialogTitle>Confirmar exclusão definitiva?</AlertDialogTitle>
                 <AlertDialogDescription>
-                  Esta ação remove permanentemente sua conta, seu progresso no edital verticalizado e
-                  todas as sessões de estudo registradas. Não é possível desfazer.
+                  Esta ação remove permanentemente sua conta, seu progresso no edital verticalizado
+                  e todas as sessões de estudo registradas. Não é possível desfazer.
                 </AlertDialogDescription>
               </AlertDialogHeader>
               <AlertDialogFooter>

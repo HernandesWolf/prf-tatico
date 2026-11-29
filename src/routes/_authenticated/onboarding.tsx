@@ -21,7 +21,10 @@ export const Route = createFileRoute("/_authenticated/onboarding")({
   head: () => ({
     meta: [
       { title: "Onboarding Estratégico — PRF TÁTICO" },
-      { name: "description", content: "Calibre sua disponibilidade e gere sua estratégia inicial PRF." },
+      {
+        name: "description",
+        content: "Calibre sua disponibilidade e gere sua estratégia inicial PRF.",
+      },
       { property: "og:title", content: "Onboarding Estratégico — PRF TÁTICO" },
       { property: "og:description", content: "Planejamento inicial baseado em dados reais." },
       { property: "og:type", content: "website" },
@@ -47,13 +50,24 @@ function OnboardingPage() {
   const { data: profile, isLoading } = useQuery(profileQueryOptions());
 
   const [step, setStep] = useState(1);
-  const [experienceLevel, setExperienceLevel] = useState<"iniciante" | "intermediario" | "avancado">("iniciante");
+  const [experienceLevel, setExperienceLevel] = useState<
+    "iniciante" | "intermediario" | "avancado"
+  >("iniciante");
   const [previousExams, setPreviousExams] = useState("0");
-  const [preparationPhase, setPreparationPhase] = useState<"pre_edital" | "pos_edital">("pre_edital");
+  const [preparationPhase, setPreparationPhase] = useState<"pre_edital" | "pos_edital">(
+    "pre_edital",
+  );
   const [examDate, setExamDate] = useState("");
   const [objective, setObjective] = useState("Aprovação no próximo concurso da PRF (2027+)");
   const [weeklyHoursGoal, setWeeklyHoursGoal] = useState("20");
-  const [availableDays, setAvailableDays] = useState<string[]>(["seg", "ter", "qua", "qui", "sex", "sab"]);
+  const [availableDays, setAvailableDays] = useState<string[]>([
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab",
+  ]);
   const [studyMode, setStudyMode] = useState<"ciclos" | "cronograma">("ciclos");
   const [strongSubjects, setStrongSubjects] = useState<string[]>([]);
   const [weakSubjects, setWeakSubjects] = useState<string[]>(["Legislação de Trânsito", "Física"]);
@@ -61,7 +75,11 @@ function OnboardingPage() {
 
   useEffect(() => {
     if (!profile) return;
-    if (profile.experience_level === "iniciante" || profile.experience_level === "intermediario" || profile.experience_level === "avancado") {
+    if (
+      profile.experience_level === "iniciante" ||
+      profile.experience_level === "intermediario" ||
+      profile.experience_level === "avancado"
+    ) {
       setExperienceLevel(profile.experience_level);
     }
     setPreviousExams(String(profile.previous_exams_count ?? 0));
@@ -90,12 +108,24 @@ function OnboardingPage() {
         strongSubjects,
         weakSubjects,
       }),
-    [weeklyHoursGoal, availableDays, experienceLevel, studyMode, preparationPhase, strongSubjects, weakSubjects],
+    [
+      weeklyHoursGoal,
+      availableDays,
+      experienceLevel,
+      studyMode,
+      preparationPhase,
+      strongSubjects,
+      weakSubjects,
+    ],
   );
 
   function toggleDay(day: string) {
     setAvailableDays((prev) =>
-      prev.includes(day) ? (prev.length > 1 ? prev.filter((d) => d !== day) : prev) : [...prev, day],
+      prev.includes(day)
+        ? prev.length > 1
+          ? prev.filter((d) => d !== day)
+          : prev
+        : [...prev, day],
     );
   }
 
@@ -349,8 +379,16 @@ function OnboardingPage() {
                 <div className="grid gap-3 sm:grid-cols-2">
                   {(
                     [
-                      ["ciclos", "Ciclos de Estudo", "Rotação flexível sem perder o fio se um dia atrasar."],
-                      ["cronograma", "Cronograma Semanal", "Dias fixos por disciplina com rotina previsível."],
+                      [
+                        "ciclos",
+                        "Ciclos de Estudo",
+                        "Rotação flexível sem perder o fio se um dia atrasar.",
+                      ],
+                      [
+                        "cronograma",
+                        "Cronograma Semanal",
+                        "Dias fixos por disciplina com rotina previsível.",
+                      ],
                     ] as const
                   ).map(([val, title, desc]) => (
                     <button

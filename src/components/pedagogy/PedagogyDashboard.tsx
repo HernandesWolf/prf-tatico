@@ -1,13 +1,57 @@
-import { useQuery } from '@tanstack/react-query';
-import { Link } from '@tanstack/react-router';
-import { ArrowRight } from 'lucide-react';
-import { Button } from '@/components/ui/button';
-import { pedagogyQueryOptions } from '@/lib/pedagogy-queries';
-import { calculatePedagogyMetrics } from '@/lib/readiness-engine';
-export function PedagogyDashboard(){
- const {data,isPending,isError,refetch}=useQuery(pedagogyQueryOptions());
- if(isPending)return <p className="text-xs text-muted-foreground">Carregando estudos pedagógicos…</p>;
- if(isError)return <div className="flex items-center gap-3 text-sm text-destructive">Não foi possível carregar os estudos.<Button variant="outline" size="sm" onClick={()=>refetch()}>Tentar novamente</Button></div>;
- const m=calculatePedagogyMetrics(data);
- return <section className="grid gap-4 border-y border-border py-5 sm:grid-cols-3">{[{label:'Questões no banco',value:data.questions.length,to:'/questoes' as const,detail:`${m.answered} respostas · ${m.accuracy===null?'Sem acertos medidos':`${m.accuracy}% de acertos`}`},{label:'Caderno de erros',value:m.openErrors,to:'/erros' as const,detail:`${m.recurringErrors} reincidentes em aberto`},{label:'Revisões de flashcards',value:m.dueCards,to:'/revisoes' as const,detail:`${m.reviewed} revisões concluídas`}].map(x=><div key={x.to} className="space-y-2"><p className="text-xs text-muted-foreground">{x.label}</p><p className="font-tabular text-2xl font-bold text-primary">{x.value}</p><p className="text-xs text-muted-foreground">{x.detail}</p><Button variant="ghost" size="sm" asChild className="px-0"><Link to={x.to}>Abrir<ArrowRight/></Link></Button></div>)}</section>;
+import { useQuery } from "@tanstack/react-query";
+import { Link } from "@tanstack/react-router";
+import { ArrowRight } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { pedagogyQueryOptions } from "@/lib/pedagogy-queries";
+import { calculatePedagogyMetrics } from "@/lib/readiness-engine";
+export function PedagogyDashboard() {
+  const { data, isPending, isError, refetch } = useQuery(pedagogyQueryOptions());
+  if (isPending)
+    return <p className="text-xs text-muted-foreground">Carregando estudos pedagógicos…</p>;
+  if (isError)
+    return (
+      <div className="flex items-center gap-3 text-sm text-destructive">
+        Não foi possível carregar os estudos.
+        <Button variant="outline" size="sm" onClick={() => refetch()}>
+          Tentar novamente
+        </Button>
+      </div>
+    );
+  const m = calculatePedagogyMetrics(data);
+  return (
+    <section className="grid gap-4 border-y border-border py-5 sm:grid-cols-3">
+      {[
+        {
+          label: "Questões no banco",
+          value: data.questions.length,
+          to: "/questoes" as const,
+          detail: `${m.answered} respostas · ${m.accuracy === null ? "Sem acertos medidos" : `${m.accuracy}% de acertos`}`,
+        },
+        {
+          label: "Caderno de erros",
+          value: m.openErrors,
+          to: "/erros" as const,
+          detail: `${m.recurringErrors} reincidentes em aberto`,
+        },
+        {
+          label: "Revisões de flashcards",
+          value: m.dueCards,
+          to: "/revisoes" as const,
+          detail: `${m.reviewed} revisões concluídas`,
+        },
+      ].map((x) => (
+        <div key={x.to} className="space-y-2">
+          <p className="text-xs text-muted-foreground">{x.label}</p>
+          <p className="font-tabular text-2xl font-bold text-primary">{x.value}</p>
+          <p className="text-xs text-muted-foreground">{x.detail}</p>
+          <Button variant="ghost" size="sm" asChild className="px-0">
+            <Link to={x.to}>
+              Abrir
+              <ArrowRight />
+            </Link>
+          </Button>
+        </div>
+      ))}
+    </section>
+  );
 }

@@ -51,7 +51,8 @@ export const Route = createFileRoute("/_authenticated/edital")({
       { title: "Edital Verticalizado — PRF TÁTICO" },
       {
         name: "description",
-        content: "Edital verticalizado multi-ciclos (histórico PRF + ciclo 2027+) com progresso real.",
+        content:
+          "Edital verticalizado multi-ciclos (histórico PRF + ciclo 2027+) com progresso real.",
       },
       { property: "og:title", content: "Edital Verticalizado — PRF TÁTICO" },
       { property: "og:description", content: "Acompanhamento de cobertura, domínio e revisões." },
@@ -62,10 +63,7 @@ export const Route = createFileRoute("/_authenticated/edital")({
   component: EditalPage,
 });
 
-const STATUS_META: Record<
-  EditalItemStatus,
-  { label: string; badgeClass: string }
-> = {
+const STATUS_META: Record<EditalItemStatus, { label: string; badgeClass: string }> = {
   nao_iniciado: {
     label: "Não iniciado",
     badgeClass: "bg-muted text-muted-foreground",
@@ -131,10 +129,7 @@ function EditalPage() {
     [progressList],
   );
 
-  const subjects = useMemo(
-    () => Array.from(new Set(items.map((i) => i.subject_name))),
-    [items],
-  );
+  const subjects = useMemo(() => Array.from(new Set(items.map((i) => i.subject_name))), [items]);
 
   const summary = useMemo(() => {
     let covered = 0;
@@ -170,7 +165,8 @@ function EditalPage() {
       if (subjectFilter !== "all" && item.subject_name !== subjectFilter) return false;
       if (statusFilter !== "all" && st !== statusFilter) return false;
       if (q) {
-        const haystack = `${item.topic_code} ${item.topic_title} ${item.subtopic_title ?? ""} ${item.subject_name}`.toLowerCase();
+        const haystack =
+          `${item.topic_code} ${item.topic_title} ${item.subtopic_title ?? ""} ${item.subject_name}`.toLowerCase();
         if (!haystack.includes(q)) return false;
       }
       return true;
@@ -240,7 +236,9 @@ function EditalPage() {
           questions_correct: Math.round(qCor),
           revisions_count: Math.round(revs),
           last_studied_at: editStatus !== "nao_iniciado" ? new Date().toISOString() : null,
-          next_review_at: editNextReview ? new Date(`${editNextReview}T12:00:00Z`).toISOString() : null,
+          next_review_at: editNextReview
+            ? new Date(`${editNextReview}T12:00:00Z`).toISOString()
+            : null,
           material_reference: editMaterial.trim() || null,
           notes: editNotes.trim() || null,
         },
@@ -397,7 +395,10 @@ function EditalPage() {
       ) : (
         <div className="space-y-5">
           {grouped.map((group) => (
-            <section key={`${group.block}-${group.subject}`} className="rounded-xl border border-border bg-card">
+            <section
+              key={`${group.block}-${group.subject}`}
+              className="rounded-xl border border-border bg-card"
+            >
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-border px-5 py-3.5">
                 <div>
                   <span className="font-tabular text-[11px] font-semibold tracking-wider text-primary uppercase">
@@ -524,7 +525,9 @@ function EditalPage() {
 
                 <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
                   <div className="space-y-1">
-                    <Label htmlFor="ed-mins" className="text-xs">Minutos</Label>
+                    <Label htmlFor="ed-mins" className="text-xs">
+                      Minutos
+                    </Label>
                     <Input
                       id="ed-mins"
                       type="number"
@@ -534,7 +537,9 @@ function EditalPage() {
                     />
                   </div>
                   <div className="space-y-1">
-                    <Label htmlFor="ed-revs" className="text-xs">Revisões</Label>
+                    <Label htmlFor="ed-revs" className="text-xs">
+                      Revisões
+                    </Label>
                     <Input
                       id="ed-revs"
                       type="number"
@@ -544,7 +549,9 @@ function EditalPage() {
                     />
                   </div>
                   <div className="space-y-1">
-                    <Label htmlFor="ed-qa" className="text-xs">Questões</Label>
+                    <Label htmlFor="ed-qa" className="text-xs">
+                      Questões
+                    </Label>
                     <Input
                       id="ed-qa"
                       type="number"
@@ -554,7 +561,9 @@ function EditalPage() {
                     />
                   </div>
                   <div className="space-y-1">
-                    <Label htmlFor="ed-qc" className="text-xs">Acertos</Label>
+                    <Label htmlFor="ed-qc" className="text-xs">
+                      Acertos
+                    </Label>
                     <Input
                       id="ed-qc"
                       type="number"
