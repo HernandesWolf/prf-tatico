@@ -1,144 +1,193 @@
 # PRF TÁTICO
 
 <p align="center">
-  <img src="src/assets/hero-highway.jpg" alt="Rodovia ao amanhecer — identidade visual do PRF TÁTICO" width="100%" />
+  <strong>Preparação estratégica para a Polícia Rodoviária Federal</strong><br/>
+  Uma plataforma de estudos orientada por dados, planejamento e evolução contínua.
 </p>
 
 <p align="center">
-  <strong>Preparação estratégica para a Polícia Rodoviária Federal.</strong><br />
-  Um ambiente de estudos orientado por dados, consistência e evolução mensurável.
+  <img src="https://img.shields.io/badge/status-em%20desenvolvimento-orange?style=for-the-badge" alt="Status: em desenvolvimento"/>
+  <img src="https://img.shields.io/badge/foco-PRF%202027-red?style=for-the-badge" alt="Foco: PRF 2027"/>
+  <img src="https://img.shields.io/badge/idioma-Portugu%C3%AAs%20(BR)-green?style=for-the-badge" alt="Idioma: Português do Brasil"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-em%20desenvolvimento-orange" alt="Status: em desenvolvimento" />
-  <img src="https://img.shields.io/badge/ciclo-PRF%202027+-blue" alt="Ciclo PRF 2027+" />
-  <img src="https://img.shields.io/badge/idioma-Portugu%C3%AAs-brightgreen" alt="Idioma: Português" />
-  <img src="https://img.shields.io/badge/licen%C3%A7a-a%20definir-lightgrey" alt="Licença a definir" />
+  <a href="https://github.com/HernandesWolf/prf-tatico">Repositório</a>
+  ·
+  <a href="#-visão-do-produto">Visão do produto</a>
+  ·
+  <a href="#-tecnologias">Tecnologias</a>
+  ·
+  <a href="#-execução-local">Execução local</a>
+  ·
+  <a href="#-roadmap">Roadmap</a>
 </p>
 
 ---
 
-## Visão do produto
+## 🧭 Visão do produto
 
-O **PRF TÁTICO** está sendo desenvolvido para transformar a preparação para concursos em um processo organizado, rastreável e orientado por prioridades.
+O **PRF TÁTICO** é uma plataforma de apoio à preparação para concursos da Polícia Rodoviária Federal. A proposta é transformar uma rotina de estudos dispersa em um processo organizado, mensurável e orientado por prioridades.
 
-A proposta não é oferecer apenas um repositório de materiais. É construir uma plataforma que ajude o candidato a entender o edital, planejar o ciclo de preparação, registrar a execução e identificar onde precisa concentrar esforço.
+Em vez de apenas reunir materiais, o projeto busca conectar planejamento, acompanhamento de desempenho e execução diária em um único ambiente.
 
-O projeto considera referências históricas de editais da PRF e um ciclo-base futuro (2027+). Conteúdos e previsões de um edital ainda não publicado devem ser tratados como planejamento, nunca como informação oficial.
+**Princípio central:** estudar com estratégia, medir a evolução e ajustar o plano com base em evidências.
 
-## O que já existe
+## 🎯 Objetivos
 
-### Fase 1 — Fundação
+- Organizar o conteúdo programático em uma estrutura de acompanhamento.
+- Dar visibilidade à evolução e à consistência dos estudos.
+- Apoiar a definição de prioridades e próximos passos.
+- Construir uma base para recursos pedagógicos, revisões e análise de desempenho.
+- Manter uma arquitetura que permita evoluir o produto sem depender do ambiente visual em que ele foi inicialmente desenvolvido.
 
-- Catálogo de referências de editais históricos (2013, 2018 e 2021) e ciclo-base 2027+.
-- Autenticação e estrutura de dados com políticas de segurança por usuário (RLS).
-- Onboarding estratégico com geração de uma estratégia inicial persistente.
-- **Central de Comando:** indicadores, gráficos, registro de sessões e próxima ação estratégica.
-- **Edital Verticalizado:** referência de edital, filtros e acompanhamento de progresso.
-- Perfil, metas, segurança e recursos relacionados à LGPD.
-- Testes unitários para regras do motor de prontidão, prioridades e estratégia.
+## 🖥️ Produto e módulos
 
-### Fase 2 — Core Pedagógico (em desenvolvimento)
+O escopo do PRF TÁTICO está organizado em módulos que evoluem por fases:
 
-- Banco de questões autorais com filtros, favoritos e histórico.
-- Correção e caderno de erros.
-- Flashcards e revisão espaçada adaptativa.
-- Indicadores pedagógicos, exportação e testes dos fluxos completos.
-
-Consulte o [roadmap de execução](roadmap.md) para acompanhar o escopo registrado.
-
-## Princípios de produto
-
-1. **Evidência antes de estimativa:** separar dados registrados, resultados calculados e projeções.
-2. **Prioridade antes de volume:** transformar desempenho e lacunas em próximas ações claras.
-3. **Consistência mensurável:** registrar sessões e evolução ao longo do tempo.
-4. **Segurança por usuário:** proteger os dados e validar o isolamento entre contas.
-5. **Transparência:** não apresentar conteúdo previsto como se fosse parte de edital oficial.
-
-## Tecnologias
-
-O projeto utiliza atualmente:
-
-| Camada | Tecnologias |
+| Módulo | Propósito |
 |---|---|
-| Interface | React 19, TypeScript |
-| Aplicação e rotas | TanStack Start, TanStack Router |
-| Build e desenvolvimento | Vite 8 |
-| Estilização | Tailwind CSS 4, Radix UI |
-| Estado e dados | TanStack Query |
-| Formulários e validação | React Hook Form, Zod |
-| Persistência e serviços | Supabase, PostgreSQL |
-| ORM e migrações | Drizzle ORM, Drizzle Kit |
-| Revisão espaçada | ts-fsrs |
-| Testes | Vitest, Testing Library |
+| **Central de Comando** | Visão geral da preparação, indicadores e orientação da próxima ação. |
+| **Edital Verticalizado** | Organização do conteúdo por disciplinas e tópicos, com acompanhamento. |
+| **Planejamento** | Estruturação de ciclos, metas e rotina de estudos. |
+| **Acompanhamento** | Registro e leitura da evolução ao longo do tempo. |
+| **Núcleo Pedagógico** | Base para questões, revisões, flashcards e análise de erros. |
+| **Perfil e acesso** | Experiência individual e recursos associados à conta do usuário. |
 
-> **Nota de arquitetura:** essa é a stack identificada na configuração atual do repositório. A independência completa dos serviços e ferramentas originalmente integrados ao Lovable ainda precisa ser concluída e validada. Não considere a migração de infraestrutura concluída apenas porque o código está no GitHub.
+> O projeto está em desenvolvimento. A tabela representa o escopo funcional e não significa que todos os módulos estejam concluídos ou disponíveis em produção.
 
-## Executar localmente
+## 🧱 Tecnologias
+
+Tecnologias identificadas na base atual do projeto:
+
+<p>
+  <img src="https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white" alt="React 19"/>
+  <img src="https://img.shields.io/badge/TypeScript-blue?logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Vite-8-646cff?logo=vite&logoColor=white" alt="Vite 8"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-4-06b6d4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS 4"/>
+  <img src="https://img.shields.io/badge/Supabase-Backend-3ecf8e?logo=supabase&logoColor=white" alt="Supabase"/>
+  <img src="https://img.shields.io/badge/Drizzle_ORM-ORM-c5f74f" alt="Drizzle ORM"/>
+  <img src="https://img.shields.io/badge/Vitest-Tests-6e9f18?logo=vitest&logoColor=white" alt="Vitest"/>
+</p>
+
+- React 19 e TypeScript
+- TanStack Start / TanStack Router
+- Vite 8
+- Tailwind CSS 4
+- Supabase
+- Drizzle ORM
+- TanStack Query
+- React Hook Form e Zod
+- ts-fsrs
+- Vitest
+- Componentes Radix UI
+
+As dependências e os serviços externos podem mudar durante a evolução da arquitetura.
+
+## 🗺️ Visão de arquitetura
+
+O diagrama abaixo representa uma visão conceitual dos principais blocos da aplicação — não substitui o mapeamento técnico detalhado do código.
+
+```mermaid
+flowchart TD
+    U[Usuário] --> UI[Interface web]
+    UI --> APP[Aplicação React / TypeScript]
+    APP --> ROUTES[Rotas e módulos]
+    ROUTES --> PLAN[Planejamento e edital]
+    ROUTES --> DASH[Central de Comando]
+    ROUTES --> PED[Núcleo Pedagógico]
+    APP --> DATA[Camada de dados]
+    DATA --> DB[(Serviços e banco de dados)]
+```
+
+## 💻 Execução local
 
 ### Pré-requisitos
 
-- Node.js compatível com a versão das dependências do projeto.
-- npm.
-- Git.
+- Git
+- Node.js em versão compatível com as dependências do projeto
+- npm
 
 ### Instalação
 
+Clone o repositório:
+
 ```bash
-git clone https://github.com/HernandesWolf/prf-plataforma-de-estudos.git
-cd prf-plataforma-de-estudos
+git clone https://github.com/HernandesWolf/prf-tatico.git
+cd prf-tatico
+```
+
+Instale as dependências:
+
+```bash
 npm install
+```
+
+Inicie o ambiente de desenvolvimento:
+
+```bash
 npm run dev
 ```
 
-O Vite informará no terminal o endereço local para abrir no navegador.
+Os comandos disponíveis e os requisitos de ambiente devem ser conferidos no `package.json` e na configuração atual do projeto. A execução completa também pode depender de variáveis de ambiente e serviços externos.
 
-### Scripts disponíveis
+### Configuração de ambiente
 
-| Comando | Finalidade |
-|---|---|
-| `npm run dev` | Inicia o ambiente de desenvolvimento |
-| `npm run build` | Gera a compilação de produção |
-| `npm run preview` | Serve localmente a compilação gerada |
-| `npm run lint` | Executa o ESLint |
-| `npm test` | Executa os testes com Vitest |
-| `npm run test:watch` | Executa os testes em modo de observação |
+Não coloque chaves, tokens, senhas ou credenciais reais no Git.
 
-### Variáveis de ambiente
+Antes de executar a aplicação, confira quais variáveis são efetivamente exigidas pelo código e pelos serviços configurados. Quando houver configuração local, mantenha os valores em um arquivo ignorado pelo Git e disponibilize apenas um modelo sem segredos (por exemplo, `.env.example`).
 
-A aplicação depende de configuração de serviços externos. Antes de executar fluxos que dependam desses serviços, configure as variáveis exigidas pelo código em um arquivo local de ambiente.
+**Atenção:** a configuração atual de serviços externos ainda precisa ser revisada para documentar uma execução independente e reproduzível fora do ambiente de origem.
 
-**Não compartilhe nem versione credenciais, tokens ou arquivos de ambiente com valores reais.** A lista definitiva de variáveis e o processo de configuração local serão documentados após a revisão da integração atual e a criação de um arquivo de exemplo seguro.
+## 🧪 Qualidade e validação
 
-## Estrutura de desenvolvimento
+A validação deve acompanhar cada alteração. Os scripts disponíveis podem ser consultados em `package.json`; entre os comandos previstos no projeto estão:
 
-O trabalho está organizado em fases para permitir evolução incremental:
+```bash
+npm run build
+npm run lint
+npm run test
+```
 
-- **Fundação:** autenticação, estrutura de dados, onboarding, painel e edital verticalizado.
-- **Core pedagógico:** questões, correção, caderno de erros e revisão espaçada.
-- **Confiabilidade:** testes de regras, segurança, isolamento de dados e fluxos responsivos.
+Execute apenas os scripts existentes na versão local do repositório. A presença de um comando neste documento não significa que a validação já tenha sido executada nesta cópia.
 
-As próximas decisões técnicas devem priorizar a execução local, a rastreabilidade das alterações e a redução de dependências desnecessárias de plataformas externas.
+## 🧭 Roadmap
 
-## Situação atual e próximos passos
+O desenvolvimento é organizado em fases incrementais:
 
-- [x] Fundação da aplicação e fluxos principais da Fase 1.
-- [x] Catálogo inicial de editais e ciclo-base 2027+.
-- [ ] Concluir o Core Pedagógico.
-- [ ] Revisar arquivos de ambiente e remover configurações sensíveis do versionamento.
-- [ ] Documentar configuração local com um `.env.example` seguro.
-- [ ] Revisar e desacoplar integrações específicas do Lovable.
-- [ ] Validar instalação, build, lint e testes em ambiente local independente.
-- [ ] Consolidar a transferência para o repositório definitivo `prf-tatico`.
+- [x] Fundação inicial da plataforma — conforme o roadmap atual do projeto.
+- [ ] Evolução dos módulos e fluxos da Fase 2.
+- [ ] Consolidação do núcleo pedagógico.
+- [ ] Revisão da arquitetura e configuração independente dos serviços.
+- [ ] Ampliação da cobertura de testes e validação dos fluxos críticos.
+- [ ] Preparação para uma versão estável de uso contínuo.
 
-## Transparência
+O roadmap será atualizado conforme cada entrega for implementada e validada.
 
-O PRF TÁTICO é um projeto independente de preparação para concursos. Não é produto oficial da Polícia Rodoviária Federal, do Ministério da Justiça e Segurança Pública ou da banca organizadora de qualquer concurso.
+## 🔐 Segurança e transparência
 
-Informações sobre editais, legislação, cronogramas e provas devem ser conferidas nas fontes oficiais. O ciclo 2027+ é uma referência de planejamento e não representa anúncio ou confirmação de novo concurso.
+- Nunca publique arquivos de ambiente com credenciais.
+- Use variáveis de ambiente para configurações sensíveis.
+- Revise permissões e políticas de acesso dos serviços externos.
+- Documente o que está implementado, em desenvolvimento e validado.
+- Não considere funcionalidades planejadas como entregues sem evidência no código e testes.
+
+## ⚖️ Aviso institucional
+
+Este é um projeto independente, desenvolvido para fins de organização e apoio aos estudos. **Não possui vínculo institucional com a Polícia Rodoviária Federal, com o Ministério da Justiça e Segurança Pública ou com a banca organizadora de qualquer concurso.**
+
+Editais, cronogramas, conteúdos e regras oficiais devem sempre ser conferidos nas publicações dos órgãos responsáveis.
+
+## 👨‍💻 Desenvolvimento
+
+Projeto mantido por **Hernandes**.
+
+- GitHub: [@HernandesWolf](https://github.com/HernandesWolf)
+- Repositório: [HernandesWolf/prf-tatico](https://github.com/HernandesWolf/prf-tatico)
 
 ---
 
 <p align="center">
-  Desenvolvido por <a href="https://github.com/HernandesWolf">HernandesWolf</a>
+  <strong>PRF TÁTICO</strong><br/>
+  Estratégia. Consistência. Evolução.
 </p>
