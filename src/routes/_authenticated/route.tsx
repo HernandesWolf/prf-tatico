@@ -14,6 +14,7 @@ import {
   FileCheck2,
   Gauge,
   Layers,
+  Library,
   RefreshCw,
   CircleAlert,
   Lock,
@@ -51,6 +52,7 @@ const ACTIVE_NAV = [
   { to: "/dashboard" as const, label: "Central de Comando", icon: Gauge },
   { to: "/edital" as const, label: "Edital Verticalizado", icon: FileCheck2 },
   { to: "/questoes" as const, label: "Banco de Questões", icon: BookOpen },
+  { to: "/biblioteca" as const, label: "Biblioteca", icon: Library },
   { to: "/erros" as const, label: "Caderno de Erros", icon: CircleAlert },
   { to: "/flashcards" as const, label: "Flashcards", icon: Layers },
   { to: "/revisoes" as const, label: "Revisão Espaçada", icon: RefreshCw },
@@ -60,7 +62,7 @@ const ACTIVE_NAV = [
 
 const UPCOMING_MODULES = [
   { label: "Simulados CEBRASPE", phase: "Fase 3" },
-  { label: "Biblioteca & Mentor IA", phase: "Fases 5–6" },
+  { label: "Mentor IA", phase: "Fase 5" },
 ];
 
 function AuthenticatedLayout() {
@@ -72,15 +74,22 @@ function AuthenticatedLayout() {
   const { data: editorialRoles = [] } = useQuery({
     queryKey: ["current-user-editorial-roles"],
     queryFn: async () => {
-      const { data: { user } } = await supabase.auth.getUser();
+      const {
+        data: { user },
+      } = await supabase.auth.getUser();
       if (!user) return [];
-      const { data, error } = await supabase.from("user_roles").select("role").eq("user_id", user.id);
+      const { data, error } = await supabase
+        .from("user_roles")
+        .select("role")
+        .eq("user_id", user.id);
       if (error) return [];
       return data?.map((entry) => entry.role) ?? [];
     },
     staleTime: 60_000,
   });
-  const canManageEditorial = editorialRoles.some((role) => role === "admin" || role === "moderator");
+  const canManageEditorial = editorialRoles.some(
+    (role) => role === "admin" || role === "moderator",
+  );
 
   async function handleSignOut() {
     await queryClient.cancelQueries();

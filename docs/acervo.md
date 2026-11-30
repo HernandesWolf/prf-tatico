@@ -16,6 +16,10 @@ Visão única dos catálogos de conteúdo do repositório. Cada catálogo tem um
 - 23 normas federais com link oficial do Planalto.
 - Prova 2021 mapeada item a item: 120 itens em 14 disciplinas.
 
+## Tela Biblioteca (`/biblioteca`)
+
+Já disponível para o aluno autenticado. Lê os catálogos estáticos via `src/lib/library-catalog.ts`, sem depender do Supabase: provas e editais com link oficial, raio-X da prova 2021, legislação com busca e filtro, e dados do concurso com atribuição.
+
 ## Como cada peça vira funcionalidade
 
 1. **Biblioteca documental**: a Central Editorial importa o manifesto histórico (`import_exam_source_registry`). Só entram as edições de `competitions`.

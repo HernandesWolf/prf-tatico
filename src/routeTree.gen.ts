@@ -16,8 +16,10 @@ import { Route as PrivacidadeRouteImport } from './routes/privacidade'
 import { Route as ResetPasswordRouteImport } from './routes/reset-password'
 import { Route as TermosRouteImport } from './routes/termos'
 import { Route as UsoDeIaRouteImport } from './routes/uso-de-ia'
+import { Route as AuthenticatedBibliotecaRouteImport } from './routes/_authenticated/biblioteca'
 import { Route as AuthenticatedDashboardRouteImport } from './routes/_authenticated/dashboard'
 import { Route as AuthenticatedEditalRouteImport } from './routes/_authenticated/edital'
+import { Route as AuthenticatedEditorialRouteImport } from './routes/_authenticated/editorial'
 import { Route as AuthenticatedErrosRouteImport } from './routes/_authenticated/erros'
 import { Route as AuthenticatedFlashcardsRouteImport } from './routes/_authenticated/flashcards'
 import { Route as AuthenticatedOnboardingRouteImport } from './routes/_authenticated/onboarding'
@@ -59,6 +61,11 @@ const UsoDeIaRoute = UsoDeIaRouteImport.update({
   path: '/uso-de-ia',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AuthenticatedBibliotecaRoute = AuthenticatedBibliotecaRouteImport.update({
+  id: '/biblioteca',
+  path: '/biblioteca',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
 const AuthenticatedDashboardRoute = AuthenticatedDashboardRouteImport.update({
   id: '/dashboard',
   path: '/dashboard',
@@ -67,6 +74,11 @@ const AuthenticatedDashboardRoute = AuthenticatedDashboardRouteImport.update({
 const AuthenticatedEditalRoute = AuthenticatedEditalRouteImport.update({
   id: '/edital',
   path: '/edital',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedEditorialRoute = AuthenticatedEditorialRouteImport.update({
+  id: '/editorial',
+  path: '/editorial',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
 const AuthenticatedErrosRoute = AuthenticatedErrosRouteImport.update({
@@ -107,8 +119,10 @@ export interface FileRoutesByFullPath {
   '/reset-password': typeof ResetPasswordRoute
   '/termos': typeof TermosRoute
   '/uso-de-ia': typeof UsoDeIaRoute
+  '/biblioteca': typeof AuthenticatedBibliotecaRoute
   '/dashboard': typeof AuthenticatedDashboardRoute
   '/edital': typeof AuthenticatedEditalRoute
+  '/editorial': typeof AuthenticatedEditorialRoute
   '/erros': typeof AuthenticatedErrosRoute
   '/flashcards': typeof AuthenticatedFlashcardsRoute
   '/onboarding': typeof AuthenticatedOnboardingRoute
@@ -123,8 +137,10 @@ export interface FileRoutesByTo {
   '/reset-password': typeof ResetPasswordRoute
   '/termos': typeof TermosRoute
   '/uso-de-ia': typeof UsoDeIaRoute
+  '/biblioteca': typeof AuthenticatedBibliotecaRoute
   '/dashboard': typeof AuthenticatedDashboardRoute
   '/edital': typeof AuthenticatedEditalRoute
+  '/editorial': typeof AuthenticatedEditorialRoute
   '/erros': typeof AuthenticatedErrosRoute
   '/flashcards': typeof AuthenticatedFlashcardsRoute
   '/onboarding': typeof AuthenticatedOnboardingRoute
@@ -141,8 +157,10 @@ export interface FileRoutesById {
   '/reset-password': typeof ResetPasswordRoute
   '/termos': typeof TermosRoute
   '/uso-de-ia': typeof UsoDeIaRoute
+  '/_authenticated/biblioteca': typeof AuthenticatedBibliotecaRoute
   '/_authenticated/dashboard': typeof AuthenticatedDashboardRoute
   '/_authenticated/edital': typeof AuthenticatedEditalRoute
+  '/_authenticated/editorial': typeof AuthenticatedEditorialRoute
   '/_authenticated/erros': typeof AuthenticatedErrosRoute
   '/_authenticated/flashcards': typeof AuthenticatedFlashcardsRoute
   '/_authenticated/onboarding': typeof AuthenticatedOnboardingRoute
@@ -159,8 +177,10 @@ export interface FileRouteTypes {
     | '/reset-password'
     | '/termos'
     | '/uso-de-ia'
+    | '/biblioteca'
     | '/dashboard'
     | '/edital'
+    | '/editorial'
     | '/erros'
     | '/flashcards'
     | '/onboarding'
@@ -175,8 +195,10 @@ export interface FileRouteTypes {
     | '/reset-password'
     | '/termos'
     | '/uso-de-ia'
+    | '/biblioteca'
     | '/dashboard'
     | '/edital'
+    | '/editorial'
     | '/erros'
     | '/flashcards'
     | '/onboarding'
@@ -192,8 +214,10 @@ export interface FileRouteTypes {
     | '/reset-password'
     | '/termos'
     | '/uso-de-ia'
+    | '/_authenticated/biblioteca'
     | '/_authenticated/dashboard'
     | '/_authenticated/edital'
+    | '/_authenticated/editorial'
     | '/_authenticated/erros'
     | '/_authenticated/flashcards'
     | '/_authenticated/onboarding'
@@ -263,6 +287,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof UsoDeIaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/_authenticated/biblioteca': {
+      id: '/_authenticated/biblioteca'
+      path: '/biblioteca'
+      fullPath: '/biblioteca'
+      preLoaderRoute: typeof AuthenticatedBibliotecaRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
     '/_authenticated/dashboard': {
       id: '/_authenticated/dashboard'
       path: '/dashboard'
@@ -275,6 +306,13 @@ declare module '@tanstack/react-router' {
       path: '/edital'
       fullPath: '/edital'
       preLoaderRoute: typeof AuthenticatedEditalRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/editorial': {
+      id: '/_authenticated/editorial'
+      path: '/editorial'
+      fullPath: '/editorial'
+      preLoaderRoute: typeof AuthenticatedEditorialRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
     '/_authenticated/erros': {
@@ -323,8 +361,10 @@ declare module '@tanstack/react-router' {
 }
 
 interface AuthenticatedRouteRouteChildren {
+  AuthenticatedBibliotecaRoute: typeof AuthenticatedBibliotecaRoute
   AuthenticatedDashboardRoute: typeof AuthenticatedDashboardRoute
   AuthenticatedEditalRoute: typeof AuthenticatedEditalRoute
+  AuthenticatedEditorialRoute: typeof AuthenticatedEditorialRoute
   AuthenticatedErrosRoute: typeof AuthenticatedErrosRoute
   AuthenticatedFlashcardsRoute: typeof AuthenticatedFlashcardsRoute
   AuthenticatedOnboardingRoute: typeof AuthenticatedOnboardingRoute
@@ -334,8 +374,10 @@ interface AuthenticatedRouteRouteChildren {
 }
 
 const AuthenticatedRouteRouteChildren: AuthenticatedRouteRouteChildren = {
+  AuthenticatedBibliotecaRoute: AuthenticatedBibliotecaRoute,
   AuthenticatedDashboardRoute: AuthenticatedDashboardRoute,
   AuthenticatedEditalRoute: AuthenticatedEditalRoute,
+  AuthenticatedEditorialRoute: AuthenticatedEditorialRoute,
   AuthenticatedErrosRoute: AuthenticatedErrosRoute,
   AuthenticatedFlashcardsRoute: AuthenticatedFlashcardsRoute,
   AuthenticatedOnboardingRoute: AuthenticatedOnboardingRoute,
