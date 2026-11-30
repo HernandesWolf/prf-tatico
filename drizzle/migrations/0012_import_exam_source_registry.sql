@@ -58,6 +58,7 @@ BEGIN
 
     IF v_contest_code IS NULL OR v_contest_name IS NULL OR v_board IS NULL
       OR v_exam_year IS NULL OR v_exam_year NOT BETWEEN 1900 AND 2200
+      OR v_session_date IS NULL
       OR jsonb_typeof(v_competition->'documents') IS DISTINCT FROM 'array' THEN
       RAISE EXCEPTION 'Edição de concurso inválida no manifesto.';
     END IF;
@@ -73,11 +74,11 @@ BEGIN
       v_rights_status := NULLIF(btrim(v_document->>'rightsStatus'), '');
       v_rights_evidence := NULLIF(btrim(v_document->>'rightsEvidence'), '');
 
-      IF v_document_kind NOT IN (
+      IF v_document_kind IS NULL OR v_document_kind NOT IN (
         'question_booklet', 'answer_key_preliminary', 'answer_key_final',
         'answer_key_rectified', 'notice', 'other'
       ) OR v_booklet_code IS NULL OR v_version_number IS NULL OR v_version_number < 1
-        OR v_title IS NULL OR v_source_url !~ '^https?://'
+        OR v_title IS NULL OR v_source_url IS NULL OR v_source_url !~ '^https?://'
         OR v_rights_status IS DISTINCT FROM 'reference_only'
         OR v_rights_evidence IS NULL
         OR coalesce((v_document->>'storageAllowed')::boolean, true) THEN
