@@ -11,7 +11,7 @@ Questões pessoais legadas permanecem privadas. Elas não são promovidas automa
 
 ## Modelo atualmente implementado
 
-A primeira etapa reutiliza `public.practice_questions` para evitar quebrar as relações existentes de tentativas, favoritos, caderno de erros e flashcards. A distinção é feita por metadados:
+A primeira etapa reutiliza `public.practice_questions` para evitar quebrar as relações existentes de tentativas, favoritos, caderno de erros e flashcards. O carregamento inicial do candidato omite `correct_index` e `explanation`; esses campos só são entregues pelo servidor depois de confirmar uma tentativa persistida do próprio aluno. A distinção é feita por metadados:
 
 - `user_id`: preenchido para questão privada do aluno; nulo para registro institucional.
 - `origin_type`: `official`, `adapted`, `platform_authored`, `ai_generated` ou `student_private`.
@@ -39,6 +39,8 @@ A primeira etapa reutiliza `public.practice_questions` para evitar quebrar as re
 - `0005_platform_owned_question_catalog.sql`: fundação do catálogo. É uma migration integrada e deve ser tratada como imutável.
 - `0006_catalog_editorial_hardening.sql`: hardening das políticas e requisitos de publicação. Só considerar concluída após revisão, aplicação em banco de teste e validação de RLS.
 - `0007_editorial_catalog_read.sql`: leitura de rascunhos e itens não publicados restrita à equipe editorial.
+
+Aplicar as migrations em ordem. A 0005, integrada inicialmente, não deve ser usada isoladamente para habilitar a operação editorial: aplicar também a 0006 para endurecer as políticas e a 0007 para a fila de revisão.
 
 Nunca editar uma migration já aplicada. Correções posteriores devem ser novas migrations incrementais.
 
