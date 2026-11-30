@@ -36,6 +36,13 @@
       "when": 1795891350134,
       "tag": "0004_phase2_optional_confidence",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1795999140000,
+      "tag": "0005_platform_owned_question_catalog",
+      "breakpoints": true
     }
   ]
 }

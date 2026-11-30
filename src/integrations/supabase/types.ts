@@ -209,81 +209,12 @@ export type Database = {
         ]
       }
       practice_questions: {
-        Row: {
-          board: string
-          correct_index: number
-          created_at: string
-          difficulty: string
-          edital_code: string
-          edital_item_id: string | null
-          exam_year: number | null
-          explanation: string
-          id: string
-          options: string[]
-          prompt: string
-          question_type: string
-          rights: string
-          source: string
-          subject: string
-          tags: string[]
-          topic: string
-          user_id: string
-        }
-        Insert: {
-          board?: string
-          correct_index: number
-          created_at?: string
-          difficulty?: string
-          edital_code?: string
-          edital_item_id?: string | null
-          exam_year?: number | null
-          explanation?: string
-          id?: string
-          options: string[]
-          prompt: string
-          question_type?: string
-          rights: string
-          source: string
-          subject: string
-          tags?: string[]
-          topic?: string
-          user_id: string
-        }
-        Update: {
-          board?: string
-          correct_index?: number
-          created_at?: string
-          difficulty?: string
-          edital_code?: string
-          edital_item_id?: string | null
-          exam_year?: number | null
-          explanation?: string
-          id?: string
-          options?: string[]
-          prompt?: string
-          question_type?: string
-          rights?: string
-          source?: string
-          subject?: string
-          tags?: string[]
-          topic?: string
-          user_id?: string
-        }
+        Row: { answer_key_version:number; board:string; correct_index:number; created_at:string; created_by:string|null; difficulty:string; edital_code:string; edital_item_id:string|null; editorial_status:string; exam_year:number|null; explanation:string; id:string; license_name:string|null; options:string[]; origin_type:string; prompt:string; question_type:string; retired_at:string|null; reviewed_at:string|null; reviewed_by:string|null; rights:string; rights_evidence:string|null; source:string; source_url:string|null; subject:string; tags:string[]; topic:string; updated_at:string; user_id:string|null }
+        Insert: { answer_key_version?:number; board?:string; correct_index:number; created_at?:string; created_by?:string|null; difficulty?:string; edital_code?:string; edital_item_id?:string|null; editorial_status?:string; exam_year?:number|null; explanation?:string; id?:string; license_name?:string|null; options:string[]; origin_type?:string; prompt:string; question_type?:string; retired_at?:string|null; reviewed_at?:string|null; reviewed_by?:string|null; rights:string; rights_evidence?:string|null; source:string; source_url?:string|null; subject:string; tags?:string[]; topic?:string; updated_at?:string; user_id?:string|null }
+        Update: { answer_key_version?:number; board?:string; correct_index?:number; created_at?:string; created_by?:string|null; difficulty?:string; edital_code?:string; edital_item_id?:string|null; editorial_status?:string; exam_year?:number|null; explanation?:string; id?:string; license_name?:string|null; options?:string[]; origin_type?:string; prompt?:string; question_type?:string; retired_at?:string|null; reviewed_at?:string|null; reviewed_by?:string|null; rights?:string; rights_evidence?:string|null; source?:string; source_url?:string|null; subject?:string; tags?:string[]; topic?:string; updated_at?:string; user_id?:string|null }
         Relationships: [
-          {
-            foreignKeyName: "practice_questions_edital_item_id_fkey"
-            columns: ["edital_item_id"]
-            isOneToOne: false
-            referencedRelation: "edital_items"
-            referencedColumns: ["id"]
-          },
-          {
-            foreignKeyName: "practice_questions_user_id_fkey"
-            columns: ["user_id"]
-            isOneToOne: false
-            referencedRelation: "profiles"
-            referencedColumns: ["id"]
-          },
+          { foreignKeyName:"practice_questions_edital_item_id_fkey"; columns:["edital_item_id"]; isOneToOne:false; referencedRelation:"edital_items"; referencedColumns:["id"] },
+          { foreignKeyName:"practice_questions_user_id_fkey"; columns:["user_id"]; isOneToOne:false; referencedRelation:"profiles"; referencedColumns:["id"] }
         ]
       }
       profiles: {
