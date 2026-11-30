@@ -20,7 +20,7 @@ export function EditorialConsole() {
   const { data: questions = [], isLoading, isError, refetch } = useQuery(editorialQuestionsQueryOptions());
   const transition = useServerFn(transitionEditorialQuestion);
   const mutation = useMutation({
-    mutationFn: (input: { id: string; nextStatus: "in_review" | "published" | "rejected" | "retired" }) =>
+    mutationFn: (input: { id: string; nextStatus: "draft" | "in_review" | "published" | "rejected" | "retired" }) =>
       transition({ data: input }),
     onSuccess: async () => {
       await queryClient.invalidateQueries({ queryKey: ["editorial-questions"] });
