@@ -27,7 +27,7 @@ export const loadEditorialQuestions = createServerFn({method:'POST'}).middleware
  if(error) throw new Error('Não foi possível carregar a fila editorial.');
  return data ?? [];
 });
-export const transitionEditorialQuestion = createServerFn({method:'POST'}).middleware([requireSupabaseAuth]).inputValidator((v:unknown)=>z.object({id:z.uuid(),nextStatus:z.enum(['in_review','published','rejected','retired'])}).parse(v)).handler(async ({data,context}) => {
+export const transitionEditorialQuestion = createServerFn({method:'POST'}).middleware([requireSupabaseAuth]).inputValidator((v:unknown)=>z.object({id:z.uuid(),nextStatus:z.enum(['draft','in_review','published','rejected','retired'])}).parse(v)).handler(async ({data,context}) => {
  const {data:roles,error:roleError}=await context.supabase.from('user_roles').select('role').eq('user_id',context.userId).in('role',['admin','moderator']);
  if(roleError || !roles?.length) throw new Error('Acesso restrito à equipe editorial.');
  const {data:question,error:loadError}=await context.supabase.from('practice_questions').select('editorial_status').eq('id',data.id).is('user_id',null).single();
