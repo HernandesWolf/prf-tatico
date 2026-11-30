@@ -7,7 +7,7 @@ Este inventário é uma lista de descoberta e proveniência para o pipeline edit
 | Edição | Prova aplicada | Caderno oficial | Gabarito definitivo | Situação |
 |---|---|---|---|---|
 | PRF 2013 | 11/08/2013 | Tipo I localizado | Tipo I localizado | Fonte oficial confirmada |
-| PRF 2018/2019 | 03/02/2019 | Link direto ainda pendente | Matriz 440 localizada | Não confundir com Curso de Formação |
+| PRF 2018/2019 | 03/02/2019 | Matriz 440 localizada | Matriz 440 localizada | Fonte oficial confirmada; separar do Curso de Formação |
 | PRF 2021 | 09/05/2021 | Comum + Inglês + Espanhol localizados | Três gabaritos definitivos localizados | Fonte oficial confirmada |
 
 ## Regras de ingestão
@@ -32,8 +32,9 @@ Este inventário é uma lista de descoberta e proveniência para o pipeline edit
 ### PRF 2018/2019
 
 - Portal: https://www.cebraspe.org.br/concursos/prf_18
+- Caderno objetivo Matriz 440: https://cdn.cebraspe.org.br/concursos/prf_18/arquivos/440_PRF_001_00_PAG_9.PDF
 - Gabarito definitivo Matriz 440: https://cdn.cebraspe.org.br/concursos/prf_18/arquivos/GAB_DEFINITIVO_MATRIZ_440_PRF_001_00_PAG_9.PDF
-- O caderno principal de ingresso ainda precisa de link direto confirmado. Não usar cadernos do Curso de Formação como substitutos.
+- Os dois arquivos foram identificados no CDN oficial. Não usar cadernos do Curso de Formação como substitutos.
 
 ### PRF 2021
 
