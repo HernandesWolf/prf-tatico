@@ -19,12 +19,57 @@ DROP POLICY IF EXISTS questions_read_own ON public.practice_questions;
 DROP POLICY IF EXISTS questions_create_own ON public.practice_questions;
 CREATE POLICY questions_read_catalog_or_own ON public.practice_questions FOR SELECT TO authenticated USING(editorial_status='published' OR user_id=auth.uid());
 CREATE POLICY questions_editor_insert ON public.practice_questions FOR INSERT TO authenticated WITH CHECK(user_id IS NULL AND created_by=auth.uid() AND (public.has_role(auth.uid(),'admin') OR public.has_role(auth.uid(),'moderator')));
-CREATE POLICY questions_editor_update ON public.practice_questions FOR UPDATE TO authenticated USING(public.has_role(auth.uid(),'admin') OR public.has_role(auth.uid(),'moderator')) WITH CHECK(user_id IS NULL AND (public.has_role(auth.uid(),'admin') OR public.has_role(auth.uid(),'moderator')));
-CREATE POLICY questions_editor_delete ON public.practice_questions FOR DELETE TO authenticated USING(public.has_role(auth.uid(),'admin') OR public.has_role(auth.uid(),'moderator'));
+CREATE POLICY questions_editor_update ON public.practice_questions FOR UPDATE TO authenticated USING(user_id IS NULL AND (public.has_role(auth.uid(),'admin') OR public.has_role(auth.uid(),'moderator'))) WITH CHECK(user_id IS NULL AND (public.has_role(auth.uid(),'admin') OR public.has_role(auth.uid(),'moderator')));
+CREATE POLICY questions_editor_delete ON public.practice_questions FOR DELETE TO authenticated USING(user_id IS NULL AND (public.has_role(auth.uid(),'admin') OR public.has_role(auth.uid(),'moderator')));
 GRANT UPDATE, DELETE ON public.practice_questions TO authenticated;
 CREATE TRIGGER update_practice_questions_updated_at
   BEFORE UPDATE ON public.practice_questions
   FOR EACH ROW EXECUTE FUNCTION public.update_updated_at_column();
+-- Published questions must have an editorial review and traceable rights evidence.
+CREATE OR REPLACE FUNCTION public.enforce_question_publication_requirements()
+RETURNS trigger
+LANGUAGE plpgsql
+SET search_path = public
+AS $
+BEGIN
+  IF NEW.editorial_status = 'published' THEN
+    IF NEW.user_id IS NOT NULL THEN
+      RAISE EXCEPTION 'Questões privadas não podem ser publicadas no catálogo.';
+    END IF;
+    IF NEW.reviewed_by IS NULL OR NEW.reviewed_at IS NULL THEN
+      RAISE EXCEPTION 'A publicação exige revisão editorial registrada.';
+    END IF;
+    IF NEW.source IS NULL OR btrim(NEW.source) = '' THEN
+      RAISE EXCEPTION 'A publicação exige identificação da fonte.';
+    END IF;
+    IF NEW.rights_evidence IS NULL OR btrim(NEW.rights_evidence) = '' THEN
+      RAISE EXCEPTION 'A publicação exige evidência dos direitos de uso.';
+    END IF;
+    IF NEW.rights = 'licenciada' AND (NEW.license_name IS NULL OR btrim(NEW.license_name) = '') THEN
+      RAISE EXCEPTION 'Questões licenciadas exigem identificação da licença.';
+    END IF;
+  END IF;
+  RETURN NEW;
+END;
+$;
+CREATE TRIGGER enforce_question_publication_requirements
+  BEFORE INSERT OR UPDATE ON public.practice_questions
+  FOR EACH ROW EXECUTE FUNCTION public.enforce_question_publication_requirements();
+-- Students may create personal flashcards from published platform questions.
+DROP POLICY IF EXISTS cards_insert_own ON public.review_cards;
+CREATE POLICY cards_insert_own ON public.review_cards
+  FOR INSERT TO authenticated
+  WITH CHECK (
+    user_id = auth.uid()
+    AND (
+      question_id IS NULL
+      OR EXISTS (
+        SELECT 1 FROM public.practice_questions q
+        WHERE q.id = question_id
+          AND (q.editorial_status = 'published' OR q.user_id = auth.uid())
+      )
+    )
+  );
 DROP POLICY IF EXISTS favorites_insert_own ON public.question_favorites;
 CREATE POLICY favorites_insert_own ON public.question_favorites FOR INSERT TO authenticated WITH CHECK(user_id=auth.uid() AND EXISTS(SELECT 1 FROM public.practice_questions q WHERE q.id=question_id AND (q.editorial_status='published' OR q.user_id=auth.uid())));
 CREATE OR REPLACE FUNCTION public.submit_practice_answer(p_question uuid,p_selected integer,p_seconds integer,p_confidence integer,p_attempt uuid)
