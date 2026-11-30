@@ -47,22 +47,36 @@
     {
       "idx": 6,
       "version": "7",
-      "when": 1795975200000,
+      "when": 1795999200000,
       "tag": "0006_catalog_editorial_hardening",
       "breakpoints": true
     },
     {
       "idx": 7,
       "version": "7",
-      "when": 1795978800000,
+      "when": 1795999260000,
       "tag": "0007_editorial_catalog_read",
       "breakpoints": true
     },
     {
       "idx": 8,
       "version": "7",
-      "when": 1795982400000,
+      "when": 1795999320000,
       "tag": "0008_protect_question_answer_keys",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1795999380000,
+      "tag": "0009_exam_documents_answer_key_history",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1795999440000,
+      "tag": "0010_exam_catalog_security_hardening",
       "breakpoints": true
     }
   ]
