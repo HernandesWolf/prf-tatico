@@ -63,7 +63,7 @@ BEGIN
   INTO answer
   FROM public.practice_questions q
   WHERE q.id = p_question
-    AND (q.editorial_status = 'published' OR q.user_id = auth.uid());
+    AND (q.editorial_status IN ('published', 'retired') OR q.user_id = auth.uid());
 
   IF answer IS NULL THEN
     RAISE EXCEPTION 'Questão indisponível.';
