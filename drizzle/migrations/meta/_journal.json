@@ -43,6 +43,13 @@
       "when": 1795999140000,
       "tag": "0005_platform_owned_question_catalog",
       "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1795975200000,
+      "tag": "0006_catalog_editorial_hardening",
+      "breakpoints": true
     }
   ]
 }
