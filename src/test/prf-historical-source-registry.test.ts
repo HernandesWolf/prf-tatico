@@ -1,4 +1,5 @@
 import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 
 type SourceDocument = {
@@ -19,7 +20,7 @@ type Registry = {
 };
 
 const registry = JSON.parse(
-  readFileSync(new URL('../../data/catalog/prf-historical-sources.json', import.meta.url), 'utf8'),
+  readFileSync(resolve(process.cwd(), 'data/catalog/prf-historical-sources.json'), 'utf8'),
 ) as Registry;
 
 describe('inventário de fontes históricas PRF', () => {
