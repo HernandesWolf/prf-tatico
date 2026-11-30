@@ -2,6 +2,15 @@
 
 This repository is developed and maintained independently. Do not rely on Lovable-specific tooling, gateways, editor behavior, or managed secrets.
 
+## Product ownership and content model
+
+- The platform owns and curates the shared educational catalog: contests, notices, syllabi, subjects, study materials, historical exams, official questions where redistribution/use is authorized, and platform-authored questions.
+- Students are consumers of the study experience. Do not make student-created questions the primary source of the question bank or a prerequisite for studying.
+- Optional private notes, annotations, bookmarks, and personal study records may belong to students, but they are distinct from the platform's editorial question catalog.
+- AI-generated questions must be labeled as AI-generated, validated for structure, syllabus alignment, ambiguity, answer correctness, and source support, and reviewed before publication according to editorial policy.
+- Never label an unverified question or answer as official. Preserve provenance, source URLs, rights/redistribution status, answer-key version, review status, and change history.
+- Historical exams and questions must only be ingested, stored, or redistributed under documented legal/rights conditions. Public accessibility alone is not permission to republish.
+
 ## Working agreements
 
 - Preserve published Git history. Prefer small, reviewable commits and feature branches.
@@ -15,8 +24,8 @@ This repository is developed and maintained independently. Do not rely on Lovabl
 - Keep the multi-cycle edital model in `public.edital_references` (`cycle_type`: `historico` vs. `ciclo_futuro`), with items in `public.edital_items` and per-user tracking in `public.user_edital_progress`.
 - Gate student operational views through the authenticated route boundary and verify server-side authorization for every data operation.
 - Keep question grading and its attempt/error/session/progress writes in one authenticated database operation with an idempotent attempt ID.
-- Use the FSRS scheduler in `review-engine.ts` with per-user settings and version-checked writes.
-- Store candidate-authored questions and cards behind owner-scoped policies. Never seed purported historical questions without an authorized source.
+- Keep the platform's shared question catalog separate from student-owned attempts, favorites, error notebooks, and study history. Apply appropriate editorial permissions to catalog writes and owner-scoped policies to personal records.
+- Keep flashcard/review scheduling per user, with version-checked writes and the FSRS scheduler in `review-engine.ts`.
 - Keep shared forms and study UI outside route files; use authenticated server functions and query loaders for data boundaries.
 
 ## Local development
