@@ -106,7 +106,9 @@ flowchart TD
 
 - Git
 - [Bun](https://bun.sh/) — versão utilizada no desenvolvimento: 1.4.x
-- Docker Desktop (para Supabase local)\n- Supabase CLI (`supabase`)\n- Ou credenciais de um projeto Supabase remoto
+- Docker Desktop (para Supabase local)
+- Supabase CLI (`supabase`)
+- Ou credenciais de um projeto Supabase remoto
 
 ### 1. Clonar o repositório
 
@@ -140,19 +142,27 @@ Preencha as variáveis abaixo com os dados do mesmo projeto Supabase (incluindo 
 ```env
 SUPABASE_URL=https://SEU-PROJETO.supabase.co
 SUPABASE_PUBLISHABLE_KEY=sua-chave-publicavel
+SUPABASE_SERVICE_ROLE_KEY=CHAVE_PRIVILEGIADA_SO_NO_SERVIDOR
 VITE_SUPABASE_URL=https://SEU-PROJETO.supabase.co
 VITE_SUPABASE_PUBLISHABLE_KEY=sua-chave-publicavel
+DATABASE_URL=postgresql://usuario:senha@localhost:5432/postgres
 ```
 
-- `SUPABASE_URL` e `SUPABASE_PUBLISHABLE_KEY`: configuração utilizada no ambiente do servidor.\n- `SUPABASE_SERVICE_ROLE_KEY`: chave privilegiada exclusivamente server-side; nunca deve ser exposta ou commitada.\n- `DATABASE_URL`: conexão PostgreSQL usada pelo Drizzle para migrations.
+- `SUPABASE_URL` e `SUPABASE_PUBLISHABLE_KEY`: configuração utilizada no ambiente do servidor.
+- `SUPABASE_SERVICE_ROLE_KEY`: chave privilegiada exclusivamente server-side; nunca deve ser exposta ou commitada.
+- `DATABASE_URL`: conexão PostgreSQL usada pelo Drizzle para migrations.
 - `VITE_SUPABASE_URL` e `VITE_SUPABASE_PUBLISHABLE_KEY`: configuração exposta ao cliente pelo Vite.
 - Os pares devem apontar para o mesmo projeto e usar a mesma chave publicável.
 - A chave publicável (ou anon, em projetos que ainda usam o formato legado) pode ser usada no cliente quando as políticas de segurança do banco estiverem corretamente configuradas.
-- **Nunca** coloque uma chave `service_role`, chave secreta, senha ou token em variáveis `VITE_*), no navegador ou no Git.
+- **Nunca** coloque uma chave `service_role`, chave secreta, senha ou token em variáveis `VITE_*`, no navegador ou no Git.
 
 O arquivo `.env` é local e está listado no `.gitignore`. O arquivo versionado é apenas o `.env.example`, sem credenciais reais.
 
-### 4. Aplicar migrations (quando necessário)\n\nCom o banco local em execução e `DATABASE_URL` configurado, use o fluxo de migrations documentado no projeto/Drizzle. Não execute migrations em banco remoto sem revisar o destino e o conteúdo.\n\n### 5. Iniciar a aplicação
+### 4. Aplicar migrations (quando necessário)
+
+Com o banco local em execução e `DATABASE_URL` configurado, use o fluxo de migrations documentado no projeto/Drizzle. Não execute migrations em banco remoto sem revisar o destino e o conteúdo.
+
+### 5. Iniciar a aplicação
 
 ```bash
 bun run dev
