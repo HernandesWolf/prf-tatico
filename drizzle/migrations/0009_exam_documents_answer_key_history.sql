@@ -220,6 +220,9 @@ LANGUAGE plpgsql
 SET search_path = public
 AS $
 DECLARE source_kind text;
+DECLARE source_session_id uuid;
+DECLARE source_booklet_code text;
+DECLARE source_publication_status text;
 BEGIN
   IF TG_OP = 'DELETE' THEN
     IF OLD.reviewed_at IS NOT NULL THEN
@@ -238,10 +241,14 @@ BEGIN
     IF NEW.source_document_id IS NULL OR NEW.reviewed_by IS NULL OR NEW.reviewed_at IS NULL THEN
       RAISE EXCEPTION 'A versão vigente exige documento-fonte e revisão editorial registrada.';
     END IF;
-    SELECT document_kind INTO source_kind
+    SELECT document_kind, exam_session_id, booklet_code, publication_status
+      INTO source_kind, source_session_id, source_booklet_code, source_publication_status
     FROM public.exam_documents WHERE id = NEW.source_document_id;
-    IF source_kind NOT IN ('answer_key_preliminary', 'answer_key_final', 'answer_key_rectified') THEN
-      RAISE EXCEPTION 'O documento-fonte não é um gabarito válido.';
+    IF source_kind NOT IN ('answer_key_preliminary', 'answer_key_final', 'answer_key_rectified')
+      OR source_session_id IS DISTINCT FROM NEW.exam_session_id
+      OR source_booklet_code IS DISTINCT FROM NEW.booklet_code
+      OR source_publication_status NOT IN ('reviewed', 'published') THEN
+      RAISE EXCEPTION 'O documento-fonte deve ser um gabarito revisado do mesmo concurso e caderno.';
     END IF;
   END IF;
   RETURN NEW;
@@ -259,16 +266,25 @@ SET search_path = public
 AS $
 DECLARE version_reviewed_at timestamptz;
 BEGIN
-  SELECT reviewed_at INTO version_reviewed_at
-  FROM public.answer_key_versions
-  WHERE id = COALESCE(NEW.answer_key_version_id, OLD.answer_key_version_id);
+  IF TG_OP IN ('UPDATE', 'DELETE') THEN
+    SELECT reviewed_at INTO version_reviewed_at
+    FROM public.answer_key_versions
+    WHERE id = OLD.answer_key_version_id;
+    IF version_reviewed_at IS NOT NULL THEN
+      RAISE EXCEPTION 'Itens de gabarito revisado são imutáveis; crie uma nova versão.';
+    END IF;
+  END IF;
 
-  IF version_reviewed_at IS NOT NULL THEN
-    RAISE EXCEPTION 'Itens de gabarito revisado são imutáveis; crie uma nova versão.';
+  IF TG_OP IN ('INSERT', 'UPDATE') THEN
+    SELECT reviewed_at INTO version_reviewed_at
+    FROM public.answer_key_versions
+    WHERE id = NEW.answer_key_version_id;
+    IF version_reviewed_at IS NOT NULL THEN
+      RAISE EXCEPTION 'Itens de gabarito revisado são imutáveis; crie uma nova versão.';
+    END IF;
   END IF;
 
   IF TG_OP = 'DELETE' THEN RETURN OLD; END IF;
-  IF TG_OP = 'UPDATE' THEN RETURN NEW; END IF;
   RETURN NEW;
 END;
 $;
