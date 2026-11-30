@@ -96,6 +96,49 @@
 
 Uma tela ou tabela não significa entrega concluída. Cada módulo precisa de fluxo ponta a ponta, persistência real, autorização no servidor, testes das regras críticas, estados de erro/vazio/carregamento, documentação e evidência dos comandos de validação executados.
 
-## Próxima entrega vertical prioritária
+## Próxima entrega vertical prioritária — PRF 2021
 
-Entregar uma disciplina completa para o candidato: conteúdo didático, legislação e fontes, documentos de apoio, questões oficiais ou autorais corretamente identificadas, gabaritos conferidos, comentários, resolução, histórico, caderno de erros e revisão. A quantidade será determinada pelo acervo efetivamente validado, nunca por números inventados.
+A primeira entrega concreta será uma experiência completa de estudo baseada na prova anterior da PRF, sem confundir o edital de 2021 com um futuro edital de 2027.
+
+Escopo funcional:
+
+1. Catálogo do concurso PRF, cargo, banca CEBRASPE e edital de 2021, com metadados e links para fontes oficiais.
+2. Biblioteca dos documentos disponíveis: edital, retificações, cadernos de prova e gabaritos preliminar/definitivo, respeitando direitos de uso e disponibilidade das fontes.
+3. Organização da prova por caderno, disciplina e questão, preservando numeração e identificação original.
+4. Banco compartilhado de questões com origem, texto, alternativas/itens, disciplina, assunto, situação editorial, referência documental e situação de direitos.
+5. Gabaritos versionados, incluindo alterações e anulações; cada correção deve indicar qual versão foi usada.
+6. Resolução pelo candidato, com gravação de respostas, tempo, resultado, comentários e fundamento rastreável quando disponível.
+7. Integração da questão resolvida com favoritos, caderno de erros, histórico e revisão espaçada.
+8. Simulado da prova com instruções, duração, navegação, autosave e regra de pontuação correspondente ao edital.
+9. Painel de desempenho por disciplina e tópico, sem apresentar estatísticas sem amostra identificada.
+
+Critérios específicos de aceite:
+
+- O aluno encontra conteúdo publicado pela plataforma sem precisar cadastrar/importar suas próprias questões.
+- O conteúdo oficial é identificado como tal; conteúdo autoral e conteúdo assistido por IA são rotulados separadamente.
+- Nenhum gabarito ou comentário é publicado sem fonte e revisão.
+- Documentos sem permissão de redistribuição são referenciados por link oficial, não copiados para distribuição.
+- O catálogo editorial é compartilhado; respostas, tentativas, favoritos e erros permanecem isolados por usuário.
+- Há testes para autorização, isolamento de dados, versionamento de gabarito, pontuação, autosave e retomada.
+- A entrega é considerada concluída somente após validação ponta a ponta com dados reais e evidências registradas.
+
+## Ordem de execução técnica
+
+1. Auditar o schema, migrations, políticas RLS, funções e componentes já existentes. Reutilizar o que for correto; não criar tabelas duplicadas nem apagar dados/migrations existentes.
+2. Desenhar o modelo editorial compartilhado e suas relações com concurso, edital, documento, prova, caderno, questão, assunto e versão de gabarito.
+3. Implementar migrations incrementais, índices, constraints, RLS e testes antes de popular o acervo.
+4. Construir ingestão/catalogação editorial com rastreabilidade, deduplicação, direitos e revisão humana.
+5. Entregar catálogo e biblioteca navegáveis para o aluno, com estados de carregamento, vazio e erro.
+6. Integrar resolução, histórico e recursos pessoais ao identificador estável da questão publicada.
+7. Implementar prova/simulado e regras de pontuação versionadas.
+8. Validar o fluxo completo e documentar as evidências antes de marcar qualquer item como concluído.
+
+## Evidência técnica registrada em 30/11/2026
+
+- [x] Build local de produção executado com sucesso (bun run build).
+- [x] Preview local iniciado pelo script existente (bun run preview).
+- [x] Requisição HTTP local à rota inicial retornou status 200.
+- [ ] Autenticação e persistência ponta a ponta validadas no ambiente local.
+- [ ] Integração Supabase de produção, storage e deploy externo validados.
+
+> Build, preview e HTTP 200 comprovam que o artefato pode ser servido localmente; não comprovam que o acervo editorial, provas, questões, autenticação ou todos os fluxos do produto estejam funcionais.
