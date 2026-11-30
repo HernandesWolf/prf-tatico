@@ -85,6 +85,13 @@
       "when": 1795999500000,
       "tag": "0011_versioned_answer_key_scoring",
       "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1795999560000,
+      "tag": "0012_import_exam_source_registry",
+      "breakpoints": true
     }
   ]
 }

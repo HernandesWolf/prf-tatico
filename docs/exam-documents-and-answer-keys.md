@@ -65,3 +65,14 @@ Nenhum desses anos deve ser anunciado como acervo disponível até haver documen
 - Questões anuladas no gabarito oficial são bloqueadas para pontuação comum; precisam ser retiradas do catálogo de resolução ou receber tratamento específico antes de aparecerem em simulados.
 - O gabarito revelado após a tentativa é lido da mesma versão registrada na tentativa, não da versão atual, preservando consistência após retificações.
 - Esta migration ainda precisa de execução em PostgreSQL/Supabase de teste e testes de integração com duas versões sucessivas de gabarito. Não foi aplicada a nenhum ambiente.
+
+
+## Importação editorial do manifesto de fontes (migration 0012)
+
+- A Central Editorial oferece a ação **Importar fontes oficiais**.
+- A ação chama `import_exam_source_registry(jsonb)`, protegida por `SECURITY DEFINER` e verificação de papel `admin`/`moderator` no banco.
+- A importação cria sessões em rascunho e documentos com estado `registered`; não publica sessões nem documentos.
+- Documentos `discursive_*` são separados em sessão de prova discursiva; os demais ficam na sessão objetiva. Cadernos de Inglês e Espanhol continuam separados por `booklet_code`.
+- O importador aceita apenas documentos `reference_only`, exige evidência de direitos e `storageAllowed: false`. Não baixa, hospeda ou republica arquivos.
+- A operação é idempotente: conflitos com metadados idênticos são contabilizados como existentes; conflitos com metadados divergentes abortam a transação em vez de sobrescrever revisão editorial.
+- A UI informa quantas sessões/documentos foram criados e quantos documentos já existiam. A migration 0012 precisa ser aplicada antes de usar a ação.

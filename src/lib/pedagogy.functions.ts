@@ -4,6 +4,7 @@ import { requireSupabaseAuth } from '@/integrations/supabase/auth-middleware';
 import type { Database } from '@/integrations/supabase/types';
 import { answerSchema, questionSchema, cardSchema, errorSchema, reviewSettingsSchema } from './pedagogy-schemas';
 import { scheduleReview } from './review-engine';
+import historicalSourceRegistry from '../../data/catalog/prf-historical-sources.json';
 export const loadPedagogy = createServerFn({ method: 'POST' }).middleware([requireSupabaseAuth]).handler(async ({ context }) => {
  const db = context.supabase;
  const results = await Promise.all([db.from('practice_questions').select('id,prompt,options,subject,topic,question_type,difficulty,board,exam_year,source,rights,edital_code,edital_item_id,tags,created_at,origin_type,editorial_status,source_url').order('created_at',{ascending:false}), db.from('question_attempts').select('*').order('created_at',{ascending:false}), db.from('question_favorites').select('*'), db.from('error_notebook').select('*').order('last_error_at',{ascending:false}), db.from('review_cards').select('*').order('due_at'), db.from('card_reviews').select('*').order('created_at',{ascending:false}), db.from('edital_items').select('*'), db.from('edital_references').select('*').order('year',{ascending:false})]);
@@ -80,4 +81,20 @@ export const toggleFavorite = createServerFn({method:'POST'}).middleware([requir
 });
 export const deleteStudyEntry = createServerFn({method:'POST'}).middleware([requireSupabaseAuth]).inputValidator((v:unknown)=>z.object({id:z.uuid(),kind:z.enum(['error','card'])}).parse(v)).handler(async({data,context})=>{
  const {error}=await context.supabase.from(data.kind==='error'?'error_notebook':'review_cards').delete().eq('id',data.id).eq('user_id',context.userId); if(error) throw new Error('Não foi possível excluir.'); return true;
+});
+
+export const importHistoricalSources = createServerFn({method:'POST'}).middleware([requireSupabaseAuth]).handler(async ({context}) => {
+ const {data:roles,error:roleError}=await context.supabase.from('user_roles').select('role').eq('user_id',context.userId).in('role',['admin','moderator']);
+ if(roleError || !roles?.length) throw new Error('Acesso restrito à equipe editorial.');
+ const p_registry = historicalSourceRegistry as unknown as Database['public']['Functions']['import_exam_source_registry']['Args']['p_registry'];
+ const {data,error}=await context.supabase.rpc('import_exam_source_registry',{p_registry});
+ if(error) throw new Error('Não foi possível importar as referências oficiais. Verifique se a migration 0012 foi aplicada.');
+ return z.object({
+  sessions_inserted:z.number().int().nonnegative(),
+  documents_inserted:z.number().int().nonnegative(),
+  documents_existing:z.number().int().nonnegative(),
+  files_downloaded:z.literal(0),
+  files_stored:z.literal(0),
+  published:z.literal(0)
+ }).parse(data);
 });
