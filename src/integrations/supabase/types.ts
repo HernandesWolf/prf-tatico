@@ -604,6 +604,17 @@ export type Database = {
         }
         Returns: boolean
       }
+      list_editorial_questions: {
+        Args: Record<PropertyKey, never>
+        Returns: Json
+      }
+      reveal_practice_answer: {
+        Args: {
+          p_attempt: string
+          p_question: string
+        }
+        Returns: Json
+      }
       has_role: {
         Args: {
           _role: Database["public"]["Enums"]["app_role"]
