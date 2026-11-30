@@ -5,7 +5,7 @@ import { answerSchema, questionSchema, cardSchema, errorSchema, reviewSettingsSc
 import { scheduleReview } from './review-engine';
 export const loadPedagogy = createServerFn({ method: 'POST' }).middleware([requireSupabaseAuth]).handler(async ({ context }) => {
  const db = context.supabase;
- const results = await Promise.all([db.from('practice_questions').select('*').order('created_at',{ascending:false}), db.from('question_attempts').select('*').order('created_at',{ascending:false}), db.from('question_favorites').select('*'), db.from('error_notebook').select('*').order('last_error_at',{ascending:false}), db.from('review_cards').select('*').order('due_at'), db.from('card_reviews').select('*').order('created_at',{ascending:false}), db.from('edital_items').select('*'), db.from('edital_references').select('*').order('year',{ascending:false})]);
+ const results = await Promise.all([db.from('practice_questions').select('id,prompt,options,subject,topic,question_type,difficulty,board,exam_year,source,rights,edital_code,edital_item_id,tags,created_at,origin_type,editorial_status,source_url').order('created_at',{ascending:false}), db.from('question_attempts').select('*').order('created_at',{ascending:false}), db.from('question_favorites').select('*'), db.from('error_notebook').select('*').order('last_error_at',{ascending:false}), db.from('review_cards').select('*').order('due_at'), db.from('card_reviews').select('*').order('created_at',{ascending:false}), db.from('edital_items').select('*'), db.from('edital_references').select('*').order('year',{ascending:false})]);
  for (const r of results) if (r.error) throw new Error('Não foi possível carregar seus estudos. Tente novamente.');
  return { questions: results[0].data ?? [], attempts: results[1].data ?? [], favorites: results[2].data ?? [], errors: results[3].data ?? [], cards: results[4].data ?? [], reviews: results[5].data ?? [], items: results[6].data ?? [], references: results[7].data ?? [] };
 });
@@ -40,6 +40,13 @@ export const transitionEditorialQuestion = createServerFn({method:'POST'}).middl
  const {data:updated,error}=await context.supabase.from('practice_questions').update(update).eq('id',data.id).eq('editorial_status',question.editorial_status).select('id').maybeSingle();
  if(error || !updated) throw new Error(error?.message ?? 'A questão foi alterada por outra pessoa. Atualize a fila.');
  return true;
+});
+export const revealQuestionAnswer = createServerFn({method:'POST'}).middleware([requireSupabaseAuth]).inputValidator((v:unknown)=>z.object({question_id:z.uuid(),attempt_id:z.uuid()}).parse(v)).handler(async ({data,context}) => {
+ const {data:attempt,error:attemptError}=await context.supabase.from('question_attempts').select('id').eq('id',data.attempt_id).eq('question_id',data.question_id).eq('user_id',context.userId).maybeSingle();
+ if(attemptError || !attempt) throw new Error('O gabarito só fica disponível após uma tentativa registrada.');
+ const {data:answer,error}=await context.supabase.from('practice_questions').select('correct_index,explanation').eq('id',data.question_id).maybeSingle();
+ if(error || !answer) throw new Error('Não foi possível carregar a explicação desta questão.');
+ return answer;
 });
 export const submitAnswer = createServerFn({method:'POST'}).middleware([requireSupabaseAuth]).inputValidator((v:unknown)=>answerSchema.parse(v)).handler(async ({data,context}) => {
  const {data:result,error}=await context.supabase.rpc('submit_practice_response',{p_question:data.question_id,p_selected:data.selected_index,p_seconds:data.duration_seconds,...(data.confidence === null ? {} : {p_confidence:data.confidence}),p_attempt:data.attempt_id});
