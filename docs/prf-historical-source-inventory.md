@@ -2,7 +2,7 @@
 
 Este inventário é uma lista de descoberta e proveniência para o pipeline editorial. Ele **não é um acervo de PDFs hospedados** e não declara direitos de redistribuição.
 
-## Situação confirmada em 29/11/2026
+## Situação confirmada em 30/11/2026
 
 | Edição | Prova aplicada | Caderno oficial | Gabarito definitivo | Situação |
 |---|---|---|---|---|
