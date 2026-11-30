@@ -597,6 +597,10 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
+      import_exam_source_registry: {
+        Args: { p_registry: Json }
+        Returns: Json
+      }
       complete_card_review: {
         Args: {
           p_card: string
