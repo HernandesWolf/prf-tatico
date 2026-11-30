@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "registry": "PRF historical official sources",
+  "verifiedAt": "2026-11-29",
+  "defaultRightsStatus": "reference_only",
+  "rightsNotice": "Official public URLs do not by themselves grant redistribution rights. Do not download into platform storage or republish text/PDF until legal/editorial review clears the specific use.",
+  "competitions": [
+    {
+      "contestCode": "PRF",
+      "contestName": "Policial Rodoviário Federal",
+      "board": "Cebraspe",
+      "examYear": 2013,
+      "applicationDate": "2013-08-11",
+      "officialPortalUrl": "https://cdn.cebraspe.org.br/concursos/DPRF_13/",
+      "verificationStatus": "official_portal_and_documents_verified",
+      "documents": [
+        {
+          "documentKind": "question_booklet",
+          "purpose": "objective_and_discursive_entry_exam",
+          "title": "Caderno de prova Tipo I - PRF 2013",
+          "bookletCode": "TYPE_I",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/DPRF_13/arquivos/DPRF13_001_01.pdf",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_cdn_verified"
+        },
+        {
+          "documentKind": "answer_key_final",
+          "purpose": "objective_entry_exam",
+          "title": "Gabarito oficial definitivo - Tipo I - PRF 2013",
+          "bookletCode": "TYPE_I",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/DPRF_13/arquivos/Gab_definitivo_DPRF13_001_01.PDF",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_cdn_verified",
+          "notes": "The official PDF marks annulled items with X."
+        }
+      ]
+    },
+    {
+      "contestCode": "PRF",
+      "contestName": "Policial Rodoviário Federal",
+      "board": "Cebraspe",
+      "examYear": 2018,
+      "applicationDate": "2019-02-03",
+      "officialPortalUrl": "https://www.cebraspe.org.br/concursos/prf_18",
+      "verificationStatus": "official_portal_and_both_entry_exam_documents_verified",
+      "documents": [
+        {
+          "documentKind": "question_booklet",
+          "purpose": "objective_entry_exam",
+          "title": "Prova objetiva - Matriz 440 - PRF 2018/2019",
+          "bookletCode": "MATRIZ_440",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/prf_18/arquivos/440_PRF_001_00_PAG_9.PDF",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_cdn_verified"
+        },
+        {
+          "documentKind": "answer_key_final",
+          "purpose": "objective_entry_exam",
+          "title": "Gabarito oficial definitivo - Matriz 440 - PRF 2018/2019",
+          "bookletCode": "MATRIZ_440",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/prf_18/arquivos/GAB_DEFINITIVO_MATRIZ_440_PRF_001_00_PAG_9.PDF",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_cdn_verified"
+        }
+      ],
+      "notes": "The portal also contains later Curso de Formação materials. Those belong to a different exam session and must not be mixed with the 2019 entry exam."
+    },
+    {
+      "contestCode": "PRF",
+      "contestName": "Policial Rodoviário Federal",
+      "board": "Cebraspe",
+      "examYear": 2021,
+      "applicationDate": "2021-05-09",
+      "officialPortalUrl": "https://www.cebraspe.org.br/concursos/prf_21",
+      "verificationStatus": "official_portal_and_documents_verified",
+      "documents": [
+        {
+          "documentKind": "notice",
+          "purpose": "entry_exam_notice",
+          "title": "Edital de abertura PRF 2021",
+          "bookletCode": "N_A",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/ED_1_PRF_2021_ABERTURA.PDF",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_cdn_verified"
+        },
+        {
+          "documentKind": "question_booklet",
+          "purpose": "objective_entry_exam_common_items_9_120",
+          "title": "Prova objetiva - itens 9 a 120",
+          "bookletCode": "COMMON_9_120",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/578_PRF_001_01.PDF",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_cdn_verified"
+        },
+        {
+          "documentKind": "answer_key_final",
+          "purpose": "objective_entry_exam_common_items_9_120",
+          "title": "Gabarito definitivo - itens 9 a 120",
+          "bookletCode": "COMMON_9_120",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/GAB_DEFINITIVO_578_PRF_001_01.PDF",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_cdn_verified"
+        },
+        {
+          "documentKind": "question_booklet",
+          "purpose": "objective_entry_exam_language_english_items_1_8",
+          "title": "Prova objetiva - Inglês - itens 1 a 8",
+          "bookletCode": "ENGLISH_1_8",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/578_PRF_ING_01.PDF",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_cdn_verified"
+        },
+        {
+          "documentKind": "answer_key_final",
+          "purpose": "objective_entry_exam_language_english_items_1_8",
+          "title": "Gabarito definitivo - Inglês - itens 1 a 8",
+          "bookletCode": "ENGLISH_1_8",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/GAB_DEFINITIVO_578_PRF_ING_01.PDF",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_cdn_verified"
+        },
+        {
+          "documentKind": "question_booklet",
+          "purpose": "objective_entry_exam_language_spanish_items_1_8",
+          "title": "Prova objetiva - Espanhol - itens 1 a 8",
+          "bookletCode": "SPANISH_1_8",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/578_PRF_ESP_02.PDF",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_cdn_verified"
+        },
+        {
+          "documentKind": "answer_key_final",
+          "purpose": "objective_entry_exam_language_spanish_items_1_8",
+          "title": "Gabarito definitivo - Espanhol - itens 1 a 8",
+          "bookletCode": "SPANISH_1_8",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/GAB_DEFINITIVO_578_PRF_ESP_02.PDF",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_cdn_verified"
+        },
+        {
+          "documentKind": "other",
+          "purpose": "discursive_entry_exam",
+          "title": "Prova discursiva PRF 2021",
+          "bookletCode": "DISCURSIVE",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/PRF_21_PROVA_DISCURSIVA.PDF",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_cdn_verified"
+        },
+        {
+          "documentKind": "other",
+          "purpose": "discursive_entry_exam_final_answer_standard",
+          "title": "Padrão de resposta definitivo - prova discursiva PRF 2021",
+          "bookletCode": "DISCURSIVE",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/PRF_21_PADRAO_DE_RESPOSTA_DEFINITIVO.PDF",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_cdn_verified"
+        }
+      ],
+      "notes": "The objective exam combines the common items 9-120 with only one language option (English or Spanish, items 1-8). Never combine both language booklets into a single candidate attempt. Keep entry exam and Curso de Formação documents in separate exam sessions."
+    }
+  ]
+}
