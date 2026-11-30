@@ -30,7 +30,7 @@ CREATE TABLE public.exam_documents (
   booklet_code text NOT NULL DEFAULT 'A',
   version_number integer NOT NULL DEFAULT 1 CHECK (version_number > 0),
   title text NOT NULL,
-  source_url text NOT NULL,
+  source_url text NOT NULL CHECK (source_url ~ '^https?://'),
   storage_path text,
   mime_type text,
   sha256 text CHECK (sha256 IS NULL OR sha256 ~ '^[0-9a-fA-F]{64}$'),
@@ -51,7 +51,7 @@ CREATE TABLE public.exam_documents (
   updated_at timestamptz NOT NULL DEFAULT now(),
   UNIQUE (exam_session_id, document_kind, booklet_code, version_number),
   CHECK (rights_status <> 'licensed' OR NULLIF(btrim(license_name), '') IS NOT NULL),
-  CHECK (rights_status NOT IN ('permission_pending', 'restricted') OR storage_path IS NULL)
+  CHECK (rights_status NOT IN ('permission_pending', 'restricted', 'reference_only') OR storage_path IS NULL)
 );
 
 CREATE TABLE public.exam_document_questions (
@@ -165,6 +165,10 @@ CREATE POLICY exam_document_questions_read_published
         AND d.publication_status = 'published'
         AND s.status = 'published'
     )
+    AND EXISTS (
+      SELECT 1 FROM public.practice_questions q
+      WHERE q.id = question_id AND q.editorial_status = 'published'
+    )
   );
 CREATE POLICY exam_document_questions_editor_all
   ON public.exam_document_questions FOR ALL TO authenticated
@@ -180,6 +184,98 @@ CREATE POLICY answer_key_items_editor_all
   ON public.answer_key_items FOR ALL TO authenticated
   USING (public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator'))
   WITH CHECK (public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator'));
+
+
+CREATE OR REPLACE FUNCTION public.enforce_exam_document_publication()
+RETURNS trigger
+LANGUAGE plpgsql
+SET search_path = public
+AS $
+BEGIN
+  IF NEW.publication_status = 'published' THEN
+    IF NEW.reviewed_by IS NULL OR NEW.reviewed_at IS NULL THEN
+      RAISE EXCEPTION 'A publicação do documento exige revisão editorial registrada.';
+    END IF;
+    IF NEW.rights_status NOT IN ('public_domain', 'licensed', 'reference_only') THEN
+      RAISE EXCEPTION 'Documento sem situação de direitos liberada para publicação.';
+    END IF;
+    IF NEW.rights_status = 'licensed' AND NULLIF(btrim(NEW.license_name), '') IS NULL THEN
+      RAISE EXCEPTION 'Documento licenciado exige identificação da licença.';
+    END IF;
+    IF NEW.rights_status = 'reference_only' AND NEW.storage_path IS NOT NULL THEN
+      RAISE EXCEPTION 'Documento apenas referencial não pode ser hospedado.';
+    END IF;
+  END IF;
+  RETURN NEW;
+END;
+$;
+
+CREATE TRIGGER enforce_exam_document_publication
+  BEFORE INSERT OR UPDATE ON public.exam_documents
+  FOR EACH ROW EXECUTE FUNCTION public.enforce_exam_document_publication();
+
+CREATE OR REPLACE FUNCTION public.enforce_answer_key_version_review()
+RETURNS trigger
+LANGUAGE plpgsql
+SET search_path = public
+AS $
+DECLARE source_kind text;
+BEGIN
+  IF TG_OP = 'DELETE' THEN
+    IF OLD.reviewed_at IS NOT NULL THEN
+      RAISE EXCEPTION 'Versões de gabarito revisadas são imutáveis; crie uma nova versão.';
+    END IF;
+    RETURN OLD;
+  END IF;
+
+  IF TG_OP = 'UPDATE' AND OLD.reviewed_at IS NOT NULL THEN
+    IF (to_jsonb(NEW) - 'is_current') IS DISTINCT FROM (to_jsonb(OLD) - 'is_current') THEN
+      RAISE EXCEPTION 'Versões de gabarito revisadas são imutáveis; crie uma nova versão.';
+    END IF;
+  END IF;
+
+  IF NEW.is_current OR NEW.reviewed_at IS NOT NULL THEN
+    IF NEW.source_document_id IS NULL OR NEW.reviewed_by IS NULL OR NEW.reviewed_at IS NULL THEN
+      RAISE EXCEPTION 'A versão vigente exige documento-fonte e revisão editorial registrada.';
+    END IF;
+    SELECT document_kind INTO source_kind
+    FROM public.exam_documents WHERE id = NEW.source_document_id;
+    IF source_kind NOT IN ('answer_key_preliminary', 'answer_key_final', 'answer_key_rectified') THEN
+      RAISE EXCEPTION 'O documento-fonte não é um gabarito válido.';
+    END IF;
+  END IF;
+  RETURN NEW;
+END;
+$;
+
+CREATE TRIGGER enforce_answer_key_version_review
+  BEFORE INSERT OR UPDATE OR DELETE ON public.answer_key_versions
+  FOR EACH ROW EXECUTE FUNCTION public.enforce_answer_key_version_review();
+
+CREATE OR REPLACE FUNCTION public.protect_reviewed_answer_key_items()
+RETURNS trigger
+LANGUAGE plpgsql
+SET search_path = public
+AS $
+DECLARE version_reviewed_at timestamptz;
+BEGIN
+  SELECT reviewed_at INTO version_reviewed_at
+  FROM public.answer_key_versions
+  WHERE id = COALESCE(NEW.answer_key_version_id, OLD.answer_key_version_id);
+
+  IF version_reviewed_at IS NOT NULL THEN
+    RAISE EXCEPTION 'Itens de gabarito revisado são imutáveis; crie uma nova versão.';
+  END IF;
+
+  IF TG_OP = 'DELETE' THEN RETURN OLD; END IF;
+  IF TG_OP = 'UPDATE' THEN RETURN NEW; END IF;
+  RETURN NEW;
+END;
+$;
+
+CREATE TRIGGER protect_reviewed_answer_key_items
+  BEFORE INSERT OR UPDATE OR DELETE ON public.answer_key_items
+  FOR EACH ROW EXECUTE FUNCTION public.protect_reviewed_answer_key_items();
 
 CREATE TRIGGER update_exam_sessions_updated_at
   BEFORE UPDATE ON public.exam_sessions
