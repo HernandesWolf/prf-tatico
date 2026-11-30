@@ -22,7 +22,9 @@
           "sourceUrl": "https://cdn.cebraspe.org.br/concursos/DPRF_13/arquivos/DPRF13_001_01.pdf",
           "rightsStatus": "reference_only",
           "storageAllowed": false,
-          "verificationStatus": "official_cdn_verified"
+          "verificationStatus": "official_cdn_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
         },
         {
           "documentKind": "answer_key_final",
@@ -33,7 +35,9 @@
           "rightsStatus": "reference_only",
           "storageAllowed": false,
           "verificationStatus": "official_cdn_verified",
-          "notes": "The official PDF marks annulled items with X."
+          "notes": "The official PDF marks annulled items with X.",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
         }
       ]
     },
@@ -54,7 +58,9 @@
           "sourceUrl": "https://cdn.cebraspe.org.br/concursos/prf_18/arquivos/440_PRF_001_00_PAG_9.PDF",
           "rightsStatus": "reference_only",
           "storageAllowed": false,
-          "verificationStatus": "official_cdn_verified"
+          "verificationStatus": "official_cdn_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
         },
         {
           "documentKind": "answer_key_final",
@@ -64,7 +70,9 @@
           "sourceUrl": "https://cdn.cebraspe.org.br/concursos/prf_18/arquivos/GAB_DEFINITIVO_MATRIZ_440_PRF_001_00_PAG_9.PDF",
           "rightsStatus": "reference_only",
           "storageAllowed": false,
-          "verificationStatus": "official_cdn_verified"
+          "verificationStatus": "official_cdn_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
         }
       ],
       "notes": "The portal also contains later Curso de Formação materials. Those belong to a different exam session and must not be mixed with the 2019 entry exam."
@@ -86,7 +94,9 @@
           "sourceUrl": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/ED_1_PRF_2021_ABERTURA.PDF",
           "rightsStatus": "reference_only",
           "storageAllowed": false,
-          "verificationStatus": "official_cdn_verified"
+          "verificationStatus": "official_cdn_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
         },
         {
           "documentKind": "question_booklet",
@@ -96,7 +106,9 @@
           "sourceUrl": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/578_PRF_001_01.PDF",
           "rightsStatus": "reference_only",
           "storageAllowed": false,
-          "verificationStatus": "official_cdn_verified"
+          "verificationStatus": "official_cdn_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
         },
         {
           "documentKind": "answer_key_final",
@@ -106,7 +118,9 @@
           "sourceUrl": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/GAB_DEFINITIVO_578_PRF_001_01.PDF",
           "rightsStatus": "reference_only",
           "storageAllowed": false,
-          "verificationStatus": "official_cdn_verified"
+          "verificationStatus": "official_cdn_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
         },
         {
           "documentKind": "question_booklet",
@@ -116,7 +130,9 @@
           "sourceUrl": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/578_PRF_ING_01.PDF",
           "rightsStatus": "reference_only",
           "storageAllowed": false,
-          "verificationStatus": "official_cdn_verified"
+          "verificationStatus": "official_cdn_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
         },
         {
           "documentKind": "answer_key_final",
@@ -126,7 +142,9 @@
           "sourceUrl": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/GAB_DEFINITIVO_578_PRF_ING_01.PDF",
           "rightsStatus": "reference_only",
           "storageAllowed": false,
-          "verificationStatus": "official_cdn_verified"
+          "verificationStatus": "official_cdn_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
         },
         {
           "documentKind": "question_booklet",
@@ -136,7 +154,9 @@
           "sourceUrl": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/578_PRF_ESP_02.PDF",
           "rightsStatus": "reference_only",
           "storageAllowed": false,
-          "verificationStatus": "official_cdn_verified"
+          "verificationStatus": "official_cdn_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
         },
         {
           "documentKind": "answer_key_final",
@@ -146,27 +166,33 @@
           "sourceUrl": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/GAB_DEFINITIVO_578_PRF_ESP_02.PDF",
           "rightsStatus": "reference_only",
           "storageAllowed": false,
-          "verificationStatus": "official_cdn_verified"
+          "verificationStatus": "official_cdn_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
         },
         {
-          "documentKind": "other",
+          "documentKind": "question_booklet",
           "purpose": "discursive_entry_exam",
           "title": "Prova discursiva PRF 2021",
           "bookletCode": "DISCURSIVE",
           "sourceUrl": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/PRF_21_PROVA_DISCURSIVA.PDF",
           "rightsStatus": "reference_only",
           "storageAllowed": false,
-          "verificationStatus": "official_cdn_verified"
+          "verificationStatus": "official_cdn_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
         },
         {
-          "documentKind": "other",
+          "documentKind": "answer_key_final",
           "purpose": "discursive_entry_exam_final_answer_standard",
           "title": "Padrão de resposta definitivo - prova discursiva PRF 2021",
           "bookletCode": "DISCURSIVE",
           "sourceUrl": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/PRF_21_PADRAO_DE_RESPOSTA_DEFINITIVO.PDF",
           "rightsStatus": "reference_only",
           "storageAllowed": false,
-          "verificationStatus": "official_cdn_verified"
+          "verificationStatus": "official_cdn_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
         }
       ],
       "notes": "The objective exam combines the common items 9-120 with only one language option (English or Spanish, items 1-8). Never combine both language booklets into a single candidate attempt. Keep entry exam and Curso de Formação documents in separate exam sessions."
