@@ -54,3 +54,14 @@ A migration 0010 endurece o modelo documental, mas **não altera ainda** a corre
 Começar por 2013, 2018 e 2021. Para cada ano, registrar edital e retificações; prova/caderno e variações; gabarito preliminar e definitivo; recursos, retificações e anulações; fonte oficial, data de coleta, checksum e situação de direitos.
 
 Nenhum desses anos deve ser anunciado como acervo disponível até haver documentos catalogados, questões revisadas, gabaritos conferidos e permissões de uso verificadas.
+
+
+## Integração do gabarito à correção (migration 0011)
+
+- `answer_key_items.correct_index` guarda o índice normalizado da alternativa correta; `answer_value` preserva a representação oficial (por exemplo, C/E) e `explanation` preserva a fundamentação editorial.
+- `question_attempts.answer_key_version_id` registra a versão vigente usada em cada tentativa. Uma retificação posterior não reescreve a correção histórica da tentativa anterior.
+- A submissão localiza o item pelo vínculo exato questão → caderno → sessão → versão vigente do gabarito. Mais de uma versão, mais de um item ou versão vigente sem item correspondente são erros editoriais explícitos; o sistema não escolhe uma arbitrariamente nem recorre ao gabarito antigo nesses casos.
+- Questões sem vínculo a gabarito histórico continuam usando `practice_questions.correct_index`, mantendo compatibilidade com questões autorais e pessoais.
+- Questões anuladas no gabarito oficial são bloqueadas para pontuação comum; precisam ser retiradas do catálogo de resolução ou receber tratamento específico antes de aparecerem em simulados.
+- O gabarito revelado após a tentativa é lido da mesma versão registrada na tentativa, não da versão atual, preservando consistência após retificações.
+- Esta migration ainda precisa de execução em PostgreSQL/Supabase de teste e testes de integração com duas versões sucessivas de gabarito. Não foi aplicada a nenhum ambiente.

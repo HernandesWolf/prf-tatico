@@ -303,6 +303,7 @@ export type Database = {
       }
       question_attempts: {
         Row: {
+          answer_key_version_id: string | null
           confidence: number | null
           created_at: string
           duration_seconds: number
@@ -313,6 +314,7 @@ export type Database = {
           user_id: string
         }
         Insert: {
+          answer_key_version_id?: string | null
           confidence?: number | null
           created_at?: string
           duration_seconds?: number
@@ -323,6 +325,7 @@ export type Database = {
           user_id: string
         }
         Update: {
+          answer_key_version_id?: string | null
           confidence?: number | null
           created_at?: string
           duration_seconds?: number
