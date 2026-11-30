@@ -1,11 +1,12 @@
 import { createServerFn } from '@tanstack/react-start';
 import { z } from 'zod';
 import { requireSupabaseAuth } from '@/integrations/supabase/auth-middleware';
+import type { Database } from '@/integrations/supabase/types';
 import { answerSchema, questionSchema, cardSchema, errorSchema, reviewSettingsSchema } from './pedagogy-schemas';
 import { scheduleReview } from './review-engine';
 export const loadPedagogy = createServerFn({ method: 'POST' }).middleware([requireSupabaseAuth]).handler(async ({ context }) => {
  const db = context.supabase;
- const results = await Promise.all([db.from('practice_questions').select('*').order('created_at',{ascending:false}), db.from('question_attempts').select('*').order('created_at',{ascending:false}), db.from('question_favorites').select('*'), db.from('error_notebook').select('*').order('last_error_at',{ascending:false}), db.from('review_cards').select('*').order('due_at'), db.from('card_reviews').select('*').order('created_at',{ascending:false}), db.from('edital_items').select('*'), db.from('edital_references').select('*').order('year',{ascending:false})]);
+ const results = await Promise.all([db.from('practice_questions').select('id,prompt,options,subject,topic,question_type,difficulty,board,exam_year,source,rights,edital_code,edital_item_id,tags,created_at,origin_type,editorial_status,source_url').order('created_at',{ascending:false}), db.from('question_attempts').select('*').order('created_at',{ascending:false}), db.from('question_favorites').select('*'), db.from('error_notebook').select('*').order('last_error_at',{ascending:false}), db.from('review_cards').select('*').order('due_at'), db.from('card_reviews').select('*').order('created_at',{ascending:false}), db.from('edital_items').select('*'), db.from('edital_references').select('*').order('year',{ascending:false})]);
  for (const r of results) if (r.error) throw new Error('Não foi possível carregar seus estudos. Tente novamente.');
  return { questions: results[0].data ?? [], attempts: results[1].data ?? [], favorites: results[2].data ?? [], errors: results[3].data ?? [], cards: results[4].data ?? [], reviews: results[5].data ?? [], items: results[6].data ?? [], references: results[7].data ?? [] };
 });
@@ -16,9 +17,35 @@ export const createQuestion = createServerFn({method:'POST'}).middleware([requir
  }
  const {data:roles,error:roleError} = await context.supabase.from('user_roles').select('role').eq('user_id',context.userId).in('role',['admin','moderator']);
  if(roleError || !roles?.length) throw new Error('Somente a equipe editorial pode cadastrar questões no acervo.');
- const {error} = await context.supabase.from('practice_questions').insert({...data,user_id:null,created_by:context.userId,origin_type:'platform_authored',editorial_status:'draft'});
+ const {error} = await context.supabase.from('practice_questions').insert({...data,user_id:null,created_by:context.userId,editorial_status:'draft'});
  if(error) throw new Error('Não foi possível cadastrar a questão no acervo editorial.');
  return true;
+});
+export const loadEditorialQuestions = createServerFn({method:'POST'}).middleware([requireSupabaseAuth]).handler(async ({context}) => {
+ const {data:roles,error:roleError}=await context.supabase.from('user_roles').select('role').eq('user_id',context.userId).in('role',['admin','moderator']);
+ if(roleError || !roles?.length) throw new Error('Acesso restrito à equipe editorial.');
+ const {data,error}=await context.supabase.rpc('list_editorial_questions');
+ if(error) throw new Error('Não foi possível carregar a fila editorial.');
+ return z.array(z.record(z.string(),z.unknown())).parse(data) as unknown as Database['public']['Tables']['practice_questions']['Row'][];
+});
+export const transitionEditorialQuestion = createServerFn({method:'POST'}).middleware([requireSupabaseAuth]).inputValidator((v:unknown)=>z.object({id:z.uuid(),nextStatus:z.enum(['draft','in_review','published','rejected','retired'])}).parse(v)).handler(async ({data,context}) => {
+ const {data:roles,error:roleError}=await context.supabase.from('user_roles').select('role').eq('user_id',context.userId).in('role',['admin','moderator']);
+ if(roleError || !roles?.length) throw new Error('Acesso restrito à equipe editorial.');
+ const {data:question,error:loadError}=await context.supabase.from('practice_questions').select('editorial_status').eq('id',data.id).is('user_id',null).single();
+ if(loadError || !question) throw new Error('Questão editorial não encontrada.');
+ const allowed:Record<string,string[]>={draft:['in_review'],in_review:['published','rejected'],rejected:['draft'],published:['retired']};
+ if(!allowed[question.editorial_status]?.includes(data.nextStatus)) throw new Error('Transição editorial não permitida.');
+ const update=data.nextStatus==='published'
+  ? {editorial_status:data.nextStatus,reviewed_by:context.userId,reviewed_at:new Date().toISOString()}
+  : {editorial_status:data.nextStatus};
+ const {data:updated,error}=await context.supabase.from('practice_questions').update(update).eq('id',data.id).eq('editorial_status',question.editorial_status).select('id').maybeSingle();
+ if(error || !updated) throw new Error(error?.message ?? 'A questão foi alterada por outra pessoa. Atualize a fila.');
+ return true;
+});
+export const revealQuestionAnswer = createServerFn({method:'POST'}).middleware([requireSupabaseAuth]).inputValidator((v:unknown)=>z.object({question_id:z.uuid(),attempt_id:z.uuid()}).parse(v)).handler(async ({data,context}) => {
+ const {data:answer,error}=await context.supabase.rpc('reveal_practice_answer',{p_question:data.question_id,p_attempt:data.attempt_id});
+ if(error) throw new Error('O gabarito só fica disponível após uma tentativa registrada.');
+ return z.object({correct_index:z.number().int().min(0).max(4),explanation:z.string()}).parse(answer);
 });
 export const submitAnswer = createServerFn({method:'POST'}).middleware([requireSupabaseAuth]).inputValidator((v:unknown)=>answerSchema.parse(v)).handler(async ({data,context}) => {
  const {data:result,error}=await context.supabase.rpc('submit_practice_response',{p_question:data.question_id,p_selected:data.selected_index,p_seconds:data.duration_seconds,...(data.confidence === null ? {} : {p_confidence:data.confidence}),p_attempt:data.attempt_id});
