@@ -106,7 +106,7 @@ flowchart TD
 
 - Git
 - [Bun](https://bun.sh/) — versão utilizada no desenvolvimento: 1.4.x
-- Projeto no [Supabase](https://supabase.com/) com as configurações de ambiente necessárias
+- Docker Desktop (para Supabase local)\n- Supabase CLI (`supabase`)\n- Ou credenciais de um projeto Supabase remoto
 
 ### 1. Clonar o repositório
 
@@ -135,7 +135,7 @@ Copy-Item .env.example .env
 cp .env.example .env
 ```
 
-Preencha as quatro variáveis abaixo com os dados do mesmo projeto Supabase:
+Preencha as variáveis abaixo com os dados do mesmo projeto Supabase (incluindo `SUPABASE_SERVICE_ROLE_KEY` apenas no servidor e `DATABASE_URL` para migrations):
 
 ```env
 SUPABASE_URL=https://SEU-PROJETO.supabase.co
@@ -144,7 +144,7 @@ VITE_SUPABASE_URL=https://SEU-PROJETO.supabase.co
 VITE_SUPABASE_PUBLISHABLE_KEY=sua-chave-publicavel
 ```
 
-- `SUPABASE_URL` e `SUPABASE_PUBLISHABLE_KEY`: configuração utilizada no ambiente do servidor.
+- `SUPABASE_URL` e `SUPABASE_PUBLISHABLE_KEY`: configuração utilizada no ambiente do servidor.\n- `SUPABASE_SERVICE_ROLE_KEY`: chave privilegiada exclusivamente server-side; nunca deve ser exposta ou commitada.\n- `DATABASE_URL`: conexão PostgreSQL usada pelo Drizzle para migrations.
 - `VITE_SUPABASE_URL` e `VITE_SUPABASE_PUBLISHABLE_KEY`: configuração exposta ao cliente pelo Vite.
 - Os pares devem apontar para o mesmo projeto e usar a mesma chave publicável.
 - A chave publicável (ou anon, em projetos que ainda usam o formato legado) pode ser usada no cliente quando as políticas de segurança do banco estiverem corretamente configuradas.
@@ -152,7 +152,7 @@ VITE_SUPABASE_PUBLISHABLE_KEY=sua-chave-publicavel
 
 O arquivo `.env` é local e está listado no `.gitignore`. O arquivo versionado é apenas o `.env.example`, sem credenciais reais.
 
-### 4. Iniciar a aplicação
+### 4. Aplicar migrations (quando necessário)\n\nCom o banco local em execução e `DATABASE_URL` configurado, use o fluxo de migrations documentado no projeto/Drizzle. Não execute migrations em banco remoto sem revisar o destino e o conteúdo.\n\n### 5. Iniciar a aplicação
 
 ```bash
 bun run dev
