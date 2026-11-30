@@ -1,6 +1,7 @@
 import { createServerFn } from '@tanstack/react-start';
 import { z } from 'zod';
 import { requireSupabaseAuth } from '@/integrations/supabase/auth-middleware';
+import type { Database } from '@/integrations/supabase/types';
 import { answerSchema, questionSchema, cardSchema, errorSchema, reviewSettingsSchema } from './pedagogy-schemas';
 import { scheduleReview } from './review-engine';
 export const loadPedagogy = createServerFn({ method: 'POST' }).middleware([requireSupabaseAuth]).handler(async ({ context }) => {
@@ -23,9 +24,9 @@ export const createQuestion = createServerFn({method:'POST'}).middleware([requir
 export const loadEditorialQuestions = createServerFn({method:'POST'}).middleware([requireSupabaseAuth]).handler(async ({context}) => {
  const {data:roles,error:roleError}=await context.supabase.from('user_roles').select('role').eq('user_id',context.userId).in('role',['admin','moderator']);
  if(roleError || !roles?.length) throw new Error('Acesso restrito à equipe editorial.');
- const {data,error}=await context.supabase.from('practice_questions').select('*').is('user_id',null).order('created_at',{ascending:false}).limit(100);
+ const {data,error}=await context.supabase.rpc('list_editorial_questions');
  if(error) throw new Error('Não foi possível carregar a fila editorial.');
- return data ?? [];
+ return z.array(z.record(z.string(),z.unknown())).parse(data) as unknown as Database['public']['Tables']['practice_questions']['Row'][];
 });
 export const transitionEditorialQuestion = createServerFn({method:'POST'}).middleware([requireSupabaseAuth]).inputValidator((v:unknown)=>z.object({id:z.uuid(),nextStatus:z.enum(['draft','in_review','published','rejected','retired'])}).parse(v)).handler(async ({data,context}) => {
  const {data:roles,error:roleError}=await context.supabase.from('user_roles').select('role').eq('user_id',context.userId).in('role',['admin','moderator']);
@@ -42,11 +43,9 @@ export const transitionEditorialQuestion = createServerFn({method:'POST'}).middl
  return true;
 });
 export const revealQuestionAnswer = createServerFn({method:'POST'}).middleware([requireSupabaseAuth]).inputValidator((v:unknown)=>z.object({question_id:z.uuid(),attempt_id:z.uuid()}).parse(v)).handler(async ({data,context}) => {
- const {data:attempt,error:attemptError}=await context.supabase.from('question_attempts').select('id').eq('id',data.attempt_id).eq('question_id',data.question_id).eq('user_id',context.userId).maybeSingle();
- if(attemptError || !attempt) throw new Error('O gabarito só fica disponível após uma tentativa registrada.');
- const {data:answer,error}=await context.supabase.from('practice_questions').select('correct_index,explanation').eq('id',data.question_id).maybeSingle();
- if(error || !answer) throw new Error('Não foi possível carregar a explicação desta questão.');
- return answer;
+ const {data:answer,error}=await context.supabase.rpc('reveal_practice_answer',{p_question:data.question_id,p_attempt:data.attempt_id});
+ if(error) throw new Error('O gabarito só fica disponível após uma tentativa registrada.');
+ return z.object({correct_index:z.number().int().min(0).max(4),explanation:z.string()}).parse(answer);
 });
 export const submitAnswer = createServerFn({method:'POST'}).middleware([requireSupabaseAuth]).inputValidator((v:unknown)=>answerSchema.parse(v)).handler(async ({data,context}) => {
  const {data:result,error}=await context.supabase.rpc('submit_practice_response',{p_question:data.question_id,p_selected:data.selected_index,p_seconds:data.duration_seconds,...(data.confidence === null ? {} : {p_confidence:data.confidence}),p_attempt:data.attempt_id});
