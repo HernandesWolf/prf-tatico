@@ -186,11 +186,29 @@ CREATE POLICY answer_key_items_editor_all
   WITH CHECK (public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator'));
 
 
+
+CREATE OR REPLACE FUNCTION public.enforce_exam_session_publication()
+RETURNS trigger
+LANGUAGE plpgsql
+SET search_path = public
+AS $prf$
+BEGIN
+  IF NEW.status = 'published' AND (NEW.reviewed_by IS NULL OR NEW.reviewed_at IS NULL) THEN
+    RAISE EXCEPTION 'A publicação da prova exige revisão editorial registrada.';
+  END IF;
+  RETURN NEW;
+END;
+$prf$;
+
+CREATE TRIGGER enforce_exam_session_publication
+  BEFORE INSERT OR UPDATE ON public.exam_sessions
+  FOR EACH ROW EXECUTE FUNCTION public.enforce_exam_session_publication();
+
 CREATE OR REPLACE FUNCTION public.enforce_exam_document_publication()
 RETURNS trigger
 LANGUAGE plpgsql
 SET search_path = public
-AS $
+AS $prf$
 BEGIN
   IF NEW.publication_status = 'published' THEN
     IF NEW.reviewed_by IS NULL OR NEW.reviewed_at IS NULL THEN
@@ -208,7 +226,7 @@ BEGIN
   END IF;
   RETURN NEW;
 END;
-$;
+$prf$;
 
 CREATE TRIGGER enforce_exam_document_publication
   BEFORE INSERT OR UPDATE ON public.exam_documents
@@ -218,11 +236,12 @@ CREATE OR REPLACE FUNCTION public.enforce_answer_key_version_review()
 RETURNS trigger
 LANGUAGE plpgsql
 SET search_path = public
-AS $
+AS $prf$
 DECLARE source_kind text;
 DECLARE source_session_id uuid;
 DECLARE source_booklet_code text;
 DECLARE source_publication_status text;
+DECLARE source_rights_status text;
 BEGIN
   IF TG_OP = 'DELETE' THEN
     IF OLD.reviewed_at IS NOT NULL THEN
@@ -241,19 +260,20 @@ BEGIN
     IF NEW.source_document_id IS NULL OR NEW.reviewed_by IS NULL OR NEW.reviewed_at IS NULL THEN
       RAISE EXCEPTION 'A versão vigente exige documento-fonte e revisão editorial registrada.';
     END IF;
-    SELECT document_kind, exam_session_id, booklet_code, publication_status
-      INTO source_kind, source_session_id, source_booklet_code, source_publication_status
+    SELECT document_kind, exam_session_id, booklet_code, publication_status, rights_status
+      INTO source_kind, source_session_id, source_booklet_code, source_publication_status, source_rights_status
     FROM public.exam_documents WHERE id = NEW.source_document_id;
     IF source_kind NOT IN ('answer_key_preliminary', 'answer_key_final', 'answer_key_rectified')
       OR source_session_id IS DISTINCT FROM NEW.exam_session_id
       OR source_booklet_code IS DISTINCT FROM NEW.booklet_code
-      OR source_publication_status NOT IN ('reviewed', 'published') THEN
+      OR source_publication_status NOT IN ('reviewed', 'published')
+      OR source_rights_status NOT IN ('public_domain', 'licensed', 'reference_only') THEN
       RAISE EXCEPTION 'O documento-fonte deve ser um gabarito revisado do mesmo concurso e caderno.';
     END IF;
   END IF;
   RETURN NEW;
 END;
-$;
+$prf$;
 
 CREATE TRIGGER enforce_answer_key_version_review
   BEFORE INSERT OR UPDATE OR DELETE ON public.answer_key_versions
@@ -263,7 +283,7 @@ CREATE OR REPLACE FUNCTION public.protect_reviewed_answer_key_items()
 RETURNS trigger
 LANGUAGE plpgsql
 SET search_path = public
-AS $
+AS $prf$
 DECLARE version_reviewed_at timestamptz;
 BEGIN
   IF TG_OP IN ('UPDATE', 'DELETE') THEN
@@ -287,7 +307,7 @@ BEGIN
   IF TG_OP = 'DELETE' THEN RETURN OLD; END IF;
   RETURN NEW;
 END;
-$;
+$prf$;
 
 CREATE TRIGGER protect_reviewed_answer_key_items
   BEFORE INSERT OR UPDATE OR DELETE ON public.answer_key_items
