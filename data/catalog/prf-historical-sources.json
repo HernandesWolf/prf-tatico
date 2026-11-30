@@ -44,8 +44,18 @@
       "examYear": 2018,
       "applicationDate": "2019-02-03",
       "officialPortalUrl": "https://www.cebraspe.org.br/concursos/prf_18",
-      "verificationStatus": "official_portal_and_final_key_verified_booklet_url_pending",
+      "verificationStatus": "official_portal_and_both_entry_exam_documents_verified",
       "documents": [
+        {
+          "documentKind": "question_booklet",
+          "purpose": "objective_entry_exam",
+          "title": "Prova objetiva - Matriz 440 - PRF 2018/2019",
+          "bookletCode": "MATRIZ_440",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/prf_18/arquivos/440_PRF_001_00_PAG_9.PDF",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_cdn_verified"
+        },
         {
           "documentKind": "answer_key_final",
           "purpose": "objective_entry_exam",
@@ -55,16 +65,6 @@
           "rightsStatus": "reference_only",
           "storageAllowed": false,
           "verificationStatus": "official_cdn_verified"
-        }
-      ],
-      "pendingDocuments": [
-        {
-          "documentKind": "question_booklet",
-          "purpose": "objective_and_discursive_entry_exam",
-          "bookletCode": "MATRIZ_440",
-          "sourceUrl": null,
-          "verificationStatus": "pending_exact_official_url",
-          "notes": "Do not substitute a Curso de Formação booklet. The official contest portal remains the discovery point."
         }
       ],
       "notes": "The portal also contains later Curso de Formação materials. Those belong to a different exam session and must not be mixed with the 2019 entry exam."
