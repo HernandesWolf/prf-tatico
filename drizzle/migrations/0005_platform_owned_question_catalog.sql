@@ -21,6 +21,10 @@ CREATE POLICY questions_read_catalog_or_own ON public.practice_questions FOR SEL
 CREATE POLICY questions_editor_insert ON public.practice_questions FOR INSERT TO authenticated WITH CHECK(user_id IS NULL AND created_by=auth.uid() AND (public.has_role(auth.uid(),'admin') OR public.has_role(auth.uid(),'moderator')));
 CREATE POLICY questions_editor_update ON public.practice_questions FOR UPDATE TO authenticated USING(public.has_role(auth.uid(),'admin') OR public.has_role(auth.uid(),'moderator')) WITH CHECK(user_id IS NULL AND (public.has_role(auth.uid(),'admin') OR public.has_role(auth.uid(),'moderator')));
 CREATE POLICY questions_editor_delete ON public.practice_questions FOR DELETE TO authenticated USING(public.has_role(auth.uid(),'admin') OR public.has_role(auth.uid(),'moderator'));
+GRANT UPDATE, DELETE ON public.practice_questions TO authenticated;
+CREATE TRIGGER update_practice_questions_updated_at
+  BEFORE UPDATE ON public.practice_questions
+  FOR EACH ROW EXECUTE FUNCTION public.update_updated_at_column();
 DROP POLICY IF EXISTS favorites_insert_own ON public.question_favorites;
 CREATE POLICY favorites_insert_own ON public.question_favorites FOR INSERT TO authenticated WITH CHECK(user_id=auth.uid() AND EXISTS(SELECT 1 FROM public.practice_questions q WHERE q.id=question_id AND (q.editorial_status='published' OR q.user_id=auth.uid())));
 CREATE OR REPLACE FUNCTION public.submit_practice_answer(p_question uuid,p_selected integer,p_seconds integer,p_confidence integer,p_attempt uuid)
