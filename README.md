@@ -1,114 +1,131 @@
 # PRF TÁTICO
 
 <p align="center">
-  <strong>Preparação estratégica para a Polícia Rodoviária Federal</strong><br/>
-  Uma plataforma de estudos orientada por dados, planejamento e evolução contínua.
+  <strong>ESTRATÉGIA. CONSISTÊNCIA. EVOLUÇÃO.</strong><br/>
+  Uma plataforma inteligente de preparação para concursos públicos, começando pela PRF 2027.
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-em%20desenvolvimento-orange?style=for-the-badge" alt="Status: em desenvolvimento"/>
-  <img src="https://img.shields.io/badge/foco-PRF%202027-red?style=for-the-badge" alt="Foco: PRF 2027"/>
+  <img src="https://img.shields.io/badge/primeiro%20foco-PRF%202027-173f35?style=for-the-badge" alt="Primeiro foco: PRF 2027"/>
   <img src="https://img.shields.io/badge/React-19-149eca?style=for-the-badge&logo=react&logoColor=white" alt="React 19"/>
-  <img src="https://img.shields.io/badge/TypeScript-5-blue?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/TypeScript-5-3178c6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/Bun-1.4-f9f1e1?style=for-the-badge&logo=bun&logoColor=black" alt="Bun"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/HernandesWolf/prf-tatico">Repositório</a>
-  ·
-  <a href="#-visão-do-produto">Produto</a>
-  ·
-  <a href="#-tecnologias">Tecnologias</a>
-  ·
-  <a href="#-execução-local">Instalação</a>
-  ·
+  <a href="#-visão">Visão</a> ·
+  <a href="#-experiência-do-candidato">Experiência</a> ·
+  <a href="#-módulos-do-produto">Módulos</a> ·
+  <a href="#-tecnologias">Tecnologias</a> ·
+  <a href="#-execução-local">Executar</a> ·
   <a href="#-roadmap">Roadmap</a>
 </p>
 
 ---
 
-## 🧭 Visão do produto
+## 🧭 Visão
 
-O **PRF TÁTICO** é uma plataforma independente de apoio à preparação para concursos da Polícia Rodoviária Federal. Seu propósito é transformar uma rotina de estudos dispersa em um processo organizado, mensurável e orientado por prioridades.
+O **PRF TÁTICO** é um projeto independente que está sendo desenvolvido para transformar a preparação para concursos em um processo estruturado, mensurável e adaptativo.
 
-A plataforma busca conectar planejamento, conteúdo programático, execução diária e acompanhamento de desempenho em um único ambiente.
+O primeiro cenário de aplicação é a preparação para a **Polícia Rodoviária Federal — PRF 2027**. A visão de longo prazo, porém, é construir uma plataforma capaz de atender diferentes concursos, cargos, editais e bancas sem precisar recriar o produto a cada novo certame.
 
-**Princípio central:** estudar com estratégia, medir a evolução e ajustar o plano com base em evidências.
+Mais do que reunir materiais, a plataforma pretende conectar todas as etapas da preparação: entender o edital, diagnosticar o candidato, organizar o estudo, oferecer conteúdo confiável, treinar com questões e simulados, analisar resultados e orientar a próxima ação.
 
-## 🎯 Objetivos
+> **Princípio central:** cada sessão de estudo deve ter propósito, cada resultado deve gerar evidência e cada recomendação deve ajudar o candidato a tomar uma decisão melhor.
 
-- Organizar o conteúdo programático em uma estrutura de acompanhamento.
-- Dar visibilidade à evolução e à consistência dos estudos.
-- Apoiar a definição de prioridades e próximos passos.
-- Oferecer uma base para questões, revisões, flashcards e análise de erros.
-- Permitir uma evolução técnica independente do ambiente visual em que o projeto foi inicialmente concebido.
+## 🎯 Experiência do candidato
 
-## 🖥️ Produto e módulos
+A jornada que orienta o produto é:
 
-O produto está organizado em módulos que evoluem de forma incremental:
+1. **Conhecer o ponto de partida** — selecionar concurso e edital, informar disponibilidade e realizar um diagnóstico.
+2. **Saber o que fazer agora** — receber prioridades e um plano de estudos compatível com objetivos, tempo e desempenho.
+3. **Estudar com contexto** — navegar por disciplinas, assuntos, materiais e referências relacionados ao edital.
+4. **Praticar com qualidade** — resolver questões, registrar respostas, tempo, confiança e dificuldades.
+5. **Aprender com os erros** — revisar conteúdos, acompanhar recorrências e fortalecer pontos frágeis.
+6. **Treinar para a prova** — realizar simulados configurados conforme as regras aplicáveis ao edital e à banca.
+7. **Medir a evolução** — acompanhar cobertura do edital, retenção, precisão, ritmo e desempenho.
+8. **Receber orientação** — contar com um mentor contextual que explique prioridades e sugira ações justificadas.
 
-| Módulo | Propósito |
+A tela inicial deve responder a quatro perguntas: **o que estudar, por que isso importa, quanto tempo reservar e como avaliar o resultado.**
+
+## 🧩 Módulos do produto
+
+A arquitetura funcional está organizada em módulos integrados. A tabela descreve a direção do produto; não significa que todos os recursos estejam concluídos ou disponíveis em produção.
+
+| Módulo | Responsabilidade |
 |---|---|
-| **Central de Comando** | Visão geral da preparação, indicadores e orientação da próxima ação. |
-| **Edital Verticalizado** | Organização do conteúdo por disciplinas e tópicos, com acompanhamento. |
-| **Planejamento** | Estruturação de ciclos, metas e rotina de estudos. |
-| **Acompanhamento** | Registro e leitura da evolução ao longo do tempo. |
-| **Núcleo Pedagógico** | Questões, tentativas, favoritos, revisões, flashcards e caderno de erros. |
-| **Perfil e acesso** | Autenticação e recursos associados à conta do usuário. |
+| **Central de Comando** | Visão da preparação, indicadores, prioridades e próxima ação recomendada. |
+| **Edital Verticalizado** | Disciplinas, tópicos, subtópicos e acompanhamento da cobertura do edital. |
+| **Planejamento Inteligente** | Ciclos, metas, disponibilidade, distribuição de tempo e ajustes de rota. |
+| **Biblioteca** | Editais, retificações, provas, gabaritos, legislação e materiais com origem identificada. |
+| **Banco de Questões** | Questões oficiais, licenciadas e autorais claramente identificadas, com histórico e explicações. |
+| **Simulados** | Provas completas ou personalizadas, com regras configuráveis e correção rastreável. |
+| **PDFs e Impressão** | Cadernos de questões, folhas de resposta, gabaritos e relatórios em formatos imprimíveis. |
+| **Revisão e Caderno de Erros** | Revisões espaçadas, registro de dificuldades e retomada direcionada. |
+| **Inteligência de Banca** | Análises de provas e padrões observados, sempre acompanhados de amostra e nível de confiança. |
+| **Mentor e Coach de Prova** | Explicações, recomendações e orientação contextual apoiadas nos dados permitidos do candidato. |
+| **Acompanhamento** | Histórico, métricas de evolução e recomendações explicáveis. |
 
-> O projeto está em desenvolvimento. Esta lista descreve o escopo do produto e não significa que todos os módulos estejam concluídos ou disponíveis em produção.
+### Princípios pedagógicos e de confiabilidade
 
-## 🧱 Tecnologias
+- **Edital como referência:** o planejamento deve estar vinculado ao conteúdo programático e às suas versões.
+- **Origem explícita:** distinguir questões oficiais, licenciadas, autorais e geradas com IA.
+- **Gabarito rastreável:** preservar fonte, versão, retificações e situação de cada resposta.
+- **Simulado reproduzível:** uma tentativa iniciada deve manter o conjunto de questões e as regras aplicadas.
+- **Recomendação explicável:** apresentar a evidência que motivou uma prioridade, sem prometer previsão de prova.
+- **IA sob controle:** a IA auxilia a aprendizagem; regras de pontuação, autorização e integridade permanecem determinísticas e auditáveis.
+- **Direitos respeitados:** disponibilizar arquivos somente quando houver autorização de uso e redistribuição; nos demais casos, referenciar a fonte legítima.
 
-<p>
-  <img src="https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white" alt="React 19"/>
-  <img src="https://img.shields.io/badge/TypeScript-5-blue?logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/TanStack_Start-1-ff4154" alt="TanStack Start"/>
-  <img src="https://img.shields.io/badge/Vite-8-646cff?logo=vite&logoColor=white" alt="Vite 8"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-4-06b6d4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS 4"/>
-  <img src="https://img.shields.io/badge/Supabase-2-3ecf8e?logo=supabase&logoColor=white" alt="Supabase"/>
-  <img src="https://img.shields.io/badge/Vitest-4-6e9f18?logo=vitest&logoColor=white" alt="Vitest"/>
-</p>
+## 🏗️ Arquitetura em alto nível
 
-| Camada | Tecnologias |
-|---|---|
-| Interface | React 19, TypeScript, Tailwind CSS 4, Radix UI |
-| Aplicação e rotas | TanStack Start, TanStack Router |
-| Build e desenvolvimento | Vite 8, Bun |
-| Dados e autenticação | Supabase, Supabase JS |
-| Estado e formulários | TanStack Query, React Hook Form, Zod |
-| Revisão espaçada | ts-fsrs |
-| Qualidade | ESLint, Prettier, Vitest, Testing Library |
-
-As dependências instaladas são a referência definitiva da stack. O projeto continua sujeito a ajustes durante a evolução.
-
-## 🗺️ Arquitetura em alto nível
-
-O diagrama representa a organização conceitual da aplicação. Não substitui a documentação técnica detalhada nem implica que todos os fluxos estejam concluídos.
+O projeto preserva a fundação atual e evolui incrementalmente. A arquitetura abaixo é conceitual e representa os limites de responsabilidade desejados, não uma declaração de que todos os fluxos já estejam implementados.
 
 ```mermaid
 flowchart TD
-    USER[Usuário] --> WEB[Interface React]
-    WEB --> APP[TanStack Start]
-    APP --> AUTH[Autenticação]
-    APP --> MODULES[Módulos de estudo]
-    MODULES --> DASH[Central de Comando]
-    MODULES --> EDITAL[Edital e Planejamento]
-    MODULES --> PED[Questões e Revisões]
-    AUTH --> SB[(Supabase)]
-    MODULES --> DATA[Camada de dados]
-    DATA --> SB
+    C[ Candidato ] --> UI[Interface React ]
+    UI --> APP[TanStack Start / Router]
+    APP --> AUTH[Autenticação e autorização]
+    APP --> STUDY[Módulos de aprendizagem]
+    STUDY --> PLAN[Planejamento e edital]
+    STUDY --> LIB[Biblioteca e documentos]
+    STUDY --> Q[Questões e simulados]
+    STUDY --> REVIEW[Revisões e desempenho]
+    APP --> MENTOR[Mentor IA com contexto controlado]
+    AUTH --> DB[(Supabase / PostgreSQL)]
+    STUDY --> DB
+    MENTOR --> DB
+    STUDY --> FILES[Armazenamento de arquivos]
 ```
+
+**Diretriz arquitetural:** primeiro consolidar módulos de domínio bem definidos na aplicação existente. Não introduzir microserviços ou trocar a stack sem evidência técnica que justifique a mudança.
+
+## 🛠️ Tecnologias
+
+A stack abaixo foi conferida no `package.json` do repositório.
+
+| Camada | Tecnologias |
+|---|---|
+| Interface | React 19, TypeScript 5, Tailwind CSS 4, Radix UI |
+| Aplicação e rotas | TanStack Start, TanStack Router |
+| Desenvolvimento e build | Vite 8, Bun |
+| Dados e autenticação | Supabase, PostgreSQL |
+| Consultas e formulários | TanStack Query, React Hook Form, Zod |
+| Persistência e migrations | Drizzle ORM, Drizzle Kit, Postgres |
+| Revisão espaçada | ts-fsrs |
+| Qualidade | ESLint, Prettier, Vitest, Testing Library |
+
+As versões efetivamente instaladas e o lockfile do projeto são a referência para a execução. A stack deve ser preservada enquanto atender aos requisitos do produto.
 
 ## 💻 Execução local
 
 ### Pré-requisitos
 
 - Git
-- [Bun](https://bun.sh/) — versão utilizada no desenvolvimento: 1.4.x
-- Docker Desktop (para Supabase local)
-- Supabase CLI (`supabase`)
-- Ou credenciais de um projeto Supabase remoto
+- [Bun](https://bun.sh/) 1.4.x
+- [Docker Desktop](https://www.docker.com/products/docker-desktop/) quando utilizar a infraestrutura local do Supabase
+- Supabase CLI quando necessário para operar o ambiente local
+- Projeto Supabase configurado, local ou remoto
 
 ### 1. Clonar o repositório
 
@@ -123,9 +140,9 @@ cd prf-tatico
 bun install
 ```
 
-### 3. Configurar o Supabase
+### 3. Configurar as variáveis de ambiente
 
-Crie o arquivo local de ambiente a partir do modelo:
+Crie o arquivo local a partir do modelo versionado:
 
 **Windows PowerShell**
 ```powershell
@@ -137,7 +154,7 @@ Copy-Item .env.example .env
 cp .env.example .env
 ```
 
-Preencha as variáveis abaixo com os dados do mesmo projeto Supabase (incluindo `SUPABASE_SERVICE_ROLE_KEY` apenas no servidor e `DATABASE_URL` para migrations):
+Preencha os valores de acordo com o mesmo projeto Supabase:
 
 ```env
 SUPABASE_URL=https://SEU-PROJETO.supabase.co
@@ -148,52 +165,54 @@ VITE_SUPABASE_PUBLISHABLE_KEY=sua-chave-publicavel
 DATABASE_URL=postgresql://usuario:senha@localhost:5432/postgres
 ```
 
-- `SUPABASE_URL` e `SUPABASE_PUBLISHABLE_KEY`: configuração utilizada no ambiente do servidor.
-- `SUPABASE_SERVICE_ROLE_KEY`: chave privilegiada exclusivamente server-side; nunca deve ser exposta ou commitada.
-- `DATABASE_URL`: conexão PostgreSQL usada pelo Drizzle para migrations.
-- `VITE_SUPABASE_URL` e `VITE_SUPABASE_PUBLISHABLE_KEY`: configuração exposta ao cliente pelo Vite.
-- Os pares devem apontar para o mesmo projeto e usar a mesma chave publicável.
-- A chave publicável (ou anon, em projetos que ainda usam o formato legado) pode ser usada no cliente quando as políticas de segurança do banco estiverem corretamente configuradas.
-- **Nunca** coloque uma chave `service_role`, chave secreta, senha ou token em variáveis `VITE_*`, no navegador ou no Git.
+| Variável | Uso |
+|---|---|
+| `SUPABASE_URL` | URL do projeto Supabase no ambiente do servidor. |
+| `SUPABASE_PUBLISHABLE_KEY` | Chave publicável utilizada pela aplicação. |
+| `SUPABASE_SERVICE_ROLE_KEY` | Chave privilegiada, exclusivamente no servidor. |
+| `VITE_SUPABASE_URL` | URL do projeto disponibilizada ao cliente. |
+| `VITE_SUPABASE_PUBLISHABLE_KEY` | Chave publicável disponibilizada ao cliente. |
+| `DATABASE_URL` | Conexão PostgreSQL utilizada pelo Drizzle para operações de banco e migrations. |
 
-O arquivo `.env` é local e está listado no `.gitignore`. O arquivo versionado é apenas o `.env.example`, sem credenciais reais.
+- Os valores devem apontar para o projeto correto.
+- A chave privilegiada nunca pode ser exposta no navegador ou em variáveis `VITE_*`.
+- Não versione o arquivo `.env`, tokens, senhas ou credenciais.
+- O arquivo `.env.example` deve conter somente nomes e exemplos sem segredos.
+- Antes de executar migrations, confirme cuidadosamente o banco de destino.
 
-### 4. Aplicar migrations (quando necessário)
+### 4. Iniciar o ambiente
 
-Com o banco local em execução e `DATABASE_URL` configurado, use o fluxo de migrations documentado no projeto/Drizzle. Não execute migrations em banco remoto sem revisar o destino e o conteúdo.
-
-### 5. Iniciar a aplicação
+Com as dependências e variáveis configuradas:
 
 ```bash
 bun run dev
 ```
 
-Abra o endereço informado pelo Vite, normalmente:
+Abra o endereço local informado pelo Vite, normalmente:
 
 ```text
 http://localhost:5173/
 ```
 
-## 🧰 Comandos disponíveis
+## ⚙️ Scripts disponíveis
 
-Os scripts abaixo estão definidos no `package.json`:
+Scripts conferidos no `package.json`:
 
 | Comando | Finalidade |
 |---|---|
 | `bun run dev` | Inicia o servidor de desenvolvimento. |
 | `bun run build` | Gera a build de produção. |
-| `bun run build:dev` | Gera uma build usando o modo development. |
-| `bun run preview` | Serve localmente a build gerada. |
+| `bun run build:dev` | Gera a build no modo development. |
+| `bun run preview` | Executa uma prévia local da build. |
 | `bun run lint` | Executa o ESLint. |
 | `bun run test` | Executa os testes com Vitest. |
 | `bun run test:watch` | Executa os testes em modo de observação. |
 | `bun run format` | Formata os arquivos com Prettier. |
+| `bun run catalog:check-links` | Verifica links do catálogo por meio do script dedicado. |
 
-A existência de um script não significa que todos os testes ou verificações tenham sido executados com sucesso em cada alteração. Registre os resultados reais durante o desenvolvimento.
+### Verificações recomendadas
 
-## 🧪 Qualidade e validação
-
-Antes de integrar mudanças relevantes, a sequência recomendada é:
+Antes de integrar mudanças relevantes:
 
 ```bash
 bun run lint
@@ -201,53 +220,56 @@ bun run test
 bun run build
 ```
 
-Investigue falhas e avisos antes de considerar uma entrega validada. Avisos de APIs obsoletas, por exemplo, devem ser acompanhados e corrigidos de forma planejada.
+Execute também verificações específicas dos módulos alterados. Registre falhas e resultados reais: a existência de um script não significa que ele tenha sido executado ou aprovado.
 
-## 🧭 Roadmap
+## 🗺️ Roadmap de evolução
 
-O desenvolvimento segue uma estratégia incremental:
+A implementação deve avançar em entregas pequenas, testáveis e compatíveis com a base existente.
 
-- [x] Preservação da base inicial do produto no repositório independente.
-- [x] Fundação de execução local com Bun e configuração Vite/TanStack Start independente.
-- [x] Remoção das dependências de autenticação e configuração específicas do ambiente Lovable.
-- [x] Modelo de variáveis de ambiente com `.env.example` e proteção do `.env` pelo Git.
-- [ ] Revisão e consolidação dos fluxos de autenticação e persistência no Supabase.
-- [ ] Evolução e integração dos módulos de estudo.
-- [ ] Ampliação da cobertura de testes e validação dos fluxos críticos.
-- [ ] Preparação de uma versão estável para uso contínuo.
+| Fase | Prioridade | Direção |
+|---|---|---|
+| **P0 — Fundação** | Integridade | Identidade do produto, autenticação, autorização, RLS, migrations, dependências, testes e ambientes. |
+| **P1 — Biblioteca** | Proveniência | Modelo multi-concurso, editais, documentos, armazenamento seguro e ingestão auditável. |
+| **P2 — Questões** | Confiabilidade | Taxonomia, questões versionadas, fontes, gabaritos, revisão editorial e resolução. |
+| **P3 — Simulados** | Experiência de prova | Motor configurável, tentativas resilientes, correção, PDFs e folha de respostas. |
+| **P4 — Aprendizagem adaptativa** | Evolução | Revisão espaçada, domínio, métricas, planejamento e recomendações explicáveis. |
+| **P5 — Inteligência** | Diferenciação | Geração validada de questões, análise de banca, coach de prova e mentor contextual. |
+| **P6 — Expansão** | Escala | Novos concursos, cargos, bancas, modelos de prova e melhoria operacional. |
 
-O roadmap registra a direção do projeto. Itens concluídos representam entregas de fundação e não equivalem, por si só, a uma versão de produção.
+O roadmap é uma direção de trabalho, não um relatório de funcionalidades concluídas. O estado de cada entrega deve ser atualizado somente com evidências de implementação e validação.
 
-## 🔐 Segurança e transparência
+## 🔐 Segurança, qualidade e transparência
 
-- Não versionar `.env`, tokens, senhas ou credenciais.
-- Manter no repositório somente modelos de configuração sem segredos.
-- Nunca expor chaves secretas ou `service_role` no frontend.
-- Revisar políticas RLS e permissões do Supabase para proteger os dados de cada usuário.
-- Validar autenticação e autorização também no servidor.
-- Distinguir funcionalidades planejadas, implementadas e efetivamente testadas.
+- Aplicar isolamento de dados por usuário e políticas RLS no Supabase.
+- Validar autorização no servidor; não confiar apenas em controles de interface.
+- Manter arquivos privados quando o conteúdo exigir controle de acesso.
+- Proteger credenciais e dados pessoais em logs, variáveis e respostas.
+- Registrar origem, versão e situação editorial de documentos e questões.
+- Não alterar gabaritos oficiais ou regras de pontuação por decisão livre da IA.
+- Tratar conteúdo extraído por OCR como passível de erro e manter referência ao documento original.
+- Testar fluxos críticos, persistência, permissões, responsividade e acessibilidade.
+- Não declarar build, teste, sincronização ou publicação sem execução e evidência correspondentes.
 
-## ⚖️ Aviso institucional
+## 📚 Documentação do produto
 
-Este é um projeto independente, desenvolvido para fins de organização e apoio aos estudos. **Não possui vínculo institucional com a Polícia Rodoviária Federal, com o Ministério da Justiça e Segurança Pública ou com a banca organizadora de qualquer concurso.**
+A visão funcional e técnica completa está no **[Master Plan do Produto](docs/MASTER-PLAN-PRODUTO.md)**. Esse documento detalha a experiência do candidato, biblioteca e ingestão documental, banco de questões, motor de simulados, geração de PDFs, inteligência de banca, aprendizagem adaptativa, mentor IA, arquitetura, roadmap e critérios de aceite.
 
-Editais, cronogramas, conteúdos e regras oficiais devem sempre ser conferidos nas publicações dos órgãos responsáveis.
+## ⚖️ Aviso institucional e direitos
 
-## 👨‍💻 Desenvolvimento
+O PRF TÁTICO é um projeto independente, sem vínculo institucional com a Polícia Rodoviária Federal, o Ministério da Justiça e Segurança Pública ou qualquer banca organizadora.
 
-Projeto idealizado e mantido por **Hernandes**.
+Marcas, editais, provas, documentos e demais materiais de terceiros pertencem aos respectivos titulares. A utilização e eventual disponibilização desses materiais devem respeitar direitos autorais, licenças e condições de redistribuição. Informações oficiais sobre concursos devem ser conferidas nas publicações dos órgãos responsáveis.
 
-- GitHub: [@HernandesWolf](https://github.com/HernandesWolf)
-- Repositório: [HernandesWolf/prf-tatico](https://github.com/HernandesWolf/prf-tatico)
+## 👨‍💻 Projeto
+
+Idealizado e desenvolvido por **Hernandes**.
+
+- **GitHub:** [@HernandesWolf](https://github.com/HernandesWolf)
+- **Repositório:** [HernandesWolf/prf-tatico](https://github.com/HernandesWolf/prf-tatico)
 
 ---
 
 <p align="center">
   <strong>PRF TÁTICO</strong><br/>
-  Estratégia. Consistência. Evolução.
+  <em>Disciplina para executar. Inteligência para ajustar. Estratégia para chegar mais longe.</em>
 </p>
-
-
-## Direção do produto
-
-A visão funcional e técnica de evolução para uma plataforma adaptativa e multi-concurso está documentada no [Master Plan do Produto](docs/MASTER-PLAN-PRODUTO.md). Ele orienta a biblioteca documental, ingestão de provas, banco de questões, simulados, PDFs, inteligência de banca, acompanhamento adaptativo e mentor IA.
