@@ -78,6 +78,13 @@
       "when": 1795999440000,
       "tag": "0010_exam_catalog_security_hardening",
       "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1795999500000,
+      "tag": "0011_versioned_answer_key_scoring",
+      "breakpoints": true
     }
   ]
 }
