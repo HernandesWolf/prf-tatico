@@ -5,7 +5,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { QuestionForm } from "@/components/pedagogy/StudyForms";
 import { editorialQuestionsQueryOptions } from "@/lib/pedagogy-queries";
-import { transitionEditorialQuestion } from "@/lib/pedagogy.functions";
+import { importHistoricalSources, transitionEditorialQuestion } from "@/lib/pedagogy.functions";
 
 const STATUS_LABELS: Record<string, string> = {
   draft: "Rascunho",
@@ -19,6 +19,12 @@ export function EditorialConsole() {
   const queryClient = useQueryClient();
   const { data: questions = [], isLoading, isError, refetch } = useQuery(editorialQuestionsQueryOptions());
   const transition = useServerFn(transitionEditorialQuestion);
+  const importSources = useServerFn(importHistoricalSources);
+  const importMutation = useMutation({
+    mutationFn: () => importSources(),
+    onSuccess: (result) => toast.success(`Importação concluída: ${result.sessions_inserted} sessões e ${result.documents_inserted} documentos novos; ${result.documents_existing} já existiam. Nenhum arquivo foi baixado ou publicado.`),
+    onError: (error) => toast.error(error instanceof Error ? error.message : "Não foi possível importar as fontes oficiais."),
+  });
   const mutation = useMutation({
     mutationFn: (input: { id: string; nextStatus: "draft" | "in_review" | "published" | "rejected" | "retired" }) =>
       transition({ data: input }),
@@ -37,10 +43,15 @@ export function EditorialConsole() {
           <p className="font-tabular text-xs tracking-[0.18em] text-primary uppercase">Equipe editorial · Catálogo institucional</p>
           <h1 className="mt-2 text-3xl font-bold">Central Editorial</h1>
           <p className="mt-2 max-w-2xl text-sm text-muted-foreground">
-            Cadastre questões da plataforma, revise proveniência e direitos de uso e publique somente conteúdo validado.
+            Cadastre questões da plataforma, importe referências oficiais de provas, revise proveniência e direitos de uso e publique somente conteúdo validado. A importação registra metadados; não baixa nem hospeda PDFs.
           </p>
         </div>
-        <QuestionForm />
+        <div className="flex flex-wrap gap-2">
+          <Button type="button" variant="outline" disabled={importMutation.isPending} onClick={() => importMutation.mutate()}>
+            {importMutation.isPending ? "Importando fontes…" : "Importar fontes oficiais"}
+          </Button>
+          <QuestionForm />
+        </div>
       </header>
 
       <section className="grid grid-cols-2 gap-3 sm:grid-cols-4">
