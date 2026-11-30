@@ -38,6 +38,7 @@ A primeira etapa reutiliza `public.practice_questions` para evitar quebrar as re
 
 - `0005_platform_owned_question_catalog.sql`: fundação do catálogo. É uma migration integrada e deve ser tratada como imutável.
 - `0006_catalog_editorial_hardening.sql`: hardening das políticas e requisitos de publicação. Só considerar concluída após revisão, aplicação em banco de teste e validação de RLS.
+- `0007_editorial_catalog_read.sql`: leitura de rascunhos e itens não publicados restrita à equipe editorial.
 
 Nunca editar uma migration já aplicada. Correções posteriores devem ser novas migrations incrementais.
 
@@ -51,7 +52,7 @@ Nunca editar uma migration já aplicada. Correções posteriores devem ser novas
 6. Publicação somente após revisão e evidência de redistribuição permitida.
 7. Retirada ou correção com trilha de auditoria quando houver erro, retificação ou anulação.
 
-A criação de registros em rascunho está protegida por papel editorial. A interface administrativa para executar o ciclo completo ainda precisa ser construída.
+A criação de registros em rascunho está protegida por papel editorial. A Central Editorial só aparece para admin/moderator e a rota também valida o papel antes de carregar a fila. A interface administrativa para executar o ciclo completo ainda precisa ser construída.
 
 ## Direitos autorais e fontes oficiais
 
