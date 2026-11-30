@@ -20,6 +20,7 @@ import {
   LogOut,
   Menu,
   Settings,
+  ShieldCheck,
   X,
 } from "lucide-react";
 import { BrandMark } from "@/components/BrandMark";
@@ -68,6 +69,18 @@ function AuthenticatedLayout() {
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const [mobileOpen, setMobileOpen] = useState(false);
   const { data: profile } = useQuery(profileQueryOptions());
+  const { data: editorialRoles = [] } = useQuery({
+    queryKey: ["current-user-editorial-roles"],
+    queryFn: async () => {
+      const { data: { user } } = await supabase.auth.getUser();
+      if (!user) return [];
+      const { data, error } = await supabase.from("user_roles").select("role").eq("user_id", user.id);
+      if (error) return [];
+      return data?.map((entry) => entry.role) ?? [];
+    },
+    staleTime: 60_000,
+  });
+  const canManageEditorial = editorialRoles.some((role) => role === "admin" || role === "moderator");
 
   async function handleSignOut() {
     await queryClient.cancelQueries();
@@ -118,6 +131,21 @@ function AuthenticatedLayout() {
                 </Link>
               );
             })}
+            {canManageEditorial && (
+              <Link
+                to="/editorial"
+                onClick={() => setMobileOpen(false)}
+                className={cn(
+                  "flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition-colors",
+                  pathname === "/editorial"
+                    ? "bg-primary/15 text-primary"
+                    : "text-sidebar-foreground/80 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground",
+                )}
+              >
+                <ShieldCheck className="h-4 w-4 shrink-0" />
+                <span>Central Editorial</span>
+              </Link>
+            )}
           </nav>
 
           <p className="font-tabular mt-7 px-2.5 text-[10px] font-semibold tracking-[0.18em] text-muted-foreground uppercase">
