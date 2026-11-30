@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "registry": "PRF historical official sources",
-  "verifiedAt": "2026-11-29",
+  "verifiedAt": "2026-11-30",
   "defaultRightsStatus": "reference_only",
   "rightsNotice": "Official public URLs do not by themselves grant redistribution rights. Do not download into platform storage or republish text/PDF until legal/editorial review clears the specific use.",
   "competitions": [
@@ -38,7 +38,60 @@
           "notes": "The official PDF marks annulled items with X.",
           "versionNumber": 1,
           "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
+        },
+        {
+          "documentKind": "notice",
+          "purpose": "entry_exam_notice",
+          "title": "Edital nº 1 - Abertura - DPRF 2013",
+          "bookletCode": "N_A",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/DPRF_13/arquivos/ED_1_DPRF_AGENTE_2013_ABERTURA.PDF",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_portal_listing_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
+        },
+        {
+          "documentKind": "other",
+          "purpose": "entry_exam_notice_rectification",
+          "title": "Edital nº 2 - Retificação do tópico 3 da legislação - DPRF 2013",
+          "bookletCode": "ED_2_RETIFICACAO",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/DPRF_13/arquivos/ED_2_DPRF_2013___RETIFICA____O.PDF",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_portal_listing_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada.",
+          "notes": "Altera o conteúdo programático (legislação). Conferir antes de vincular itens do edital histórico."
+        },
+        {
+          "documentKind": "other",
+          "purpose": "entry_exam_notice_rectification",
+          "title": "Edital nº 5 - Retificação do quadro de títulos - DPRF 2013",
+          "bookletCode": "ED_5_RETIFICACAO",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/DPRF_13/arquivos/ED_5_DPRF_2013___RETIFICA____O_DO_QUADRO_DE_T__TULOS.PDF",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_portal_listing_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
+        },
+        {
+          "documentKind": "other",
+          "purpose": "objective_entry_exam_answer_key_justifications",
+          "title": "Justificativas de alteração do gabarito - prova objetiva DPRF 2013",
+          "bookletCode": "TYPE_I_JUSTIFICATIVAS",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/DPRF_13/arquivos/DPRF_JUSTIFICATIVAS_DE_ALTERA____O_DE_GABARITO_PARA_P__GINA_DO_CESPE.PDF",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_portal_listing_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada.",
+          "notes": "Explica anulações e trocas de gabarito entre o preliminar e o definitivo. Fonte primária para comentários de itens anulados/alterados."
         }
+      ],
+      "knownGaps": [
+        "Gabarito preliminar da prova objetiva não aparece mais na listagem do portal oficial."
       ]
     },
     {
@@ -73,9 +126,26 @@
           "verificationStatus": "official_cdn_verified",
           "versionNumber": 1,
           "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
+        },
+        {
+          "documentKind": "other",
+          "purpose": "entry_exam_notice_rectification",
+          "title": "Edital nº 2 - Retificação - PRF 2018",
+          "bookletCode": "ED_2_RETIFICACAO",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/PRF_18/arquivos/ED_2_PRF_2018_RET2.PDF",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_cdn_search_index_only",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
         }
       ],
-      "notes": "The portal also contains later Curso de Formação materials. Those belong to a different exam session and must not be mixed with the 2019 entry exam."
+      "notes": "The portal also contains later Curso de Formação materials. Those belong to a different exam session and must not be mixed with the 2019 entry exam.",
+      "knownGaps": [
+        "Edital nº 1 (abertura) ainda não localizado no CDN oficial: o portal novo do Cebraspe é dinâmico e não pôde ser lido nesta coleta.",
+        "Gabarito preliminar da Matriz 440 não localizado.",
+        "Os cadernos 500_PRF_001_01 e 501_PRF_001_01 do mesmo portal são provas do Curso de Formação (2019), não da prova de ingresso."
+      ]
     },
     {
       "contestCode": "PRF",
@@ -193,9 +263,234 @@
           "verificationStatus": "official_cdn_verified",
           "versionNumber": 1,
           "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
+        },
+        {
+          "documentKind": "other",
+          "purpose": "entry_exam_notice_reopening",
+          "title": "Edital nº 5 - Reabertura - PRF 2021",
+          "bookletCode": "ED_5_REABERTURA",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/ED_5_PRF_2021_REABERTURA.PDF",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_cdn_search_index_only",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
         }
       ],
-      "notes": "The objective exam combines the common items 9-120 with only one language option (English or Spanish, items 1-8). Never combine both language booklets into a single candidate attempt. Keep entry exam and Curso de Formação documents in separate exam sessions."
+      "notes": "The objective exam combines the common items 9-120 with only one language option (English or Spanish, items 1-8). Never combine both language booklets into a single candidate attempt. Keep entry exam and Curso de Formação documents in separate exam sessions.",
+      "knownGaps": [
+        "Gabaritos preliminares (comum, Inglês e Espanhol) não localizados no CDN oficial nesta coleta.",
+        "Retificações do edital de abertura anteriores ao Edital nº 5 não localizadas no CDN oficial.",
+        "Documentos 632/633/699/746/091 do mesmo portal pertencem ao Curso de Formação e não devem ser misturados à prova de ingresso."
+      ]
     }
+  ],
+  "pendingCompetitions": [
+    {
+      "contestCode": "PRF",
+      "contestName": "Policial Rodoviário Federal",
+      "board": "CESPE/UnB",
+      "examYear": 2002,
+      "applicationDate": null,
+      "officialPortalUrl": "https://cdn.cebraspe.org.br/concursos/_antigos/2002/prf",
+      "verificationStatus": "official_portal_listing_verified",
+      "blockingReasons": [
+        "Data de aplicação da prova objetiva não confirmada (o importador exige applicationDate).",
+        "Um único arquivo de gabarito cobre os quatro tipos de caderno; separar por tipo na revisão editorial."
+      ],
+      "documents": [
+        {
+          "documentKind": "notice",
+          "purpose": "entry_exam_notice",
+          "title": "Edital de abertura - PRF 2002",
+          "bookletCode": "N_A",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/_antigos/2002/prf/Arquivos/ED2002_prf1_2.pdf",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_portal_listing_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
+        },
+        {
+          "documentKind": "question_booklet",
+          "purpose": "objective_entry_exam",
+          "title": "Prova objetiva - caderno ALFA - PRF 2002",
+          "bookletCode": "ALFA",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/_antigos/2002/prf/Arquivos/ALFA.pdf",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_portal_listing_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
+        },
+        {
+          "documentKind": "question_booklet",
+          "purpose": "objective_entry_exam",
+          "title": "Prova objetiva - caderno BETA - PRF 2002",
+          "bookletCode": "BETA",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/_antigos/2002/prf/Arquivos/BETA.pdf",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_portal_listing_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
+        },
+        {
+          "documentKind": "question_booklet",
+          "purpose": "objective_entry_exam",
+          "title": "Prova objetiva - caderno GAMA - PRF 2002",
+          "bookletCode": "GAMA",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/_antigos/2002/prf/Arquivos/GAMA.pdf",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_portal_listing_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
+        },
+        {
+          "documentKind": "question_booklet",
+          "purpose": "objective_entry_exam",
+          "title": "Prova objetiva - caderno DELTA - PRF 2002",
+          "bookletCode": "DELTA",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/_antigos/2002/prf/Arquivos/DELTA.pdf",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_portal_listing_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
+        },
+        {
+          "documentKind": "answer_key_preliminary",
+          "purpose": "objective_entry_exam",
+          "title": "Gabaritos oficiais preliminares - PRF 2002",
+          "bookletCode": "ALL_TYPES",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/_antigos/2002/prf/Arquivos/Gab_Preliminar_PRF.pdf",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_portal_listing_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
+        },
+        {
+          "documentKind": "answer_key_final",
+          "purpose": "objective_entry_exam",
+          "title": "Gabarito definitivo - PRF 2002",
+          "bookletCode": "ALL_TYPES",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/_antigos/2002/prf/Arquivos/Gab_definitivo_PRF.pdf",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_portal_listing_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
+        }
+      ]
+    },
+    {
+      "contestCode": "PRF",
+      "contestName": "Policial Rodoviário Federal",
+      "board": "CESPE/UnB",
+      "examYear": 2003,
+      "applicationDate": null,
+      "officialPortalUrl": "https://cdn.cebraspe.org.br/concursos/_antigos/2003/PRF2003",
+      "verificationStatus": "official_portal_listing_verified",
+      "notes": "Edital nº 1/2003-PRF: cargo de nível intermediário, 2.200 vagas. Exigência de escolaridade diferente da atual (nível superior); sinalizar como edição histórica de outro perfil.",
+      "blockingReasons": [
+        "Data de aplicação da prova objetiva não confirmada (o importador exige applicationDate).",
+        "Um único arquivo de gabarito cobre os três tipos de caderno; separar por tipo na revisão editorial."
+      ],
+      "documents": [
+        {
+          "documentKind": "notice",
+          "purpose": "entry_exam_notice",
+          "title": "Edital nº 1 - Abertura - PRF 2003",
+          "bookletCode": "N_A",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/_antigos/2003/PRF2003/arquivos/ED_2003_PRF_ABT.PDF",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_portal_listing_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
+        },
+        {
+          "documentKind": "other",
+          "purpose": "entry_exam_notice_rectification",
+          "title": "Edital nº 2 - Retificação - PRF 2003",
+          "bookletCode": "ED_2_RETIFICACAO",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/_antigos/2003/PRF2003/arquivos/ED_2003_PRF_2_RET.PDF",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_portal_listing_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
+        },
+        {
+          "documentKind": "question_booklet",
+          "purpose": "objective_entry_exam",
+          "title": "Prova objetiva - caderno Verde - PRF 2003",
+          "bookletCode": "VERDE",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/_antigos/2003/PRF2003/arquivos/VERDE.PDF",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_portal_listing_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
+        },
+        {
+          "documentKind": "question_booklet",
+          "purpose": "objective_entry_exam",
+          "title": "Prova objetiva - caderno Laranja - PRF 2003",
+          "bookletCode": "LARANJA",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/_antigos/2003/PRF2003/arquivos/LARANJA.PDF",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_portal_listing_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
+        },
+        {
+          "documentKind": "question_booklet",
+          "purpose": "objective_entry_exam",
+          "title": "Prova objetiva - caderno Branca - PRF 2003",
+          "bookletCode": "BRANCA",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/_antigos/2003/PRF2003/arquivos/BRANCA.PDF",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_portal_listing_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
+        },
+        {
+          "documentKind": "answer_key_preliminary",
+          "purpose": "objective_entry_exam",
+          "title": "Gabarito preliminar - PRF 2003",
+          "bookletCode": "ALL_TYPES",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/_antigos/2003/PRF2003/arquivos/GAB_PRELIMINAR_PRF.PDF",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_portal_listing_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
+        },
+        {
+          "documentKind": "answer_key_final",
+          "purpose": "objective_entry_exam",
+          "title": "Gabarito definitivo - PRF 2003",
+          "bookletCode": "ALL_TYPES",
+          "sourceUrl": "https://cdn.cebraspe.org.br/concursos/_antigos/2003/PRF2003/arquivos/MICROSOFT_WORD_-_GAB_DEFINITIVO_PRF.PDF",
+          "rightsStatus": "reference_only",
+          "storageAllowed": false,
+          "verificationStatus": "official_portal_listing_verified",
+          "versionNumber": 1,
+          "rightsEvidence": "Fonte oficial pública identificada; autorização para redistribuição não confirmada. Registro apenas referencial, sem cópia hospedada."
+        }
+      ]
+    }
+  ],
+  "excludedDocumentClasses": [
+    "Listas de resultado, convocação, isenção, atendimento especial e sub judice: contêm dados pessoais de candidatos e não têm valor de estudo.",
+    "Provas e gabaritos do Curso de Formação: sessão distinta da prova de ingresso; catalogar separadamente se um dia forem usados."
+  ],
+  "discoveryNotes": [
+    "PRF 2009 (FUNRIO) e PRF Administrativo 2014 (FUNCAB) não têm cadernos em host oficial ativo identificado; não registrar a partir de sites de terceiros."
   ]
 }

@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "registry": "Legislação de referência PRF",
+  "collectedAt": "2026-11-30",
+  "rightsBasis": "Lei nº 9.610/1998, art. 8º, IV: textos de leis, decretos, regulamentos e demais atos oficiais não são objeto de proteção autoral. A plataforma pode armazenar e exibir o texto legal, citando a fonte e a data de coleta.",
+  "rightsStatus": "official_act_not_copyrighted",
+  "storageAllowed": true,
+  "warnings": [
+    "relatedDisciplines é um mapeamento inicial por afinidade; confirmar cada norma contra o conteúdo programático do Edital nº 1/2021 (e do futuro edital) antes de vincular a itens do edital.",
+    "Resoluções do CONTRAN fazem parte do estudo de Legislação de Trânsito, mas são numerosas e mudam com frequência; catalogar uma a uma a partir do edital, não por lista genérica.",
+    "Links ainda não foram abertos um a um nesta coleta (linkStatus = pending_link_check). Rodar verificação de links antes de exibir ao aluno."
+  ],
+  "documents": [
+    {
+      "code": "CF_1988",
+      "title": "Constituição da República Federativa do Brasil de 1988",
+      "sourceUrl": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "publisher": "Presidência da República — Portal da Legislação (Planalto)",
+      "relatedDisciplines": ["Direito Constitucional", "Direitos Humanos"],
+      "linkStatus": "pending_link_check",
+      "editalLinkStatus": "pending_edital_check",
+      "versionPolicy": "Usar sempre o texto compilado vigente; registrar data de coleta e hash ao armazenar."
+    },
+    {
+      "code": "LEI_9503_1997",
+      "title": "Código de Trânsito Brasileiro (Lei nº 9.503/1997)",
+      "sourceUrl": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "publisher": "Presidência da República — Portal da Legislação (Planalto)",
+      "relatedDisciplines": ["Legislação de Trânsito"],
+      "linkStatus": "pending_link_check",
+      "editalLinkStatus": "pending_edital_check",
+      "versionPolicy": "Usar sempre o texto compilado vigente; registrar data de coleta e hash ao armazenar."
+    },
+    {
+      "code": "DL_2848_1940",
+      "title": "Código Penal (Decreto-Lei nº 2.848/1940)",
+      "sourceUrl": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+      "publisher": "Presidência da República — Portal da Legislação (Planalto)",
+      "relatedDisciplines": ["Direito Penal"],
+      "linkStatus": "pending_link_check",
+      "editalLinkStatus": "pending_edital_check",
+      "versionPolicy": "Usar sempre o texto compilado vigente; registrar data de coleta e hash ao armazenar."
+    },
+    {
+      "code": "DL_3689_1941",
+      "title": "Código de Processo Penal (Decreto-Lei nº 3.689/1941)",
+      "sourceUrl": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+      "publisher": "Presidência da República — Portal da Legislação (Planalto)",
+      "relatedDisciplines": ["Direito Processual Penal"],
+      "linkStatus": "pending_link_check",
+      "editalLinkStatus": "pending_edital_check",
+      "versionPolicy": "Usar sempre o texto compilado vigente; registrar data de coleta e hash ao armazenar."
+    },
+    {
+      "code": "LEI_8112_1990",
+      "title": "Regime jurídico dos servidores públicos civis da União (Lei nº 8.112/1990)",
+      "sourceUrl": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+      "publisher": "Presidência da República — Portal da Legislação (Planalto)",
+      "relatedDisciplines": ["Direito Administrativo"],
+      "linkStatus": "pending_link_check",
+      "editalLinkStatus": "pending_edital_check",
+      "versionPolicy": "Usar sempre o texto compilado vigente; registrar data de coleta e hash ao armazenar."
+    },
+    {
+      "code": "LEI_9784_1999",
+      "title": "Processo administrativo federal (Lei nº 9.784/1999)",
+      "sourceUrl": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+      "publisher": "Presidência da República — Portal da Legislação (Planalto)",
+      "relatedDisciplines": ["Direito Administrativo"],
+      "linkStatus": "pending_link_check",
+      "editalLinkStatus": "pending_edital_check",
+      "versionPolicy": "Usar sempre o texto compilado vigente; registrar data de coleta e hash ao armazenar."
+    },
+    {
+      "code": "LEI_8429_1992",
+      "title": "Improbidade administrativa (Lei nº 8.429/1992)",
+      "sourceUrl": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+      "publisher": "Presidência da República — Portal da Legislação (Planalto)",
+      "relatedDisciplines": ["Direito Administrativo", "Ética e Cidadania"],
+      "linkStatus": "pending_link_check",
+      "editalLinkStatus": "pending_edital_check",
+      "versionPolicy": "Usar sempre o texto compilado vigente; registrar data de coleta e hash ao armazenar."
+    },
+    {
+      "code": "LEI_14133_2021",
+      "title": "Licitações e contratos administrativos (Lei nº 14.133/2021)",
+      "sourceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+      "publisher": "Presidência da República — Portal da Legislação (Planalto)",
+      "relatedDisciplines": ["Direito Administrativo"],
+      "linkStatus": "pending_link_check",
+      "editalLinkStatus": "pending_edital_check",
+      "versionPolicy": "Usar sempre o texto compilado vigente; registrar data de coleta e hash ao armazenar."
+    },
+    {
+      "code": "DEC_1171_1994",
+      "title": "Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal (Decreto nº 1.171/1994)",
+      "sourceUrl": "https://www.planalto.gov.br/ccivil_03/decreto/d1171.htm",
+      "publisher": "Presidência da República — Portal da Legislação (Planalto)",
+      "relatedDisciplines": ["Ética e Cidadania"],
+      "linkStatus": "pending_link_check",
+      "editalLinkStatus": "pending_edital_check",
+      "versionPolicy": "Usar sempre o texto compilado vigente; registrar data de coleta e hash ao armazenar."
+    },
+    {
+      "code": "LEI_9654_1998",
+      "title": "Carreira de Policial Rodoviário Federal (Lei nº 9.654/1998)",
+      "sourceUrl": "https://www.planalto.gov.br/ccivil_03/leis/l9654.htm",
+      "publisher": "Presidência da República — Portal da Legislação (Planalto)",
+      "relatedDisciplines": ["Legislação Especial"],
+      "linkStatus": "pending_link_check",
+      "editalLinkStatus": "pending_edital_check",
+      "versionPolicy": "Usar sempre o texto compilado vigente; registrar data de coleta e hash ao armazenar."
+    },
+    {
+      "code": "DEC_1655_1995",
+      "title": "Competência da Polícia Rodoviária Federal (Decreto nº 1.655/1995)",
+      "sourceUrl": "https://www.planalto.gov.br/ccivil_03/decreto/d1655.htm",
+      "publisher": "Presidência da República — Portal da Legislação (Planalto)",
+      "relatedDisciplines": ["Legislação Especial"],
+      "linkStatus": "pending_link_check",
+      "editalLinkStatus": "pending_edital_check",
+      "versionPolicy": "Usar sempre o texto compilado vigente; registrar data de coleta e hash ao armazenar."
+    },
+    {
+      "code": "LEI_11343_2006",
+      "title": "Lei de Drogas (Lei nº 11.343/2006)",
+      "sourceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+      "publisher": "Presidência da República — Portal da Legislação (Planalto)",
+      "relatedDisciplines": ["Legislação Especial"],
+      "linkStatus": "pending_link_check",
+      "editalLinkStatus": "pending_edital_check",
+      "versionPolicy": "Usar sempre o texto compilado vigente; registrar data de coleta e hash ao armazenar."
+    },
+    {
+      "code": "LEI_10826_2003",
+      "title": "Estatuto do Desarmamento (Lei nº 10.826/2003)",
+      "sourceUrl": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+      "publisher": "Presidência da República — Portal da Legislação (Planalto)",
+      "relatedDisciplines": ["Legislação Especial"],
+      "linkStatus": "pending_link_check",
+      "editalLinkStatus": "pending_edital_check",
+      "versionPolicy": "Usar sempre o texto compilado vigente; registrar data de coleta e hash ao armazenar."
+    },
+    {
+      "code": "LEI_8069_1990",
+      "title": "Estatuto da Criança e do Adolescente (Lei nº 8.069/1990)",
+      "sourceUrl": "https://www.planalto.gov.br/ccivil_03/leis/l8069.htm",
+      "publisher": "Presidência da República — Portal da Legislação (Planalto)",
+      "relatedDisciplines": ["Legislação Especial", "Direitos Humanos"],
+      "linkStatus": "pending_link_check",
+      "editalLinkStatus": "pending_edital_check",
+      "versionPolicy": "Usar sempre o texto compilado vigente; registrar data de coleta e hash ao armazenar."
+    },
+    {
+      "code": "LEI_9605_1998",
+      "title": "Crimes ambientais (Lei nº 9.605/1998)",
+      "sourceUrl": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm",
+      "publisher": "Presidência da República — Portal da Legislação (Planalto)",
+      "relatedDisciplines": ["Legislação Especial"],
+      "linkStatus": "pending_link_check",
+      "editalLinkStatus": "pending_edital_check",
+      "versionPolicy": "Usar sempre o texto compilado vigente; registrar data de coleta e hash ao armazenar."
+    },
+    {
+      "code": "LEI_8072_1990",
+      "title": "Crimes hediondos (Lei nº 8.072/1990)",
+      "sourceUrl": "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm",
+      "publisher": "Presidência da República — Portal da Legislação (Planalto)",
+      "relatedDisciplines": ["Legislação Especial"],
+      "linkStatus": "pending_link_check",
+      "editalLinkStatus": "pending_edital_check",
+      "versionPolicy": "Usar sempre o texto compilado vigente; registrar data de coleta e hash ao armazenar."
+    },
+    {
+      "code": "LEI_9455_1997",
+      "title": "Crimes de tortura (Lei nº 9.455/1997)",
+      "sourceUrl": "https://www.planalto.gov.br/ccivil_03/leis/l9455.htm",
+      "publisher": "Presidência da República — Portal da Legislação (Planalto)",
+      "relatedDisciplines": ["Legislação Especial", "Direitos Humanos"],
+      "linkStatus": "pending_link_check",
+      "editalLinkStatus": "pending_edital_check",
+      "versionPolicy": "Usar sempre o texto compilado vigente; registrar data de coleta e hash ao armazenar."
+    },
+    {
+      "code": "LEI_13869_2019",
+      "title": "Abuso de autoridade (Lei nº 13.869/2019)",
+      "sourceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869.htm",
+      "publisher": "Presidência da República — Portal da Legislação (Planalto)",
+      "relatedDisciplines": ["Legislação Especial"],
+      "linkStatus": "pending_link_check",
+      "editalLinkStatus": "pending_edital_check",
+      "versionPolicy": "Usar sempre o texto compilado vigente; registrar data de coleta e hash ao armazenar."
+    },
+    {
+      "code": "LEI_12850_2013",
+      "title": "Organizações criminosas (Lei nº 12.850/2013)",
+      "sourceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12850.htm",
+      "publisher": "Presidência da República — Portal da Legislação (Planalto)",
+      "relatedDisciplines": ["Legislação Especial"],
+      "linkStatus": "pending_link_check",
+      "editalLinkStatus": "pending_edital_check",
+      "versionPolicy": "Usar sempre o texto compilado vigente; registrar data de coleta e hash ao armazenar."
+    },
+    {
+      "code": "LEI_7716_1989",
+      "title": "Crimes resultantes de preconceito de raça ou de cor (Lei nº 7.716/1989)",
+      "sourceUrl": "https://www.planalto.gov.br/ccivil_03/leis/l7716.htm",
+      "publisher": "Presidência da República — Portal da Legislação (Planalto)",
+      "relatedDisciplines": ["Legislação Especial", "Direitos Humanos"],
+      "linkStatus": "pending_link_check",
+      "editalLinkStatus": "pending_edital_check",
+      "versionPolicy": "Usar sempre o texto compilado vigente; registrar data de coleta e hash ao armazenar."
+    },
+    {
+      "code": "LEI_11340_2006",
+      "title": "Lei Maria da Penha (Lei nº 11.340/2006)",
+      "sourceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm",
+      "publisher": "Presidência da República — Portal da Legislação (Planalto)",
+      "relatedDisciplines": ["Legislação Especial", "Direitos Humanos"],
+      "linkStatus": "pending_link_check",
+      "editalLinkStatus": "pending_edital_check",
+      "versionPolicy": "Usar sempre o texto compilado vigente; registrar data de coleta e hash ao armazenar."
+    },
+    {
+      "code": "LEI_9099_1995",
+      "title": "Juizados Especiais Cíveis e Criminais (Lei nº 9.099/1995)",
+      "sourceUrl": "https://www.planalto.gov.br/ccivil_03/leis/l9099.htm",
+      "publisher": "Presidência da República — Portal da Legislação (Planalto)",
+      "relatedDisciplines": ["Direito Processual Penal"],
+      "linkStatus": "pending_link_check",
+      "editalLinkStatus": "pending_edital_check",
+      "versionPolicy": "Usar sempre o texto compilado vigente; registrar data de coleta e hash ao armazenar."
+    },
+    {
+      "code": "LEI_13675_2018",
+      "title": "Sistema Único de Segurança Pública — SUSP (Lei nº 13.675/2018)",
+      "sourceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13675.htm",
+      "publisher": "Presidência da República — Portal da Legislação (Planalto)",
+      "relatedDisciplines": ["Legislação Especial"],
+      "linkStatus": "pending_link_check",
+      "editalLinkStatus": "pending_edital_check",
+      "versionPolicy": "Usar sempre o texto compilado vigente; registrar data de coleta e hash ao armazenar."
+    }
+  ]
+}

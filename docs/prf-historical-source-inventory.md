@@ -4,11 +4,28 @@ Este inventário é uma lista de descoberta e proveniência para o pipeline edit
 
 ## Situação confirmada em 29/11/2026
 
-| Edição | Prova aplicada | Caderno oficial | Gabarito definitivo | Situação |
-|---|---|---|---|---|
-| PRF 2013 | 11/08/2013 | Tipo I localizado | Tipo I localizado | Fonte oficial confirmada |
-| PRF 2018/2019 | 03/02/2019 | Matriz 440 localizada | Matriz 440 localizada | Fonte oficial confirmada; separar do Curso de Formação |
-| PRF 2021 | 09/05/2021 | Comum + Inglês + Espanhol localizados | Três gabaritos definitivos localizados | Fonte oficial confirmada |
+| Edição        | Prova aplicada | Caderno oficial                       | Gabarito definitivo                    | Situação                                               |
+| ------------- | -------------- | ------------------------------------- | -------------------------------------- | ------------------------------------------------------ |
+| PRF 2013      | 11/08/2013     | Tipo I localizado                     | Tipo I localizado                      | Fonte oficial confirmada                               |
+| PRF 2018/2019 | 03/02/2019     | Matriz 440 localizada                 | Matriz 440 localizada                  | Fonte oficial confirmada; separar do Curso de Formação |
+| PRF 2021      | 09/05/2021     | Comum + Inglês + Espanhol localizados | Três gabaritos definitivos localizados | Fonte oficial confirmada                               |
+
+## Ampliação em 30/11/2026
+
+| Edição        | Situação no manifesto                      | O que entrou                                                                                   |
+| ------------- | ------------------------------------------ | ---------------------------------------------------------------------------------------------- |
+| PRF 2002      | `pendingCompetitions` (fora do importador) | Edital de abertura, cadernos ALFA/BETA/GAMA/DELTA, gabarito preliminar e definitivo            |
+| PRF 2003      | `pendingCompetitions` (fora do importador) | Edital nº 1, retificação nº 2, cadernos Verde/Laranja/Branca, gabarito preliminar e definitivo |
+| PRF 2013      | importável                                 | + Edital nº 1, retificações nº 2 e nº 5, justificativas de alteração de gabarito               |
+| PRF 2018/2019 | importável                                 | + Edital nº 2 (retificação)                                                                    |
+| PRF 2021      | importável                                 | + Edital nº 5 (reabertura)                                                                     |
+
+- 2002 e 2003 ficam em `pendingCompetitions` porque a data de aplicação ainda não foi confirmada e o importador exige `applicationDate`. Também usam um único arquivo de gabarito para todos os tipos de caderno (`ALL_TYPES`), que precisa ser separado na revisão editorial.
+- A edição de 2003 era de nível intermediário; sinalizar ao aluno como edição histórica de outro perfil de cargo.
+- `verificationStatus = official_portal_listing_verified`: o arquivo aparece na listagem do portal oficial do Cebraspe. `official_cdn_search_index_only`: a URL oficial foi encontrada por busca, mas o portal (dinâmico) não pôde ser lido.
+- Lacunas conhecidas de cada edição ficam em `knownGaps` dentro do manifesto.
+- Não são catalogados: listas de resultado/convocação/isenção (dados pessoais de candidatos) e provas do Curso de Formação (sessão distinta).
+- PRF 2009 (FUNRIO) e PRF Administrativo 2014 (FUNCAB): sem host oficial ativo identificado.
 
 ## Regras de ingestão
 

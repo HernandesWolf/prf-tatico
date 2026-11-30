@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "contestCode": "PRF",
+  "examYear": 2021,
+  "board": "Cebraspe",
+  "format": "certo_errado",
+  "totalItems": 120,
+  "scoringRuleSummary": "Cebraspe: cada item marcado em concordância com o gabarito definitivo vale +1; em discordância, -1; em branco, 0. Conferir no Edital nº 1/2021 antes de implementar.",
+  "languageOption": {
+    "itemRange": [1, 8],
+    "rule": "O candidato responde apenas Inglês OU Espanhol; nunca os dois."
+  },
+  "source": {
+    "name": "Escuta Policial — peso-das-materias-prf.csv",
+    "license": "CC BY 4.0",
+    "attribution": "Fonte: Escuta Policial — https://escutapolicial.com.br/dados/",
+    "dataStatus": "third_party_compiled_pending_official_check",
+    "officialCheckAgainst": [
+      "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/578_PRF_001_01.PDF",
+      "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/GAB_DEFINITIVO_578_PRF_001_01.PDF"
+    ]
+  },
+  "disciplines": [
+    {
+      "discipline": "Língua Estrangeira",
+      "editalBlock": "I",
+      "itemCount": 8,
+      "itemNumbers": [1, 2, 3, 4, 5, 6, 7, 8],
+      "annulledEnglishOption": 1,
+      "annulledSpanishOption": 1
+    },
+    {
+      "discipline": "Língua Portuguesa",
+      "editalBlock": "I",
+      "itemCount": 18,
+      "itemNumbers": [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26],
+      "annulledEnglishOption": 0,
+      "annulledSpanishOption": 0
+    },
+    {
+      "discipline": "Raciocínio Lógico-Matemático",
+      "editalBlock": "I",
+      "itemCount": 6,
+      "itemNumbers": [27, 28, 29, 30, 31, 32],
+      "annulledEnglishOption": 0,
+      "annulledSpanishOption": 0
+    },
+    {
+      "discipline": "Informática",
+      "editalBlock": "I",
+      "itemCount": 7,
+      "itemNumbers": [33, 34, 35, 36, 37, 38, 39],
+      "annulledEnglishOption": 1,
+      "annulledSpanishOption": 1
+    },
+    {
+      "discipline": "Física",
+      "editalBlock": "I",
+      "itemCount": 5,
+      "itemNumbers": [40, 41, 42, 43, 44],
+      "annulledEnglishOption": 0,
+      "annulledSpanishOption": 0
+    },
+    {
+      "discipline": "Ética e Cidadania",
+      "editalBlock": "I",
+      "itemCount": 6,
+      "itemNumbers": [45, 46, 47, 48, 49, 50],
+      "annulledEnglishOption": 1,
+      "annulledSpanishOption": 1
+    },
+    {
+      "discipline": "Geopolítica",
+      "editalBlock": "I",
+      "itemCount": 5,
+      "itemNumbers": [51, 52, 53, 54, 55],
+      "annulledEnglishOption": 0,
+      "annulledSpanishOption": 0
+    },
+    {
+      "discipline": "Legislação de Trânsito",
+      "editalBlock": "II",
+      "itemCount": 30,
+      "itemNumbers": [
+        56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78,
+        79, 80, 81, 82, 83, 84, 85
+      ],
+      "annulledEnglishOption": 4,
+      "annulledSpanishOption": 4
+    },
+    {
+      "discipline": "Direito Administrativo",
+      "editalBlock": "III",
+      "itemCount": 7,
+      "itemNumbers": [86, 87, 88, 89, 90, 91, 92],
+      "annulledEnglishOption": 1,
+      "annulledSpanishOption": 1
+    },
+    {
+      "discipline": "Direito Constitucional",
+      "editalBlock": "III",
+      "itemCount": 7,
+      "itemNumbers": [93, 94, 95, 96, 97, 98, 99],
+      "annulledEnglishOption": 2,
+      "annulledSpanishOption": 2
+    },
+    {
+      "discipline": "Direito Penal",
+      "editalBlock": "III",
+      "itemCount": 5,
+      "itemNumbers": [100, 101, 102, 103, 104],
+      "annulledEnglishOption": 0,
+      "annulledSpanishOption": 0
+    },
+    {
+      "discipline": "Direito Processual Penal",
+      "editalBlock": "III",
+      "itemCount": 5,
+      "itemNumbers": [105, 106, 107, 108, 109],
+      "annulledEnglishOption": 0,
+      "annulledSpanishOption": 0
+    },
+    {
+      "discipline": "Legislação Especial",
+      "editalBlock": "III",
+      "itemCount": 6,
+      "itemNumbers": [110, 111, 112, 113, 114, 115],
+      "annulledEnglishOption": 0,
+      "annulledSpanishOption": 0
+    },
+    {
+      "discipline": "Direitos Humanos",
+      "editalBlock": "III",
+      "itemCount": 5,
+      "itemNumbers": [116, 117, 118, 119, 120],
+      "annulledEnglishOption": 0,
+      "annulledSpanishOption": 0
+    }
+  ]
+}
