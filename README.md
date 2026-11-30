@@ -148,7 +148,7 @@ VITE_SUPABASE_PUBLISHABLE_KEY=sua-chave-publicavel
 - `VITE_SUPABASE_URL` e `VITE_SUPABASE_PUBLISHABLE_KEY`: configuração exposta ao cliente pelo Vite.
 - Os pares devem apontar para o mesmo projeto e usar a mesma chave publicável.
 - A chave publicável (ou anon, em projetos que ainda usam o formato legado) pode ser usada no cliente quando as políticas de segurança do banco estiverem corretamente configuradas.
-- **Nunca** coloque uma chave `service_role`, chave secreta, senha ou token em variáveis `VITE_*), no navegador ou no Git.
+- **Nunca** coloque uma chave `service_role`, chave secreta, senha ou token em variáveis `VITE_*`, no navegador ou no Git.
 
 O arquivo `.env` é local e está listado no `.gitignore`. O arquivo versionado é apenas o `.env.example`, sem credenciais reais.
 
