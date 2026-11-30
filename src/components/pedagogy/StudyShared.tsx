@@ -12,7 +12,7 @@ export function StudySelect({label,value,onChange,options}:{label:string;value:s
 }
 export function useStudy() {
  const {data}=useSuspenseQuery(pedagogyQueryOptions()); const client=useQueryClient();
- async function refresh() { await Promise.all([client.invalidateQueries({queryKey:['pedagogy']}),client.invalidateQueries({queryKey:['study-sessions']}),client.invalidateQueries({queryKey:['edital-progress']}),client.invalidateQueries({queryKey:['profile']})]); }
+ async function refresh() { await Promise.all([client.invalidateQueries({queryKey:['pedagogy']}),client.invalidateQueries({queryKey:['editorial-questions']}),client.invalidateQueries({queryKey:['study-sessions']}),client.invalidateQueries({queryKey:['edital-progress']}),client.invalidateQueries({queryKey:['profile']})]); }
  async function act(action:()=>Promise<unknown>,message?:string) { try {await action();await refresh();if(message)toast.success(message);return true;}catch(e){toast.error(e instanceof Error?e.message:'Não foi possível salvar.');return false;} }
  return {data,refresh,act};
 }
