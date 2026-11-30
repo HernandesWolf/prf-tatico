@@ -14,8 +14,10 @@ export const createQuestion = createServerFn({method:'POST'}).middleware([requir
   const {data:item} = await context.supabase.from('edital_items').select('subject_name,edital_references(code)').eq('id',data.edital_item_id).single();
   if (!item || item.subject_name !== data.subject || item.edital_references?.code !== data.edital_code) throw new Error('O tópico deve pertencer à disciplina e ao edital selecionados.');
  }
- const {error} = await context.supabase.from('practice_questions').insert({...data,user_id:context.userId});
- if(error) throw new Error('Não foi possível cadastrar a questão.');
+ const {data:roles,error:roleError} = await context.supabase.from('user_roles').select('role').eq('user_id',context.userId).in('role',['admin','moderator']);
+ if(roleError || !roles?.length) throw new Error('Somente a equipe editorial pode cadastrar questões no acervo.');
+ const {error} = await context.supabase.from('practice_questions').insert({...data,user_id:null,created_by:context.userId,origin_type:'platform_authored',editorial_status:'draft'});
+ if(error) throw new Error('Não foi possível cadastrar a questão no acervo editorial.');
  return true;
 });
 export const submitAnswer = createServerFn({method:'POST'}).middleware([requireSupabaseAuth]).inputValidator((v:unknown)=>answerSchema.parse(v)).handler(async ({data,context}) => {
