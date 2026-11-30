@@ -3,7 +3,7 @@ import { scheduleReview,reviewQueue } from '@/lib/review-engine';
 import { calculatePedagogyMetrics,calculateReadinessMetrics } from '@/lib/readiness-engine';
 import { questionSchema,reviewSettingsSchema,answerSchema } from '@/lib/pedagogy-schemas';
 const now=new Date('2026-11-28T12:00:00Z');
-const question={prompt:'Pergunta própria',options:['Certo','Errado'],correct_index:0,explanation:'Fundamentação',subject:'Física',topic:'Cinemática',question_type:'certo_errado',difficulty:'media',board:'Autoral',exam_year:null,source:'Material próprio',rights:'propria',rights_evidence:'Autoria própria',license_name:null,edital_code:'PRF-2027-BASE',edital_item_id:null,tags:[]};
+const question={prompt:'Pergunta própria',options:['Certo','Errado'],correct_index:0,explanation:'Fundamentação',subject:'Física',topic:'Cinemática',question_type:'certo_errado',difficulty:'media',board:'Autoral',exam_year:null,source:'Material próprio',source_url:null,rights:'propria',rights_evidence:'Autoria própria',license_name:null,edital_code:'PRF-2027-BASE',edital_item_id:null,tags:[]};
 describe('core pedagógico',()=>{
  it('aceita certo/errado e rejeita gabarito fora das alternativas',()=>{expect(questionSchema.safeParse(question).success).toBe(true);expect(questionSchema.safeParse({...question,correct_index:2}).success).toBe(false);});
  it('exige fonte e impede certo/errado com opções diferentes',()=>{expect(questionSchema.safeParse({...question,source:''}).success).toBe(false);expect(questionSchema.safeParse({...question,options:['A','B']}).success).toBe(false);});
