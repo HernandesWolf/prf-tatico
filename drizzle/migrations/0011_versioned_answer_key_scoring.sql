@@ -83,6 +83,7 @@ DECLARE
   resolved_explanation text;
   resolved_key_version_id uuid;
   key_version_count integer;
+  key_item_count integer;
   key_version_ids uuid[];
   key_item_annulled boolean;
   key_version_annulled boolean;
@@ -115,6 +116,7 @@ BEGIN
   -- More than one matching current key is ambiguous and must be fixed editorially.
   SELECT
     count(DISTINCT akv.id),
+    count(DISTINCT aki.id),
     min(aki.correct_index),
     min(aki.explanation),
     array_agg(DISTINCT akv.id),
@@ -122,6 +124,7 @@ BEGIN
     bool_or(akv.key_status = 'annulled')
   INTO
     key_version_count,
+    key_item_count,
     resolved_correct_index,
     resolved_explanation,
     key_version_ids,
@@ -148,14 +151,18 @@ BEGIN
    AND key_doc.booklet_code = akv.booklet_code
    AND key_doc.document_kind IN ('answer_key_final', 'answer_key_rectified')
    AND key_doc.publication_status IN ('reviewed', 'published')
-  JOIN public.answer_key_items aki
+  LEFT JOIN public.answer_key_items aki
     ON aki.answer_key_version_id = akv.id
    AND aki.item_number = edq.item_number
    AND aki.question_id = q.id
   WHERE edq.question_id = q.id;
 
-  IF coalesce(key_version_count, 0) > 1 THEN
-    RAISE EXCEPTION 'Há mais de um gabarito vigente associado a esta questão. A equipe editorial precisa corrigir o vínculo.';
+  IF coalesce(key_version_count, 0) > 1 OR coalesce(key_item_count, 0) > 1 THEN
+    RAISE EXCEPTION 'Há mais de um vínculo de gabarito vigente associado a esta questão. A equipe editorial precisa corrigir o vínculo.';
+  END IF;
+
+  IF coalesce(key_version_count, 0) = 1 AND coalesce(key_item_count, 0) = 0 THEN
+    RAISE EXCEPTION 'O gabarito oficial vigente não possui item cadastrado para esta questão.';
   END IF;
 
   IF coalesce(key_version_count, 0) = 1 THEN
