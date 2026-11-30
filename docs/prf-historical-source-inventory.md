@@ -18,7 +18,7 @@ Este inventário é uma lista de descoberta e proveniência para o pipeline edit
 4. Separar prova de ingresso e provas do Curso de Formação em sessões distintas.
 5. Registrar gabarito preliminar, definitivo e retificações como versões distintas; nunca sobrescrever o histórico.
 6. Registrar X/anulada como estado do item, não como resposta C/E.
-7. A existência de URL pública não autoriza copiar ou hospedar o arquivo. O manifesto marca as fontes como `reference_only` até revisão de direitos.
+7. A existência de URL pública não autoriza copiar ou hospedar o arquivo. O manifesto marca as fontes como `reference_only`, registra a evidência de que a autorização de redistribuição não foi confirmada e bloqueia armazenamento até revisão de direitos.
 8. Não gerar questões a partir de OCR sem revisão humana, conferência do gabarito e classificação por edital/disciplina/tópico.
 
 ## Fontes oficiais
@@ -38,6 +38,7 @@ Este inventário é uma lista de descoberta e proveniência para o pipeline edit
 
 ### PRF 2021
 
+- A prova discursiva está classificada como `question_booklet`; o padrão definitivo de resposta está classificado como `answer_key_final`, com códigos de caderno distintos da prova objetiva.
 - Portal: https://www.cebraspe.org.br/concursos/prf_21
 - Edital de abertura: https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/ED_1_PRF_2021_ABERTURA.PDF
 - Caderno comum (9–120): https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/578_PRF_001_01.PDF
