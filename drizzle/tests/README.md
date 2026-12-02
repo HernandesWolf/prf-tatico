@@ -13,3 +13,5 @@ Os testes 0014 e 0015 dependem dos dados preparados pelos testes anteriores e de
 
 
 The `0016_pedagogy_summary_read_model.test.sql` test verifies aggregate parity for answer/error/review metrics, cross-user isolation, and denial of anonymous execution.
+
+The `0017_question_catalog_server_pagination.test.sql` test covers server-side filters, deterministic pagination, answer-key projection safety, anonymous denial, and per-user catalog isolation.
