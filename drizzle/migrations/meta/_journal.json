@@ -2,20 +2,117 @@
   "version": "7",
   "dialect": "postgresql",
   "entries": [
-    {"idx":0,"version":"7","when":1795887709959,"tag":"0000_phase1_foundation_schema","breakpoints":true},
-    {"idx":1,"version":"7","when":1795888107869,"tag":"0001_multi_edital_2027_support","breakpoints":true},
-    {"idx":2,"version":"7","when":1795891224992,"tag":"0002_phase2_pedagogy","breakpoints":true},
-    {"idx":3,"version":"7","when":1795891267763,"tag":"0003_phase2_review_preferences","breakpoints":true},
-    {"idx":4,"version":"7","when":1795891350134,"tag":"0004_phase2_optional_confidence","breakpoints":true},
-    {"idx":5,"version":"7","when":1795999140000,"tag":"0005_platform_owned_question_catalog","breakpoints":true},
-    {"idx":6,"version":"7","when":1795999200000,"tag":"0006_catalog_editorial_hardening","breakpoints":true},
-    {"idx":7,"version":"7","when":1795999260000,"tag":"0007_editorial_catalog_read","breakpoints":true},
-    {"idx":8,"version":"7","when":1795999320000,"tag":"0008_protect_question_answer_keys","breakpoints":true},
-    {"idx":9,"version":"7","when":1795999380000,"tag":"0009_exam_documents_answer_key_history","breakpoints":true},
-    {"idx":10,"version":"7","when":1795999440000,"tag":"0010_exam_catalog_security_hardening","breakpoints":true},
-    {"idx":11,"version":"7","when":1795999500000,"tag":"0011_versioned_answer_key_scoring","breakpoints":true},
-    {"idx":12,"version":"7","when":1795999560000,"tag":"0012_import_exam_source_registry","breakpoints":true},
-    {"idx":13,"version":"7","when":1795999620000,"tag":"0013_exam_answer_sheets","breakpoints":true},
-    {"idx":14,"version":"7","when":1796169600000,"tag":"0014_exam_sheet_read_models","breakpoints":true}
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1795887709959,
+      "tag": "0000_phase1_foundation_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1795888107869,
+      "tag": "0001_multi_edital_2027_support",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1795891224992,
+      "tag": "0002_phase2_pedagogy",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1795891267763,
+      "tag": "0003_phase2_review_preferences",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1795891350134,
+      "tag": "0004_phase2_optional_confidence",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1795999140000,
+      "tag": "0005_platform_owned_question_catalog",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1795999200000,
+      "tag": "0006_catalog_editorial_hardening",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1795999260000,
+      "tag": "0007_editorial_catalog_read",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1795999320000,
+      "tag": "0008_protect_question_answer_keys",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1795999380000,
+      "tag": "0009_exam_documents_answer_key_history",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1795999440000,
+      "tag": "0010_exam_catalog_security_hardening",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1795999500000,
+      "tag": "0011_versioned_answer_key_scoring",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1795999560000,
+      "tag": "0012_import_exam_source_registry",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1795999620000,
+      "tag": "0013_exam_answer_sheets",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1796169600000,
+      "tag": "0014_exam_sheet_read_models",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1796169600000,
+      "tag": "0014_exam_sheet_read_models",
+      "breakpoints": true
+    }
   ]
 }
