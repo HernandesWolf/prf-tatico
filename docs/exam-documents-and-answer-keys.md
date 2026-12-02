@@ -1,6 +1,6 @@
 # Provas históricas, documentos e histórico de gabaritos
 
-**Status:** modelo de dados proposto nas migrations 0009 e 0010; ainda não aplicado ao Supabase e sem documentos importados.
+**Status (2026-12-02):** migrations 0009–0015 estão versionadas no repositório e a sequência foi validada em PostgreSQL 16 descartável via GitHub Actions. Isso não comprova aplicação no projeto Supabase de produção. A importação do manifesto registra metadados; não baixa nem hospeda PDFs.
 
 ## Objetivo
 
@@ -76,3 +76,12 @@ Nenhum desses anos deve ser anunciado como acervo disponível até haver documen
 - O importador aceita apenas documentos `reference_only`, exige evidência de direitos e `storageAllowed: false`. Não baixa, hospeda ou republica arquivos.
 - A operação é idempotente: conflitos com metadados idênticos são contabilizados como existentes; conflitos com metadados divergentes abortam a transação em vez de sobrescrever revisão editorial.
 - A UI informa quantas sessões/documentos foram criados e quantos documentos já existiam. A migration 0012 precisa ser aplicada antes de usar a ação.
+
+
+## Folha de respostas e workbench editorial (migrations 0013–0015)
+
+- `0013_exam_answer_sheets.sql` registra tentativas por aluno e corrige C/E no servidor usando a versão revisada vigente do gabarito.
+- `0014_exam_sheet_read_models.sql` acrescenta os modelos de leitura usados pela interface da Folha de Respostas sem reescrever a migration 0013.
+- `0015_exam_answer_key_editorial_workbench.sql` oferece RPCs protegidas para listar sessões/documentos/versões editoriais e consultar os itens de uma versão. As RPCs exigem papel admin ou moderator no banco.
+- A Central Editorial permite transcrever um gabarito como rascunho, conferir os itens e publicar após revisão humana. Publicar uma versão torna-a vigente para novas tentativas; tentativas anteriores preservam a versão usada.
+- O workflow PostgreSQL 16 aplica todas as migrations em banco descartável e executa os testes SQL 0013, 0014 e 0015. Essa validação não substitui a aplicação controlada em staging/produção nem confirma o estado do Supabase remoto.
