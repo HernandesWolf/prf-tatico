@@ -10,3 +10,6 @@ psql -d t -v ON_ERROR_STOP=1 -f drizzle/tests/0014_exam_sheet_read_models.test.s
 ```
 
 Os testes 0014 e 0015 dependem dos dados preparados pelos testes anteriores e devem ser executados em sequência, no mesmo banco descartável. Cada `NOTICE: OK ...`, resultado `t` e mensagem final `OK` indica uma asserção aprovada; qualquer `ERROR` é falha.
+
+
+The `0016_pedagogy_summary_read_model.test.sql` test verifies aggregate parity for answer/error/review metrics, cross-user isolation, and denial of anonymous execution.

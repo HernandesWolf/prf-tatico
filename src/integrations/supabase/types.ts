@@ -597,6 +597,10 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
+      get_pedagogy_metrics: {
+        Args: Record<PropertyKey, never>
+        Returns: Json
+      }
       get_exam_sheet_overview: {
         Args: Record<PropertyKey, never>
         Returns: Json

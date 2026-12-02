@@ -1,6 +1,6 @@
 # Pedagogy Read Models — Implementation Plan
 
-Status: implementation specification. No pagination or aggregate RPC is implemented by this document.
+Status: implementation in progress. PR A now has an initial PostgreSQL aggregate RPC, supporting indexes, and SQL regression coverage. Pagination and consumer migration are still pending.
 
 ## Observed problem
 
