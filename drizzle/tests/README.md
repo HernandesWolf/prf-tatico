@@ -9,4 +9,4 @@ psql -d t -v ON_ERROR_STOP=1 -f drizzle/tests/0013_exam_answer_sheets.test.sql
 psql -d t -v ON_ERROR_STOP=1 -f drizzle/tests/0014_exam_sheet_read_models.test.sql
 ```
 
-O teste 0014 depende dos dados preparados pelo teste 0013 e deve ser executado em seguida, no mesmo banco descartável. Cada `NOTICE: OK ...`, resultado `t` e mensagem final `OK` indica uma asserção aprovada; qualquer `ERROR` é falha.
+Os testes 0014 e 0015 dependem dos dados preparados pelos testes anteriores e devem ser executados em sequência, no mesmo banco descartável. Cada `NOTICE: OK ...`, resultado `t` e mensagem final `OK` indica uma asserção aprovada; qualquer `ERROR` é falha.
