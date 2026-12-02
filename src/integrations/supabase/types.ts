@@ -615,6 +615,22 @@ export type Database = {
         }
         Returns: Json
       }
+      get_exam_editorial_overview: {
+        Args: Record<PropertyKey, never>
+        Returns: Json
+      }
+      get_answer_key_version_items: {
+        Args: { p_version: string }
+        Returns: Json
+      }
+      draft_answer_key_version: {
+        Args: { p_booklet: string; p_items: Json; p_notes: string; p_session: string }
+        Returns: Json
+      }
+      publish_answer_key_version: {
+        Args: { p_version: string }
+        Returns: Json
+      }
       import_exam_source_registry: {
         Args: { p_registry: Json }
         Returns: Json
