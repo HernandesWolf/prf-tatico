@@ -18,11 +18,12 @@ const documentKindLabel: Record<string, string> = {
   answer_key_rectified: "Gabarito retificado",
 };
 
-function statusLabel(status: string, current: boolean) {
-  if (current) return "Vigente";
-  if (status === "rectified") return "Retificado";
-  if (status === "final") return "Definitivo";
-  return status;
+function statusLabel(version: { key_status: string; is_current: boolean; reviewed_at: string | null }) {
+  if (!version.reviewed_at) return "Rascunho";
+  if (version.is_current) return "Vigente";
+  if (version.key_status === "rectified") return "Retificado · histórico";
+  if (version.key_status === "final") return "Definitivo · histórico";
+  return version.key_status;
 }
 
 export function ExamEditorialWorkbench() {
@@ -241,7 +242,7 @@ export function ExamEditorialWorkbench() {
                 <div className="min-w-0">
                   <div className="flex flex-wrap items-center gap-2">
                     <strong className="text-sm">{version.booklet_code} · v{version.version_number}</strong>
-                    <Badge variant={version.is_current ? "default" : "outline"}>{statusLabel(version.key_status, version.is_current)}</Badge>
+                    <Badge variant={version.is_current ? "default" : "outline"}>{statusLabel(version)}</Badge>
                     <span className="text-xs text-muted-foreground">{version.item_count} itens</span>
                   </div>
                   <p className="mt-1 truncate text-xs text-muted-foreground">{version.source_document_title ?? "Fonte não identificada"}</p>
