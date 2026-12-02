@@ -4,6 +4,7 @@ import { toast } from "sonner";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { QuestionForm } from "@/components/pedagogy/StudyForms";
+import { ExamEditorialWorkbench } from "@/components/exams/ExamEditorialWorkbench";
 import { editorialQuestionsQueryOptions } from "@/lib/pedagogy-queries";
 import { importHistoricalSources, transitionEditorialQuestion } from "@/lib/pedagogy.functions";
 
@@ -53,6 +54,8 @@ export function EditorialConsole() {
           <QuestionForm />
         </div>
       </header>
+
+      <ExamEditorialWorkbench />
 
       <section className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         {(["draft", "in_review", "published", "rejected"] as const).map((status) => (
