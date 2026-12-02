@@ -1,0 +1,63 @@
+name: Database migrations
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - 'integration/**'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: database-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  postgres-migrations:
+    name: PostgreSQL migrations and security tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: postgres
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      PGHOST: localhost
+      PGPORT: 5432
+      PGUSER: postgres
+      PGPASSWORD: postgres
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Create disposable database
+        run: createdb prf_tatico_test
+
+      - name: Install Supabase test stubs
+        run: psql -v ON_ERROR_STOP=1 -d prf_tatico_test -f drizzle/tests/supabase-stubs.sql
+
+      - name: Apply all migrations in order
+        shell: bash
+        run: |
+          set -euo pipefail
+          for migration in drizzle/migrations/*.sql; do
+            echo "Applying $migration"
+            psql -v ON_ERROR_STOP=1 -q -d prf_tatico_test -f "$migration"
+          done
+
+      - name: Test exam answer sheet and read model isolation
+        run: |
+          psql -v ON_ERROR_STOP=1 -d prf_tatico_test -f drizzle/tests/0013_exam_answer_sheets.test.sql
+          psql -v ON_ERROR_STOP=1 -d prf_tatico_test -f drizzle/tests/0014_exam_sheet_read_models.test.sql
