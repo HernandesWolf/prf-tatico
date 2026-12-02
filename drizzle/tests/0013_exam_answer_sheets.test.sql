@@ -36,3 +36,9 @@ do $$ begin insert into exam_sheet_attempts(id,user_id,exam_session_id,booklet_c
 select t_as('00000000-0000-0000-0000-0000000000b1');
 do $$ begin perform submit_exam_answer_sheet(gen_random_uuid(),'11111111-1111-1111-1111-111111111111',array['COMMON'],'{"1":"X"}',1); raise exception 'deveria falhar'; exception when others then if sqlerrm='deveria falhar' then raise; end if; raise notice 'OK marcacao invalida: %',sqlerrm; end $$;
 do $$ begin perform submit_exam_answer_sheet(gen_random_uuid(),'11111111-1111-1111-1111-111111111111',array['COMMON'],'{"99":"C"}',1); raise exception 'deveria falhar'; exception when others then if sqlerrm='deveria falhar' then raise; end if; raise notice 'OK item fora do caderno: %',sqlerrm; end $$;
+-- visão geral: aluno 1 vê a prova e o próprio histórico; aluno 2 não vê tentativas alheias
+select t_as('00000000-0000-0000-0000-0000000000b1');
+select jsonb_array_length(get_exam_sheet_overview()->'sessions')=1 and jsonb_array_length(get_exam_sheet_overview()->'attempts')=1 as overview_u1_ok;
+select t_as('00000000-0000-0000-0000-0000000000c1');
+select jsonb_array_length(get_exam_sheet_overview()->'attempts')=0 as overview_u2_isolated;
+select (get_exam_answer_sheet_status('11111111-1111-1111-1111-111111111111')->0->'item_numbers') = '[1,2,3,4]'::jsonb as item_numbers_ok;
