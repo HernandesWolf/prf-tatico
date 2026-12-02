@@ -1,5 +1,8 @@
 \set ON_ERROR_STOP on
 
+-- Cada arquivo é executado por uma conexão psql nova; simule o papel do cliente autenticado.
+set role authenticated;
+
 -- Executar depois de 0013_exam_answer_sheets.test.sql no mesmo banco descartável.
 -- Confirma que a API expõe a numeração dos itens, mas não expõe as respostas do gabarito.
 
