@@ -597,6 +597,24 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
+      get_exam_sheet_overview: {
+        Args: Record<PropertyKey, never>
+        Returns: Json
+      }
+      get_exam_answer_sheet_status: {
+        Args: { p_session: string }
+        Returns: Json
+      }
+      submit_exam_answer_sheet: {
+        Args: {
+          p_answers: Json
+          p_attempt: string
+          p_booklets: string[]
+          p_seconds: number
+          p_session: string
+        }
+        Returns: Json
+      }
       import_exam_source_registry: {
         Args: { p_registry: Json }
         Returns: Json
