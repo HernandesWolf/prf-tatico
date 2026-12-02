@@ -31,3 +31,67 @@ export const loadPedagogyMetrics = createServerFn({ method: 'POST' })
     if (error) throw new Error('Não foi possível carregar os indicadores pedagógicos.');
     return pedagogyMetricsSchema.parse(data);
   });
+
+const questionCatalogPageInputSchema = z.object({
+  page: z.number().int().min(0).max(100000).default(0),
+  pageSize: z.number().int().min(1).max(50).default(8),
+  search: z.string().trim().max(160).optional(),
+  subject: z.string().trim().min(1).max(120).optional(),
+  editalCode: z.string().trim().min(1).max(80).optional(),
+  status: z.enum(['all', 'new', 'wrong', 'favorite']).default('all'),
+  difficulty: z.string().trim().min(1).max(40).optional(),
+  board: z.string().trim().min(1).max(80).optional(),
+  questionType: z.string().trim().min(1).max(60).optional(),
+  examYear: z.number().int().min(1900).max(2100).optional(),
+});
+
+const questionCatalogItemSchema = z.object({
+  id: z.string().uuid(),
+  prompt: z.string(),
+  options: z.array(z.string()),
+  subject: z.string(),
+  topic: z.string(),
+  question_type: z.string(),
+  difficulty: z.string(),
+  board: z.string(),
+  exam_year: z.number().int().nullable(),
+  source: z.string(),
+  rights: z.string(),
+  edital_code: z.string(),
+  edital_item_id: z.string().uuid().nullable(),
+  tags: z.array(z.string()),
+  created_at: z.string(),
+  origin_type: z.string(),
+  editorial_status: z.string(),
+  source_url: z.string().nullable(),
+});
+
+const questionCatalogPageSchema = z.object({
+  total: z.number().int().nonnegative(),
+  items: z.array(questionCatalogItemSchema),
+  page: z.number().int().nonnegative(),
+  pageSize: z.number().int().positive(),
+});
+
+export type PracticeQuestionCatalogItem = z.infer<typeof questionCatalogItemSchema>;
+export type PracticeQuestionCatalogPage = z.infer<typeof questionCatalogPageSchema>;
+
+export const listPracticeQuestionsPage = createServerFn({ method: 'POST' })
+  .middleware([requireSupabaseAuth])
+  .inputValidator((value: unknown) => questionCatalogPageInputSchema.parse(value))
+  .handler(async ({ data, context }) => {
+    const { data: result, error } = await context.supabase.rpc('list_practice_questions_page', {
+      p_page: data.page,
+      p_page_size: data.pageSize,
+      p_search: data.search || null,
+      p_subject: data.subject || null,
+      p_edital_code: data.editalCode || null,
+      p_status: data.status,
+      p_difficulty: data.difficulty || null,
+      p_board: data.board || null,
+      p_question_type: data.questionType || null,
+      p_exam_year: data.examYear ?? null,
+    });
+    if (error) throw new Error('Não foi possível carregar o catálogo de questões.');
+    return questionCatalogPageSchema.parse(result);
+  });
