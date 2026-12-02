@@ -7,3 +7,26 @@ export const loadPedagogy = createServerFn({ method: 'POST' }).middleware([requi
  for (const r of results) if (r.error) throw new Error('Não foi possível carregar seus estudos. Tente novamente.');
  return { questions: results[0].data ?? [], attempts: results[1].data ?? [], favorites: results[2].data ?? [], errors: results[3].data ?? [], cards: results[4].data ?? [], reviews: results[5].data ?? [], items: results[6].data ?? [], references: results[7].data ?? [] };
 });
+
+ 
+const pedagogyMetricsSchema = z.object({
+  answered: z.number().int().nonnegative(),
+  correct: z.number().int().nonnegative(),
+  accuracy: z.number().int().min(0).max(100).nullable(),
+  seconds: z.number().int().nonnegative(),
+  openErrors: z.number().int().nonnegative(),
+  recurringErrors: z.number().int().nonnegative(),
+  dueCards: z.number().int().nonnegative(),
+  reviewed: z.number().int().nonnegative(),
+  recall: z.number().int().min(0).max(100).nullable(),
+});
+
+export type PedagogyMetrics = z.infer<typeof pedagogyMetricsSchema>;
+
+export const loadPedagogyMetrics = createServerFn({ method: 'POST' })
+  .middleware([requireSupabaseAuth])
+  .handler(async ({ context }) => {
+    const { data, error } = await context.supabase.rpc('get_pedagogy_metrics');
+    if (error) throw new Error('Não foi possível carregar os indicadores pedagógicos.');
+    return pedagogyMetricsSchema.parse(data);
+  });
