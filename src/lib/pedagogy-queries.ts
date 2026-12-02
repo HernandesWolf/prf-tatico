@@ -1,5 +1,5 @@
 import { queryOptions } from '@tanstack/react-query';
-import { loadPedagogy, loadPedagogyMetrics, loadEditorialQuestions, listPracticeQuestionsPage } from './pedagogy.functions';
+import { loadPedagogy, loadPedagogyMetrics, loadEditorialQuestions, listPracticeQuestionsPage, loadQuestionActivity } from './pedagogy.functions';
 export const pedagogyQueryOptions = () => queryOptions({queryKey:['pedagogy'],queryFn:()=>loadPedagogy(),staleTime:15000});
 export type PedagogyData = Awaited<ReturnType<typeof loadPedagogy>>;
 export function pedagogyHead(title: string,description: string) { return {meta:[{title:`${title} — PRF TÁTICO`},{name:'description',content:description},{property:'og:title',content:`${title} — PRF TÁTICO`},{property:'og:description',content:description},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary'}]}; }
@@ -23,4 +23,11 @@ export const questionCatalogPageQueryOptions = (filters: {
   queryKey: ['question-catalog-page', filters],
   queryFn: () => listPracticeQuestionsPage({ data: filters }),
   staleTime: 15000,
+});
+
+export const questionActivityQueryOptions = (questionId: string) => queryOptions({
+  queryKey: ['question-activity', questionId],
+  queryFn: () => loadQuestionActivity({ data: { questionId } }),
+  enabled: Boolean(questionId),
+  staleTime: 10000,
 });

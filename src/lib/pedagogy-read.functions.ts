@@ -71,6 +71,12 @@ const questionCatalogPageSchema = z.object({
   items: z.array(questionCatalogItemSchema),
   page: z.number().int().nonnegative(),
   pageSize: z.number().int().positive(),
+  facets: z.object({
+    subjects: z.array(z.string()),
+    boards: z.array(z.string()),
+    years: z.array(z.number().int()),
+    editalCodes: z.array(z.string()),
+  }),
 });
 
 export type PracticeQuestionCatalogItem = z.infer<typeof questionCatalogItemSchema>;
@@ -94,4 +100,42 @@ export const listPracticeQuestionsPage = createServerFn({ method: 'POST' })
     });
     if (error) throw new Error('Não foi possível carregar o catálogo de questões.');
     return questionCatalogPageSchema.parse(result);
+  });
+
+const questionActivityInputSchema = z.object({ questionId: z.uuid() });
+const questionActivitySchema = z.object({
+  attempts: z.array(z.object({
+    id: z.string().uuid(),
+    created_at: z.string(),
+    is_correct: z.boolean(),
+    duration_seconds: z.number().int().nonnegative(),
+    confidence: z.number().int().min(1).max(3).nullable(),
+  })),
+  isFavorite: z.boolean(),
+});
+
+export const loadQuestionActivity = createServerFn({ method: 'POST' })
+  .middleware([requireSupabaseAuth])
+  .inputValidator((value: unknown) => questionActivityInputSchema.parse(value))
+  .handler(async ({ data, context }) => {
+    const [attemptsResult, favoriteResult] = await Promise.all([
+      context.supabase
+        .from('question_attempts')
+        .select('id,created_at,is_correct,duration_seconds,confidence')
+        .eq('question_id', data.questionId)
+        .order('created_at', { ascending: false })
+        .limit(10),
+      context.supabase
+        .from('question_favorites')
+        .select('question_id')
+        .eq('question_id', data.questionId)
+        .maybeSingle(),
+    ]);
+    if (attemptsResult.error || favoriteResult.error) {
+      throw new Error('Não foi possível carregar a atividade desta questão.');
+    }
+    return questionActivitySchema.parse({
+      attempts: attemptsResult.data ?? [],
+      isFavorite: Boolean(favoriteResult.data),
+    });
   });
