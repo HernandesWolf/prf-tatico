@@ -597,6 +597,21 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
+      list_practice_questions_page: {
+        Args: {
+          p_board?: string
+          p_difficulty?: string
+          p_edital_code?: string
+          p_exam_year?: number
+          p_page?: number
+          p_page_size?: number
+          p_question_type?: string
+          p_search?: string
+          p_status?: string
+          p_subject?: string
+        }
+        Returns: Json
+      }
       get_pedagogy_metrics: {
         Args: Record<PropertyKey, never>
         Returns: Json
