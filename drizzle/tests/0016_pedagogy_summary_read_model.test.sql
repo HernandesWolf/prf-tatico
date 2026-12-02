@@ -4,7 +4,7 @@
 insert into public.practice_questions
   (id,user_id,prompt,options,correct_index,explanation,subject,topic,question_type,difficulty,board,source,rights,edital_code,origin_type,editorial_status)
 values
-  ('33333333-3333-3333-3333-333333333331',null,'Questão de teste',array['Certo','Errado'],0,'Explicação','Português','Interpretação','certo_errado','media','Autoral','Teste SQL','propria','PRF-2027-BASE','platform_authored','published');
+  ('33333333-3333-3333-3333-333333333331','00000000-0000-0000-0000-0000000000b1','Questão de teste',array['Certo','Errado'],0,'Explicação','Português','Interpretação','certo_errado','media','Autoral','Teste SQL','propria','PRF-2027-BASE','student_private','private');
 
 insert into public.question_attempts
   (id,user_id,question_id,selected_index,is_correct,duration_seconds,confidence)
