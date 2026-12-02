@@ -61,3 +61,4 @@ jobs:
         run: |
           psql -v ON_ERROR_STOP=1 -d prf_tatico_test -f drizzle/tests/0013_exam_answer_sheets.test.sql
           psql -v ON_ERROR_STOP=1 -d prf_tatico_test -f drizzle/tests/0014_exam_sheet_read_models.test.sql
+          psql -v ON_ERROR_STOP=1 -d prf_tatico_test -f drizzle/tests/0015_exam_answer_key_editorial_workbench.test.sql
