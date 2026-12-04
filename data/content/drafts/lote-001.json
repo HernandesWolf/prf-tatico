@@ -1,0 +1,522 @@
+[
+  {
+    "prompt": "O phishing é um golpe em que o atacante se passa por uma fonte confiável para induzir a vítima a revelar dados ou executar ações.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a definição de phishing, uma forma de engenharia social.",
+    "subject": "Informática",
+    "topic": "Segurança da informação",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2021",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho"
+    ]
+  },
+  {
+    "prompt": "Um worm precisa, obrigatoriamente, infectar um arquivo hospedeiro para conseguir se propagar.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o worm se propaga de forma autônoma; depender de hospedeiro é característica do vírus.",
+    "subject": "Informática",
+    "topic": "Segurança da informação",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2021",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho"
+    ]
+  },
+  {
+    "prompt": "O ransomware pode cifrar os arquivos da vítima e exigir pagamento para liberar o acesso.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o comportamento típico do ransomware.",
+    "subject": "Informática",
+    "topic": "Segurança da informação",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2021",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho"
+    ]
+  },
+  {
+    "prompt": "O protocolo HTTPS utiliza criptografia, por meio do TLS, na comunicação entre navegador e servidor.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: HTTPS é o HTTP sobre TLS.",
+    "subject": "Informática",
+    "topic": "Redes",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2021",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho"
+    ]
+  },
+  {
+    "prompt": "A intranet é uma rede que, por definição, não utiliza os protocolos empregados na Internet.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a intranet usa as mesmas tecnologias, como TCP/IP e HTTP, com acesso restrito.",
+    "subject": "Informática",
+    "topic": "Redes",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2021",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho"
+    ]
+  },
+  {
+    "prompt": "O backup incremental copia os dados alterados desde o último backup, seja ele completo ou incremental.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o diferencial é que acumula as alterações desde o último completo.",
+    "subject": "Informática",
+    "topic": "Backup",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2021",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho"
+    ]
+  },
+  {
+    "prompt": "A instalação de um firewall dispensa o uso de antivírus.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: têm funções complementares; o firewall filtra tráfego e não substitui o antivírus.",
+    "subject": "Informática",
+    "topic": "Proteção",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2021",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho"
+    ]
+  },
+  {
+    "prompt": "Um aumento de 20% seguido de um desconto de 20% faz o preço voltar ao valor original.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: 1,20 x 0,80 = 0,96, ou seja, 4% abaixo do original.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Porcentagem",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2021",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho"
+    ]
+  },
+  {
+    "prompt": "No lançamento de dois dados honestos de seis faces, a probabilidade de a soma ser 7 é 1/6.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: há 6 casos favoráveis em 36.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Probabilidade",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2021",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho"
+    ]
+  },
+  {
+    "prompt": "É possível formar 10 duplas distintas a partir de um grupo de 5 pessoas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: C(5,2) = 10.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Combinatória",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2021",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho"
+    ]
+  },
+  {
+    "prompt": "A mediana do conjunto {2, 9, 4, 7, 3} é igual a 5.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: ordenado, 2, 3, 4, 7, 9; a mediana é 4.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Estatística",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2021",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho"
+    ]
+  },
+  {
+    "prompt": "Na progressão aritmética 3, 7, 11, ..., o décimo termo é 39.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: 3 + 9 x 4 = 39.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Progressões",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2021",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho"
+    ]
+  },
+  {
+    "prompt": "As raízes da equação x² - 5x + 6 = 0 são -2 e -3.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: as raízes são 2 e 3.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Equações",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2021",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho"
+    ]
+  },
+  {
+    "prompt": "Um veículo a 72 km/h percorre 20 metros a cada segundo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: 72 / 3,6 = 20 m/s.",
+    "subject": "Física",
+    "topic": "Cinemática",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2021",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho"
+    ]
+  },
+  {
+    "prompt": "Partindo do repouso com aceleração constante de 2 m/s², um móvel percorre 50 m em 5 s.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: s = 2 x 5² / 2 = 25 m.",
+    "subject": "Física",
+    "topic": "Cinemática",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2021",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho"
+    ]
+  },
+  {
+    "prompt": "Uma força resultante de 10 N aplicada a um corpo de 2 kg produz aceleração de 5 m/s².",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a = F/m = 5 m/s².",
+    "subject": "Física",
+    "topic": "Dinâmica",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2021",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho"
+    ]
+  },
+  {
+    "prompt": "Mantida a massa, ao dobrar a velocidade de um veículo, sua energia cinética também dobra.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a energia cinética é proporcional ao quadrado da velocidade, portanto quadruplica.",
+    "subject": "Física",
+    "topic": "Energia",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2021",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho"
+    ]
+  },
+  {
+    "prompt": "Pela primeira lei de Newton, um corpo com força resultante nula pode estar em movimento retilíneo uniforme.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: resultante nula mantém o repouso ou o movimento retilíneo uniforme.",
+    "subject": "Física",
+    "topic": "Dinâmica",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2021",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho"
+    ]
+  },
+  {
+    "prompt": "Em um sistema isolado, a quantidade de movimento total não se conserva em colisões inelásticas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: ela se conserva; o que não se conserva é a energia cinética.",
+    "subject": "Física",
+    "topic": "Colisões",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2021",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho"
+    ]
+  },
+  {
+    "prompt": "O trabalho de uma força perpendicular ao deslocamento é nulo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o cosseno de 90 graus é zero.",
+    "subject": "Física",
+    "topic": "Trabalho",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2021",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho"
+    ]
+  }
+]
