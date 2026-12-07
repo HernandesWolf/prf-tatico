@@ -40,8 +40,9 @@ END;
 $$;
 
 SELECT public.t_as('00000000-0000-0000-0000-0000000000e2');
-DO $$
-result jsonb;
+DO $
+DECLARE
+  result jsonb;
 BEGIN
   IF public.ensure_practice_question_starters() <> 8 THEN
     RAISE EXCEPTION 'Segundo usuário não recebeu seu pacote isolado';
