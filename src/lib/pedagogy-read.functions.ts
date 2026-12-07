@@ -86,6 +86,9 @@ export const listPracticeQuestionsPage = createServerFn({ method: 'POST' })
   .middleware([requireSupabaseAuth])
   .inputValidator((value: unknown) => questionCatalogPageInputSchema.parse(value))
   .handler(async ({ data, context }) => {
+    const { error: starterError } = await context.supabase.rpc('ensure_practice_question_starters');
+    if (starterError) throw new Error('Não foi possível preparar o pacote inicial de questões.');
+
     const { data: result, error } = await context.supabase.rpc('list_practice_questions_page', {
       p_page: data.page,
       p_page_size: data.pageSize,
