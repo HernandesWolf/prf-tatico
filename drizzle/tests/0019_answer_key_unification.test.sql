@@ -25,7 +25,7 @@ on conflict do nothing;
 
 -- Prova PRF 2021 publicada, caderno A, documento do caderno e gabarito final.
 insert into public.exam_sessions(id,contest_code,contest_name,board,exam_year,phase,session_label,status,reviewed_by,reviewed_at) values
- ('33333333-3333-3333-3333-333333333333','PRF','PRF','Cebraspe',2021,'prova_objetiva','prova_objetiva','published','00000000-0000-0000-0000-0000000000d1',now());
+ ('33333333-3333-3333-3333-333333333333','PRF','PRF','Cebraspe',2021,'prova_objetiva','prova_objetiva_0019','published','00000000-0000-0000-0000-0000000000d1',now());
 insert into public.exam_documents(id,exam_session_id,document_kind,booklet_code,title,source_url,rights_status,rights_evidence,publication_status,reviewed_by,reviewed_at) values
  ('44444444-4444-4444-4444-444444444444','33333333-3333-3333-3333-333333333333','question_booklet','A','Caderno A','https://x.org/caderno.pdf','reference_only','oficial','published','00000000-0000-0000-0000-0000000000d1',now()),
  ('55555555-5555-5555-5555-555555555555','33333333-3333-3333-3333-333333333333','answer_key_final','A','Gabarito definitivo','https://x.org/g.pdf','reference_only','oficial','registered');
