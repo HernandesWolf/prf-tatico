@@ -1,7 +1,7 @@
 -- First-login practice content: private, clearly identified demonstration questions.
 -- These are original study examples, not official PRF/CEBRASPE questions.
 CREATE UNIQUE INDEX IF NOT EXISTS practice_questions_starter_pack_user_unique
-  ON public.practice_questions (user_id, source)
+  ON public.practice_questions (user_id, source, prompt)
   WHERE user_id IS NOT NULL
     AND source = 'PRF TÁTICO — Pacote inicial demonstrativo v1';
 
@@ -90,7 +90,7 @@ BEGIN
      'PRF TÁTICO — Pacote inicial demonstrativo v1', 'propria',
      'Questão original demonstrativa elaborada para o PRF TÁTICO; não reproduz item oficial nem texto de terceiros.',
      'PRF-2027-BASE', ARRAY['proporção','regra de três'], 'platform_authored', 'private')
-  ON CONFLICT (user_id, source)
+  ON CONFLICT (user_id, source, prompt)
     WHERE user_id IS NOT NULL
       AND source = 'PRF TÁTICO — Pacote inicial demonstrativo v1'
     DO NOTHING;
