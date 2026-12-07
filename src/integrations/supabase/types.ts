@@ -597,6 +597,10 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
+      ensure_practice_question_starters: {
+        Args: Record<PropertyKey, never>
+        Returns: number
+      }
       list_practice_questions_page: {
         Args: {
           p_board?: string

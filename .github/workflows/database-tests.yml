@@ -66,3 +66,4 @@ jobs:
           psql -v ON_ERROR_STOP=1 -d prf_tatico_test -f drizzle/tests/0017_question_catalog_server_pagination.test.sql
           psql -v ON_ERROR_STOP=1 -d prf_tatico_test -f drizzle/tests/0018_question_catalog_facets.test.sql
           psql -v ON_ERROR_STOP=1 -d prf_tatico_test -f drizzle/tests/0019_answer_key_unification.test.sql
+          psql -v ON_ERROR_STOP=1 -d prf_tatico_test -f drizzle/tests/0020_practice_question_starter_pack.test.sql
