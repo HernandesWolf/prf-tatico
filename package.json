@@ -12,7 +12,8 @@
     "format": "prettier --write .",
     "test": "vitest run",
     "test:watch": "vitest",
-    "catalog:check-links": "node scripts/check-catalog-links.mjs"
+    "catalog:check-links": "node scripts/check-catalog-links.mjs",
+    "db:migrate": "drizzle-kit migrate"
   },
   "overrides": {
     "rolldown": "1.2.1",

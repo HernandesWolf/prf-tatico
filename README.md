@@ -180,7 +180,17 @@ DATABASE_URL=postgresql://usuario:senha@localhost:5432/postgres
 - O arquivo `.env.example` deve conter somente nomes e exemplos sem segredos.
 - Antes de executar migrations, confirme cuidadosamente o banco de destino.
 
-### 4. Iniciar o ambiente
+### 4. Aplicar migrations do banco
+
+As migrations SQL versionadas em `drizzle/migrations` são aplicadas pelo Drizzle Kit. Antes de executar, confirme que `DATABASE_URL` aponta para o banco Supabase correto (local ou remoto). O comando aplica somente as migrations ainda não registradas no histórico do Drizzle:
+
+```bash
+bun run db:migrate
+```
+
+Não use a URL do Studio (`:54323`) como conexão PostgreSQL. Em uma instalação local padrão do Supabase, a conexão PostgreSQL usa a porta `:54322`; confira a URL efetiva exibida por `supabase status`. Nunca compartilhe nem versione a senha contida em `DATABASE_URL`.
+
+### 5. Iniciar o ambiente
 
 Com as dependências e variáveis configuradas:
 
