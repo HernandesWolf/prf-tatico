@@ -629,7 +629,7 @@ BEGIN
     SELECT *
     FROM public.exam_sheet_attempts
     WHERE user_id = auth.uid()
-    ORDER BY a.submitted_at DESC
+    ORDER BY submitted_at DESC
     LIMIT 50
   ) a;
 
