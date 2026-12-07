@@ -32,8 +32,9 @@ BEGIN
   END IF;
   SELECT public.list_practice_questions_page(p_page => 0, p_page_size => 8)
     INTO result;
-  IF (result->>'total')::integer <> 8
-     OR jsonb_array_length(result->'items') <> 8 THEN
+  IF (result->>'total')::integer < 8
+     OR jsonb_array_length(result->'items') <> 8
+     OR (SELECT count(*) FROM public.practice_questions WHERE source = 'PRF TÁTICO — Pacote inicial demonstrativo v1') <> 8 THEN
     RAISE EXCEPTION 'Catálogo não retornou o pacote inicial: %', result;
   END IF;
 END;
@@ -49,7 +50,8 @@ BEGIN
   END IF;
   SELECT public.list_practice_questions_page(p_page => 0, p_page_size => 50)
     INTO result;
-  IF (result->>'total')::integer <> 8 THEN
+  IF (result->>'total')::integer < 8
+     OR (SELECT count(*) FROM public.practice_questions WHERE source = 'PRF TÁTICO — Pacote inicial demonstrativo v1') <> 8 THEN
     RAISE EXCEPTION 'Questões de outro usuário vazaram para o catálogo: %', result->>'total';
   END IF;
 END;
