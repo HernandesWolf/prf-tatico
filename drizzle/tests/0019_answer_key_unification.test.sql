@@ -45,6 +45,11 @@ select t_as('00000000-0000-0000-0000-0000000000d1');
 set role authenticated;
 select draft_answer_key_version('33333333-3333-3333-3333-333333333333','A','[{"item":1,"value":"C"},{"item":2,"value":"E"},{"item":3,"value":"C"}]','v1') as draft \gset
 select (:'draft'::jsonb->>'version_id')::uuid as vid1 \gset
+-- Liga os itens do rascunho v1 às questões antes de publicar (após publicar
+-- os itens ficam imutáveis). Sem o vínculo, a resolvedora não encontra o item.
+update answer_key_items set question_id='77777777-7777-7777-7777-777777777771' where answer_key_version_id=:'vid1' and item_number=1;
+update answer_key_items set question_id='77777777-7777-7777-7777-777777777772' where answer_key_version_id=:'vid1' and item_number=2;
+update answer_key_items set question_id='77777777-7777-7777-7777-777777777773' where answer_key_version_id=:'vid1' and item_number=3;
 select publish_answer_key_version(:'vid1');
 select (key_status='final' and is_current and reviewed_at is not null) as v1_final_vigente from answer_key_versions where id=:'vid1';
 
@@ -73,6 +78,11 @@ select t_as('00000000-0000-0000-0000-0000000000d1');
 set role authenticated;
 select draft_answer_key_version('33333333-3333-3333-3333-333333333333','A','[{"item":1,"value":"E"},{"item":2,"value":"E"},{"item":3,"value":"X"}]','v2 retificada') as draft2 \gset
 select (:'draft2'::jsonb->>'version_id')::uuid as vid2 \gset
+-- Liga os itens do rascunho v2 às questões antes de publicar (o item 3,
+-- anulado, também precisa do vínculo para a resolvedora bloqueá-lo).
+update answer_key_items set question_id='77777777-7777-7777-7777-777777777771' where answer_key_version_id=:'vid2' and item_number=1;
+update answer_key_items set question_id='77777777-7777-7777-7777-777777777772' where answer_key_version_id=:'vid2' and item_number=2;
+update answer_key_items set question_id='77777777-7777-7777-7777-777777777773' where answer_key_version_id=:'vid2' and item_number=3;
 select publish_answer_key_version(:'vid2');
 select (key_status='rectified' and is_current) as v2_retificada_vigente from answer_key_versions where id=:'vid2';
 select (is_current=false and reviewed_at is not null) as v1_preservada_nao_vigente from answer_key_versions where id=:'vid1';
