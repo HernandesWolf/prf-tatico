@@ -199,3 +199,64 @@
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
 }
+
+
+/* Mobile-first safeguards shared by every route. */
+@layer base {
+  html,
+  body {
+    min-width: 320px;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  body {
+    min-height: 100dvh;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  img,
+  video,
+  canvas,
+  svg {
+    max-width: 100%;
+  }
+
+  button,
+  [role="button"],
+  a {
+    touch-action: manipulation;
+  }
+
+  input,
+  select,
+  textarea {
+    max-width: 100%;
+    font-size: max(16px, 1em);
+  }
+}
+
+@media (max-width: 640px) {
+  /* Keep dense data readable without forcing the whole page wider. */
+  main {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  main table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  main pre,
+  main .overflow-x-auto {
+    max-width: 100%;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  main :where(button, [role="button"]) {
+    min-height: 40px;
+  }
+}
