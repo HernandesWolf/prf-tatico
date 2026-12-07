@@ -21,7 +21,7 @@ SET ROLE authenticated;
 SELECT public.t_as('00000000-0000-0000-0000-0000000000e1');
 DO $$
 DECLARE inserted integer;
-DECLARE result jsonb;
+  result jsonb;
 BEGIN
   inserted := public.ensure_practice_question_starters();
   IF inserted <> 8 THEN
@@ -41,7 +41,7 @@ $$;
 
 SELECT public.t_as('00000000-0000-0000-0000-0000000000e2');
 DO $$
-DECLARE result jsonb;
+result jsonb;
 BEGIN
   IF public.ensure_practice_question_starters() <> 8 THEN
     RAISE EXCEPTION 'Segundo usuário não recebeu seu pacote isolado';
