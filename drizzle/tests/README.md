@@ -17,3 +17,5 @@ The `0016_pedagogy_summary_read_model.test.sql` test verifies aggregate parity f
 The `0017_question_catalog_server_pagination.test.sql` test covers server-side filters, deterministic pagination, answer-key projection safety, anonymous denial, and per-user catalog isolation.
 
 The `0018_question_catalog_facets.test.sql` test verifies catalog filter facets are derived under the caller's RLS visibility.
+
+The `0019_answer_key_unification.test.sql` test verifies the single versioned answer-key resolution: two successive key versions (final -> rectified, with an annulment), old attempts pinned to the version used, new attempts and the answer sheet on the current version, and the C/E correspondence guard on `answer_key_items`. It uses its own session and UUIDs, so it does not depend on data from earlier tests, but it must run after 0013-0018 in the same disposable database, in sequence.
