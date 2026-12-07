@@ -41,7 +41,7 @@ END;
 $$;
 
 SELECT public.t_as('00000000-0000-0000-0000-0000000000e2');
-DO $
+DO $block$
 DECLARE
   result jsonb;
 BEGIN
@@ -55,7 +55,7 @@ BEGIN
     RAISE EXCEPTION 'Questões de outro usuário vazaram para o catálogo: %', result->>'total';
   END IF;
 END;
-$$;
+$block$;
 RESET ROLE;
 
 SELECT 'OK: pacote inicial idempotente, acessível e isolado por usuário' AS result;
