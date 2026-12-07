@@ -7,6 +7,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-em%20desenvolvimento-orange?style=for-the-badge" alt="Status: em desenvolvimento"/>
+  <a href="https://github.com/HernandesWolf/prf-tatico/actions/workflows/quality.yml"><img src="https://github.com/HernandesWolf/prf-tatico/actions/workflows/quality.yml/badge.svg" alt="CI"/></a>
   <img src="https://img.shields.io/badge/primeiro%20foco-PRF%202027-173f35?style=for-the-badge" alt="Primeiro foco: PRF 2027"/>
   <img src="https://img.shields.io/badge/React-19-149eca?style=for-the-badge&logo=react&logoColor=white" alt="React 19"/>
   <img src="https://img.shields.io/badge/TypeScript-5-3178c6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
@@ -233,6 +234,8 @@ bun run build
 Execute também verificações específicas dos módulos alterados. Registre falhas e resultados reais: a existência de um script não significa que ele tenha sido executado ou aprovado.
 
 ## 🗺️ Roadmap de evolução
+
+O MVP em andamento é a experiência completa da **PRF 2021**: edital verticalizado, banco de questões, resolução com caderno de erros, simulado sob regras CEBRASPE e painel diário. As fases abaixo são a direção de evolução depois do MVP.
 
 A implementação deve avançar em entregas pequenas, testáveis e compatíveis com a base existente.
 
