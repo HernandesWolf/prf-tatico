@@ -87,9 +87,9 @@ BEGIN
   -- Vínculo exato questão -> item do caderno (mesmas condições de 0011).
   SELECT
     count(DISTINCT (exam.id, question_doc.booklet_code, edq.item_number)),
-    min(exam.id),
-    min(question_doc.booklet_code),
-    min(edq.item_number)
+    (array_agg(exam.id))[1],
+    (array_agg(question_doc.booklet_code))[1],
+    (array_agg(edq.item_number))[1]
   INTO link_count, link_session, link_booklet, link_item
   FROM public.exam_document_questions edq
   JOIN public.exam_documents question_doc

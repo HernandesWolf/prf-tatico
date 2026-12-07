@@ -126,10 +126,12 @@ update answer_key_items set question_id='77777777-7777-7777-7777-777777777774' w
 -- Múltipla escolha não é amarrada a C/E: trocar o índice do item 4 funciona.
 update answer_key_items set correct_index=2 where answer_key_version_id=:'vid3' and item_number=4;
 select correct_index=2 as multipla_escolha_livre from answer_key_items where answer_key_version_id=:'vid3' and item_number=4;
+-- psql não interpola :'vid3' dentro de DO $$ ... $$; passamos o valor por uma configuração de sessão.
+select set_config('test.vid3', :'vid3', false);
 -- Certo/errado: trocar o índice do item 1 para 1 com valor C deve falhar.
-do $$ begin update answer_key_items set correct_index=1 where answer_key_version_id=:'vid3' and item_number=1; raise exception 'deveria falhar'; exception when others then if sqlerrm='deveria falhar' then raise; end if; raise notice 'OK guarda C/E no update: %',sqlerrm; end $$;
+do $$ begin update answer_key_items set correct_index=1 where answer_key_version_id=current_setting('test.vid3')::uuid and item_number=1; raise exception 'deveria falhar'; exception when others then if sqlerrm='deveria falhar' then raise; end if; raise notice 'OK guarda C/E no update: %',sqlerrm; end $$;
 -- Inserir item dessincronizado (C com índice 1) na questão 2 também deve falhar.
-do $$ begin insert into answer_key_items(answer_key_version_id,item_number,question_id,answer_value,correct_index,item_status) values (:'vid3',2,'77777777-7777-7777-7777-777777777772','C',1,'answered'); raise exception 'deveria falhar'; exception when others then if sqlerrm='deveria falhar' then raise; end if; raise notice 'OK guarda C/E no insert: %',sqlerrm; end $$;
+do $$ begin insert into answer_key_items(answer_key_version_id,item_number,question_id,answer_value,correct_index,item_status) values (current_setting('test.vid3')::uuid,2,'77777777-7777-7777-7777-777777777772','C',1,'answered'); raise exception 'deveria falhar'; exception when others then if sqlerrm='deveria falhar' then raise; end if; raise notice 'OK guarda C/E no insert: %',sqlerrm; end $$;
 -- Inserir o mesmo item sincronizado (C com índice 0) funciona.
 insert into answer_key_items(answer_key_version_id,item_number,question_id,answer_value,correct_index,item_status) values (:'vid3',2,'77777777-7777-7777-7777-777777777772','C',0,'answered');
 select count(*)=3 as v3_itens_ok from answer_key_items where answer_key_version_id=:'vid3';
