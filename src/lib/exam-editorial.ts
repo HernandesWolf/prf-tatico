@@ -97,7 +97,7 @@ export function parseAnswerKeyText(raw: string) {
     if (!match) {
       throw new Error(`Formato inválido: "${token}". Use, por exemplo, 1:C ou 2:E.`);
     }
-    return { item: Number(match[1]), value: match[2].toUpperCase() as "C" | "E" | "X" };
+    return { item: Number(match[1]), value: match[2]!.toUpperCase() as "C" | "E" | "X" };
   });
 
   const result = answerKeyItemsInputSchema.parse(parsed);

@@ -92,14 +92,14 @@ export const listPracticeQuestionsPage = createServerFn({ method: 'POST' })
     const { data: result, error } = await context.supabase.rpc('list_practice_questions_page', {
       p_page: data.page,
       p_page_size: data.pageSize,
-      p_search: data.search || null,
-      p_subject: data.subject || null,
-      p_edital_code: data.editalCode || null,
+      ...(data.search ? { p_search: data.search } : {}),
+      ...(data.subject ? { p_subject: data.subject } : {}),
+      ...(data.editalCode ? { p_edital_code: data.editalCode } : {}),
       p_status: data.status,
-      p_difficulty: data.difficulty || null,
-      p_board: data.board || null,
-      p_question_type: data.questionType || null,
-      p_exam_year: data.examYear ?? null,
+      ...(data.difficulty ? { p_difficulty: data.difficulty } : {}),
+      ...(data.board ? { p_board: data.board } : {}),
+      ...(data.questionType ? { p_question_type: data.questionType } : {}),
+      ...(data.examYear === undefined ? {} : { p_exam_year: data.examYear }),
     });
     if (error) throw new Error('Não foi possível carregar o catálogo de questões.');
     return questionCatalogPageSchema.parse(result);

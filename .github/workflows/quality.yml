@@ -40,6 +40,9 @@ jobs:
       - name: Lint (without repository-wide formatting debt)
         run: "bunx eslint . --rule 'prettier/prettier: off'"
 
+      - name: Type check
+        run: bunx tsc --noEmit
+
       - name: Unit tests
         run: bun run test
 
