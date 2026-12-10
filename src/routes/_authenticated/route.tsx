@@ -24,6 +24,7 @@ import {
   Settings,
   ShieldCheck,
   X,
+  Timer,
 } from "lucide-react";
 import { BrandMark } from "@/components/BrandMark";
 import { ThemeToggle } from "@/components/ThemeToggle";
@@ -55,6 +56,7 @@ const ACTIVE_NAV = [
   { to: "/questoes" as const, label: "Banco de Questões", icon: BookOpen },
   { to: "/biblioteca" as const, label: "Biblioteca", icon: Library },
   { to: "/provas" as const, label: "Folha de Respostas", icon: ClipboardCheck },
+  { to: "/simulado" as const, label: "Simulado", icon: Timer },
   { to: "/erros" as const, label: "Caderno de Erros", icon: CircleAlert },
   { to: "/flashcards" as const, label: "Flashcards", icon: Layers },
   { to: "/revisoes" as const, label: "Revisão Espaçada", icon: RefreshCw },
@@ -63,7 +65,6 @@ const ACTIVE_NAV = [
 ];
 
 const UPCOMING_MODULES = [
-  { label: "Simulados CEBRASPE", phase: "Fase 3" },
   { label: "Mentor IA", phase: "Fase 5" },
 ];
 

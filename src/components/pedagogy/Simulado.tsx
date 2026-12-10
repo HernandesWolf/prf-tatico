@@ -1,0 +1,451 @@
+import { useCallback, useEffect, useRef, useState } from "react";
+import { useQuery, useQueryClient } from "@tanstack/react-query";
+import { useServerFn } from "@tanstack/react-start";
+import { ChevronLeft, ChevronRight, Clock, Flag, Play } from "lucide-react";
+import { toast } from "sonner";
+import { z } from "zod";
+import { Button } from "@/components/ui/button";
+import { revealQuestionAnswer, submitAnswer } from "@/lib/pedagogy.functions";
+import type { PracticeQuestionCatalogItem } from "@/lib/pedagogy.functions";
+import { questionCatalogPageQueryOptions } from "@/lib/pedagogy-queries";
+import { formatClock, scoreSimulado, shuffle } from "@/lib/simulado";
+import { cn } from "@/lib/utils";
+import { EmptyStudy, StudySelect } from "./StudyShared";
+
+type Entry = {
+  question: PracticeQuestionCatalogItem;
+  attemptId: string;
+  selected: number | null;
+  seconds: number;
+};
+
+type Exam = {
+  entries: Entry[];
+  current: number;
+  /** início da exibição do item atual (epoch ms) */
+  shownAt: number;
+  /** fim do tempo de prova (epoch ms) */
+  endsAt: number;
+  finished: boolean;
+};
+
+type Correction = { isCorrect: boolean; correctIndex: number; explanation: string };
+
+// O rascunho fica só nesta aba, para um F5 não derrubar a prova.
+function loadDraft(key: string): Exam | null {
+  try {
+    const raw = window.sessionStorage.getItem(key);
+    return raw ? (JSON.parse(raw) as Exam) : null;
+  } catch {
+    return null;
+  }
+}
+
+function saveDraft(key: string, exam: Exam | null) {
+  try {
+    if (exam) window.sessionStorage.setItem(key, JSON.stringify(exam));
+    else window.sessionStorage.removeItem(key);
+  } catch {
+    // armazenamento indisponível: o simulado segue apenas em memória
+  }
+}
+
+/** Soma ao item atual o tempo em que ele ficou na tela. */
+function stopClock(exam: Exam): Exam {
+  const now = Math.min(Date.now(), exam.endsAt);
+  const spent = Math.max(0, Math.round((now - exam.shownAt) / 1000));
+  return {
+    ...exam,
+    shownAt: now,
+    entries: exam.entries.map((entry, i) =>
+      i === exam.current ? { ...entry, seconds: Math.min(86400, entry.seconds + spent) } : entry,
+    ),
+  };
+}
+
+export function SimuladoPage({ userId }: { userId: string }) {
+  const draftKey = `prf-tatico:simulado:${userId}`;
+  const [exam, setExam] = useState<Exam | null>(null);
+
+  useEffect(() => setExam(loadDraft(draftKey)), [draftKey]);
+
+  const update = useCallback(
+    (next: Exam | null) => {
+      saveDraft(draftKey, next);
+      setExam(next);
+    },
+    [draftKey],
+  );
+
+  return (
+    <div className="space-y-5">
+      <header>
+        <p className="font-tabular text-xs text-primary">TREINO DE PROVA · CERTO OU ERRADO</p>
+        <h1 className="mt-2 text-3xl font-bold">Simulado</h1>
+        <p className="mt-2 text-sm text-muted-foreground">
+          Nota líquida: acerto vale +1, erro vale −1 e item em branco vale 0.
+        </p>
+      </header>
+      {!exam ? (
+        <Setup onStart={update} />
+      ) : exam.finished ? (
+        <Result exam={exam} onClose={() => update(null)} />
+      ) : (
+        <Running exam={exam} onChange={update} />
+      )}
+    </div>
+  );
+}
+
+function Setup({ onStart }: { onStart: (exam: Exam) => void }) {
+  const [subject, setSubject] = useState("all");
+  const [size, setSize] = useState("20");
+  const [minutes, setMinutes] = useState("30");
+  const catalog = useQuery(
+    questionCatalogPageQueryOptions({
+      page: 0,
+      pageSize: 50,
+      questionType: "certo_errado",
+      subject: subject === "all" ? undefined : subject,
+    }),
+  );
+  const available = catalog.data?.items ?? [];
+  const count = Math.min(Number(size), available.length);
+
+  function start() {
+    const now = Date.now();
+    onStart({
+      entries: shuffle(available)
+        .slice(0, count)
+        .map((question) => ({
+          question,
+          attemptId: crypto.randomUUID(),
+          selected: null,
+          seconds: 0,
+        })),
+      current: 0,
+      shownAt: now,
+      endsAt: now + Number(minutes) * 60_000,
+      finished: false,
+    });
+  }
+
+  if (catalog.isError)
+    return (
+      <EmptyStudy
+        title="Não foi possível carregar as questões"
+        detail="Verifique sua conexão e tente novamente."
+      >
+        <Button onClick={() => void catalog.refetch()}>Tentar novamente</Button>
+      </EmptyStudy>
+    );
+
+  return (
+    <section className="space-y-4 rounded-lg border border-border bg-card p-5">
+      <div className="grid gap-3 sm:grid-cols-3">
+        <StudySelect
+          label="Disciplina"
+          value={subject}
+          onChange={setSubject}
+          options={[
+            { value: "all", label: "Todas" },
+            ...(catalog.data?.facets.subjects ?? []).map((v) => ({ value: v, label: v })),
+          ]}
+        />
+        <StudySelect
+          label="Quantidade máxima de itens"
+          value={size}
+          onChange={setSize}
+          options={["10", "20", "30", "50"].map((v) => ({ value: v, label: v }))}
+        />
+        <StudySelect
+          label="Tempo"
+          value={minutes}
+          onChange={setMinutes}
+          options={["15", "30", "60", "120"].map((v) => ({ value: v, label: `${v} minutos` }))}
+        />
+      </div>
+      <p className="text-sm text-muted-foreground" role="status">
+        {catalog.isPending
+          ? "Carregando questões…"
+          : count
+            ? `Este simulado terá ${count} ${count === 1 ? "item" : "itens"}.`
+            : "Ainda não há questões Certo/Errado para esta disciplina."}
+      </p>
+      <Button onClick={start} disabled={!count}>
+        <Play />
+        Iniciar simulado
+      </Button>
+    </section>
+  );
+}
+
+function Running({ exam, onChange }: { exam: Exam; onChange: (exam: Exam | null) => void }) {
+  const [now, setNow] = useState(() => Date.now());
+  const [confirming, setConfirming] = useState(false);
+  const entry = exam.entries[exam.current]!;
+  const answered = exam.entries.filter((e) => e.selected !== null).length;
+  const remaining = Math.ceil((exam.endsAt - now) / 1000);
+
+  useEffect(() => {
+    const timer = setInterval(() => setNow(Date.now()), 500);
+    return () => clearInterval(timer);
+  }, []);
+
+  useEffect(() => {
+    if (now >= exam.endsAt) onChange({ ...stopClock(exam), finished: true });
+  }, [now, exam, onChange]);
+
+  function goTo(index: number) {
+    onChange({ ...stopClock(exam), current: index });
+  }
+
+  function select(value: number) {
+    onChange({
+      ...exam,
+      entries: exam.entries.map((e, i) =>
+        i === exam.current ? { ...e, selected: e.selected === value ? null : value } : e,
+      ),
+    });
+  }
+
+  return (
+    <section className="space-y-4">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <span className="font-tabular inline-flex items-center gap-2 text-xl font-semibold">
+          <Clock className="h-5 w-5 text-primary" />
+          {formatClock(remaining)}
+        </span>
+        <span className="text-sm text-muted-foreground">
+          {answered} de {exam.entries.length} respondidos
+        </span>
+      </div>
+
+      <nav className="flex flex-wrap gap-1" aria-label="Itens do simulado">
+        {exam.entries.map((e, i) => (
+          <Button
+            key={e.question.id}
+            size="sm"
+            variant={e.selected !== null ? "secondary" : "ghost"}
+            className={cn("font-tabular w-10", i === exam.current && "border border-primary")}
+            aria-current={i === exam.current ? "step" : undefined}
+            onClick={() => goTo(i)}
+          >
+            {i + 1}
+          </Button>
+        ))}
+      </nav>
+
+      <div className="rounded-lg border border-border bg-card p-5 sm:p-7">
+        <p className="text-xs text-primary">
+          Item {exam.current + 1} · {entry.question.subject}
+        </p>
+        <p className="mt-3 whitespace-pre-wrap break-words text-lg leading-relaxed">
+          {entry.question.prompt}
+        </p>
+        <div className="mt-6 grid gap-3 sm:grid-cols-2">
+          {entry.question.options.map((option, i) => (
+            <Button
+              key={option}
+              variant={entry.selected === i ? "default" : "secondary"}
+              aria-pressed={entry.selected === i}
+              className="h-12"
+              onClick={() => select(i)}
+            >
+              {option}
+            </Button>
+          ))}
+        </div>
+        <p className="mt-3 text-xs text-muted-foreground">
+          Toque de novo na resposta marcada para deixar em branco.
+        </p>
+      </div>
+
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex gap-2">
+          <Button
+            variant="ghost"
+            disabled={exam.current === 0}
+            onClick={() => goTo(exam.current - 1)}
+          >
+            <ChevronLeft />
+            Anterior
+          </Button>
+          <Button
+            variant="ghost"
+            disabled={exam.current === exam.entries.length - 1}
+            onClick={() => goTo(exam.current + 1)}
+          >
+            Próximo
+            <ChevronRight />
+          </Button>
+        </div>
+        {confirming ? (
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="text-sm">
+              {exam.entries.length - answered} em branco. Finalizar mesmo?
+            </span>
+            <Button variant="ghost" onClick={() => setConfirming(false)}>
+              Voltar
+            </Button>
+            <Button onClick={() => onChange({ ...stopClock(exam), finished: true })}>
+              Sim, finalizar
+            </Button>
+          </div>
+        ) : (
+          <Button onClick={() => setConfirming(true)}>
+            <Flag />
+            Finalizar simulado
+          </Button>
+        )}
+      </div>
+    </section>
+  );
+}
+
+function Result({ exam, onClose }: { exam: Exam; onClose: () => void }) {
+  const run = useServerFn(submitAnswer);
+  const reveal = useServerFn(revealQuestionAnswer);
+  const client = useQueryClient();
+  const [corrections, setCorrections] = useState<Record<string, Correction> | null>(null);
+  const [failed, setFailed] = useState(false);
+  const started = useRef(false);
+
+  // Os attemptId são fixos por item, então repetir o envio não duplica tentativas.
+  const correct = useCallback(async () => {
+    setFailed(false);
+    try {
+      const next: Record<string, Correction> = {};
+      for (const entry of exam.entries) {
+        if (entry.selected === null) continue;
+        const response = await run({
+          data: {
+            question_id: entry.question.id,
+            selected_index: entry.selected,
+            duration_seconds: entry.seconds,
+            confidence: null,
+            attempt_id: entry.attemptId,
+          },
+        });
+        const { is_correct } = z.object({ is_correct: z.boolean() }).parse(response);
+        const key = await reveal({
+          data: { question_id: entry.question.id, attempt_id: entry.attemptId },
+        });
+        next[entry.question.id] = {
+          isCorrect: is_correct,
+          correctIndex: key.correct_index,
+          explanation: key.explanation,
+        };
+      }
+      setCorrections(next);
+      void client.invalidateQueries({ queryKey: ["pedagogy-metrics"] });
+      void client.invalidateQueries({ queryKey: ["pedagogy"] });
+      void client.invalidateQueries({ queryKey: ["study-sessions"] });
+    } catch (error) {
+      setFailed(true);
+      toast.error(error instanceof Error ? error.message : "Não foi possível corrigir.");
+    }
+  }, [exam, run, reveal, client]);
+
+  useEffect(() => {
+    if (started.current) return;
+    started.current = true;
+    void correct();
+  }, [correct]);
+
+  if (failed)
+    return (
+      <EmptyStudy
+        title="A correção não terminou"
+        detail="Suas marcações continuam guardadas nesta aba. Tente novamente."
+      >
+        <div className="flex gap-2">
+          <Button onClick={() => void correct()}>Tentar novamente</Button>
+          <Button variant="ghost" onClick={onClose}>
+            Descartar
+          </Button>
+        </div>
+      </EmptyStudy>
+    );
+
+  if (!corrections)
+    return (
+      <p className="py-10 text-center text-sm text-muted-foreground" role="status">
+        Corrigindo o simulado…
+      </p>
+    );
+
+  const { overall, bySubject } = scoreSimulado(
+    exam.entries.map((e) => ({
+      subject: e.question.subject,
+      isCorrect: corrections[e.question.id]?.isCorrect ?? null,
+    })),
+  );
+
+  return (
+    <section className="space-y-6" aria-live="polite">
+      <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
+        {[
+          ["Nota líquida", overall.net],
+          ["Acertos", overall.correct],
+          ["Erros", overall.wrong],
+          ["Em branco", overall.blank],
+        ].map(([label, value]) => (
+          <div key={label} className="border-l-2 border-primary/30 pl-4">
+            <div className="font-tabular text-2xl font-semibold">{value}</div>
+            <p className="mt-1 text-xs text-muted-foreground">{label}</p>
+          </div>
+        ))}
+      </div>
+
+      <div>
+        <h2 className="text-lg font-semibold">Por disciplina</h2>
+        <div className="mt-2 divide-y divide-border">
+          {bySubject.map((s) => (
+            <div key={s.subject} className="flex flex-wrap justify-between gap-2 py-3 text-sm">
+              <span>{s.subject}</span>
+              <span className="font-tabular text-muted-foreground">
+                {s.correct} C · {s.wrong} E · {s.blank} em branco · líquida {s.net}
+              </span>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div className="space-y-3">
+        <h2 className="text-lg font-semibold">Correção item a item</h2>
+        {exam.entries.map((e, i) => {
+          const c = corrections[e.question.id];
+          return (
+            <div key={e.question.id} className="rounded-lg border border-border bg-card p-4">
+              <p
+                className={cn(
+                  "text-xs font-semibold",
+                  !c ? "text-muted-foreground" : c.isCorrect ? "text-success" : "text-destructive",
+                )}
+              >
+                Item {i + 1} · {!c ? "Em branco" : c.isCorrect ? "Acerto" : "Erro"}
+              </p>
+              <p className="mt-2 break-words text-sm">{e.question.prompt}</p>
+              {c ? (
+                <p className="mt-2 break-words text-sm text-muted-foreground">
+                  <strong>Gabarito: {e.question.options[c.correctIndex]}.</strong> {c.explanation}
+                </p>
+              ) : (
+                <p className="mt-2 text-xs text-muted-foreground">
+                  O gabarito só é liberado para itens respondidos.
+                </p>
+              )}
+              <p className="mt-2 text-xs text-muted-foreground">Fonte: {e.question.source}</p>
+            </div>
+          );
+        })}
+      </div>
+
+      <Button onClick={onClose}>
+        <Play />
+        Novo simulado
+      </Button>
+    </section>
+  );
+}

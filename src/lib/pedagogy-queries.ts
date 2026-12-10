@@ -10,15 +10,15 @@ export const pedagogyMetricsQueryOptions = () => queryOptions({queryKey:['pedago
 
 export const questionCatalogPageQueryOptions = (filters: {
   page: number;
-  pageSize?: number;
-  search?: string;
-  subject?: string;
-  editalCode?: string;
+  pageSize?: number | undefined;
+  search?: string | undefined;
+  subject?: string | undefined;
+  editalCode?: string | undefined;
   status?: 'all' | 'new' | 'wrong' | 'favorite';
-  difficulty?: string;
-  board?: string;
-  questionType?: string;
-  examYear?: number;
+  difficulty?: string | undefined;
+  board?: string | undefined;
+  questionType?: string | undefined;
+  examYear?: number | undefined;
 }) => queryOptions({
   queryKey: ['question-catalog-page', filters],
   queryFn: () => listPracticeQuestionsPage({ data: filters }),
