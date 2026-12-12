@@ -16,18 +16,22 @@ import { Route as PrivacidadeRouteImport } from './routes/privacidade'
 import { Route as ResetPasswordRouteImport } from './routes/reset-password'
 import { Route as TermosRouteImport } from './routes/termos'
 import { Route as UsoDeIaRouteImport } from './routes/uso-de-ia'
+import { Route as AuthenticatedBancaRouteImport } from './routes/_authenticated/banca'
 import { Route as AuthenticatedBibliotecaRouteImport } from './routes/_authenticated/biblioteca'
 import { Route as AuthenticatedDashboardRouteImport } from './routes/_authenticated/dashboard'
 import { Route as AuthenticatedEditalRouteImport } from './routes/_authenticated/edital'
 import { Route as AuthenticatedEditorialRouteImport } from './routes/_authenticated/editorial'
 import { Route as AuthenticatedErrosRouteImport } from './routes/_authenticated/erros'
 import { Route as AuthenticatedFlashcardsRouteImport } from './routes/_authenticated/flashcards'
+import { Route as AuthenticatedMentorRouteImport } from './routes/_authenticated/mentor'
 import { Route as AuthenticatedOnboardingRouteImport } from './routes/_authenticated/onboarding'
 import { Route as AuthenticatedPerfilRouteImport } from './routes/_authenticated/perfil'
 import { Route as AuthenticatedProvasRouteImport } from './routes/_authenticated/provas'
 import { Route as AuthenticatedQuestoesRouteImport } from './routes/_authenticated/questoes'
+import { Route as AuthenticatedRedacaoRouteImport } from './routes/_authenticated/redacao'
 import { Route as AuthenticatedRevisoesRouteImport } from './routes/_authenticated/revisoes'
 import { Route as AuthenticatedSimuladoRouteImport } from './routes/_authenticated/simulado'
+import { Route as AuthenticatedTafRouteImport } from './routes/_authenticated/taf'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -63,6 +67,11 @@ const UsoDeIaRoute = UsoDeIaRouteImport.update({
   path: '/uso-de-ia',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AuthenticatedBancaRoute = AuthenticatedBancaRouteImport.update({
+  id: '/banca',
+  path: '/banca',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
 const AuthenticatedBibliotecaRoute = AuthenticatedBibliotecaRouteImport.update({
   id: '/biblioteca',
   path: '/biblioteca',
@@ -93,6 +102,11 @@ const AuthenticatedFlashcardsRoute = AuthenticatedFlashcardsRouteImport.update({
   path: '/flashcards',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
+const AuthenticatedMentorRoute = AuthenticatedMentorRouteImport.update({
+  id: '/mentor',
+  path: '/mentor',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
 const AuthenticatedOnboardingRoute = AuthenticatedOnboardingRouteImport.update({
   id: '/onboarding',
   path: '/onboarding',
@@ -113,6 +127,11 @@ const AuthenticatedQuestoesRoute = AuthenticatedQuestoesRouteImport.update({
   path: '/questoes',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
+const AuthenticatedRedacaoRoute = AuthenticatedRedacaoRouteImport.update({
+  id: '/redacao',
+  path: '/redacao',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
 const AuthenticatedRevisoesRoute = AuthenticatedRevisoesRouteImport.update({
   id: '/revisoes',
   path: '/revisoes',
@@ -123,6 +142,11 @@ const AuthenticatedSimuladoRoute = AuthenticatedSimuladoRouteImport.update({
   path: '/simulado',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
+const AuthenticatedTafRoute = AuthenticatedTafRouteImport.update({
+  id: '/taf',
+  path: '/taf',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -131,18 +155,22 @@ export interface FileRoutesByFullPath {
   '/reset-password': typeof ResetPasswordRoute
   '/termos': typeof TermosRoute
   '/uso-de-ia': typeof UsoDeIaRoute
+  '/banca': typeof AuthenticatedBancaRoute
   '/biblioteca': typeof AuthenticatedBibliotecaRoute
   '/dashboard': typeof AuthenticatedDashboardRoute
   '/edital': typeof AuthenticatedEditalRoute
   '/editorial': typeof AuthenticatedEditorialRoute
   '/erros': typeof AuthenticatedErrosRoute
   '/flashcards': typeof AuthenticatedFlashcardsRoute
+  '/mentor': typeof AuthenticatedMentorRoute
   '/onboarding': typeof AuthenticatedOnboardingRoute
   '/perfil': typeof AuthenticatedPerfilRoute
   '/provas': typeof AuthenticatedProvasRoute
   '/questoes': typeof AuthenticatedQuestoesRoute
+  '/redacao': typeof AuthenticatedRedacaoRoute
   '/revisoes': typeof AuthenticatedRevisoesRoute
   '/simulado': typeof AuthenticatedSimuladoRoute
+  '/taf': typeof AuthenticatedTafRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -151,18 +179,22 @@ export interface FileRoutesByTo {
   '/reset-password': typeof ResetPasswordRoute
   '/termos': typeof TermosRoute
   '/uso-de-ia': typeof UsoDeIaRoute
+  '/banca': typeof AuthenticatedBancaRoute
   '/biblioteca': typeof AuthenticatedBibliotecaRoute
   '/dashboard': typeof AuthenticatedDashboardRoute
   '/edital': typeof AuthenticatedEditalRoute
   '/editorial': typeof AuthenticatedEditorialRoute
   '/erros': typeof AuthenticatedErrosRoute
   '/flashcards': typeof AuthenticatedFlashcardsRoute
+  '/mentor': typeof AuthenticatedMentorRoute
   '/onboarding': typeof AuthenticatedOnboardingRoute
   '/perfil': typeof AuthenticatedPerfilRoute
   '/provas': typeof AuthenticatedProvasRoute
   '/questoes': typeof AuthenticatedQuestoesRoute
+  '/redacao': typeof AuthenticatedRedacaoRoute
   '/revisoes': typeof AuthenticatedRevisoesRoute
   '/simulado': typeof AuthenticatedSimuladoRoute
+  '/taf': typeof AuthenticatedTafRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -173,18 +205,22 @@ export interface FileRoutesById {
   '/reset-password': typeof ResetPasswordRoute
   '/termos': typeof TermosRoute
   '/uso-de-ia': typeof UsoDeIaRoute
+  '/_authenticated/banca': typeof AuthenticatedBancaRoute
   '/_authenticated/biblioteca': typeof AuthenticatedBibliotecaRoute
   '/_authenticated/dashboard': typeof AuthenticatedDashboardRoute
   '/_authenticated/edital': typeof AuthenticatedEditalRoute
   '/_authenticated/editorial': typeof AuthenticatedEditorialRoute
   '/_authenticated/erros': typeof AuthenticatedErrosRoute
   '/_authenticated/flashcards': typeof AuthenticatedFlashcardsRoute
+  '/_authenticated/mentor': typeof AuthenticatedMentorRoute
   '/_authenticated/onboarding': typeof AuthenticatedOnboardingRoute
   '/_authenticated/perfil': typeof AuthenticatedPerfilRoute
   '/_authenticated/provas': typeof AuthenticatedProvasRoute
   '/_authenticated/questoes': typeof AuthenticatedQuestoesRoute
+  '/_authenticated/redacao': typeof AuthenticatedRedacaoRoute
   '/_authenticated/revisoes': typeof AuthenticatedRevisoesRoute
   '/_authenticated/simulado': typeof AuthenticatedSimuladoRoute
+  '/_authenticated/taf': typeof AuthenticatedTafRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -195,18 +231,22 @@ export interface FileRouteTypes {
     | '/reset-password'
     | '/termos'
     | '/uso-de-ia'
+    | '/banca'
     | '/biblioteca'
     | '/dashboard'
     | '/edital'
     | '/editorial'
     | '/erros'
     | '/flashcards'
+    | '/mentor'
     | '/onboarding'
     | '/perfil'
     | '/provas'
     | '/questoes'
+    | '/redacao'
     | '/revisoes'
     | '/simulado'
+    | '/taf'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -215,18 +255,22 @@ export interface FileRouteTypes {
     | '/reset-password'
     | '/termos'
     | '/uso-de-ia'
+    | '/banca'
     | '/biblioteca'
     | '/dashboard'
     | '/edital'
     | '/editorial'
     | '/erros'
     | '/flashcards'
+    | '/mentor'
     | '/onboarding'
     | '/perfil'
     | '/provas'
     | '/questoes'
+    | '/redacao'
     | '/revisoes'
     | '/simulado'
+    | '/taf'
   id:
     | '__root__'
     | '/'
@@ -236,18 +280,22 @@ export interface FileRouteTypes {
     | '/reset-password'
     | '/termos'
     | '/uso-de-ia'
+    | '/_authenticated/banca'
     | '/_authenticated/biblioteca'
     | '/_authenticated/dashboard'
     | '/_authenticated/edital'
     | '/_authenticated/editorial'
     | '/_authenticated/erros'
     | '/_authenticated/flashcards'
+    | '/_authenticated/mentor'
     | '/_authenticated/onboarding'
     | '/_authenticated/perfil'
     | '/_authenticated/provas'
     | '/_authenticated/questoes'
+    | '/_authenticated/redacao'
     | '/_authenticated/revisoes'
     | '/_authenticated/simulado'
+    | '/_authenticated/taf'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -311,6 +359,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof UsoDeIaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/_authenticated/banca': {
+      id: '/_authenticated/banca'
+      path: '/banca'
+      fullPath: '/banca'
+      preLoaderRoute: typeof AuthenticatedBancaRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
     '/_authenticated/biblioteca': {
       id: '/_authenticated/biblioteca'
       path: '/biblioteca'
@@ -353,6 +408,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedFlashcardsRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
+    '/_authenticated/mentor': {
+      id: '/_authenticated/mentor'
+      path: '/mentor'
+      fullPath: '/mentor'
+      preLoaderRoute: typeof AuthenticatedMentorRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
     '/_authenticated/onboarding': {
       id: '/_authenticated/onboarding'
       path: '/onboarding'
@@ -381,6 +443,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedQuestoesRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
+    '/_authenticated/redacao': {
+      id: '/_authenticated/redacao'
+      path: '/redacao'
+      fullPath: '/redacao'
+      preLoaderRoute: typeof AuthenticatedRedacaoRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
     '/_authenticated/revisoes': {
       id: '/_authenticated/revisoes'
       path: '/revisoes'
@@ -395,37 +464,52 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedSimuladoRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
+    '/_authenticated/taf': {
+      id: '/_authenticated/taf'
+      path: '/taf'
+      fullPath: '/taf'
+      preLoaderRoute: typeof AuthenticatedTafRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
   }
 }
 
 interface AuthenticatedRouteRouteChildren {
+  AuthenticatedBancaRoute: typeof AuthenticatedBancaRoute
   AuthenticatedBibliotecaRoute: typeof AuthenticatedBibliotecaRoute
   AuthenticatedDashboardRoute: typeof AuthenticatedDashboardRoute
   AuthenticatedEditalRoute: typeof AuthenticatedEditalRoute
   AuthenticatedEditorialRoute: typeof AuthenticatedEditorialRoute
   AuthenticatedErrosRoute: typeof AuthenticatedErrosRoute
   AuthenticatedFlashcardsRoute: typeof AuthenticatedFlashcardsRoute
+  AuthenticatedMentorRoute: typeof AuthenticatedMentorRoute
   AuthenticatedOnboardingRoute: typeof AuthenticatedOnboardingRoute
   AuthenticatedPerfilRoute: typeof AuthenticatedPerfilRoute
   AuthenticatedProvasRoute: typeof AuthenticatedProvasRoute
   AuthenticatedQuestoesRoute: typeof AuthenticatedQuestoesRoute
+  AuthenticatedRedacaoRoute: typeof AuthenticatedRedacaoRoute
   AuthenticatedRevisoesRoute: typeof AuthenticatedRevisoesRoute
   AuthenticatedSimuladoRoute: typeof AuthenticatedSimuladoRoute
+  AuthenticatedTafRoute: typeof AuthenticatedTafRoute
 }
 
 const AuthenticatedRouteRouteChildren: AuthenticatedRouteRouteChildren = {
+  AuthenticatedBancaRoute: AuthenticatedBancaRoute,
   AuthenticatedBibliotecaRoute: AuthenticatedBibliotecaRoute,
   AuthenticatedDashboardRoute: AuthenticatedDashboardRoute,
   AuthenticatedEditalRoute: AuthenticatedEditalRoute,
   AuthenticatedEditorialRoute: AuthenticatedEditorialRoute,
   AuthenticatedErrosRoute: AuthenticatedErrosRoute,
   AuthenticatedFlashcardsRoute: AuthenticatedFlashcardsRoute,
+  AuthenticatedMentorRoute: AuthenticatedMentorRoute,
   AuthenticatedOnboardingRoute: AuthenticatedOnboardingRoute,
   AuthenticatedPerfilRoute: AuthenticatedPerfilRoute,
   AuthenticatedProvasRoute: AuthenticatedProvasRoute,
   AuthenticatedQuestoesRoute: AuthenticatedQuestoesRoute,
+  AuthenticatedRedacaoRoute: AuthenticatedRedacaoRoute,
   AuthenticatedRevisoesRoute: AuthenticatedRevisoesRoute,
   AuthenticatedSimuladoRoute: AuthenticatedSimuladoRoute,
+  AuthenticatedTafRoute: AuthenticatedTafRoute,
 }
 
 const AuthenticatedRouteRouteWithChildren =
