@@ -34,7 +34,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Plataforma orientada a dados para os próximos concursos da Polícia Rodoviária Federal (2027 em diante), baseada na análise de todos os editais e provas anteriores.",
+          "Plataforma independente de preparação para a PRF, com referência inicial no edital de 2021 e recursos em evolução.",
       },
       { property: "og:title", content: "PRF TÁTICO 2.0 — Preparação Estratégica PRF" },
       {
@@ -63,7 +63,7 @@ const PLATFORM_PILLARS = [
     phase: "Fase 1 ativa",
     active: true,
     description:
-      "Base histórica consolidada dos concursos PRF anteriores (2013, 2018, 2021) preparada para os ciclos de 2027 em diante, separando estudo, revisão e domínio.",
+      "Estrutura de acompanhamento do edital de referência PRF 2021, com espaço para incorporar novos editais e ciclos.",
   },
   {
     icon: Compass,
@@ -133,7 +133,7 @@ const FAQ_ITEMS = [
   },
   {
     q: "O sistema serve apenas para o edital de 2021 ou também para os concursos de 2027 em diante?",
-    a: "O sistema foi projetado para todos os próximos concursos da PRF a partir de 2027, utilizando todos os concursos anteriores (2013, 2018, 2021 e histórico consolidado) como base comparativa. Quando um novo edital for publicado, ele entra como novo ciclo mantendo seu progresso.",
+    a: "A estrutura prevê múltiplos ciclos e versões de edital. A referência atualmente cadastrada é o edital PRF 2021; novos editais e fontes precisam ser incorporados e validados antes de serem apresentados como conteúdo disponível.",
   },
   {
     q: "O Indicador de Prontidão prevê aprovação na prova?",
@@ -141,7 +141,7 @@ const FAQ_ITEMS = [
   },
   {
     q: "Quais módulos já estão funcionais nesta versão?",
-    a: "As Fases 1 e 2 estão ativas: conta, estratégia, Central de Comando, Edital Multi-Ciclos, questões próprias e autorizadas, histórico de respostas, caderno de erros, flashcards e revisão espaçada. O acervo histórico depende de materiais autorizados; não usamos questões inventadas como provas oficiais.",
+    a: "A conta, o onboarding e a estrutura de acompanhamento estão em desenvolvimento. O banco de questões ainda está sendo ampliado e validado; questões autorais ou geradas com IA devem permanecer identificadas e não são apresentadas como questões oficiais.",
   },
 ];
 
@@ -228,16 +228,14 @@ function Index() {
           >
             <p className="font-tabular mb-5 inline-flex items-center gap-2 text-xs font-medium tracking-[0.2em] text-primary uppercase">
               <span className="h-1.5 w-1.5 rounded-full bg-primary" />
-              PREPARAÇÃO ESTRATÉGICA · CICLOS 2027+ · BASE HISTÓRICA COMPLETA
+              PREPARAÇÃO ESTRATÉGICA · REFERÊNCIA PRF 2021 · MVP EM EVOLUÇÃO
             </p>
             <h1 className="font-display text-5xl font-bold tracking-tight text-foreground sm:text-6xl lg:text-7xl">
               Estudo de precisão para os próximos concursos da{" "}
               <span className="text-primary">PRF</span>.
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground sm:text-xl">
-              Consolidamos a inteligência dos concursos anteriores para guiar sua preparação a
-              partir de 2027. Edital verticalizado multi-ciclos, central de comando e estratégia
-              adaptativa — 100% sobre dados reais.
+              Organize sua preparação com acompanhamento do edital, planejamento de estudos e evolução mensurável. — com conteúdo e recursos ampliados por etapas, sempre com origem identificada.
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-3.5">
               <Button asChild size="lg" className="h-12 px-7 text-base font-semibold">
@@ -277,8 +275,8 @@ function Index() {
               Arquitetura modular orientada a dados reais
             </h2>
             <p className="mt-3 text-base text-muted-foreground">
-              Cada módulo integra-se ao mesmo núcleo de persistência. O que está ativo funciona de
-              verdade; o que pertence às próximas fases é identificado com total transparência.
+              Os módulos são integrados progressivamente. Recursos disponíveis e itens em desenvolvimento são identificados com
+              transparência.
             </p>
           </div>
 
@@ -339,7 +337,7 @@ function Index() {
                 </div>
                 <div className="flex items-center gap-2.5">
                   <CheckCircle2 className="h-4 w-4 shrink-0 text-primary" />
-                  <span>Referência histórica completa preparada para 2027+</span>
+                  <span>Referência inicial: edital PRF 2021, com fontes identificadas</span>
                 </div>
                 <div className="flex items-center gap-2.5">
                   <CheckCircle2 className="h-4 w-4 shrink-0 text-primary" />
