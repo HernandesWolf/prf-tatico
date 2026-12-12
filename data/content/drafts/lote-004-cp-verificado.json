@@ -1,0 +1,1322 @@
+[
+  {
+    "prompt": "Pelo princípio da legalidade, não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 1º do CP consagra a anterioridade da lei penal.",
+    "subject": "Direito Penal",
+    "topic": "Aplicação da lei penal",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 1º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 1º"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 1º",
+      "quote": "Não há crime sem lei anterior que o defina. Não há pena sem prévia cominação legal."
+    }
+  },
+  {
+    "prompt": "A lei posterior que de qualquer modo favoreça o agente aplica-se aos fatos anteriores, ainda que já decididos por sentença condenatória transitada em julgado.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a retroatividade da lei penal benéfica, prevista no parágrafo único do art. 2º.",
+    "subject": "Direito Penal",
+    "topic": "Aplicação da lei penal",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 2º, parágrafo único.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 2º, parágrafo único"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 2º, parágrafo único",
+      "quote": "A lei posterior, que de qualquer modo favorecer o agente, aplica-se aos fatos anteriores, ainda que decididos por sentença condenatória transitada em julgado."
+    }
+  },
+  {
+    "prompt": "Considera-se causa, para fins de imputação do resultado, a ação ou omissão sem a qual o resultado não teria ocorrido.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 13 adota a teoria da equivalência dos antecedentes.",
+    "subject": "Direito Penal",
+    "topic": "Relação de causalidade",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 13.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 13"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 13",
+      "quote": "Considera-se causa a ação ou omissão sem a qual o resultado não teria ocorrido."
+    }
+  },
+  {
+    "prompt": "Diz-se tentado o crime quando, iniciada a execução, ele não se consuma por circunstâncias alheias à vontade do agente.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: definição de tentativa do art. 14, II.",
+    "subject": "Direito Penal",
+    "topic": "Tentativa",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 14, II.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 14, II"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 14, II",
+      "quote": "tentado, quando, iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente"
+    }
+  },
+  {
+    "prompt": "O agente que, voluntariamente, desiste de prosseguir na execução ou impede que o resultado se produza responde somente pelos atos já praticados.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a desistência voluntária e o arrependimento eficaz do art. 15.",
+    "subject": "Direito Penal",
+    "topic": "Tentativa",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 15.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 15"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 15",
+      "quote": "O agente que, voluntariamente, desiste de prosseguir na execução ou impede que o resultado se produza, só responde pelos atos já praticados."
+    }
+  },
+  {
+    "prompt": "O crime é doloso quando o agente quis o resultado ou assumiu o risco de produzi-lo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 18, I, abrange o dolo direto e o eventual.",
+    "subject": "Direito Penal",
+    "topic": "Crime doloso e culposo",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 18, I.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 18, I"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 18, I",
+      "quote": "doloso, quando o agente quis o resultado ou assumiu o risco de produzi-lo"
+    }
+  },
+  {
+    "prompt": "O erro sobre elemento constitutivo do tipo legal de crime exclui o dolo, mas permite a punição por crime culposo, se previsto em lei.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o erro de tipo, art. 20, caput.",
+    "subject": "Direito Penal",
+    "topic": "Erro de tipo",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 20.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 20"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 20",
+      "quote": "O erro sobre elemento constitutivo do tipo legal de crime exclui o dolo, mas permite a punição por crime culposo, se previsto em lei."
+    }
+  },
+  {
+    "prompt": "O erro quanto à pessoa contra a qual o crime é praticado não isenta de pena, devendo-se considerar as qualidades da pessoa contra quem o agente queria praticar o crime.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o erro sobre a pessoa, art. 20, § 3º.",
+    "subject": "Direito Penal",
+    "topic": "Erro de tipo",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 20, § 3º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 20, § 3º"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 20, § 3º",
+      "quote": "O erro quanto à pessoa contra a qual o crime é praticado não isenta de pena. Não se consideram, neste caso, as condições ou qualidades da vítima, senão as da pessoa contra quem o agente queria praticar o crime."
+    }
+  },
+  {
+    "prompt": "A embriaguez voluntária ou culposa, pelo álcool ou substância de efeitos análogos, não exclui a imputabilidade penal.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 28, II, do CP.",
+    "subject": "Direito Penal",
+    "topic": "Imputabilidade",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 28, II.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 28, II"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 28, II",
+      "quote": "a embriaguez, voluntária ou culposa, pelo álcool ou substância de efeitos análogos"
+    }
+  },
+  {
+    "prompt": "Se a ação ou omissão é dolosa e os crimes concorrentes resultam de desígnios autônomos, as penas do concurso formal aplicam-se cumulativamente.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o concurso formal impróprio, art. 70, parte final.",
+    "subject": "Direito Penal",
+    "topic": "Concurso de crimes",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 70.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 70"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 70",
+      "quote": "As penas aplicam-se, entretanto, cumulativamente, se a ação ou omissão é dolosa e os crimes concorrentes resultam de desígnios autônomos, consoante o disposto no artigo anterior."
+    }
+  },
+  {
+    "prompt": "No concurso material, quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes, aplicam-se cumulativamente as penas privativas de liberdade em que haja incorrido.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 69, caput.",
+    "subject": "Direito Penal",
+    "topic": "Concurso de crimes",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 69.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 69"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 69",
+      "quote": "Quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes, idênticos ou não, aplicam-se cumulativamente as penas privativas de liberdade em que haja incorrido."
+    }
+  },
+  {
+    "prompt": "A pena é agravada em relação ao agente que executa o crime, ou nele participa, mediante paga ou promessa de recompensa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 62, IV.",
+    "subject": "Direito Penal",
+    "topic": "Circunstâncias agravantes",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 62, IV.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 62, IV"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 62, IV",
+      "quote": "executa o crime, ou nele participa, mediante paga ou promessa de recompensa"
+    }
+  },
+  {
+    "prompt": "Na lesão corporal, o juiz pode reduzir a pena de um sexto a um terço se o agente comete o crime sob o domínio de violenta emoção, logo em seguida a injusta provocação da vítima.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 129, § 4º.",
+    "subject": "Direito Penal",
+    "topic": "Crimes contra a pessoa",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 129, § 4º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 129, § 4º"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 129, § 4º",
+      "quote": "Se o agente comete o crime impelido por motivo de relevante valor social ou moral ou sob o domínio de violenta emoção, logo em seguida a injusta provocação da vítima, o juiz pode reduzir a pena de um sexto a um terço."
+    }
+  },
+  {
+    "prompt": "Incorre na pena do roubo quem, logo depois de subtraída a coisa, emprega violência contra pessoa ou grave ameaça a fim de assegurar a impunidade do crime ou a detenção da coisa para si ou para terceiro.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o roubo impróprio, art. 157, § 1º.",
+    "subject": "Direito Penal",
+    "topic": "Crimes contra o patrimônio",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 157, § 1º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 157, § 1º"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 157, § 1º",
+      "quote": "Na mesma pena incorre quem, logo depois de subtraída a coisa, emprega violência contra pessoa ou grave ameaça, a fim de assegurar a impunidade do crime ou a detenção da coisa para si ou para terceiro."
+    }
+  },
+  {
+    "prompt": "O furto cometido mediante concurso de duas ou mais pessoas é qualificado, com pena de reclusão de 2 a 8 anos e multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 155, § 4º, IV.",
+    "subject": "Direito Penal",
+    "topic": "Crimes contra o patrimônio",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 155, § 4º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 155, § 4º"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 155, § 4º",
+      "quote": "A pena é de reclusão, de 2 (dois) a 8 (oito) anos, e multa, se o crime é cometido"
+    }
+  },
+  {
+    "prompt": "A receptação é punível ainda que seja desconhecido ou isento de pena o autor do crime de que proveio a coisa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 180, § 4º.",
+    "subject": "Direito Penal",
+    "topic": "Crimes contra o patrimônio",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 180, § 4º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 180, § 4º"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 180, § 4º",
+      "quote": "A receptação é punível, ainda que desconhecido ou isento de pena o autor do crime de que proveio a coisa."
+    }
+  },
+  {
+    "prompt": "Pratica peculato o funcionário público que se apropria de dinheiro, valor ou outro bem móvel, público ou particular, de que tem a posse em razão do cargo, ou o desvia em proveito próprio ou alheio.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 312, caput.",
+    "subject": "Direito Penal",
+    "topic": "Crimes contra a administração pública",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 312.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 312"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 312",
+      "quote": "Apropriar-se o funcionário público de dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que tem a posse em razão do cargo, ou desviá-lo, em proveito próprio ou alheio"
+    }
+  },
+  {
+    "prompt": "No peculato culposo, a reparação do dano, se anterior à sentença irrecorrível, extingue a punibilidade.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 312, § 3º.",
+    "subject": "Direito Penal",
+    "topic": "Crimes contra a administração pública",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 312, § 3º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 312, § 3º"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 312, § 3º",
+      "quote": "a reparação do dano, se precede à sentença irrecorrível, extingue a punibilidade; se lhe é posterior, reduz de metade a pena imposta"
+    }
+  },
+  {
+    "prompt": "Equipara-se a funcionário público, para fins penais, quem trabalha para empresa prestadora de serviço contratada para a execução de atividade típica da Administração Pública.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 327, § 1º.",
+    "subject": "Direito Penal",
+    "topic": "Crimes contra a administração pública",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 327, § 1º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 327, § 1º"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 327, § 1º",
+      "quote": "Equipara-se a funcionário público quem exerce cargo, emprego ou função em entidade paraestatal, e quem trabalha para empresa prestadora de serviço contratada ou conveniada para a execução de atividade típica da Administração Pública."
+    }
+  },
+  {
+    "prompt": "Configura desacato a conduta de desacatar funcionário público no exercício da função ou em razão dela.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 331.",
+    "subject": "Direito Penal",
+    "topic": "Crimes contra a administração pública",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 331.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 331"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 331",
+      "quote": "Desacatar funcionário público no exercício da função ou em razão dela"
+    }
+  },
+  {
+    "prompt": "Salvo disposição em contrário, pune-se a tentativa com a pena do crime consumado diminuída de um sexto a um terço.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a diminuição é de um a dois terços (art. 14, parágrafo único).",
+    "subject": "Direito Penal",
+    "topic": "Tentativa",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 14, parágrafo único.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 14, parágrafo único"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 14, parágrafo único",
+      "quote": "Salvo disposição em contrário, pune-se a tentativa com a pena correspondente ao crime consumado, diminuída de um a dois terços."
+    }
+  },
+  {
+    "prompt": "A pena do agente que, em virtude de perturbação de saúde mental, não era inteiramente capaz de entender o caráter ilícito do fato pode ser reduzida de um sexto a um terço.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a redução é de um a dois terços (art. 26, parágrafo único).",
+    "subject": "Direito Penal",
+    "topic": "Imputabilidade",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 26, parágrafo único.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 26, parágrafo único"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 26, parágrafo único",
+      "quote": "A pena pode ser reduzida de um a dois terços, se o agente, em virtude de perturbação de saúde mental ou por desenvolvimento mental incompleto ou retardado não era inteiramente capaz de entender o caráter ilícito do fato"
+    }
+  },
+  {
+    "prompt": "Se a participação no crime for de menor importância, a pena do partícipe pode ser diminuída de um terço até metade.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a diminuição é de um sexto a um terço (art. 29, § 1º).",
+    "subject": "Direito Penal",
+    "topic": "Concurso de pessoas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 29, § 1º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 29, § 1º"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 29, § 1º",
+      "quote": "Se a participação for de menor importância, a pena pode ser diminuída de um sexto a um terço."
+    }
+  },
+  {
+    "prompt": "As circunstâncias e condições de caráter pessoal comunicam-se sempre entre os coautores, mesmo quando não forem elementares do crime.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: não se comunicam, salvo quando elementares do crime (art. 30).",
+    "subject": "Direito Penal",
+    "topic": "Concurso de pessoas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 30.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 30"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 30",
+      "quote": "Não se comunicam as circunstâncias e as condições de caráter pessoal, salvo quando elementares do crime."
+    }
+  },
+  {
+    "prompt": "O condenado não reincidente, cuja pena seja superior a 4 anos e não exceda 8, poderá, desde o princípio, cumpri-la em regime aberto.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: nessa hipótese o regime inicial possível é o semiaberto (art. 33, § 2º, b).",
+    "subject": "Direito Penal",
+    "topic": "Penas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 33, § 2º, b.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 33, § 2º, b"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 33, § 2º, b",
+      "quote": "o condenado não reincidente, cuja pena seja superior a 4 (quatro) anos e não exceda a 8 (oito), poderá, desde o princípio, cumpri-la em regime semi-aberto"
+    }
+  },
+  {
+    "prompt": "É circunstância atenuante ser o agente maior de 70 anos na data do fato.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o critério é ser maior de 70 anos na data da sentença (art. 65, I).",
+    "subject": "Direito Penal",
+    "topic": "Circunstâncias atenuantes",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 65, I.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 65, I"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 65, I",
+      "quote": "ser o agente menor de 21 (vinte e um) anos, na data do fato, ou maior de 70 (setenta) anos, na data da sentença"
+    }
+  },
+  {
+    "prompt": "Atenua sempre a pena ter o agente cometido o crime sob coação a que não podia resistir.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a atenuante refere-se a coação a que podia resistir (art. 65, III, c).",
+    "subject": "Direito Penal",
+    "topic": "Circunstâncias atenuantes",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 65, III, c.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 65, III, c"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 65, III, c",
+      "quote": "cometido o crime sob coação a que podia resistir, ou em cumprimento de ordem de autoridade superior, ou sob a influência de violenta emoção, provocada por ato injusto da vítima"
+    }
+  },
+  {
+    "prompt": "No homicídio, o juiz pode reduzir a pena de um sexto até metade se o agente age impelido por motivo de relevante valor social ou moral.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a redução é de um sexto a um terço (art. 121, § 1º).",
+    "subject": "Direito Penal",
+    "topic": "Crimes contra a pessoa",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 121, § 1º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 121, § 1º"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 121, § 1º",
+      "quote": "o juiz pode reduzir a pena de um sexto a um terço"
+    }
+  },
+  {
+    "prompt": "Constitui lesão corporal de natureza grave a que resulta incapacidade para as ocupações habituais por mais de quinze dias.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o prazo legal é de mais de trinta dias (art. 129, § 1º, I).",
+    "subject": "Direito Penal",
+    "topic": "Crimes contra a pessoa",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 129, § 1º, I.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 129, § 1º, I"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 129, § 1º, I",
+      "quote": "Incapacidade para as ocupações habituais, por mais de trinta dias"
+    }
+  },
+  {
+    "prompt": "Na omissão de socorro, a pena é aumentada de metade se da omissão resulta lesão corporal de natureza grave e duplicada se resulta a morte.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: se resulta a morte a pena é triplicada (art. 135, parágrafo único).",
+    "subject": "Direito Penal",
+    "topic": "Crimes contra a pessoa",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 135, parágrafo único.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 135, parágrafo único"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 135, parágrafo único",
+      "quote": "A pena é aumentada de metade, se da omissão resulta lesão corporal de natureza grave, e triplicada, se resulta a morte."
+    }
+  },
+  {
+    "prompt": "Não responde pelo crime de calúnia quem, sabendo falsa a imputação, a propala ou divulga.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: incorre na mesma pena do caluniador (art. 138, § 1º).",
+    "subject": "Direito Penal",
+    "topic": "Crimes contra a pessoa",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 138, § 1º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 138, § 1º"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 138, § 1º",
+      "quote": "Na mesma pena incorre quem, sabendo falsa a imputação, a propala ou divulga."
+    }
+  },
+  {
+    "prompt": "O crime de sequestro ou cárcere privado tem a pena de reclusão de dois a cinco anos quando a privação da liberdade dura mais de trinta dias.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o prazo é de mais de quinze dias (art. 148, § 1º, III).",
+    "subject": "Direito Penal",
+    "topic": "Crimes contra a pessoa",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 148, § 1º, III.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 148, § 1º, III"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 148, § 1º, III",
+      "quote": "se a privação da liberdade dura mais de quinze dias"
+    }
+  },
+  {
+    "prompt": "O roubo caracteriza-se pela subtração de coisa móvel alheia mediante violência contra a coisa, sem necessidade de grave ameaça ou violência a pessoa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: exige grave ameaça ou violência a pessoa, ou redução à impossibilidade de resistência (art. 157).",
+    "subject": "Direito Penal",
+    "topic": "Crimes contra o patrimônio",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 157.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 157"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 157",
+      "quote": "Subtrair coisa móvel alheia, para si ou para outrem, mediante grave ameaça ou violência a pessoa, ou depois de havê-la, por qualquer meio, reduzido à impossibilidade de resistência"
+    }
+  },
+  {
+    "prompt": "No roubo, a pena aumenta-se de metade até dois terços se há o concurso de duas ou mais pessoas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o aumento é de 1/3 até metade (art. 157, § 2º).",
+    "subject": "Direito Penal",
+    "topic": "Crimes contra o patrimônio",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 157, § 2º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 157, § 2º"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 157, § 2º",
+      "quote": "A pena aumenta-se de 1/3 (um terço) até metade"
+    }
+  },
+  {
+    "prompt": "Se a extorsão é cometida mediante restrição da liberdade da vítima, necessária para obter a vantagem, a pena é de reclusão de 8 a 15 anos, além da multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a pena é de 6 a 12 anos (art. 158, § 3º).",
+    "subject": "Direito Penal",
+    "topic": "Crimes contra o patrimônio",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 158, § 3º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 158, § 3º"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 158, § 3º",
+      "quote": "Se o crime é cometido mediante a restrição da liberdade da vítima, e essa condição é necessária para a obtenção da vantagem econômica, a pena é de reclusão, de 6 (seis) a 12 (doze) anos, além da multa"
+    }
+  },
+  {
+    "prompt": "No estelionato, o juiz pode aplicar a pena conforme o art. 155, § 2º, quando o criminoso é reincidente e de pequeno valor o prejuízo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: exige-se que o criminoso seja primário (art. 171, § 1º).",
+    "subject": "Direito Penal",
+    "topic": "Crimes contra o patrimônio",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 171, § 1º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 171, § 1º"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 171, § 1º",
+      "quote": "Se o criminoso é primário, e é de pequeno valor o prejuízo, o juiz pode aplicar a pena conforme o disposto no art. 155, § 2º."
+    }
+  },
+  {
+    "prompt": "Para a receptação qualificada, não se equipara à atividade comercial o comércio clandestino exercido em residência.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: equipara-se, inclusive o exercício em residência (art. 180, § 2º).",
+    "subject": "Direito Penal",
+    "topic": "Crimes contra o patrimônio",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 180, § 2º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 180, § 2º"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 180, § 2º",
+      "quote": "Equipara-se à atividade comercial, para efeito do parágrafo anterior, qualquer forma de comércio irregular ou clandestino, inclusive o exercício em residência."
+    }
+  },
+  {
+    "prompt": "Configura associação criminosa a união de duas ou mais pessoas com o fim específico de cometer crimes.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: exige três ou mais pessoas (art. 288).",
+    "subject": "Direito Penal",
+    "topic": "Crimes contra a paz pública",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 288.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 288"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 288",
+      "quote": "Associarem-se 3 (três) ou mais pessoas, para o fim específico de cometer crimes"
+    }
+  },
+  {
+    "prompt": "Pratica concussão o funcionário público que solicita vantagem indevida, ainda que fora da função, em razão dela.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a concussão é exigir; solicitar configura corrupção passiva (arts. 316 e 317).",
+    "subject": "Direito Penal",
+    "topic": "Crimes contra a administração pública",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 316.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 316"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 316",
+      "quote": "Exigir, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida"
+    }
+  },
+  {
+    "prompt": "Pratica desobediência quem desobedece a ordem de funcionário público, ainda que manifestamente ilegal.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o tipo exige ordem legal (art. 330).",
+    "subject": "Direito Penal",
+    "topic": "Crimes contra a administração pública",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Decreto-Lei 2.848/1940 (Código Penal), art. 330.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CP",
+      "art. 330"
+    ],
+    "law_ref": {
+      "law": "cp",
+      "article": "art. 330",
+      "quote": "Desobedecer a ordem legal de funcionário público"
+    }
+  }
+]
