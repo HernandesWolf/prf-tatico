@@ -13,6 +13,9 @@ import { useTheme } from "@/lib/theme";
 
 type AuthMode = "login" | "signup" | "forgot";
 
+// Google OAuth remains hidden until provider credentials are configured in Supabase.
+const GOOGLE_OAUTH_ENABLED = false;
+
 export const Route = createFileRoute("/auth")({
   validateSearch: (search: Record<string, unknown>) => ({
     mode: (search["mode"] === "signup" || search["mode"] === "forgot"
@@ -233,7 +236,7 @@ function AuthPage() {
                 </p>
               </div>
 
-              {mode !== "forgot" && (
+              {GOOGLE_OAUTH_ENABLED && mode !== "forgot" && (
                 <div className="mt-6 space-y-2.5">
                   <Button
                     type="button"
