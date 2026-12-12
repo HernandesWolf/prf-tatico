@@ -13,7 +13,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "catalog:check-links": "node scripts/check-catalog-links.mjs",
-    "db:migrate": "drizzle-kit migrate"
+    "db:migrate": "drizzle-kit migrate",
+    "content:check-drafts": "node scripts/check-question-drafts.mjs"
   },
   "overrides": {
     "rolldown": "1.2.1",
