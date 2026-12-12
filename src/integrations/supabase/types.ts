@@ -208,6 +208,53 @@ export type Database = {
           },
         ]
       }
+      essay_attempts: {
+        Row: {
+          body: string
+          created_at: string
+          duration_seconds: number
+          id: string
+          rubric: Json
+          theme_id: string
+          theme_title: string
+          updated_at: string
+          user_id: string
+          word_count: number
+        }
+        Insert: {
+          body: string
+          created_at?: string
+          duration_seconds?: number
+          id?: string
+          rubric?: Json
+          theme_id: string
+          theme_title: string
+          updated_at?: string
+          user_id: string
+          word_count?: number
+        }
+        Update: {
+          body?: string
+          created_at?: string
+          duration_seconds?: number
+          id?: string
+          rubric?: Json
+          theme_id?: string
+          theme_title?: string
+          updated_at?: string
+          user_id?: string
+          word_count?: number
+        }
+        Relationships: [
+          {
+            foreignKeyName: "essay_attempts_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       practice_questions: {
         Row: { answer_key_version:number; board:string; correct_index:number; created_at:string; created_by:string|null; difficulty:string; edital_code:string; edital_item_id:string|null; editorial_status:string; exam_year:number|null; explanation:string; id:string; license_name:string|null; options:string[]; origin_type:string; prompt:string; question_type:string; retired_at:string|null; reviewed_at:string|null; reviewed_by:string|null; rights:string; rights_evidence:string|null; source:string; source_url:string|null; subject:string; tags:string[]; topic:string; updated_at:string; user_id:string|null }
         Insert: { answer_key_version?:number; board?:string; correct_index:number; created_at?:string; created_by?:string|null; difficulty?:string; edital_code?:string; edital_item_id?:string|null; editorial_status?:string; exam_year?:number|null; explanation?:string; id?:string; license_name?:string|null; options:string[]; origin_type?:string; prompt:string; question_type?:string; retired_at?:string|null; reviewed_at?:string|null; reviewed_by?:string|null; rights:string; rights_evidence?:string|null; source:string; source_url?:string|null; subject:string; tags?:string[]; topic?:string; updated_at?:string; user_id?:string|null }
