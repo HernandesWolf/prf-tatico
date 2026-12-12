@@ -15,6 +15,7 @@ import {
 } from "@/components/ui/alert-dialog";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { PrintButton } from "@/components/PrintButton";
 import { examSheetOverviewQueryOptions, examSheetStatusQueryOptions } from "@/lib/exam-sheets-queries";
 import { submitExamSheet } from "@/lib/exam-sheets.functions";
 import {
@@ -72,6 +73,7 @@ export function AnswerSheetPage() {
           Abra o caderno oficial, marque Certo ou Errado aqui e receba a correção pelo gabarito
           revisado, com a nota por disciplina. Tudo fica no seu histórico.
         </p>
+        <PrintButton label="Imprimir folha / PDF" />
       </header>
 
       {!overview.sessions.length ? (
