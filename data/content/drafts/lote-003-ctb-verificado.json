@@ -1,0 +1,1322 @@
+[
+  {
+    "prompt": "O condutor que pretenda ultrapassar veículo de transporte coletivo parado para embarque ou desembarque de passageiros deve reduzir a velocidade, com atenção redobrada, ou parar o veículo, visando à segurança dos pedestres.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 31 determina reduzir a velocidade, dirigindo com atenção redobrada, ou parar o veículo, com vistas à segurança dos pedestres.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Ultrapassagem",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 31.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 31"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 31",
+      "quote": "deverá reduzir a velocidade, dirigindo com atenção redobrada ou parar o veículo com vistas à segurança dos pedestres."
+    }
+  },
+  {
+    "prompt": "Nas interseções e suas proximidades, é permitida a ultrapassagem, desde que o condutor sinalize previamente a manobra com a luz indicadora de direção.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 33 estabelece que, nas interseções e suas proximidades, o condutor não poderá efetuar ultrapassagem.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Ultrapassagem",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 33.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 33"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 33",
+      "quote": "Nas interseções e suas proximidades, o condutor não poderá efetuar ultrapassagem."
+    }
+  },
+  {
+    "prompt": "Mesmo que a indicação luminosa do semáforo lhe seja favorável, o condutor não pode entrar em interseção se houver possibilidade de ser obrigado a imobilizar o veículo na área do cruzamento.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 45, que proíbe a entrada em interseção quando houver possibilidade de imobilização na área do cruzamento, obstruindo o trânsito transversal.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Normas gerais de circulação",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 45.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 45"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 45",
+      "quote": "nenhum condutor pode entrar em uma interseção se houver possibilidade de ser obrigado a imobilizar o veículo na área do cruzamento"
+    }
+  },
+  {
+    "prompt": "Crianças com idade inferior a 10 anos que não tenham atingido 1,60 m de altura devem ser transportadas nos bancos traseiros, em dispositivo de retenção adequado, salvo exceções regulamentadas pelo Contran.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a altura prevista no art. 64 é de 1,45 m, e não 1,60 m.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Transporte de crianças",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 64.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 64"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 64",
+      "quote": "As crianças com idade inferior a 10 (dez) anos que não tenham atingido 1,45 m (um metro e quarenta e cinco centímetros) de altura devem ser transportadas nos bancos traseiros"
+    }
+  },
+  {
+    "prompt": "Os pedestres que atravessam a via sobre as faixas a eles destinadas têm prioridade de passagem, exceto nos locais com sinalização semafórica, onde devem ser respeitadas as disposições do Código.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 70, que ressalva os locais com sinalização semafórica.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Pedestres",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 70.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 70"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 70",
+      "quote": "Os pedestres que estiverem atravessando a via sobre as faixas delimitadas para esse fim terão prioridade de passagem, exceto nos locais com sinalização semafórica"
+    }
+  },
+  {
+    "prompt": "Na ordem de prevalência da sinalização, as indicações do semáforo prevalecem sobre as ordens do agente de trânsito.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pelo art. 89, as ordens do agente de trânsito prevalecem sobre as normas de circulação e outros sinais, e o semáforo prevalece sobre os demais sinais.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Sinalização",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 89.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 89"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 89",
+      "quote": "as ordens do agente de trânsito sobre as normas de circulação e outros sinais;"
+    }
+  },
+  {
+    "prompt": "Não serão aplicadas as sanções previstas no Código por inobservância à sinalização quando esta for insuficiente ou incorreta.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 90.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Sinalização",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 90.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 90"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 90",
+      "quote": "Não serão aplicadas as sanções previstas neste Código por inobservância à sinalização quando esta for insuficiente ou incorreta."
+    }
+  },
+  {
+    "prompt": "Onde não existir sinalização regulamentadora, a velocidade máxima nas vias locais urbanas é de quarenta quilômetros por hora.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: nas vias locais urbanas, sem sinalização, a velocidade máxima é de trinta quilômetros por hora (art. 61, § 1º).",
+    "subject": "Legislação de Trânsito",
+    "topic": "Velocidade",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 61.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 61"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 61",
+      "quote": "trinta quilômetros por hora, nas vias locais;"
+    }
+  },
+  {
+    "prompt": "Onde não existir sinalização regulamentadora, a velocidade máxima em rodovias de pista dupla é de 110 km/h para automóveis, camionetas, caminhonetes e motocicletas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 61, § 1º, II, a, 1.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Velocidade",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 61.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 61"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 61",
+      "quote": "110 km/h (cento e dez quilômetros por hora) para automóveis, camionetas, caminhonetes e motocicletas"
+    }
+  },
+  {
+    "prompt": "Para habilitar-se na categoria D, o candidato deve estar habilitado há no mínimo dois anos na categoria B ou há no mínimo um ano na categoria C.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 145, II, a.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Habilitação",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 145.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 145"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 145",
+      "quote": "no mínimo há dois anos na categoria B, ou no mínimo há um ano na categoria C, quando pretender habilitar-se na categoria D; e"
+    }
+  },
+  {
+    "prompt": "Para habilitar-se na categoria C, o condutor deve estar habilitado há no mínimo dois anos na categoria B e não ter cometido mais de uma infração gravíssima nos últimos doze meses.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 143, § 1º, exige habilitação há no mínimo 1 (um) ano na categoria B, e não dois anos.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Habilitação",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 143.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 143"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 143",
+      "quote": "Para habilitar-se na categoria C, o condutor deverá estar habilitado no mínimo há 1 (um) ano na categoria B e não ter cometido mais de uma infração gravíssima nos últimos 12 (doze) meses."
+    }
+  },
+  {
+    "prompt": "O condutor de veículo destinado à condução de escolares não pode ter cometido mais de uma infração gravíssima nos últimos doze meses.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 138, IV.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Transporte de escolares",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 138.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 138"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 138",
+      "quote": "não ter cometido mais de uma infração gravíssima nos 12 (doze) últimos meses;"
+    }
+  },
+  {
+    "prompt": "Para circular, o veículo especialmente destinado à condução coletiva de escolares deve ser submetido a inspeção anual para verificação dos equipamentos obrigatórios e de segurança.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 136, II, exige inspeção semestral.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Transporte de escolares",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 136.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 136"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 136",
+      "quote": "inspeção semestral para verificação dos equipamentos obrigatórios e de segurança;"
+    }
+  },
+  {
+    "prompt": "Os veículos destinados à formação de condutores são identificados por faixa amarela de quarenta centímetros de largura, com a inscrição AUTO-ESCOLA na cor preta.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a faixa amarela tem vinte centímetros de largura (art. 154).",
+    "subject": "Legislação de Trânsito",
+    "topic": "Formação de condutores",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 154.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 154"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 154",
+      "quote": "identificados por uma faixa amarela, de vinte centímetros de largura, pintada ao longo da carroçaria, à meia altura, com a inscrição AUTO-ESCOLA na cor preta"
+    }
+  },
+  {
+    "prompt": "Além do aprendiz e do instrutor, o veículo utilizado na aprendizagem pode conduzir apenas mais um acompanhante.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 158, § 1º.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Formação de condutores",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 158.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 158"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 158",
+      "quote": "Além do aprendiz e do instrutor, o veículo utilizado na aprendizagem poderá conduzir apenas mais um acompanhante."
+    }
+  },
+  {
+    "prompt": "Os passageiros de motocicletas podem ser transportados em assento suplementar localizado à frente do condutor.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 55 prevê carro lateral acoplado ou assento suplementar atrás do condutor.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Motocicletas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 55.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 55"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 55",
+      "quote": "em carro lateral acoplado aos veículos ou em assento suplementar atrás do condutor;"
+    }
+  },
+  {
+    "prompt": "A infração de natureza gravíssima é punida com multa no valor de R$ 195,23.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a multa gravíssima é de R$ 293,47; R$ 195,23 corresponde à infração grave (art. 258).",
+    "subject": "Legislação de Trânsito",
+    "topic": "Penalidades",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 258.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 258"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 258",
+      "quote": "infração de natureza gravíssima, punida com multa no valor de R$ 293,47 (duzentos e noventa e três reais e quarenta e sete centavos)"
+    }
+  },
+  {
+    "prompt": "O condutor que atingir, no período de doze meses, vinte pontos na carteira, constando duas ou mais infrações gravíssimas, sujeita-se à suspensão do direito de dirigir.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 261, I, a.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Pontuação e suspensão",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 261.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 261"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 261",
+      "quote": "20 (vinte) pontos, caso constem 2 (duas) ou mais infrações gravíssimas na pontuação;"
+    }
+  },
+  {
+    "prompt": "A suspensão do direito de dirigir por pontuação tem prazo de seis meses a um ano e, em caso de reincidência no período de doze meses, de oito meses a dois anos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 261, § 1º, I.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Pontuação e suspensão",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 261.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 261"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 261",
+      "quote": "de 6 (seis) meses a 1 (um) ano e, no caso de reincidência no período de 12 (doze) meses, de 8 (oito) meses a 2 (dois) anos;"
+    }
+  },
+  {
+    "prompt": "Decorridos cinco anos da cassação da CNH, o infrator poderá requerer sua reabilitação, submetendo-se a todos os exames necessários à habilitação.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o prazo para requerer a reabilitação é de dois anos (art. 263, § 2º).",
+    "subject": "Legislação de Trânsito",
+    "topic": "Cassação",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 263.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 263"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 263",
+      "quote": "Decorridos dois anos da cassação da Carteira Nacional de Habilitação, o infrator poderá requerer sua reabilitação"
+    }
+  },
+  {
+    "prompt": "A cassação do documento de habilitação ocorre quando, suspenso o direito de dirigir, o infrator conduzir qualquer veículo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 263, I.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Cassação",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 263.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 263"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 263",
+      "quote": "quando, suspenso o direito de dirigir, o infrator conduzir qualquer veículo;"
+    }
+  },
+  {
+    "prompt": "A penalidade de advertência por escrito é imposta à infração leve ou média passível de multa quando o infrator não tenha cometido outra infração nos últimos vinte e quatro meses.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o prazo do art. 267 é de 12 (doze) meses.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Penalidades",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 267.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 267"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 267",
+      "quote": "caso o infrator não tenha cometido nenhuma outra infração nos últimos 12 (doze) meses."
+    }
+  },
+  {
+    "prompt": "O infrator pode ser submetido a curso de reciclagem, a qualquer tempo, se for constatado que está colocando em risco a segurança do trânsito.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 268, V.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Reciclagem",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 268.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 268"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 268",
+      "quote": "a qualquer tempo, se for constatado que o condutor está colocando em risco a segurança do trânsito;"
+    }
+  },
+  {
+    "prompt": "As medidas administrativas previstas no Código substituem as penalidades por infração, possuindo caráter alternativo a estas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: as medidas não elidem a aplicação das penalidades e têm caráter complementar (art. 269, § 2º).",
+    "subject": "Legislação de Trânsito",
+    "topic": "Medidas administrativas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 269.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 269"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 269",
+      "quote": "As medidas administrativas previstas neste artigo não elidem a aplicação das penalidades impostas por infrações estabelecidas neste Código, possuindo caráter complementar a estas."
+    }
+  },
+  {
+    "prompt": "Na retenção do veículo, não se apresentando condutor habilitado no local da infração, o veículo será removido a depósito.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 270, § 4º.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Medidas administrativas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 270.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 270"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 270",
+      "quote": "Não se apresentando condutor habilitado no local da infração, o veículo será removido a depósito"
+    }
+  },
+  {
+    "prompt": "Se o proprietário ou condutor não estiver presente na remoção do veículo, a autoridade deve expedir a notificação das providências para restituição no prazo de trinta dias contado da remoção.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o prazo é de 10 (dez) dias (art. 271, § 6º).",
+    "subject": "Legislação de Trânsito",
+    "topic": "Medidas administrativas",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 271.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 271"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 271",
+      "quote": "a autoridade de trânsito, no prazo de 10 (dez) dias contado da data da remoção, deverá expedir ao proprietário a notificação prevista no § 5º"
+    }
+  },
+  {
+    "prompt": "Em sinistro com vítima envolvendo veículo com registrador instantâneo de velocidade e tempo, somente o perito oficial encarregado do levantamento pericial pode retirar o disco ou a unidade armazenadora.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 279.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Medidas administrativas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 279.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 279"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 279",
+      "quote": "somente o perito oficial encarregado do levantamento pericial poderá retirar o disco ou unidade armazenadora do registro"
+    }
+  },
+  {
+    "prompt": "A suspensão ou proibição de se obter a permissão ou a habilitação para dirigir, como penalidade criminal, tem duração de seis meses a dez anos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a duração é de dois meses a cinco anos (art. 293).",
+    "subject": "Legislação de Trânsito",
+    "topic": "Crimes de trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 293.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 293"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 293",
+      "quote": "A penalidade de suspensão ou de proibição de se obter a permissão ou a habilitação, para dirigir veículo automotor, tem a duração de dois meses a cinco anos."
+    }
+  },
+  {
+    "prompt": "Ao condutor de veículo envolvido em sinistro com vítima que preste pronto e integral socorro não se impõe prisão em flagrante nem se exige fiança.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 301.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Crimes de trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 301.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 301"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 301",
+      "quote": "não se imporá a prisão em flagrante nem se exigirá fiança, se prestar pronto e integral socorro àquela."
+    }
+  },
+  {
+    "prompt": "A pena do homicídio culposo na direção de veículo automotor é de reclusão de dois a quatro anos, sem prejuízo da suspensão ou proibição de obter a habilitação.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a pena do art. 302, caput, é de detenção, de dois a quatro anos.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Crimes de trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 302.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 302"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 302",
+      "quote": "Penas - detenção, de dois a quatro anos, e suspensão ou proibição de se obter a permissão ou a habilitação para dirigir veículo automotor."
+    }
+  },
+  {
+    "prompt": "Se o agente de homicídio culposo conduz o veículo sob influência de álcool ou outra substância psicoativa que determine dependência, a pena é de reclusão de cinco a oito anos, além da suspensão ou proibição de obter a habilitação.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 302, § 3º.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Crimes de trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 302.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 302"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 302",
+      "quote": "Penas - reclusão, de cinco a oito anos, e suspensão ou proibição do direito de se obter a permissão ou a habilitação para dirigir veículo automotor."
+    }
+  },
+  {
+    "prompt": "A lesão corporal culposa na direção de veículo automotor é punida com detenção de um a três anos e suspensão ou proibição de obter a habilitação.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a pena é de detenção de seis meses a dois anos (art. 303, caput).",
+    "subject": "Legislação de Trânsito",
+    "topic": "Crimes de trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 303.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 303"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 303",
+      "quote": "Penas - detenção, de seis meses a dois anos e suspensão ou proibição de se obter a permissão ou a habilitação para dirigir veículo automotor."
+    }
+  },
+  {
+    "prompt": "Incide nas penas do crime de omissão de socorro o condutor do veículo ainda que sua omissão seja suprida por terceiros ou que se trate de vítima com morte instantânea ou com ferimentos leves.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 304, parágrafo único.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Crimes de trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 304.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 304"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 304",
+      "quote": "Incide nas penas previstas neste artigo o condutor do veículo, ainda que a sua omissão seja suprida por terceiros ou que se trate de vítima com morte instantânea ou com ferimentos leves."
+    }
+  },
+  {
+    "prompt": "O crime de conduzir veículo com capacidade psicomotora alterada por álcool pode ser constatado por concentração igual ou superior a 6 decigramas de álcool por litro de sangue ou a 0,6 miligrama por litro de ar alveolar.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o limite no ar alveolar é de 0,3 miligrama por litro (art. 306, § 1º, I).",
+    "subject": "Legislação de Trânsito",
+    "topic": "Embriaguez ao volante",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 306.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 306"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 306",
+      "quote": "concentração igual ou superior a 6 decigramas de álcool por litro de sangue ou igual ou superior a 0,3 miligrama de álcool por litro de ar alveolar"
+    }
+  },
+  {
+    "prompt": "A verificação da alteração da capacidade psicomotora pode ser obtida por teste de alcoolemia ou toxicológico, exame clínico, perícia, vídeo, prova testemunhal ou outros meios de prova admitidos, observado o direito à contraprova.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 306, § 2º.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Embriaguez ao volante",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 306.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 306"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 306",
+      "quote": "A verificação do disposto neste artigo poderá ser obtida mediante teste de alcoolemia ou toxicológico, exame clínico, perícia, vídeo, prova testemunhal ou outros meios de prova em direito admitidos"
+    }
+  },
+  {
+    "prompt": "Violar a suspensão ou a proibição de se obter a habilitação é crime punido com detenção de um a três anos, sem multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a pena é detenção de seis meses a um ano e multa, com nova imposição de idêntico prazo de suspensão (art. 307).",
+    "subject": "Legislação de Trânsito",
+    "topic": "Crimes de trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 307.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 307"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 307",
+      "quote": "Penas - detenção, de seis meses a um ano e multa, com nova imposição adicional de idêntico prazo de suspensão ou de proibição."
+    }
+  },
+  {
+    "prompt": "Se da participação em racha resultar morte e as circunstâncias demonstrarem que o agente não quis o resultado nem assumiu o risco de produzi-lo, a pena privativa de liberdade é de reclusão de cinco a dez anos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 308, § 2º.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Crimes de trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 308.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 308"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 308",
+      "quote": "Se da prática do crime previsto no caput resultar morte, e as circunstâncias demonstrarem que o agente não quis o resultado nem assumiu o risco de produzi-lo, a pena privativa de liberdade é de reclusão de 5 (cinco) a 10 (dez) anos"
+    }
+  },
+  {
+    "prompt": "O crime de dirigir sem habilitação se configura independentemente de a conduta gerar perigo de dano.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 309 exige que a conduta gere perigo de dano.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Crimes de trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 309.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 309"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 309",
+      "quote": "Dirigir veículo automotor, em via pública, sem a devida Permissão para Dirigir ou Habilitação ou, ainda, se cassado o direito de dirigir, gerando perigo de dano"
+    }
+  },
+  {
+    "prompt": "Disputar corrida é infração gravíssima com penalidade de multa (dez vezes), suspensão do direito de dirigir e apreensão do veículo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 173.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Infrações",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 173.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 173"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 173",
+      "quote": "Penalidade - multa (dez vezes), suspensão do direito de dirigir e apreensão do veículo;"
+    }
+  },
+  {
+    "prompt": "Transpor sem autorização bloqueio viário policial sujeita o infrator a multa e apreensão do veículo, sem a penalidade de suspensão do direito de dirigir.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 210 prevê multa, apreensão do veículo e suspensão do direito de dirigir.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Infrações",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 210.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 210"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 210",
+      "quote": "Penalidade - multa, apreensão do veículo e suspensão do direito de dirigir;"
+    }
+  }
+]
