@@ -44,7 +44,7 @@ for (const file of files) {
     if (typeof question.prompt !== "string" || !question.prompt.trim()) {
       fail(file, index, "enunciado vazio.");
     } else {
-      const normalized = question.prompt.trim().toLocaleLowerCase("pt-BR").replace(/\\s+/g, " ");
+      const normalized = question.prompt.trim().toLocaleLowerCase("pt-BR").replace(/\s+/g, " ");
       if (seen.has(normalized)) {
         fail(file, index, `enunciado duplicado com ${seen.get(normalized)}.`);
       } else {
