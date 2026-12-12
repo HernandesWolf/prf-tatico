@@ -13,6 +13,7 @@ import { questionActivityQueryOptions, questionCatalogPageQueryOptions } from '@
 import type { PracticeQuestionCatalogItem } from '@/lib/pedagogy.functions';
 import { CardForm } from './StudyForms';
 import { StudyHeader, StudyMetrics, StudySelect, EmptyStudy, formatStudyDate } from './StudyShared';
+import { PrintButton } from '@/components/PrintButton';
 import { cn } from '@/lib/utils';
 
 export function QuestionsStudy(){
@@ -69,7 +70,7 @@ export function QuestionsStudy(){
  const boardOptions=[{value:'all',label:'Todas'},...(facets?.boards??[]).map(v=>({value:v,label:v}))];
  const yearOptions=[{value:'all',label:'Todos'},...(facets?.years??[]).map(v=>({value:String(v),label:String(v)}))];
  return <div className="space-y-5">
-  <StudyHeader title="Banco de Questões" active="/questoes"/>
+  <StudyHeader title="Banco de Questões" active="/questoes"><PrintButton label="Imprimir caderno / PDF" /></StudyHeader>
   <StudyMetrics/>
   <section className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
    <div className="space-y-1.5"><label className="text-xs text-muted-foreground" htmlFor="question-search">Buscar enunciado, tema ou tag</label><Input id="question-search" value={search} onChange={e=>setSearch(e.target.value)}/></div>
