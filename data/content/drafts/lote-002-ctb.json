@@ -1,0 +1,450 @@
+[
+  {
+    "prompt": "A circulação de veículos nas vias deve ocorrer, em regra, pelo lado direito da via, salvo exceções sinalizadas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: CTB, art. 29, I: a circulação far-se-á pelo lado direito da via, admitidas exceções sinalizadas.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Circulação e conduta",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO. Fundamento: Lei 9.503/1997 (CTB), art. 29, I.",
+    "source_url": "https://planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; fundamento em lei (domínio público). Pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho",
+      "CTB",
+      "art. 29, I"
+    ]
+  },
+  {
+    "prompt": "O condutor de veículo precisa ter domínio do veículo apenas em situações de risco, como em vias com tráfego intenso.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: CTB, art. 28: o condutor deve, a todo momento, ter domínio de seu veículo e dirigir com atenção e cuidados necessários à segurança. Não é só em situações de risco.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Circulação e conduta",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO. Fundamento: Lei 9.503/1997 (CTB), art. 28.",
+    "source_url": "https://planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; fundamento em lei (domínio público). Pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho",
+      "CTB",
+      "art. 28"
+    ]
+  },
+  {
+    "prompt": "De acordo com o CTB, os veículos de maior porte são sempre responsáveis pela segurança dos menores, e os motorizados, pela dos não motorizados.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: CTB, art. 29, §2º: os veículos de maior porte serão sempre responsáveis pela segurança dos menores, os motorizados pelos não motorizados, e juntos pela incolumidade dos pedestres.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Circulação e conduta",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO. Fundamento: Lei 9.503/1997 (CTB), art. 29, §2º.",
+    "source_url": "https://planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; fundamento em lei (domínio público). Pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho",
+      "CTB",
+      "art. 29, §2º"
+    ]
+  },
+  {
+    "prompt": "Antes de iniciar qualquer manobra, o condutor deve certificar-se de que pode fazê-la sem perigo para os demais usuários da via.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: CTB, art. 34: antes de iniciar qualquer manobra o condutor deverá certificar-se de que pode fazê-lo sem perigo para os que o seguem, precedem ou vão cruzar com ele, considerando sua posição, sua direção e sua velocidade.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Circulação e conduta",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO. Fundamento: Lei 9.503/1997 (CTB), art. 34.",
+    "source_url": "https://planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; fundamento em lei (domínio público). Pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho",
+      "CTB",
+      "art. 34"
+    ]
+  },
+  {
+    "prompt": "Ao aproximar-se de um cruzamento, o condutor deve ter prudência especial e transitar em velocidade moderada, de modo a poder deter o veículo com segurança.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: CTB, art. 44: ao aproximar-se de qualquer cruzamento, o condutor deve demonstrar prudência especial, transitando em velocidade moderada, de forma que possa deter seu veículo com segurança para dar passagem a pedestres e a outros veículos que tenham o direito de preferência.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Circulação e conduta",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO. Fundamento: Lei 9.503/1997 (CTB), art. 44.",
+    "source_url": "https://planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; fundamento em lei (domínio público). Pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho",
+      "CTB",
+      "art. 44"
+    ]
+  },
+  {
+    "prompt": "Dirigir sob a influência de álcool configura infração gravíssima, com multa e suspensão do direito de dirigir por 12 meses.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: CTB, art. 165: infração gravíssima; penalidade de multa (dez vezes) e suspensão do direito de dirigir por 12 meses; medidas administrativas de recolhimento do documento de habilitação e retenção do veículo.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Infrações e penalidades",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO. Fundamento: Lei 9.503/1997 (CTB), art. 165.",
+    "source_url": "https://planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; fundamento em lei (domínio público). Pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho",
+      "CTB",
+      "art. 165"
+    ]
+  },
+  {
+    "prompt": "A multa do art. 165 (condução sob influência de álcool) é aplicada em dobro no caso de reincidência no período de 12 meses.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: CTB, art. 165, parágrafo único: em caso de reincidência no período de até 12 meses, aplica-se multa em dobro.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Infrações e penalidades",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO. Fundamento: Lei 9.503/1997 (CTB), art. 165, parágrafo único.",
+    "source_url": "https://planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; fundamento em lei (domínio público). Pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho",
+      "CTB",
+      "art. 165, parágrafo único"
+    ]
+  },
+  {
+    "prompt": "A recusa do condutor a se submeter a teste, exame clínico ou perícia que permita certificar influência de álcool constitui infração apenas média.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: CTB, art. 165-A: a recusa é infração gravíssima, com multa (dez vezes), suspensão do direito de dirigir por 12 meses, recolhimento do documento de habilitação e retenção do veículo.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Infrações e penalidades",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO. Fundamento: Lei 9.503/1997 (CTB), art. 165-A.",
+    "source_url": "https://planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; fundamento em lei (domínio público). Pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho",
+      "CTB",
+      "art. 165-A"
+    ]
+  },
+  {
+    "prompt": "Transitar em velocidade superior à máxima permitida em até 20% é infração de natureza média.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: CTB, art. 218, I: transitar em velocidade superior à máxima em até 20%: infração média, penalidade de multa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Infrações e penalidades",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO. Fundamento: Lei 9.503/1997 (CTB), art. 218, I.",
+    "source_url": "https://planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; fundamento em lei (domínio público). Pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho",
+      "CTB",
+      "art. 218, I"
+    ]
+  },
+  {
+    "prompt": "Transitar em velocidade superior à máxima permitida em mais de 20% e até 50% é infração gravíssima.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: CTB, art. 218, II: acima de 20% até 50% é infração grave. A gravíssima, com multa (três vezes) e suspensão do direito de dirigir, é a do inciso III (mais de 50%).",
+    "subject": "Legislação de Trânsito",
+    "topic": "Infrações e penalidades",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO. Fundamento: Lei 9.503/1997 (CTB), art. 218, II.",
+    "source_url": "https://planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; fundamento em lei (domínio público). Pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho",
+      "CTB",
+      "art. 218, II"
+    ]
+  },
+  {
+    "prompt": "Transitar em velocidade superior à máxima permitida em mais de 50% é infração gravíssima, com multa e suspensão do direito de dirigir.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: CTB, art. 218, III: mais de 50% acima do limite: infração gravíssima, multa (três vezes) e suspensão do direito de dirigir.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Infrações e penalidades",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO. Fundamento: Lei 9.503/1997 (CTB), art. 218, III.",
+    "source_url": "https://planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; fundamento em lei (domínio público). Pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho",
+      "CTB",
+      "art. 218, III"
+    ]
+  },
+  {
+    "prompt": "Dirigir veículo com apenas uma das mãos no volante, fora das exceções legais, é infração de natureza média.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: CTB, art. 252, V: dirigir com apenas uma das mãos, exceto para mudança de marchas, ou em sinais regulamentares de braço, ou acionamento de equipamentos e acessórios do veículo: infração média, multa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Infrações e penalidades",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO. Fundamento: Lei 9.503/1997 (CTB), art. 252, V.",
+    "source_url": "https://planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; fundamento em lei (domínio público). Pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho",
+      "CTB",
+      "art. 252, V"
+    ]
+  },
+  {
+    "prompt": "Dirigir veículo sem possuir CNH, Permissão para Dirigir ou Autorização para Conduzir Ciclomotor é infração gravíssima.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: CTB, art. 162, I: infração gravíssima, multa (três vezes) e retenção do veículo até a apresentação de condutor habilitado.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Habilitação",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO. Fundamento: Lei 9.503/1997 (CTB), art. 162, I.",
+    "source_url": "https://planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; fundamento em lei (domínio público). Pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho",
+      "CTB",
+      "art. 162, I"
+    ]
+  },
+  {
+    "prompt": "Dirigir veículo com a habilitação cassada ou suspensa é infração leve, sujeita apenas a advertência.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: CTB, art. 162, II: dirigir com a habilitação cassada ou com suspensão do direito de dirigir é infração gravíssima, com multa (três vezes), recolhimento do documento e retenção do veículo.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Habilitação",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO. Fundamento: Lei 9.503/1997 (CTB), art. 162, II.",
+    "source_url": "https://planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; fundamento em lei (domínio público). Pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho",
+      "CTB",
+      "art. 162, II"
+    ]
+  },
+  {
+    "prompt": "Dirigir veículo com categoria de habilitação diferente da exigida para o veículo é infração gravíssima.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: CTB, art. 162, III: infração gravíssima, multa (duas vezes) e retenção do veículo até a apresentação de condutor habilitado.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Habilitação",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO. Fundamento: Lei 9.503/1997 (CTB), art. 162, III.",
+    "source_url": "https://planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; fundamento em lei (domínio público). Pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho",
+      "CTB",
+      "art. 162, III"
+    ]
+  },
+  {
+    "prompt": "O condutor condenado por delito de trânsito deve submeter-se a novos exames para voltar a dirigir, conforme normas do Contran.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: CTB, art. 160: o condutor condenado por delito de trânsito deverá ser submetido a novos exames para que possa voltar a dirigir, de acordo com as normas estabelecidas pelo Contran, independentemente do reconhecimento da prescrição.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Habilitação",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "Estilo Cebraspe (inédita)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA para o PRF TÁTICO. Fundamento: Lei 9.503/1997 (CTB), art. 160.",
+    "source_url": "https://planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Texto inédito gerado com IA; fundamento em lei (domínio público). Pendente de revisão humana.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "rascunho",
+      "CTB",
+      "art. 160"
+    ]
+  }
+]
