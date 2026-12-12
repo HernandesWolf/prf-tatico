@@ -5,6 +5,7 @@ import { ChevronLeft, ChevronRight, Clock, Flag, Play } from "lucide-react";
 import { toast } from "sonner";
 import { z } from "zod";
 import { Button } from "@/components/ui/button";
+import { PrintButton } from "@/components/PrintButton";
 import { revealQuestionAnswer, submitAnswer } from "@/lib/pedagogy.functions";
 import type { PracticeQuestionCatalogItem } from "@/lib/pedagogy.functions";
 import { questionCatalogPageQueryOptions } from "@/lib/pedagogy-queries";
@@ -85,6 +86,9 @@ export function SimuladoPage({ userId }: { userId: string }) {
         <p className="mt-2 text-sm text-muted-foreground">
           Nota líquida: acerto vale +1, erro vale −1 e item em branco vale 0.
         </p>
+        <div className="mt-3">
+          <PrintButton label="Imprimir simulado / PDF" />
+        </div>
       </header>
       {!exam ? (
         <Setup onStart={update} />

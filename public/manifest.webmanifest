@@ -1,0 +1,17 @@
+{
+  "name": "PRF TÁTICO — Preparação Estratégica",
+  "short_name": "PRF TÁTICO",
+  "description": "Plataforma de preparação para concursos da Polícia Rodoviária Federal: edital verticalizado, questões, simulados, mentor, redação e TAF.",
+  "lang": "pt-BR",
+  "start_url": "/dashboard",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#080d14",
+  "theme_color": "#080d14",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

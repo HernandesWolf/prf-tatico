@@ -18,13 +18,16 @@ import {
   RefreshCw,
   CircleAlert,
   ClipboardCheck,
-  Lock,
   LogOut,
   Menu,
   Settings,
   ShieldCheck,
   X,
   Timer,
+  Dumbbell,
+  BarChart3,
+  Bot,
+  PenLine,
 } from "lucide-react";
 import { BrandMark } from "@/components/BrandMark";
 import { ThemeToggle } from "@/components/ThemeToggle";
@@ -60,12 +63,12 @@ const ACTIVE_NAV = [
   { to: "/erros" as const, label: "Caderno de Erros", icon: CircleAlert },
   { to: "/flashcards" as const, label: "Flashcards", icon: Layers },
   { to: "/revisoes" as const, label: "Revisão Espaçada", icon: RefreshCw },
+  { to: "/mentor" as const, label: "Mentor IA", icon: Bot },
+  { to: "/banca" as const, label: "Inteligência de Banca", icon: BarChart3 },
+  { to: "/redacao" as const, label: "Redação", icon: PenLine },
+  { to: "/taf" as const, label: "TAF", icon: Dumbbell },
   { to: "/onboarding" as const, label: "Estratégia & Ciclo", icon: Compass },
   { to: "/perfil" as const, label: "Perfil & Metas", icon: Settings },
-];
-
-const UPCOMING_MODULES = [
-  { label: "Mentor IA", phase: "Fase 5" },
 ];
 
 function AuthenticatedLayout() {
@@ -160,23 +163,6 @@ function AuthenticatedLayout() {
             )}
           </nav>
 
-          <p className="font-tabular mt-7 px-2.5 text-[10px] font-semibold tracking-[0.18em] text-muted-foreground uppercase">
-            Próximas Fases
-          </p>
-          <div className="mt-2 space-y-1">
-            {UPCOMING_MODULES.map((mod) => (
-              <div
-                key={mod.label}
-                className="flex items-center justify-between rounded-lg px-3 py-2 text-xs text-muted-foreground/75"
-              >
-                <span className="inline-flex items-center gap-2">
-                  <Lock className="h-3 w-3 shrink-0 opacity-60" />
-                  {mod.label}
-                </span>
-                <span className="font-tabular text-[10px]">{mod.phase}</span>
-              </div>
-            ))}
-          </div>
         </div>
       </div>
 
@@ -226,7 +212,7 @@ function AuthenticatedLayout() {
       )}
 
       <div className="flex min-w-0 flex-1 flex-col">
-        <header className="sticky top-0 z-30 flex h-14 items-center justify-between border-b border-border bg-background/90 px-4 backdrop-blur-md lg:hidden">
+        <header className="no-print sticky top-0 z-30 flex h-14 items-center justify-between border-b border-border bg-background/90 px-4 backdrop-blur-md lg:hidden">
           <div className="flex items-center gap-3">
             <button
               type="button"

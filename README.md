@@ -70,6 +70,17 @@ A arquitetura funcional está organizada em módulos integrados. A tabela descre
 | **Mentor e Coach de Prova** | Explicações, recomendações e orientação contextual apoiadas nos dados permitidos do candidato. |
 | **Acompanhamento** | Histórico, métricas de evolução e recomendações explicáveis. |
 
+### Estado atual dos módulos (2026-12-11)
+
+Implementado e testado localmente (branch `feat/visao-total-hoje`, aguardando revisão e deploy):
+
+- **TAF** (`/taf`): calculadora de pontuação dos 5 testes a partir de `taf-prf.csv` do acervo, por sexo (a tabela não traz faixa etária).
+- **Inteligência de Banca** (`/banca`): peso por disciplina/bloco, nota de corte, margem de erro e concorrência da PRF 2021, com fonte e amostra (uma prova) explícitas.
+- **Mentor IA** (`/mentor`): recomendações determinísticas e explicáveis dos dados reais do aluno. A conversa com IA generativa fica desligada até um provedor ser registrado com `AI_PROVIDER_API_KEY` no servidor; nenhuma chamada externa é feita sem isso.
+- **Redação** (`/redacao`): temas de treino autorais (não oficiais), editor com contagem de palavras/linhas, cronômetro, rubrica de autoavaliação e histórico no banco (migration `0021_essay_attempts`, aplicar no deploy do banco).
+- **PWA**: manifest instalável, ícones e service worker de cache do app shell. Estudo offline com sincronização ainda não existe.
+- **Impressão/PDF**: botão imprimir (salvar como PDF pelo navegador) em questões, simulado e folha de respostas, com CSS de impressão sem navegação. PDF gerado no servidor ainda não existe.
+
 ### Princípios pedagógicos e de confiabilidade
 
 - **Edital como referência:** o planejamento deve estar vinculado ao conteúdo programático e às suas versões.

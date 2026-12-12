@@ -7,6 +7,8 @@ import examBlueprint from "../../data/catalog/prf-2021-exam-blueprint.json";
 import timelineCsv from "../../data/open-data/escuta-policial/linha-do-tempo-concurso-prf.csv?raw";
 import competitionCsv from "../../data/open-data/escuta-policial/concorrencia-prf.csv?raw";
 import cutoffCsv from "../../data/open-data/escuta-policial/notas-de-corte-prf-2021.csv?raw";
+import subjectWeightCsv from "../../data/open-data/escuta-policial/peso-das-materias-prf.csv?raw";
+import neededCorrectCsv from "../../data/open-data/escuta-policial/quantas-questoes-acertar-prf.csv?raw";
 
 export type SourceDocument = {
   documentKind: string;
@@ -202,4 +204,58 @@ export function getContestStats() {
 
 function normalize(value: string) {
   return value.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim();
+}
+
+// --- Inteligência de Banca: derivados aritméticos dos dados reais do acervo.
+// Amostra: uma única prova (PRF 2021, Cebraspe, 120 itens). Nenhuma
+// estatística além do que os arquivos contêm é apresentada.
+
+export interface SubjectWeight {
+  subject: string;
+  block: string;
+  items: number;
+  pctOfExam: number;
+  annulledEnglish: number;
+  annulledSpanish: number;
+}
+
+export function getSubjectWeights(): SubjectWeight[] {
+  return parseCsv(subjectWeightCsv)
+    .map((row) => ({
+      subject: row["materia"] ?? "",
+      block: row["bloco_edital_2021"] ?? "",
+      items: Number(row["questoes_aplicadas"]),
+      pctOfExam: Number(row["percentual_dos_120_itens"]),
+      annulledEnglish: Number(row["anuladas_opcao_ingles"]),
+      annulledSpanish: Number(row["anuladas_opcao_espanhol"]),
+    }))
+    .sort((a, b) => b.items - a.items);
+}
+
+export function getBancaInsights() {
+  const weights = getSubjectWeights();
+  const totalItems = weights.reduce((sum, entry) => sum + entry.items, 0);
+  const byBlock = ["I", "II", "III"].map((block) => {
+    const items = weights
+      .filter((entry) => entry.block === block)
+      .reduce((sum, entry) => sum + entry.items, 0);
+    return { block, items, pctOfExam: totalItems ? (items / totalItems) * 100 : 0 };
+  });
+  const topThree = weights.slice(0, 3);
+  return {
+    weights,
+    totalItems,
+    disciplines: weights.length,
+    byBlock,
+    topThree,
+    topThreeItems: topThree.reduce((sum, entry) => sum + entry.items, 0),
+    annulledEnglish: weights.reduce((sum, entry) => sum + entry.annulledEnglish, 0),
+    annulledSpanish: weights.reduce((sum, entry) => sum + entry.annulledSpanish, 0),
+    neededCorrect: parseCsv(neededCorrectCsv).map((row) => ({
+      list: row["lista"] ?? "",
+      cutoff: Number(row["nota_de_corte"]),
+      correctNeeded: Number(row["acertos_necessarios"]),
+      errorsTolerated: Number(row["erros_tolerados"]),
+    })),
+  };
 }
