@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { useServerFn } from '@tanstack/react-start';
+import { useSearch } from '@tanstack/react-router';
 import { Check, ChevronLeft, ChevronRight, Clock, Star, RotateCcw } from 'lucide-react';
 import { z } from 'zod';
 import { toast } from 'sonner';
@@ -21,7 +22,8 @@ export function QuestionsStudy(){
  const favoriteFn=useServerFn(toggleFavorite);
  const [search,setSearch]=useState('');
  const [debouncedSearch,setDebouncedSearch]=useState('');
- const [subject,setSubject]=useState('all');
+ const {disciplina}=useSearch({from:'/_authenticated/questoes'});
+ const [subject,setSubject]=useState(disciplina??'all');
  const [cycle,setCycle]=useState('all');
  const [status,setStatus]=useState<'all'|'new'|'wrong'|'favorite'>('all');
  const [difficulty,setDifficulty]=useState('all');

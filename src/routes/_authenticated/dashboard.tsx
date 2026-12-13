@@ -342,7 +342,7 @@ function DashboardPage() {
 
       {/* KPI Strip */}
       <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        <div className="rounded-xl border border-border bg-card p-5">
+        <Link to="/edital" title="Ver edital" className="block rounded-xl border border-border bg-card p-5 transition-colors hover:border-primary/50">
           <div className="flex items-center justify-between text-xs text-muted-foreground">
             <span>Horas (7 dias)</span>
             <Clock className="h-4 w-4 text-primary" />
@@ -353,9 +353,9 @@ function DashboardPage() {
           <p className="mt-1 text-xs text-muted-foreground">
             Meta: {profile?.weekly_hours_goal ?? 20}h · {metrics.weeklyAdherencePct}% cumprido
           </p>
-        </div>
+        </Link>
 
-        <div className="rounded-xl border border-border bg-card p-5">
+        <Link to="/edital" title="Ver cobertura por tópico" className="block rounded-xl border border-border bg-card p-5 transition-colors hover:border-primary/50">
           <div className="flex items-center justify-between text-xs text-muted-foreground">
             <span>Cobertura vs. Domínio</span>
             <CheckCircle2 className="h-4 w-4 text-primary" />
@@ -369,9 +369,9 @@ function DashboardPage() {
           <p className="mt-1 text-xs text-muted-foreground">
             {metrics.coveredItems}/{metrics.totalItems} cobertos · {metrics.masteredItems} dominados
           </p>
-        </div>
+        </Link>
 
-        <div className="rounded-xl border border-border bg-card p-5">
+        <Link to="/questoes" title="Resolver questões" className="block rounded-xl border border-border bg-card p-5 transition-colors hover:border-primary/50">
           <div className="flex items-center justify-between text-xs text-muted-foreground">
             <span>Questões & Acertos</span>
             <Target className="h-4 w-4 text-primary" />
@@ -384,9 +384,9 @@ function DashboardPage() {
               ? `${metrics.totalCorrect} acertos em ${metrics.totalQuestions} questões`
               : "Nenhuma questão registrada ainda"}
           </p>
-        </div>
+        </Link>
 
-        <div className="rounded-xl border border-border bg-card p-5">
+        <Link to="/revisoes" title="Ver revisões" className="block rounded-xl border border-border bg-card p-5 transition-colors hover:border-primary/50">
           <div className="flex items-center justify-between text-xs text-muted-foreground">
             <span>Consistência & Alertas</span>
             <Flame className="h-4 w-4 text-primary" />
@@ -398,7 +398,7 @@ function DashboardPage() {
           <p className="mt-1 text-xs text-muted-foreground">
             {metrics.vulnerableItems} vulneráveis · {metrics.dueReviewsCount} revisões vencidas
           </p>
-        </div>
+        </Link>
       </section>
 
       {/* Real Charts */}

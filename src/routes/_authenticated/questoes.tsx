@@ -3,6 +3,8 @@ import { pedagogyHead } from '@/lib/pedagogy-queries';
 import { QuestionsStudy } from '@/components/pedagogy/QuestionsStudy';
 
 export const Route = createFileRoute('/_authenticated/questoes')({
+  validateSearch: (search: Record<string, unknown>): { disciplina?: string } =>
+    typeof search['disciplina'] === 'string' ? { disciplina: search['disciplina'] } : {},
   head: () =>
     pedagogyHead(
       'Banco de Questões',

@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useMemo, useState, type FormEvent } from "react";
 import {
@@ -307,32 +307,32 @@ function EditalPage() {
 
       {/* Separate Metrics Strip */}
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-        <div className="rounded-xl border border-border bg-card p-4">
-          <span className="text-xs text-muted-foreground">Cobertura (Estudado+)</span>
+        <button type="button" onClick={() => setStatusFilter(statusFilter === "estudado" ? "all" : "estudado")} aria-pressed={statusFilter === "estudado"} className="rounded-xl border border-border bg-card p-4 text-left transition-colors hover:border-primary/50 aria-pressed:border-primary">
+          <span className="block text-xs text-muted-foreground">Cobertura (Estudado+)</span>
           <p className="font-tabular mt-1 text-2xl font-bold">{summary.coveragePct}%</p>
           <span className="text-[11px] text-muted-foreground">
             {summary.covered} de {summary.total} tópicos
           </span>
-        </div>
-        <div className="rounded-xl border border-border bg-card p-4">
-          <span className="text-xs text-muted-foreground">Domínio Efetivo</span>
+        </button>
+        <button type="button" onClick={() => setStatusFilter(statusFilter === "dominado" ? "all" : "dominado")} aria-pressed={statusFilter === "dominado"} className="rounded-xl border border-border bg-card p-4 text-left transition-colors hover:border-primary/50 aria-pressed:border-primary">
+          <span className="block text-xs text-muted-foreground">Domínio Efetivo</span>
           <p className="font-tabular mt-1 text-2xl font-bold text-success">{summary.masteryPct}%</p>
           <span className="text-[11px] text-muted-foreground">
             {summary.mastered} tópicos dominados
           </span>
-        </div>
-        <div className="rounded-xl border border-border bg-card p-4">
-          <span className="text-xs text-muted-foreground">Pontos Vulneráveis</span>
+        </button>
+        <button type="button" onClick={() => setStatusFilter(statusFilter === "vulneravel" ? "all" : "vulneravel")} aria-pressed={statusFilter === "vulneravel"} className="rounded-xl border border-border bg-card p-4 text-left transition-colors hover:border-primary/50 aria-pressed:border-primary">
+          <span className="block text-xs text-muted-foreground">Pontos Vulneráveis</span>
           <p className="font-tabular mt-1 text-2xl font-bold text-destructive">
             {summary.vulnerable}
           </p>
           <span className="text-[11px] text-muted-foreground">Prioridade máxima de reforço</span>
-        </div>
-        <div className="rounded-xl border border-border bg-card p-4">
+        </button>
+        <Link to="/revisoes" className="rounded-xl border border-border bg-card p-4 transition-colors hover:border-primary/50">
           <span className="text-xs text-muted-foreground">Revisões Vencidas</span>
           <p className="font-tabular mt-1 text-2xl font-bold text-primary">{summary.dueReviews}</p>
           <span className="text-[11px] text-muted-foreground">Agendadas até hoje</span>
-        </div>
+        </Link>
       </div>
 
       {/* Filters */}
@@ -407,9 +407,18 @@ function EditalPage() {
                     {group.subject}
                   </h2>
                 </div>
-                <span className="font-tabular text-xs text-muted-foreground">
-                  {group.items.length} tópico(s)
-                </span>
+                <div className="flex items-center gap-4">
+                  <span className="font-tabular text-xs text-muted-foreground">
+                    {group.items.length} tópico(s)
+                  </span>
+                  <Link
+                    to="/questoes"
+                    search={{ disciplina: group.subject }}
+                    className="text-xs font-medium text-primary hover:underline"
+                  >
+                    Praticar questões
+                  </Link>
+                </div>
               </div>
 
               <div className="divide-y divide-border/60">
