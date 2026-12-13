@@ -76,7 +76,7 @@ export function buildMentorRecommendations(input: {
   if (metrics.recurringErrors > 0) {
     recommendations.push({
       priority: "alta",
-      title: "Erros reincidentes em aberto",
+      title: "Erros para transformar em acerto",
       evidence: `${metrics.recurringErrors} erro(s) repetido(s) mais de uma vez e ainda não resolvido(s), de ${metrics.openErrors} aberto(s).`,
       action:
         "Abra o caderno de erros, identifique a causa-raiz de cada reincidência e refaça questões do tema.",
@@ -108,10 +108,10 @@ export function buildMentorRecommendations(input: {
   if (readiness.vulnerableItems > 0) {
     recommendations.push({
       priority: "media",
-      title: "Itens do edital marcados como vulneráveis",
-      evidence: `${readiness.vulnerableItems} item(ns) vulnerável(is); cobertura atual de ${readiness.coveragePct}% e domínio de ${readiness.masteryPct}%.`,
+      title: "Itens do edital em construção",
+      evidence: `${readiness.vulnerableItems} item(ns) para fortalecer; cobertura atual de ${readiness.coveragePct}% e domínio de ${readiness.masteryPct}%.`,
       action:
-        "Revisite os itens vulneráveis no edital verticalizado e suba o status só com prática medida.",
+        "Revisite os itens em construção no edital verticalizado e suba o nível com prática medida — cada avanço conta.",
       route: "/edital",
       ctaLabel: "Ver edital",
     });

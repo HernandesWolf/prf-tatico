@@ -345,7 +345,7 @@ export function computeNextStrategicAction(params: {
       category: "onboarding",
       priority: "critica",
       justification:
-        "Seu perfil operacional ainda não foi calibrado. Defina carga horária, dias disponíveis e pontos fracos para gerar seu plano base.",
+        "Seu perfil operacional ainda não foi calibrado. Defina carga horária, dias disponíveis e seu nível em cada disciplina para gerar seu plano base.",
       ctaLabel: "Iniciar Onboarding Estratégico",
       ctaRoute: "/onboarding",
     };
@@ -360,12 +360,12 @@ export function computeNextStrategicAction(params: {
     const item = itemMap.get(vulnerable.edital_item_id);
     if (item) {
       return {
-        title: `Reforçar ponto vulnerável: ${item.topic_title}`,
+        title: `Fortalecer este tópico: ${item.topic_title}`,
         category: "vulnerabilidade",
         priority: "critica",
         subject: item.subject_name,
         topicCode: item.topic_code,
-        justification: `Este item de ${item.subject_name} está marcado como vulnerável. Corrigir lacunas críticas antes de avançar evita acúmulo de erros reincidentes.`,
+        justification: `Este item de ${item.subject_name} está em construção. Construir essa base agora transforma erro em aprendizado e acelera sua evolução.`,
         ctaLabel: "Abrir no Edital Verticalizado",
         ctaRoute: "/edital",
       };
@@ -405,7 +405,7 @@ export function computeNextStrategicAction(params: {
       priority: "alta",
       subject: unstartedWeak.subject_name,
       topicCode: unstartedWeak.topic_code,
-      justification: `${unstartedWeak.subject_name} foi identificada como disciplina vulnerável no seu diagnóstico e este tópico ainda não foi iniciado.`,
+      justification: `${unstartedWeak.subject_name} está em nível iniciante no seu diagnóstico e este tópico ainda não foi iniciado.`,
       ctaLabel: "Estudar no Edital",
       ctaRoute: "/edital",
     };

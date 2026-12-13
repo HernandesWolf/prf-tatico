@@ -131,8 +131,8 @@ export const METRIC_EXPLANATIONS = {
     text: "Quantos dias da última semana você estudou. Estudar um pouco quase todo dia fixa muito mais que estudar muito de vez em quando.",
   },
   vulneraveis: {
-    title: "Pontos vulneráveis",
-    text: "Tópicos que você marcou ou que seu desempenho mostrou fracos. São os primeiros candidatos a revisão, porque é neles que a banca mais tira ponto de você.",
+    title: "Itens para fortalecer",
+    text: "Tópicos em construção no seu caminho. São os primeiros candidatos a revisão — fortalecer cada um deles é onde seu desempenho mais evolui.",
   },
   revisoes: {
     title: "Revisões vencidas",

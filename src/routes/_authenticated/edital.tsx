@@ -81,8 +81,8 @@ const STATUS_META: Record<EditalItemStatus, { label: string; badgeClass: string 
     badgeClass: "bg-success/15 text-success",
   },
   vulneravel: {
-    label: "Vulnerável",
-    badgeClass: "bg-destructive/15 text-destructive",
+    label: "Em construção",
+    badgeClass: "bg-primary/15 text-primary",
   },
 };
 
@@ -335,7 +335,7 @@ function EditalPage() {
           aria-pressed={statusFilter === "vulneravel"}
           className="rounded-xl border border-border bg-card p-4 text-left transition-colors hover:border-primary/50 aria-pressed:border-primary"
         >
-          <span className="block text-xs text-muted-foreground">Pontos Vulneráveis</span>
+          <span className="block text-xs text-muted-foreground">Itens para Fortalecer</span>
           <p className="font-tabular mt-1 text-2xl font-bold text-destructive">
             {summary.vulnerable}
           </p>
@@ -400,7 +400,7 @@ function EditalPage() {
             <SelectItem value="estudado">Estudado</SelectItem>
             <SelectItem value="revisado">Revisado</SelectItem>
             <SelectItem value="dominado">Dominado</SelectItem>
-            <SelectItem value="vulneravel">Vulnerável</SelectItem>
+            <SelectItem value="vulneravel">Em construção</SelectItem>
           </SelectContent>
         </Select>
       </div>
@@ -536,7 +536,7 @@ function EditalPage() {
                       <SelectItem value="estudado">Estudado (cobertura inicial)</SelectItem>
                       <SelectItem value="revisado">Revisado</SelectItem>
                       <SelectItem value="dominado">Dominado (desempenho consolidado)</SelectItem>
-                      <SelectItem value="vulneravel">Vulnerável (exige reforço)</SelectItem>
+                      <SelectItem value="vulneravel">Em construção (fortalecer)</SelectItem>
                     </SelectContent>
                   </Select>
                   {editStatus === "dominado" &&
@@ -623,7 +623,7 @@ function EditalPage() {
                 </div>
 
                 <div className="space-y-1.5">
-                  <Label htmlFor="ed-notes">Observações e pontos críticos</Label>
+                  <Label htmlFor="ed-notes">Observações e pontos de atenção</Label>
                   <Textarea
                     id="ed-notes"
                     rows={3}

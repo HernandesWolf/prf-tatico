@@ -122,7 +122,7 @@ const METHODOLOGY_STEPS = [
     cta: "Fazer diagnóstico",
     title: "Diagnóstico Operacional",
     detail:
-      "Mapeamento honesto de carga horária semanal, dias disponíveis, experiência prévia e disciplinas críticas antes de montar qualquer grade.",
+      "Mapeamento honesto de carga horária semanal, dias disponíveis, experiência prévia e seu nível em cada disciplina antes de montar qualquer grade.",
   },
   {
     step: "02",
