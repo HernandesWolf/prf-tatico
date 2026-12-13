@@ -14,7 +14,8 @@
     "test:watch": "vitest",
     "catalog:check-links": "node scripts/check-catalog-links.mjs",
     "db:migrate": "drizzle-kit migrate",
-    "content:check-drafts": "node scripts/check-question-drafts.mjs"
+    "content:check-drafts": "node scripts/check-question-drafts.mjs",
+    "content:publish": "node scripts/publish-question-drafts.mjs"
   },
   "overrides": {
     "rolldown": "1.2.1",
