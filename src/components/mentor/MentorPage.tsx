@@ -17,7 +17,7 @@ import {
 } from "@/lib/queries";
 import { calculateReadinessMetrics, computeNextStrategicAction } from "@/lib/readiness-engine";
 
-const PRIORITY_LABEL = { critica: "Crítica", alta: "Alta", media: "Média" } as const;
+const PRIORITY_LABEL = { critica: "Prioridade máxima", alta: "Alta", media: "Média" } as const;
 
 export function MentorPage() {
   const loadAiStatus = useServerFn(loadMentorAiStatus);

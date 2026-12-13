@@ -466,7 +466,7 @@ function DashboardPage() {
                 <span className="text-base font-medium text-muted-foreground">dias ativos</span>
               </p>
               <p className="mt-1 text-xs text-muted-foreground">
-                {metrics.vulnerableItems} pontos vulneráveis · {metrics.dueReviewsCount} revisões
+                {metrics.vulnerableItems} itens para fortalecer · {metrics.dueReviewsCount} revisões
                 vencidas
               </p>
               <p className="mt-3 text-[11px] leading-relaxed text-muted-foreground/80">
@@ -614,7 +614,7 @@ function DashboardPage() {
                   className="inline-flex items-center gap-1.5 text-xs font-medium text-destructive hover:underline"
                 >
                   <AlertTriangle className="h-3.5 w-3.5" />
-                  {metrics.vulnerableItems} ponto(s) vulnerável(is)
+                  {metrics.vulnerableItems} item(ns) para fortalecer
                 </Link>
               )}
             </div>

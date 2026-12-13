@@ -129,18 +129,23 @@ function OnboardingPage() {
     );
   }
 
-  function toggleSubject(subject: string, kind: "strong" | "weak") {
-    if (kind === "strong") {
-      setWeakSubjects((prev) => prev.filter((s) => s !== subject));
-      setStrongSubjects((prev) =>
-        prev.includes(subject) ? prev.filter((s) => s !== subject) : [...prev, subject],
-      );
-    } else {
-      setStrongSubjects((prev) => prev.filter((s) => s !== subject));
-      setWeakSubjects((prev) =>
-        prev.includes(subject) ? prev.filter((s) => s !== subject) : [...prev, subject],
-      );
-    }
+  // Nível por disciplina sem mudar o schema: Iniciante -> weakSubjects,
+  // Avançado -> strongSubjects, Intermediário -> nenhum dos dois.
+  function setSubjectLevel(subject: string, level: "iniciante" | "intermediario" | "avancado") {
+    setWeakSubjects((prev) =>
+      level === "iniciante"
+        ? prev.includes(subject)
+          ? prev
+          : [...prev, subject]
+        : prev.filter((s) => s !== subject),
+    );
+    setStrongSubjects((prev) =>
+      level === "avancado"
+        ? prev.includes(subject)
+          ? prev
+          : [...prev, subject]
+        : prev.filter((s) => s !== subject),
+    );
   }
 
   async function handleSaveStrategy() {
@@ -422,17 +427,38 @@ function OnboardingPage() {
             >
               <div>
                 <h2 className="font-display text-lg font-semibold">
-                  3. Disciplinas Mais Fortes e Mais Fracas
+                  3. Seu nível em cada disciplina
                 </h2>
                 <p className="mt-1 text-xs text-muted-foreground">
-                  Marque onde você precisa de reforço prioritário e onde já tem boa base.
+                  Todo aprovado já foi iniciante em alguma disciplina. Marque seu nível atual — a
+                  estratégia transforma nível em evolução.
                 </p>
               </div>
 
               <div className="divide-y divide-border/70">
                 {PRF_SUBJECTS.map((s) => {
-                  const isStrong = strongSubjects.includes(s.name);
-                  const isWeak = weakSubjects.includes(s.name);
+                  const level = strongSubjects.includes(s.name)
+                    ? "avancado"
+                    : weakSubjects.includes(s.name)
+                      ? "iniciante"
+                      : "intermediario";
+                  const levels = [
+                    {
+                      value: "iniciante",
+                      label: "Iniciante",
+                      activeClass: "border-primary bg-primary/15 text-primary",
+                    },
+                    {
+                      value: "intermediario",
+                      label: "Intermediário",
+                      activeClass: "border-info bg-info/15 text-info",
+                    },
+                    {
+                      value: "avancado",
+                      label: "Avançado",
+                      activeClass: "border-success bg-success/15 text-success",
+                    },
+                  ] as const;
                   return (
                     <div
                       key={s.name}
@@ -443,30 +469,22 @@ function OnboardingPage() {
                         <p className="font-tabular text-[11px] text-muted-foreground">{s.block}</p>
                       </div>
                       <div className="flex items-center gap-2">
-                        <button
-                          type="button"
-                          onClick={() => toggleSubject(s.name, "weak")}
-                          className={cn(
-                            "rounded-md border px-2.5 py-1 text-xs font-medium transition-colors",
-                            isWeak
-                              ? "border-destructive bg-destructive/15 text-destructive"
-                              : "border-border text-muted-foreground hover:text-foreground",
-                          )}
-                        >
-                          Ponto fraco
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() => toggleSubject(s.name, "strong")}
-                          className={cn(
-                            "rounded-md border px-2.5 py-1 text-xs font-medium transition-colors",
-                            isStrong
-                              ? "border-success bg-success/15 text-success"
-                              : "border-border text-muted-foreground hover:text-foreground",
-                          )}
-                        >
-                          Ponto forte
-                        </button>
+                        {levels.map((option) => (
+                          <button
+                            key={option.value}
+                            type="button"
+                            aria-pressed={level === option.value}
+                            onClick={() => setSubjectLevel(s.name, option.value)}
+                            className={cn(
+                              "rounded-md border px-2.5 py-1 text-xs font-medium transition-colors",
+                              level === option.value
+                                ? option.activeClass
+                                : "border-border text-muted-foreground hover:text-foreground",
+                            )}
+                          >
+                            {option.label}
+                          </button>
+                        ))}
                       </div>
                     </div>
                   );
