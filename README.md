@@ -25,6 +25,10 @@
   <a href="#-roadmap">Roadmap</a>
 </p>
 
+<p align="center">
+  <strong>▶ Plataforma ao vivo:</strong> <a href="https://prf-tatico.vercel.app">prf-tatico.vercel.app</a> — crie sua conta e teste
+</p>
+
 ---
 
 ## 🧭 Visão
