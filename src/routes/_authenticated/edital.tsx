@@ -1,4 +1,4 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, useSearch } from "@tanstack/react-router";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useMemo, useState, type FormEvent } from "react";
 import {
@@ -46,6 +46,12 @@ import type {
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/_authenticated/edital")({
+  validateSearch: (search: Record<string, unknown>): { bloco?: string } =>
+    search["bloco"] === "Bloco I" ||
+    search["bloco"] === "Bloco II" ||
+    search["bloco"] === "Bloco III"
+      ? { bloco: search["bloco"] }
+      : {},
   head: () => ({
     meta: [
       { title: "Edital Verticalizado — PRF TÁTICO" },
@@ -103,8 +109,9 @@ function EditalPage() {
     editalProgressQueryOptions(),
   );
 
+  const { bloco } = useSearch({ from: "/_authenticated/edital" });
   const [search, setSearch] = useState("");
-  const [blockFilter, setBlockFilter] = useState("all");
+  const [blockFilter, setBlockFilter] = useState(bloco ?? "all");
   const [subjectFilter, setSubjectFilter] = useState("all");
   const [statusFilter, setStatusFilter] = useState("all");
 

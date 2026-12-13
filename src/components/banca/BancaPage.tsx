@@ -1,4 +1,5 @@
-import { BarChart3 } from "lucide-react";
+import { Link } from "@tanstack/react-router";
+import { ArrowRight, BarChart3, ChevronRight } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import {
   getBancaInsights,
@@ -32,15 +33,27 @@ export function BancaPage() {
 
       <div className="grid gap-4 sm:grid-cols-3">
         {insights.byBlock.map(({ block, items, pctOfExam }) => (
-          <Card key={block}>
-            <CardHeader className="pb-2">
-              <CardTitle className="text-base">Bloco {block} do edital 2021</CardTitle>
-            </CardHeader>
-            <CardContent>
-              <p className="font-tabular text-3xl font-bold text-primary">{items} itens</p>
-              <p className="text-xs text-muted-foreground">{pct(pctOfExam)} da prova objetiva</p>
-            </CardContent>
-          </Card>
+          <Link
+            key={block}
+            to="/edital"
+            search={{ bloco: `Bloco ${block}` }}
+            aria-label={`Ver o Bloco ${block} no Edital Verticalizado`}
+            className="group block rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+          >
+            <Card className="h-full transition-colors group-hover:border-primary/60">
+              <CardHeader className="pb-2">
+                <CardTitle className="text-base">Bloco {block} do edital 2021</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <p className="font-tabular text-3xl font-bold text-primary">{items} itens</p>
+                <p className="text-xs text-muted-foreground">{pct(pctOfExam)} da prova objetiva</p>
+                <p className="mt-3 flex items-center gap-1 text-xs font-medium text-primary">
+                  Ver no edital
+                  <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
+                </p>
+              </CardContent>
+            </Card>
+          </Link>
         ))}
       </div>
 
@@ -52,12 +65,18 @@ export function BancaPage() {
             {pct((insights.topThreeItems / insights.totalItems) * 100)}):{" "}
             {insights.topThree.map((entry) => entry.subject).join(", ")}.
           </p>
+          <p className="text-xs font-medium text-primary">
+            Toque numa disciplina para estudar agora — cada clique vira prática.
+          </p>
         </CardHeader>
         <CardContent className="space-y-2">
           {insights.weights.map((entry) => (
-            <div
+            <Link
               key={entry.subject}
-              className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 text-sm"
+              to="/questoes"
+              search={{ disciplina: entry.subject }}
+              aria-label={`Praticar questões de ${entry.subject} no Banco de Questões`}
+              className="group -mx-2 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 rounded-lg px-2 py-1.5 text-sm transition-colors hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
             >
               <div className="min-w-0">
                 <div className="flex flex-wrap gap-x-2">
@@ -75,11 +94,12 @@ export function BancaPage() {
                   />
                 </div>
               </div>
-              <p className="font-tabular text-right">
+              <p className="flex items-center gap-1 font-tabular text-right">
                 {entry.items}{" "}
                 <span className="text-xs text-muted-foreground">({pct(entry.pctOfExam)})</span>
+                <ChevronRight className="h-4 w-4 text-muted-foreground transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
               </p>
-            </div>
+            </Link>
           ))}
           <p className="pt-2 text-xs text-muted-foreground">
             Itens anulados no gabarito definitivo: {insights.annulledEnglish} na opção Inglês e{" "}
