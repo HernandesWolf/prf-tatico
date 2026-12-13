@@ -210,12 +210,26 @@ function Index() {
           <div className="flex items-center gap-2">
             <ThemeToggle />
             {isSignedIn ? (
-              <Button asChild size="sm">
-                <Link to="/dashboard">
-                  Central de Comando
-                  <ArrowRight className="ml-1.5 h-4 w-4" />
-                </Link>
-              </Button>
+              <>
+                <Button
+                  type="button"
+                  variant="ghost"
+                  size="sm"
+                  onClick={async () => {
+                    await supabase.auth.signOut();
+                    setIsSignedIn(false);
+                  }}
+                >
+                  Sair
+                </Button>
+                <Button asChild size="sm">
+                  <Link to="/dashboard">
+                    <span className="hidden sm:inline">Central de Comando</span>
+                    <span className="sm:hidden">Painel</span>
+                    <ArrowRight className="ml-1.5 h-4 w-4" />
+                  </Link>
+                </Button>
+              </>
             ) : (
               <>
                 <Button asChild variant="ghost" size="sm">

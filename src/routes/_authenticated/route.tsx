@@ -69,9 +69,9 @@ function AuthenticatedLayout() {
   }
 
   const renderSidebar = (withSearch: boolean) => (
-    <div className="flex h-full flex-col justify-between bg-sidebar text-sidebar-foreground">
-      <div>
-        <div className="flex h-16 items-center justify-between border-b border-sidebar-border px-5">
+    <div className="flex h-full flex-col bg-sidebar text-sidebar-foreground">
+      <div className="flex min-h-0 flex-1 flex-col">
+        <div className="flex h-16 shrink-0 items-center justify-between border-b border-sidebar-border px-5">
           <Link to="/dashboard" onClick={() => setMobileOpen(false)}>
             <BrandMark />
           </Link>
@@ -85,7 +85,7 @@ function AuthenticatedLayout() {
           </button>
         </div>
 
-        <div className="px-3 py-4">
+        <div className="min-h-0 flex-1 overflow-y-auto px-3 py-4">
           {withSearch && <QuickSearch />}
           <nav aria-label="Navegação principal" className="mt-4 space-y-4">
             {NAV_GROUPS.map((group) => (
@@ -160,7 +160,7 @@ function AuthenticatedLayout() {
   return (
     <div className="flex min-h-screen bg-background text-foreground">
       <aside className="hidden w-64 shrink-0 border-r border-sidebar-border lg:block">
-        <div className="sticky top-0 h-screen overflow-y-auto">{renderSidebar(true)}</div>
+        <div className="sticky top-0 h-dvh">{renderSidebar(true)}</div>
       </aside>
 
       {mobileOpen && (
