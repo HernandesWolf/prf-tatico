@@ -3,8 +3,18 @@ import { pedagogyHead } from "@/lib/pedagogy-queries";
 import { QuestionsStudy } from "@/components/pedagogy/QuestionsStudy";
 
 export const Route = createFileRoute("/_authenticated/questoes")({
-  validateSearch: (search: Record<string, unknown>): { disciplina?: string } =>
-    typeof search["disciplina"] === "string" ? { disciplina: search["disciplina"] } : {},
+  validateSearch: (
+    search: Record<string, unknown>,
+  ): { disciplina?: string; historico?: "new" | "wrong" | "favorite" } => ({
+    ...(typeof search["disciplina"] === "string" && search["disciplina"]
+      ? { disciplina: search["disciplina"] }
+      : {}),
+    ...(search["historico"] === "new" ||
+    search["historico"] === "wrong" ||
+    search["historico"] === "favorite"
+      ? { historico: search["historico"] }
+      : {}),
+  }),
   head: () =>
     pedagogyHead(
       "Banco de Questões",

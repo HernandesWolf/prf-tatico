@@ -1,8 +1,10 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import {
   AlertTriangle,
+  ArrowRight,
   BarChart3,
+  ChevronRight,
   ExternalLink,
   FileText,
   Hourglass,
@@ -36,7 +38,14 @@ import {
 } from "@/lib/library-catalog";
 import { cn } from "@/lib/utils";
 
+const BIBLIOTECA_ABAS = ["provas", "raio-x", "legislacao", "concurso"] as const;
+type BibliotecaAba = (typeof BIBLIOTECA_ABAS)[number];
+
 export const Route = createFileRoute("/_authenticated/biblioteca")({
+  validateSearch: (search: Record<string, unknown>): { aba?: BibliotecaAba } =>
+    BIBLIOTECA_ABAS.includes(search["aba"] as BibliotecaAba)
+      ? { aba: search["aba"] as BibliotecaAba }
+      : {},
   head: () => ({
     meta: [
       { title: "Biblioteca — PRF TÁTICO" },
@@ -55,6 +64,22 @@ function BibliotecaPage() {
   const blueprint = useMemo(() => getBlueprint(), []);
   const stats = useMemo(() => getContestStats(), []);
   const documentCount = editions.reduce((total, edition) => total + edition.documents.length, 0);
+  // Links de outras abas (ex.: Banco de Questões) abrem direto na aba certa via ?aba=.
+  // Lido da URL na montagem (a página também é renderizável isolada, sem router).
+  const [tab, setTab] = useState<BibliotecaAba>(() => {
+    const aba =
+      typeof window === "undefined" ? null : new URLSearchParams(window.location.search).get("aba");
+    return BIBLIOTECA_ABAS.includes(aba as BibliotecaAba) ? (aba as BibliotecaAba) : "provas";
+  });
+
+  function openEdition(examYear: number) {
+    setTab("provas");
+    requestAnimationFrame(() => {
+      document
+        .getElementById(`biblioteca-edicao-${examYear}`)
+        ?.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  }
 
   return (
     <div className="space-y-6">
@@ -66,13 +91,51 @@ function BibliotecaPage() {
           Biblioteca
         </h1>
         <p className="mt-2 max-w-3xl text-sm text-muted-foreground">
-          {editions.length} edições de prova, {documentCount} documentos oficiais,{" "}
-          {legislation.length} normas e o mapa item a item da última prova. Os documentos abrem na
-          fonte oficial do Cebraspe; a plataforma não hospeda cópias.
+          Os documentos abrem na fonte oficial do Cebraspe; a plataforma não hospeda cópias. Toque
+          num resumo para ir direto ao acervo:
         </p>
+        <div className="mt-3 flex flex-wrap gap-2">
+          {[
+            {
+              aba: "provas" as const,
+              label: `${editions.length} edições de prova`,
+              hint: "provas e editais",
+            },
+            {
+              aba: "provas" as const,
+              label: `${documentCount} documentos oficiais`,
+              hint: "cadernos e gabaritos",
+            },
+            {
+              aba: "legislacao" as const,
+              label: `${legislation.length} normas`,
+              hint: "legislação no Planalto",
+            },
+            {
+              aba: "raio-x" as const,
+              label: "Mapa item a item",
+              hint: "raio-X da última prova",
+            },
+          ].map((chip) => (
+            <button
+              key={chip.label}
+              type="button"
+              onClick={() => setTab(chip.aba)}
+              aria-label={`Abrir ${chip.hint} na Biblioteca`}
+              className="group flex cursor-pointer items-center gap-1.5 rounded-full border border-border bg-card px-3 py-1.5 text-xs font-medium transition-colors hover:border-primary/60 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            >
+              {chip.label}
+              <ChevronRight className="h-3.5 w-3.5 text-muted-foreground transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
+            </button>
+          ))}
+        </div>
       </div>
 
-      <Tabs defaultValue="provas" className="space-y-5">
+      <Tabs
+        value={tab}
+        onValueChange={(value) => setTab(value as BibliotecaAba)}
+        className="space-y-5"
+      >
         <TabsList className="flex h-auto w-full flex-wrap justify-start gap-1 sm:w-auto">
           <TabsTrigger value="provas" className="gap-1.5">
             <FileText className="h-3.5 w-3.5" /> Provas e editais
@@ -106,7 +169,7 @@ function BibliotecaPage() {
         </TabsContent>
 
         <TabsContent value="concurso">
-          <ContestPanel stats={stats} />
+          <ContestPanel stats={stats} onOpenEdition={openEdition} />
         </TabsContent>
       </Tabs>
     </div>
@@ -119,7 +182,10 @@ function EditionCard({ edition }: { edition: ExamEdition }) {
     : "data a confirmar";
 
   return (
-    <section className="rounded-xl border border-border bg-card p-4 sm:p-5">
+    <section
+      id={`biblioteca-edicao-${edition.examYear}`}
+      className="scroll-mt-24 rounded-xl border border-border bg-card p-4 sm:p-5"
+    >
       <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
         <div>
           <h2 className="font-display text-lg font-semibold">{editionLabel(edition)}</h2>
@@ -137,7 +203,8 @@ function EditionCard({ edition }: { edition: ExamEdition }) {
             href={edition.officialPortalUrl}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-1 rounded-md border border-border px-2.5 py-1 text-xs font-medium hover:bg-muted"
+            aria-label={`Abrir o portal oficial da edição ${editionLabel(edition)} em nova guia`}
+            className="inline-flex cursor-pointer items-center gap-1 rounded-md border border-border px-2.5 py-1 text-xs font-medium transition-colors hover:border-primary/60 hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
           >
             Portal oficial <ExternalLink className="h-3 w-3" />
           </a>
@@ -146,26 +213,29 @@ function EditionCard({ edition }: { edition: ExamEdition }) {
 
       {edition.notes && <p className="mt-3 text-xs text-muted-foreground">{edition.notes}</p>}
 
-      <ul className="mt-4 divide-y divide-border/70">
+      <ul className="mt-2 divide-y divide-border/70">
         {edition.documents.map((document) => (
-          <li
-            key={`${document.documentKind}-${document.bookletCode}-${document.versionNumber}`}
-            className="flex flex-col gap-1 py-2.5 sm:flex-row sm:items-center sm:justify-between sm:gap-4"
-          >
-            <div className="min-w-0">
-              <p className="text-sm font-medium">{document.title}</p>
-              <p className="text-xs text-muted-foreground">
-                {documentKindLabel(document)}
-                {document.notes ? ` · ${document.notes}` : ""}
-              </p>
-            </div>
+          <li key={`${document.documentKind}-${document.bookletCode}-${document.versionNumber}`}>
             <a
               href={document.sourceUrl}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex shrink-0 items-center gap-1 text-xs font-semibold text-primary hover:underline"
+              aria-label={`Abrir no Cebraspe: ${document.title} (nova guia)`}
+              className="group -mx-2 flex cursor-pointer flex-col gap-1 rounded-lg px-2 py-3 transition-colors hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary sm:flex-row sm:items-center sm:justify-between sm:gap-4"
             >
-              Abrir no Cebraspe <ExternalLink className="h-3 w-3" />
+              <span className="min-w-0">
+                <span className="block text-sm font-medium group-hover:text-primary">
+                  {document.title}
+                </span>
+                <span className="block text-xs text-muted-foreground">
+                  {documentKindLabel(document)}
+                  {document.notes ? ` · ${document.notes}` : ""}
+                </span>
+              </span>
+              <span className="inline-flex shrink-0 items-center gap-1 text-xs font-semibold text-primary">
+                Abrir no Cebraspe
+                <ExternalLink className="h-3 w-3 transition-transform group-hover:translate-x-0.5" />
+              </span>
             </a>
           </li>
         ))}
@@ -195,20 +265,32 @@ function BlueprintPanel({ blueprint }: { blueprint: ReturnType<typeof getBluepri
         PRF 2021 · {blueprint.totalItems} itens Certo/Errado
       </h2>
       <p className="mt-1 text-xs text-muted-foreground">{blueprint.scoringRuleSummary}</p>
+      <p className="mt-2 text-xs font-medium text-primary">
+        Toque numa disciplina para praticar questões dela — cada clique vira prática.
+      </p>
 
-      <div className="mt-5 space-y-3">
+      <div className="mt-4 space-y-1">
         {blueprint.disciplines.map((discipline) => {
           const annulled = Math.max(
             discipline.annulledEnglishOption,
             discipline.annulledSpanishOption,
           );
           return (
-            <div key={discipline.discipline}>
+            <Link
+              key={discipline.discipline}
+              to="/questoes"
+              search={{ disciplina: discipline.discipline }}
+              aria-label={`Praticar questões de ${discipline.discipline} no Banco de Questões`}
+              className="group -mx-2 block cursor-pointer rounded-lg px-2 py-2 transition-colors hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            >
               <div className="flex items-baseline justify-between gap-3 text-sm">
-                <span className="font-medium">{discipline.discipline}</span>
-                <span className="font-tabular shrink-0 text-xs text-muted-foreground">
+                <span className="font-medium group-hover:text-primary">
+                  {discipline.discipline}
+                </span>
+                <span className="font-tabular flex shrink-0 items-center gap-1 text-xs text-muted-foreground">
                   {discipline.itemCount} itens ·{" "}
                   {Math.round((discipline.itemCount / blueprint.totalItems) * 1000) / 10}%
+                  <ChevronRight className="h-4 w-4 transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
                 </span>
               </div>
               <div className="mt-1 h-2.5 overflow-hidden rounded-full bg-muted">
@@ -221,7 +303,7 @@ function BlueprintPanel({ blueprint }: { blueprint: ReturnType<typeof getBluepri
                 Bloco {discipline.editalBlock} · itens {formatItemRanges(discipline.itemNumbers)}
                 {annulled > 0 ? ` · ${annulled} anulado${annulled > 1 ? "s" : ""}` : ""}
               </p>
-            </div>
+            </Link>
           );
         })}
       </div>
@@ -278,35 +360,57 @@ function LegislationPanel({
       </p>
 
       {filtered.length === 0 ? (
-        <p className="py-10 text-center text-sm text-muted-foreground">Nenhuma norma encontrada.</p>
+        <div className="py-10 text-center text-sm text-muted-foreground">
+          <p>Nenhuma norma encontrada para essa busca.</p>
+          <button
+            type="button"
+            onClick={() => {
+              setTerm("");
+              setDiscipline("all");
+            }}
+            className="mt-3 cursor-pointer rounded-md border border-border px-3 py-1.5 text-xs font-medium text-foreground transition-colors hover:border-primary/60 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+          >
+            Limpar busca e ver todas as normas
+          </button>
+        </div>
       ) : (
-        <ul className="mt-3 divide-y divide-border/70">
+        <ul className="mt-2 divide-y divide-border/70">
           {filtered.map((document) => (
-            <li
-              key={document.code}
-              className="flex flex-col gap-1.5 py-2.5 sm:flex-row sm:items-center sm:justify-between sm:gap-4"
-            >
-              <div className="min-w-0">
-                <p className="text-sm font-medium">{document.title}</p>
-                <div className="mt-1 flex flex-wrap gap-1">
-                  {document.relatedDisciplines.map((name) => (
-                    <span
-                      key={name}
-                      className="rounded bg-muted px-1.5 py-0.5 text-[10px] text-muted-foreground"
-                    >
-                      {name}
-                    </span>
-                  ))}
-                </div>
-              </div>
+            <li key={document.code} className="py-1">
               <a
                 href={document.sourceUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex shrink-0 items-center gap-1 text-xs font-semibold text-primary hover:underline"
+                aria-label={`Ler ${document.title} no Planalto, em nova guia`}
+                className="group -mx-2 flex cursor-pointer flex-col gap-1 rounded-lg px-2 py-2.5 transition-colors hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary sm:flex-row sm:items-center sm:justify-between sm:gap-4"
               >
-                Ler no Planalto <ExternalLink className="h-3 w-3" />
+                <span className="min-w-0 text-sm font-medium group-hover:text-primary">
+                  {document.title}
+                </span>
+                <span className="inline-flex shrink-0 items-center gap-1 text-xs font-semibold text-primary">
+                  Ler no Planalto
+                  <ExternalLink className="h-3 w-3 transition-transform group-hover:translate-x-0.5" />
+                </span>
               </a>
+              <div className="flex flex-wrap gap-1 px-0 pb-2">
+                {document.relatedDisciplines.map((name) => (
+                  <button
+                    key={name}
+                    type="button"
+                    onClick={() => setDiscipline(discipline === name ? "all" : name)}
+                    aria-pressed={discipline === name}
+                    aria-label={`Filtrar a legislação por ${name} (toque de novo para ver todas)`}
+                    className={cn(
+                      "cursor-pointer rounded px-1.5 py-0.5 text-[10px] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary",
+                      discipline === name
+                        ? "bg-primary/15 font-semibold text-primary"
+                        : "bg-muted text-muted-foreground hover:bg-primary/10 hover:text-primary",
+                    )}
+                  >
+                    {name}
+                  </button>
+                ))}
+              </div>
             </li>
           ))}
         </ul>
@@ -321,12 +425,21 @@ const LIST_LABEL: Record<string, string> = {
   pcd: "PcD",
 };
 
-function ContestPanel({ stats }: { stats: ReturnType<typeof getContestStats> }) {
+function ContestPanel({
+  stats,
+  onOpenEdition,
+}: {
+  stats: ReturnType<typeof getContestStats>;
+  onOpenEdition: (examYear: number) => void;
+}) {
   const competitionByCycle = new Map(stats.competition.map((row) => [row.ciclo, row]));
   return (
     <div className="space-y-4">
       <section className="rounded-xl border border-border bg-card p-4 sm:p-5">
         <h2 className="font-display text-lg font-semibold">Ciclos anteriores</h2>
+        <p className="mt-1 text-xs font-medium text-primary">
+          Toque num ciclo para abrir a prova e os documentos dele aqui na Biblioteca.
+        </p>
         <div className="mt-3 overflow-x-auto">
           <table className="w-full  text-sm">
             <thead>
@@ -342,9 +455,27 @@ function ContestPanel({ stats }: { stats: ReturnType<typeof getContestStats> }) 
             <tbody className="font-tabular">
               {stats.timeline.map((row) => {
                 const competition = competitionByCycle.get(row.ciclo);
+                const examYear = Number(row.ciclo.slice(0, 4));
                 return (
-                  <tr key={row.ciclo} className="border-b border-border/60 last:border-0">
-                    <td className="py-2 pr-3 font-semibold">{row.ciclo}</td>
+                  <tr
+                    key={row.ciclo}
+                    onClick={() => onOpenEdition(examYear)}
+                    className="group cursor-pointer border-b border-border/60 transition-colors last:border-0 hover:bg-muted/60"
+                  >
+                    <td className="py-2 pr-3 font-semibold">
+                      <button
+                        type="button"
+                        onClick={(event) => {
+                          event.stopPropagation();
+                          onOpenEdition(examYear);
+                        }}
+                        aria-label={`Abrir os documentos da edição ${row.ciclo} na Biblioteca`}
+                        className="flex cursor-pointer items-center gap-1 rounded px-1 py-0.5 transition-colors group-hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                      >
+                        {row.ciclo}
+                        <ArrowRight className="h-3.5 w-3.5 text-muted-foreground transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
+                      </button>
+                    </td>
                     <td className="hidden py-2 pr-3 sm:table-cell">{row.banca}</td>
                     <td className="hidden py-2 pr-3 sm:table-cell">
                       {row.edital_para_prova_dias ? `${row.edital_para_prova_dias} dias` : "—"}
@@ -405,7 +536,7 @@ function Attribution() {
         href={OPEN_DATA_URL}
         target="_blank"
         rel="noreferrer"
-        className="underline hover:text-foreground"
+        className="cursor-pointer underline transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
       >
         {OPEN_DATA_ATTRIBUTION}
       </a>
