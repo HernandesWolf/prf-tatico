@@ -1,11 +1,30 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, CheckCircle2, Circle, Compass } from "lucide-react";
+import { ArrowRight, CheckCircle2, ChevronRight, Circle, Compass } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
   checklistProgress,
   METRIC_EXPLANATIONS,
   type GettingStartedStep,
+  type MetricExplanationKey,
 } from "@/lib/dashboard-guide";
+
+/** Cada número do glossário leva à tela onde ele vira ação. */
+const METRIC_ROUTES: Record<
+  MetricExplanationKey,
+  {
+    to: "/mentor" | "/perfil" | "/edital" | "/questoes" | "/onboarding" | "/revisoes";
+    action: string;
+  }
+> = {
+  prontidao: { to: "/mentor", action: "Ver recomendações do Mentor" },
+  horas: { to: "/perfil", action: "Ajustar sua meta semanal" },
+  cobertura: { to: "/edital", action: "Ver tópicos do edital" },
+  dominio: { to: "/edital", action: "Ver tópicos do edital" },
+  acertos: { to: "/questoes", action: "Treinar questões" },
+  consistencia: { to: "/onboarding", action: "Ajustar sua rotina de estudo" },
+  vulneraveis: { to: "/edital", action: "Ver itens para fortalecer" },
+  revisoes: { to: "/revisoes", action: "Fazer suas revisões" },
+};
 
 interface GettingStartedPanelProps {
   firstName: string;
@@ -45,12 +64,29 @@ export function GettingStartedPanel({ firstName, steps, variant }: GettingStarte
               : "Complete os passos restantes para sua evolução ficar completa e confiável."}
           </p>
         </div>
-        <div className="text-right">
-          <p className="font-tabular text-xl font-semibold text-foreground">
-            {progress.done}/{progress.total}
-          </p>
-          <p className="text-xs text-muted-foreground">passos concluídos</p>
-        </div>
+        {nextStep ? (
+          <Link
+            to={nextStep.ctaRoute}
+            aria-label={`${progress.done} de ${progress.total} passos concluídos. Continuar: ${nextStep.title}`}
+            className="group rounded-xl px-2 py-1 text-right transition-colors hover:bg-muted/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+          >
+            <p className="font-tabular text-xl font-semibold text-foreground">
+              {progress.done}/{progress.total}
+            </p>
+            <p className="text-xs text-muted-foreground">passos concluídos</p>
+            <p className="mt-1 flex items-center justify-end gap-1 text-xs font-medium text-primary">
+              Continuar
+              <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
+            </p>
+          </Link>
+        ) : (
+          <div className="text-right">
+            <p className="font-tabular text-xl font-semibold text-foreground">
+              {progress.done}/{progress.total}
+            </p>
+            <p className="text-xs text-muted-foreground">passos concluídos</p>
+          </div>
+        )}
       </div>
 
       <div
@@ -73,8 +109,8 @@ export function GettingStartedPanel({ firstName, steps, variant }: GettingStarte
           return (
             <li
               key={step.id}
-              className={`flex flex-col gap-3 py-4 sm:flex-row sm:items-center ${
-                isNext && !step.done ? "-mx-3 rounded-xl bg-primary/5 px-3" : ""
+              className={`relative -mx-3 flex flex-col gap-3 rounded-xl px-3 py-4 transition-colors sm:flex-row sm:items-center ${
+                isNext && !step.done ? "bg-primary/5 hover:bg-primary/10" : "hover:bg-muted/40"
               }`}
             >
               <div className="flex min-w-0 flex-1 items-start gap-3">
@@ -101,14 +137,29 @@ export function GettingStartedPanel({ firstName, steps, variant }: GettingStarte
                   </p>
                 </div>
               </div>
-              {!step.done && (
+              {step.done ? (
+                <Button asChild size="sm" variant="ghost" className="shrink-0">
+                  <Link
+                    to={step.ctaRoute}
+                    aria-label={`Revisitar passo concluído: ${step.title}`}
+                    className="after:absolute after:inset-0 after:rounded-xl focus-visible:outline-none focus-visible:after:outline-2 focus-visible:after:outline-offset-2 focus-visible:after:outline-ring"
+                  >
+                    Revisitar
+                    <ChevronRight className="ml-1 h-4 w-4" />
+                  </Link>
+                </Button>
+              ) : (
                 <Button
                   asChild
                   size="sm"
                   variant={isNext ? "default" : "outline"}
                   className="shrink-0"
                 >
-                  <Link to={step.ctaRoute}>
+                  <Link
+                    to={step.ctaRoute}
+                    aria-label={`${step.ctaLabel} — ${step.title}`}
+                    className="after:absolute after:inset-0 after:rounded-xl focus-visible:outline-none focus-visible:after:outline-2 focus-visible:after:outline-offset-2 focus-visible:after:outline-ring"
+                  >
                     {step.ctaLabel}
                     <ArrowRight className="ml-1.5 h-4 w-4" />
                   </Link>
@@ -127,16 +178,31 @@ export function GettingStartedPanel({ firstName, steps, variant }: GettingStarte
           <p className="mt-1 text-xs text-muted-foreground">
             Sem jargão: é isto que você vai acompanhar conforme estuda.
           </p>
-          <dl className="mt-5 grid gap-x-8 gap-y-5 sm:grid-cols-2">
-            {Object.values(METRIC_EXPLANATIONS).map((metric) => (
-              <div key={metric.title}>
-                <dt className="text-[13px] font-medium text-foreground">{metric.title}</dt>
-                <dd className="mt-0.5 text-xs leading-relaxed text-muted-foreground">
+          <div className="mt-5 grid gap-x-4 gap-y-2 sm:grid-cols-2">
+            {(
+              Object.entries(METRIC_EXPLANATIONS) as Array<
+                [MetricExplanationKey, (typeof METRIC_EXPLANATIONS)[MetricExplanationKey]]
+              >
+            ).map(([key, metric]) => (
+              <Link
+                key={key}
+                to={METRIC_ROUTES[key].to}
+                aria-label={`${metric.title}. ${METRIC_ROUTES[key].action}`}
+                className="group -mx-2 block rounded-xl px-2 py-2.5 transition-colors hover:bg-muted/50 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring"
+              >
+                <span className="flex items-center justify-between gap-2 text-[13px] font-medium text-foreground">
+                  {metric.title}
+                  <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
+                </span>
+                <span className="mt-0.5 block text-xs leading-relaxed text-muted-foreground">
                   {metric.text}
-                </dd>
-              </div>
+                </span>
+                <span className="mt-1.5 block text-xs font-medium text-primary">
+                  {METRIC_ROUTES[key].action}
+                </span>
+              </Link>
             ))}
-          </dl>
+          </div>
         </div>
       )}
     </section>

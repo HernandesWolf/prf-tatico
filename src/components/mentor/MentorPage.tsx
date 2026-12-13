@@ -2,7 +2,7 @@ import { useMemo } from "react";
 import { Link } from "@tanstack/react-router";
 import { useQuery } from "@tanstack/react-query";
 import { useServerFn } from "@tanstack/react-start";
-import { Bot, Sparkles } from "lucide-react";
+import { ArrowRight, Bot, Sparkles } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -17,7 +17,11 @@ import {
 } from "@/lib/queries";
 import { calculateReadinessMetrics, computeNextStrategicAction } from "@/lib/readiness-engine";
 
-const PRIORITY_LABEL = { critica: "Prioridade máxima", alta: "Alta", media: "Média" } as const;
+const PRIORITY_LABEL = {
+  critica: "Prioridade máxima",
+  alta: "Prioridade alta",
+  media: "Prioridade média",
+} as const;
 
 export function MentorPage() {
   const loadAiStatus = useServerFn(loadMentorAiStatus);
@@ -84,21 +88,51 @@ export function MentorPage() {
       </header>
 
       <div className="grid gap-4 sm:grid-cols-4">
-        {[
-          ["Índice de prontidão", `${readiness.readinessScore}`],
-          ["Cobertura do edital", `${readiness.coveragePct}%`],
+        {(
           [
-            "Precisão em questões",
-            metrics?.accuracy === null || !metrics ? "—" : `${metrics.accuracy}%`,
-          ],
-          ["Revisões vencidas", `${metrics?.dueCards ?? 0}`],
-        ].map(([label, value]) => (
-          <Card key={label}>
-            <CardContent className="pt-6">
-              <p className="font-tabular text-3xl font-bold text-primary">{value}</p>
-              <p className="text-xs text-muted-foreground">{label}</p>
-            </CardContent>
-          </Card>
+            {
+              label: "Índice de prontidão",
+              value: `${readiness.readinessScore}`,
+              to: "/dashboard",
+              action: "Ver sua evolução",
+            },
+            {
+              label: "Cobertura do edital",
+              value: `${readiness.coveragePct}%`,
+              to: "/edital",
+              action: "Ver tópicos do edital",
+            },
+            {
+              label: "Precisão em questões",
+              value: metrics?.accuracy === null || !metrics ? "—" : `${metrics.accuracy}%`,
+              to: "/questoes",
+              action: "Treinar questões",
+            },
+            {
+              label: "Revisões vencidas",
+              value: `${metrics?.dueCards ?? 0}`,
+              to: "/revisoes",
+              action: "Revisar agora",
+            },
+          ] as const
+        ).map((stat) => (
+          <Link
+            key={stat.label}
+            to={stat.to}
+            aria-label={`${stat.label}: ${stat.value}. ${stat.action}`}
+            className="group block rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+          >
+            <Card className="h-full transition-colors group-hover:border-primary/60">
+              <CardContent className="pt-6">
+                <p className="font-tabular text-3xl font-bold text-primary">{stat.value}</p>
+                <p className="text-xs text-muted-foreground">{stat.label}</p>
+                <p className="mt-3 flex items-center gap-1 text-xs font-medium text-primary">
+                  {stat.action}
+                  <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
+                </p>
+              </CardContent>
+            </Card>
+          </Link>
         ))}
       </div>
 
@@ -109,12 +143,15 @@ export function MentorPage() {
       ) : (
         <div className="space-y-4">
           {recommendations.map((entry) => (
-            <Card key={entry.title}>
+            <Card
+              key={entry.title}
+              className="relative transition-colors hover:border-primary/60 focus-within:border-primary/60"
+            >
               <CardHeader className="pb-2">
                 <div className="flex flex-wrap items-center gap-2">
                   <CardTitle className="text-base">{entry.title}</CardTitle>
-                  <Badge variant={entry.priority === "critica" ? "destructive" : "secondary"}>
-                    Prioridade {PRIORITY_LABEL[entry.priority]}
+                  <Badge variant={entry.priority === "critica" ? "default" : "secondary"}>
+                    {PRIORITY_LABEL[entry.priority]}
                   </Badge>
                 </div>
               </CardHeader>
@@ -125,7 +162,14 @@ export function MentorPage() {
                 </p>
                 <p className="text-muted-foreground">{entry.action}</p>
                 <Button asChild size="sm">
-                  <Link to={entry.route}>{entry.ctaLabel}</Link>
+                  <Link
+                    to={entry.route}
+                    aria-label={`${entry.ctaLabel} — ${entry.title}`}
+                    className="after:absolute after:inset-0 after:rounded-xl focus-visible:outline-none focus-visible:after:outline-2 focus-visible:after:outline-offset-2 focus-visible:after:outline-ring"
+                  >
+                    {entry.ctaLabel}
+                    <ArrowRight className="ml-1.5 h-4 w-4" />
+                  </Link>
                 </Button>
               </CardContent>
             </Card>
