@@ -155,6 +155,13 @@
       "when": 1796191800000,
       "tag": "0021_essay_attempts",
       "breakpoints": true
+    },
+    {
+      "idx": 22,
+      "version": "7",
+      "when": 1796195400000,
+      "tag": "0022_security_hardening",
+      "breakpoints": true
     }
   ]
 }
