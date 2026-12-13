@@ -56,3 +56,18 @@ export function formatClock(totalSeconds: number) {
   const seconds = String(safe % 60).padStart(2, "0");
   return hours ? `${hours}:${minutes}:${seconds}` : `${minutes}:${seconds}`;
 }
+
+/**
+ * Intenção vs. teste real: abrir o simulado só para conferir não é desempenho.
+ * - "vazio": nenhuma resposta — descartar, sem nota e sem registro na evolução.
+ * - "parcial": respostas em parte dos itens — só registra se o usuário
+ *   confirmar explicitamente que quer finalizar assim; sair/descartar não registra.
+ * - "completo": todos os itens respondidos.
+ */
+export type SimuladoFinishKind = "vazio" | "parcial" | "completo";
+
+export function classifySimuladoFinish(answered: number, total: number): SimuladoFinishKind {
+  if (answered <= 0) return "vazio";
+  if (answered < total) return "parcial";
+  return "completo";
+}

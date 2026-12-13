@@ -9,7 +9,7 @@ import { PrintButton } from "@/components/PrintButton";
 import { revealQuestionAnswer, submitAnswer } from "@/lib/pedagogy.functions";
 import type { PracticeQuestionCatalogItem } from "@/lib/pedagogy.functions";
 import { questionCatalogPageQueryOptions } from "@/lib/pedagogy-queries";
-import { formatClock, scoreSimulado, shuffle } from "@/lib/simulado";
+import { classifySimuladoFinish, formatClock, scoreSimulado, shuffle } from "@/lib/simulado";
 import { cn } from "@/lib/utils";
 import { EmptyStudy, StudySelect } from "./StudyShared";
 
@@ -68,7 +68,16 @@ export function SimuladoPage({ userId }: { userId: string }) {
   const draftKey = `prf-tatico:simulado:${userId}`;
   const [exam, setExam] = useState<Exam | null>(null);
 
-  useEffect(() => setExam(loadDraft(draftKey)), [draftKey]);
+  useEffect(() => {
+    const draft = loadDraft(draftKey);
+    const answered = draft?.entries.filter((e) => e.selected !== null).length ?? 0;
+    if (draft?.finished && classifySimuladoFinish(answered, draft.entries.length) === "vazio") {
+      saveDraft(draftKey, null);
+      setExam(null);
+    } else {
+      setExam(draft);
+    }
+  }, [draftKey]);
 
   const update = useCallback(
     (next: Exam | null) => {
@@ -84,7 +93,9 @@ export function SimuladoPage({ userId }: { userId: string }) {
         <p className="font-tabular text-xs text-primary">TREINO DE PROVA · CERTO OU ERRADO</p>
         <h1 className="mt-2 text-3xl font-bold">Simulado</h1>
         <p className="mt-2 text-sm text-muted-foreground">
-          Nota líquida: acerto vale +1, erro vale −1 e item em branco vale 0.
+          Nota líquida: acerto vale +1, erro vale −1 e item em branco vale 0. Só entra na sua
+          evolução o que você responder e confirmar ao finalizar — abrir para conferir ou sair sem
+          registrar não gera nota nem registro.
         </p>
         <div className="mt-3">
           <PrintButton label="Imprimir simulado / PDF" />
@@ -187,6 +198,7 @@ function Setup({ onStart }: { onStart: (exam: Exam) => void }) {
 function Running({ exam, onChange }: { exam: Exam; onChange: (exam: Exam | null) => void }) {
   const [now, setNow] = useState(() => Date.now());
   const [confirming, setConfirming] = useState(false);
+  const [leaving, setLeaving] = useState(false);
   const entry = exam.entries[exam.current]!;
   const answered = exam.entries.filter((e) => e.selected !== null).length;
   const remaining = Math.ceil((exam.endsAt - now) / 1000);
@@ -196,9 +208,30 @@ function Running({ exam, onChange }: { exam: Exam; onChange: (exam: Exam | null)
     return () => clearInterval(timer);
   }, []);
 
+  const finishKind = classifySimuladoFinish(answered, exam.entries.length);
+
+  // Tempo esgotado sem nenhuma resposta = só conferiu: descarta sem registrar.
+  // Com respostas, o fim do tempo finaliza como prova real.
   useEffect(() => {
-    if (now >= exam.endsAt) onChange({ ...stopClock(exam), finished: true });
-  }, [now, exam, onChange]);
+    if (now < exam.endsAt) return;
+    if (finishKind === "vazio") {
+      toast.info("Simulado encerrado sem respostas. Nada foi registrado na sua evolução.");
+      onChange(null);
+    } else {
+      onChange({ ...stopClock(exam), finished: true });
+    }
+  }, [now, exam, onChange, finishKind]);
+
+  function discard() {
+    toast.info("Simulado descartado. Nada foi registrado na sua evolução.");
+    onChange(null);
+  }
+
+  function requestFinish() {
+    // Finalizar sem responder nunca gera nota zero: é descarte, não desempenho.
+    if (finishKind === "vazio") discard();
+    else setConfirming(true);
+  }
 
   function goTo(index: number) {
     onChange({ ...stopClock(exam), current: index });
@@ -284,23 +317,47 @@ function Running({ exam, onChange }: { exam: Exam; onChange: (exam: Exam | null)
             <ChevronRight />
           </Button>
         </div>
-        {confirming ? (
+        {leaving ? (
           <div className="flex flex-wrap items-center gap-2">
             <span className="text-sm">
-              {exam.entries.length - answered} em branco. Finalizar mesmo?
+              Sair agora descarta o simulado sem registrar nada. Confirmar?
+            </span>
+            <Button variant="ghost" onClick={() => setLeaving(false)}>
+              Continuar prova
+            </Button>
+            <Button variant="destructive" onClick={discard}>
+              Sair sem registrar
+            </Button>
+          </div>
+        ) : confirming ? (
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="text-sm">
+              {finishKind === "parcial"
+                ? `Simulado incompleto: ${answered} de ${exam.entries.length} respondidos. Registrar só conta as respostas marcadas na evolução; descartar não registra nada.`
+                : "Todos os itens respondidos. Finalizar e corrigir?"}
             </span>
             <Button variant="ghost" onClick={() => setConfirming(false)}>
               Voltar
             </Button>
+            {finishKind === "parcial" && (
+              <Button variant="outline" onClick={discard}>
+                Descartar sem registrar
+              </Button>
+            )}
             <Button onClick={() => onChange({ ...stopClock(exam), finished: true })}>
-              Sim, finalizar
+              {finishKind === "parcial" ? "Finalizar e registrar respondidas" : "Sim, finalizar"}
             </Button>
           </div>
         ) : (
-          <Button onClick={() => setConfirming(true)}>
-            <Flag />
-            Finalizar simulado
-          </Button>
+          <div className="flex flex-wrap gap-2">
+            <Button variant="ghost" onClick={() => (answered ? setLeaving(true) : discard())}>
+              Sair sem registrar
+            </Button>
+            <Button onClick={requestFinish}>
+              <Flag />
+              Finalizar simulado
+            </Button>
+          </div>
         )}
       </div>
     </section>

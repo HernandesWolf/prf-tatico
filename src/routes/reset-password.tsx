@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { supabase } from "@/integrations/supabase/client";
+import { friendlyAuthError } from "@/lib/auth-errors";
 
 export const Route = createFileRoute("/reset-password")({
   head: () => ({
@@ -80,7 +81,7 @@ function ResetPasswordPage() {
         navigate({ to: "/dashboard", replace: true });
       }, 1400);
     } catch (err) {
-      toast.error(err instanceof Error ? err.message : "Não foi possível atualizar a senha.");
+      toast.error(friendlyAuthError(err));
     } finally {
       setSubmitting(false);
     }

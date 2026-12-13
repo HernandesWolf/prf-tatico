@@ -2,7 +2,7 @@ import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useServerFn } from "@tanstack/react-start";
 import { useEffect, useState, type FormEvent } from "react";
-import { Download, KeyRound, Loader2, Save, ShieldAlert, Trash2 } from "lucide-react";
+import { Download, Eraser, KeyRound, Loader2, Save, ShieldAlert, Trash2 } from "lucide-react";
 import { toast } from "sonner";
 import {
   AlertDialog,
@@ -26,7 +26,8 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { supabase } from "@/integrations/supabase/client";
-import { deleteOwnAccount } from "@/lib/account.functions";
+import { deleteOwnAccount, resetOwnHistory } from "@/lib/account.functions";
+import { isLocalDraftKey, isResetConfirmed, RESET_CONFIRMATION_WORD } from "@/lib/history-reset";
 import { loadPedagogy } from "@/lib/pedagogy.functions";
 import {
   editalProgressQueryOptions,
@@ -56,6 +57,7 @@ function PerfilPage() {
   const navigate = useNavigate();
   const { theme, setTheme } = useTheme();
   const runDeleteAccount = useServerFn(deleteOwnAccount);
+  const runResetHistory = useServerFn(resetOwnHistory);
   const runLoadPedagogy = useServerFn(loadPedagogy);
   const [exporting, setExporting] = useState(false);
 
@@ -76,6 +78,9 @@ function PerfilPage() {
   const [newPassword, setNewPassword] = useState("");
   const [savingPassword, setSavingPassword] = useState(false);
   const [deleting, setDeleting] = useState(false);
+  const [resetOpen, setResetOpen] = useState(false);
+  const [resetTyped, setResetTyped] = useState("");
+  const [resetting, setResetting] = useState(false);
 
   useEffect(() => {
     if (!profile) return;
@@ -187,6 +192,28 @@ function PerfilPage() {
       toast.error(err instanceof Error ? err.message : "Falha ao excluir conta.");
     } finally {
       setDeleting(false);
+    }
+  }
+
+  async function handleResetHistory() {
+    if (!isResetConfirmed(resetTyped)) return;
+    setResetting(true);
+    try {
+      await runResetHistory({ data: { confirmation: RESET_CONFIRMATION_WORD } });
+      // Rascunhos locais (simulado/folha/redação) também somem.
+      for (const storage of [window.localStorage, window.sessionStorage]) {
+        for (const key of Object.keys(storage)) {
+          if (isLocalDraftKey(key)) storage.removeItem(key);
+        }
+      }
+      await queryClient.invalidateQueries();
+      setResetOpen(false);
+      setResetTyped("");
+      toast.success("Histórico resetado. Sua conta e suas metas continuam intactas.");
+    } catch (err) {
+      toast.error(err instanceof Error ? err.message : "Falha ao resetar o histórico.");
+    } finally {
+      setResetting(false);
     }
   }
 
@@ -345,6 +372,64 @@ function PerfilPage() {
           </Button>
         </div>
       </form>
+
+      <section className="space-y-4 rounded-xl border border-border bg-card p-6">
+        <div className="flex items-center gap-2">
+          <Eraser className="h-4 w-4 text-primary" />
+          <h2 className="font-display text-lg font-semibold">Resetar histórico</h2>
+        </div>
+        <p className="text-sm text-muted-foreground">
+          Apaga todo o seu histórico de desempenho: tentativas de questões e simulados, evolução,
+          caderno de erros, flashcards e revisões, sessões de estudo, redações, folhas de prova e
+          progresso no edital. Sua conta, seu perfil e suas metas continuam intactos — é um recomeço
+          limpo, sem excluir a conta.
+        </p>
+        <AlertDialog
+          open={resetOpen}
+          onOpenChange={(open) => {
+            setResetOpen(open);
+            if (!open) setResetTyped("");
+          }}
+        >
+          <AlertDialogTrigger asChild>
+            <Button type="button" variant="outline">
+              <Eraser className="mr-2 h-4 w-4" />
+              Resetar meu histórico
+            </Button>
+          </AlertDialogTrigger>
+          <AlertDialogContent>
+            <AlertDialogHeader>
+              <AlertDialogTitle>Resetar todo o histórico?</AlertDialogTitle>
+              <AlertDialogDescription>
+                Esta ação apaga permanentemente seus dados de desempenho e não pode ser desfeita.
+                Para confirmar, digite {RESET_CONFIRMATION_WORD} abaixo.
+              </AlertDialogDescription>
+            </AlertDialogHeader>
+            <div className="space-y-1.5">
+              <Label htmlFor="reset-confirm">Digite {RESET_CONFIRMATION_WORD} para confirmar</Label>
+              <Input
+                id="reset-confirm"
+                value={resetTyped}
+                onChange={(e) => setResetTyped(e.target.value)}
+                autoComplete="off"
+                placeholder={RESET_CONFIRMATION_WORD}
+              />
+            </div>
+            <AlertDialogFooter>
+              <AlertDialogCancel>Cancelar</AlertDialogCancel>
+              <AlertDialogAction
+                disabled={!isResetConfirmed(resetTyped) || resetting}
+                onClick={(e) => {
+                  e.preventDefault();
+                  void handleResetHistory();
+                }}
+              >
+                {resetting ? "Resetando..." : "Sim, resetar meu histórico"}
+              </AlertDialogAction>
+            </AlertDialogFooter>
+          </AlertDialogContent>
+        </AlertDialog>
+      </section>
 
       <section className="space-y-4 rounded-xl border border-border bg-card p-6">
         <div className="flex items-center gap-2">
