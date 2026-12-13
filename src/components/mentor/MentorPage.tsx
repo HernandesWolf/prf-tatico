@@ -78,8 +78,8 @@ export function MentorPage() {
         </h1>
         <p className="mt-2 max-w-3xl text-sm text-muted-foreground">
           Recomendações geradas dos seus dados reais — prontidão, erros, revisões e cobertura do
-          edital — sempre com a evidência ao lado. Nenhuma recomendação é inventada: se o número
-          não existe no seu histórico, ela não aparece.
+          edital — sempre com a evidência ao lado. Nenhuma recomendação é inventada: se o número não
+          existe no seu histórico, ela não aparece.
         </p>
       </header>
 
@@ -87,7 +87,10 @@ export function MentorPage() {
         {[
           ["Índice de prontidão", `${readiness.readinessScore}`],
           ["Cobertura do edital", `${readiness.coveragePct}%`],
-          ["Precisão em questões", metrics?.accuracy === null || !metrics ? "—" : `${metrics.accuracy}%`],
+          [
+            "Precisão em questões",
+            metrics?.accuracy === null || !metrics ? "—" : `${metrics.accuracy}%`,
+          ],
           ["Revisões vencidas", `${metrics?.dueCards ?? 0}`],
         ].map(([label, value]) => (
           <Card key={label}>
@@ -138,7 +141,10 @@ export function MentorPage() {
         </CardHeader>
         <CardContent className="text-sm text-muted-foreground">
           {aiStatus?.enabled ? (
-            <p>Provedor conectado: {aiStatus.providerName}. A conversa fundamentada nos seus dados entra nesta área.</p>
+            <p>
+              Provedor conectado: {aiStatus.providerName}. A conversa fundamentada nos seus dados
+              entra nesta área.
+            </p>
           ) : (
             <p>
               Desligada. Nenhum provedor de IA está configurado no servidor, então o mentor acima

@@ -1,11 +1,7 @@
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { requireSupabaseAuth } from "@/integrations/supabase/auth-middleware";
-import {
-  bookletStatusSchema,
-  examOverviewSchema,
-  sheetResultSchema,
-} from "./exam-sheet";
+import { bookletStatusSchema, examOverviewSchema, sheetResultSchema } from "./exam-sheet";
 
 export const loadExamSheetOverview = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])

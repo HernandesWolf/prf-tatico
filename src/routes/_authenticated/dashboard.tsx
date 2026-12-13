@@ -14,15 +14,7 @@ import {
   Target,
   Trash2,
 } from "lucide-react";
-import {
-  Bar,
-  BarChart,
-  CartesianGrid,
-  ResponsiveContainer,
-  Tooltip,
-  XAxis,
-  YAxis,
-} from "recharts";
+import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 import { toast } from "sonner";
 import { LogStudySessionDialog } from "@/components/LogStudySessionDialog";
 import { PedagogyDashboard } from "@/components/pedagogy/PedagogyDashboard";
@@ -43,10 +35,7 @@ import {
   queryKeys,
   studySessionsQueryOptions,
 } from "@/lib/queries";
-import {
-  calculateReadinessMetrics,
-  computeNextStrategicAction,
-} from "@/lib/readiness-engine";
+import { calculateReadinessMetrics, computeNextStrategicAction } from "@/lib/readiness-engine";
 
 export const Route = createFileRoute("/_authenticated/dashboard")({
   head: () => ({
@@ -89,9 +78,7 @@ function DashboardPage() {
   const { data: progressList = [], isLoading: loadingProgress } = useQuery(
     editalProgressQueryOptions(),
   );
-  const { data: sessions = [], isLoading: loadingSessions } = useQuery(
-    studySessionsQueryOptions(),
-  );
+  const { data: sessions = [], isLoading: loadingSessions } = useQuery(studySessionsQueryOptions());
 
   const metrics = useMemo(
     () =>
@@ -277,11 +264,23 @@ function DashboardPage() {
                 </DialogHeader>
                 <dl className="mt-3 space-y-2.5 text-sm">
                   {[
-                    ["Cobertura do edital (25%)", metrics.readinessComponents.coverageContribution, 25],
+                    [
+                      "Cobertura do edital (25%)",
+                      metrics.readinessComponents.coverageContribution,
+                      25,
+                    ],
                     ["Domínio efetivo (25%)", metrics.readinessComponents.masteryContribution, 25],
                     ["Taxa de acertos (20%)", metrics.readinessComponents.accuracyContribution, 20],
-                    ["Meta semanal de horas (15%)", metrics.readinessComponents.adherenceContribution, 15],
-                    ["Consistência semanal (15%)", metrics.readinessComponents.consistencyContribution, 15],
+                    [
+                      "Meta semanal de horas (15%)",
+                      metrics.readinessComponents.adherenceContribution,
+                      15,
+                    ],
+                    [
+                      "Consistência semanal (15%)",
+                      metrics.readinessComponents.consistencyContribution,
+                      15,
+                    ],
                   ].map(([label, val, max]) => (
                     <div
                       key={String(label)}
@@ -342,7 +341,11 @@ function DashboardPage() {
 
       {/* KPI Strip */}
       <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        <div className="rounded-xl border border-border bg-card p-5">
+        <Link
+          to="/edital"
+          title="Ver edital"
+          className="block rounded-xl border border-border bg-card p-5 transition-colors hover:border-primary/50"
+        >
           <div className="flex items-center justify-between text-xs text-muted-foreground">
             <span>Horas (7 dias)</span>
             <Clock className="h-4 w-4 text-primary" />
@@ -353,9 +356,13 @@ function DashboardPage() {
           <p className="mt-1 text-xs text-muted-foreground">
             Meta: {profile?.weekly_hours_goal ?? 20}h · {metrics.weeklyAdherencePct}% cumprido
           </p>
-        </div>
+        </Link>
 
-        <div className="rounded-xl border border-border bg-card p-5">
+        <Link
+          to="/edital"
+          title="Ver cobertura por tópico"
+          className="block rounded-xl border border-border bg-card p-5 transition-colors hover:border-primary/50"
+        >
           <div className="flex items-center justify-between text-xs text-muted-foreground">
             <span>Cobertura vs. Domínio</span>
             <CheckCircle2 className="h-4 w-4 text-primary" />
@@ -369,9 +376,13 @@ function DashboardPage() {
           <p className="mt-1 text-xs text-muted-foreground">
             {metrics.coveredItems}/{metrics.totalItems} cobertos · {metrics.masteredItems} dominados
           </p>
-        </div>
+        </Link>
 
-        <div className="rounded-xl border border-border bg-card p-5">
+        <Link
+          to="/questoes"
+          title="Resolver questões"
+          className="block rounded-xl border border-border bg-card p-5 transition-colors hover:border-primary/50"
+        >
           <div className="flex items-center justify-between text-xs text-muted-foreground">
             <span>Questões & Acertos</span>
             <Target className="h-4 w-4 text-primary" />
@@ -384,9 +395,13 @@ function DashboardPage() {
               ? `${metrics.totalCorrect} acertos em ${metrics.totalQuestions} questões`
               : "Nenhuma questão registrada ainda"}
           </p>
-        </div>
+        </Link>
 
-        <div className="rounded-xl border border-border bg-card p-5">
+        <Link
+          to="/revisoes"
+          title="Ver revisões"
+          className="block rounded-xl border border-border bg-card p-5 transition-colors hover:border-primary/50"
+        >
           <div className="flex items-center justify-between text-xs text-muted-foreground">
             <span>Consistência & Alertas</span>
             <Flame className="h-4 w-4 text-primary" />
@@ -398,7 +413,7 @@ function DashboardPage() {
           <p className="mt-1 text-xs text-muted-foreground">
             {metrics.vulnerableItems} vulneráveis · {metrics.dueReviewsCount} revisões vencidas
           </p>
-        </div>
+        </Link>
       </section>
 
       {/* Real Charts */}
@@ -407,14 +422,19 @@ function DashboardPage() {
           <h3 className="font-display text-base font-semibold">
             Evolução de Estudo (Últimos 14 dias)
           </h3>
-          <p className="text-xs text-muted-foreground">
-            Horas efetivamente registradas por dia.
-          </p>
+          <p className="text-xs text-muted-foreground">Horas efetivamente registradas por dia.</p>
           <div className="mt-4 h-60 w-full">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={last14DaysChart} margin={{ top: 8, right: 8, left: -18, bottom: 0 }}>
-                <CartesianGrid strokeDasharray="3 3" stroke="var(--color-border)" vertical={false} />
-                <XAxis dataKey="dia" tick={{ fontSize: 11, fill: "var(--color-muted-foreground)" }} />
+                <CartesianGrid
+                  strokeDasharray="3 3"
+                  stroke="var(--color-border)"
+                  vertical={false}
+                />
+                <XAxis
+                  dataKey="dia"
+                  tick={{ fontSize: 11, fill: "var(--color-muted-foreground)" }}
+                />
                 <YAxis tick={{ fontSize: 11, fill: "var(--color-muted-foreground)" }} />
                 <Tooltip
                   contentStyle={{
@@ -424,7 +444,12 @@ function DashboardPage() {
                     fontSize: "12px",
                   }}
                 />
-                <Bar dataKey="horas" name="Horas" fill="var(--color-chart-1)" radius={[4, 4, 0, 0]} />
+                <Bar
+                  dataKey="horas"
+                  name="Horas"
+                  fill="var(--color-chart-1)"
+                  radius={[4, 4, 0, 0]}
+                />
               </BarChart>
             </ResponsiveContainer>
           </div>
@@ -440,7 +465,11 @@ function DashboardPage() {
           <div className="mt-4 h-60 w-full">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={subjectChartData} margin={{ top: 8, right: 8, left: -18, bottom: 0 }}>
-                <CartesianGrid strokeDasharray="3 3" stroke="var(--color-border)" vertical={false} />
+                <CartesianGrid
+                  strokeDasharray="3 3"
+                  stroke="var(--color-border)"
+                  vertical={false}
+                />
                 <XAxis
                   dataKey="disciplina"
                   tick={{ fontSize: 10, fill: "var(--color-muted-foreground)" }}
@@ -449,7 +478,10 @@ function DashboardPage() {
                   textAnchor="end"
                   height={48}
                 />
-                <YAxis domain={[0, 100]} tick={{ fontSize: 11, fill: "var(--color-muted-foreground)" }} />
+                <YAxis
+                  domain={[0, 100]}
+                  tick={{ fontSize: 11, fill: "var(--color-muted-foreground)" }}
+                />
                 <Tooltip
                   contentStyle={{
                     backgroundColor: "var(--color-popover)",
@@ -458,8 +490,18 @@ function DashboardPage() {
                     fontSize: "12px",
                   }}
                 />
-                <Bar dataKey="cobertura" name="Cobertura %" fill="var(--color-chart-3)" radius={[4, 4, 0, 0]} />
-                <Bar dataKey="dominio" name="Domínio %" fill="var(--color-chart-2)" radius={[4, 4, 0, 0]} />
+                <Bar
+                  dataKey="cobertura"
+                  name="Cobertura %"
+                  fill="var(--color-chart-3)"
+                  radius={[4, 4, 0, 0]}
+                />
+                <Bar
+                  dataKey="dominio"
+                  name="Domínio %"
+                  fill="var(--color-chart-2)"
+                  radius={[4, 4, 0, 0]}
+                />
               </BarChart>
             </ResponsiveContainer>
           </div>

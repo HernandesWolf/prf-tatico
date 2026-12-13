@@ -8,28 +8,10 @@ import {
 } from "@tanstack/react-router";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useState } from "react";
-import {
-  BookOpen,
-  Compass,
-  FileCheck2,
-  Gauge,
-  Layers,
-  Library,
-  RefreshCw,
-  CircleAlert,
-  ClipboardCheck,
-  LogOut,
-  Menu,
-  Settings,
-  ShieldCheck,
-  X,
-  Timer,
-  Dumbbell,
-  BarChart3,
-  Bot,
-  PenLine,
-} from "lucide-react";
+import { BookOpen, LogOut, Menu, ShieldCheck, X } from "lucide-react";
 import { BrandMark } from "@/components/BrandMark";
+import { QuickSearch } from "@/components/QuickSearch";
+import { NAV_GROUPS } from "@/lib/navigation";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { Button } from "@/components/ui/button";
 import { supabase } from "@/integrations/supabase/client";
@@ -52,24 +34,6 @@ export const Route = createFileRoute("/_authenticated")({
   },
   component: AuthenticatedLayout,
 });
-
-const ACTIVE_NAV = [
-  { to: "/dashboard" as const, label: "Central de Comando", icon: Gauge },
-  { to: "/edital" as const, label: "Edital Verticalizado", icon: FileCheck2 },
-  { to: "/questoes" as const, label: "Banco de Questões", icon: BookOpen },
-  { to: "/biblioteca" as const, label: "Biblioteca", icon: Library },
-  { to: "/provas" as const, label: "Folha de Respostas", icon: ClipboardCheck },
-  { to: "/simulado" as const, label: "Simulado", icon: Timer },
-  { to: "/erros" as const, label: "Caderno de Erros", icon: CircleAlert },
-  { to: "/flashcards" as const, label: "Flashcards", icon: Layers },
-  { to: "/revisoes" as const, label: "Revisão Espaçada", icon: RefreshCw },
-  { to: "/mentor" as const, label: "Mentor IA", icon: Bot },
-  { to: "/banca" as const, label: "Inteligência de Banca", icon: BarChart3 },
-  { to: "/redacao" as const, label: "Redação", icon: PenLine },
-  { to: "/taf" as const, label: "TAF", icon: Dumbbell },
-  { to: "/onboarding" as const, label: "Estratégia & Ciclo", icon: Compass },
-  { to: "/perfil" as const, label: "Perfil & Metas", icon: Settings },
-];
 
 function AuthenticatedLayout() {
   const queryClient = useQueryClient();
@@ -104,10 +68,10 @@ function AuthenticatedLayout() {
     navigate({ to: "/auth", search: { mode: "login", redirect: undefined }, replace: true });
   }
 
-  const sidebarContent = (
-    <div className="flex h-full flex-col justify-between bg-sidebar text-sidebar-foreground">
-      <div>
-        <div className="flex h-16 items-center justify-between border-b border-sidebar-border px-5">
+  const renderSidebar = (withSearch: boolean) => (
+    <div className="flex h-full flex-col bg-sidebar text-sidebar-foreground">
+      <div className="flex min-h-0 flex-1 flex-col">
+        <div className="flex h-16 shrink-0 items-center justify-between border-b border-sidebar-border px-5">
           <Link to="/dashboard" onClick={() => setMobileOpen(false)}>
             <BrandMark />
           </Link>
@@ -121,31 +85,32 @@ function AuthenticatedLayout() {
           </button>
         </div>
 
-        <div className="px-3 py-5">
-          <p className="font-tabular px-2.5 text-[10px] font-semibold tracking-[0.18em] text-muted-foreground uppercase">
-            Operação · Fases 1–2
-          </p>
-          <nav className="mt-2 space-y-1">
-            {ACTIVE_NAV.map((item) => {
-              const Icon = item.icon;
-              const active = pathname === item.to;
-              return (
-                <Link
-                  key={item.to}
-                  to={item.to}
-                  onClick={() => setMobileOpen(false)}
-                  className={cn(
-                    "flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition-colors",
-                    active
-                      ? "bg-primary/15 text-primary"
-                      : "text-sidebar-foreground/80 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground",
-                  )}
-                >
-                  <Icon className="h-4 w-4 shrink-0" />
-                  <span>{item.label}</span>
-                </Link>
-              );
-            })}
+        <div className="min-h-0 flex-1 overflow-y-auto px-3 py-4">
+          {withSearch && <QuickSearch />}
+          <nav aria-label="Navegação principal" className="mt-4 space-y-4">
+            {NAV_GROUPS.map((group) => (
+              <div key={group.label} className="space-y-0.5">
+                <p className="font-tabular px-2.5 pb-1 text-[10px] font-semibold tracking-[0.18em] text-muted-foreground uppercase">
+                  {group.label}
+                </p>
+                {group.items.map((item) => (
+                  <Link
+                    key={item.to}
+                    to={item.to}
+                    onClick={() => setMobileOpen(false)}
+                    className={cn(
+                      "flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors",
+                      pathname === item.to
+                        ? "bg-primary/15 text-primary"
+                        : "text-sidebar-foreground/80 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground",
+                    )}
+                  >
+                    <item.icon className="h-4 w-4 shrink-0" />
+                    <span>{item.label}</span>
+                  </Link>
+                ))}
+              </div>
+            ))}
             {canManageEditorial && (
               <Link
                 to="/editorial"
@@ -162,7 +127,6 @@ function AuthenticatedLayout() {
               </Link>
             )}
           </nav>
-
         </div>
       </div>
 
@@ -196,7 +160,7 @@ function AuthenticatedLayout() {
   return (
     <div className="flex min-h-screen bg-background text-foreground">
       <aside className="hidden w-64 shrink-0 border-r border-sidebar-border lg:block">
-        <div className="sticky top-0 h-screen overflow-y-auto">{sidebarContent}</div>
+        <div className="sticky top-0 h-dvh">{renderSidebar(true)}</div>
       </aside>
 
       {mobileOpen && (
@@ -206,7 +170,7 @@ function AuthenticatedLayout() {
             onClick={() => setMobileOpen(false)}
           />
           <div className="relative z-10 w-72 max-w-[85vw] border-r border-sidebar-border shadow-xl">
-            {sidebarContent}
+            {renderSidebar(false)}
           </div>
         </div>
       )}

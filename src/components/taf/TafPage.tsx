@@ -29,10 +29,10 @@ export function TafPage() {
           <Dumbbell className="h-7 w-7 text-primary" /> Teste de Aptidão Física
         </h1>
         <p className="mt-2 max-w-3xl text-sm text-muted-foreground">
-          Calculadora de pontuação dos 5 testes a partir da tabela de dados abertos do acervo
-          (barra fixa, shuttle run, impulsão horizontal, abdominal e corrida de 12 minutos).
-          A tabela não traz faixa etária: a pontuação varia por teste e sexo. Confira sempre o
-          edital vigente antes de treinar por estes índices.
+          Calculadora de pontuação dos 5 testes a partir da tabela de dados abertos do acervo (barra
+          fixa, shuttle run, impulsão horizontal, abdominal e corrida de 12 minutos). A tabela não
+          traz faixa etária: a pontuação varia por teste e sexo. Confira sempre o edital vigente
+          antes de treinar por estes índices.
         </p>
       </header>
 
@@ -50,14 +50,20 @@ export function TafPage() {
         ))}
         <div className="ml-auto text-right">
           <p className="font-tabular text-3xl font-bold text-primary">
-            {result.total.toLocaleString("pt-BR")} <span className="text-base text-muted-foreground">/ {result.maxTotal} pts</span>
+            {result.total.toLocaleString("pt-BR")}{" "}
+            <span className="text-base text-muted-foreground">/ {result.maxTotal} pts</span>
           </p>
-          <p className="text-xs text-muted-foreground">{result.filled} de {TAF_TESTS.length} testes preenchidos</p>
+          <p className="text-xs text-muted-foreground">
+            {result.filled} de {TAF_TESTS.length} testes preenchidos
+          </p>
         </div>
       </div>
 
       {result.zeroTests.length > 0 && (
-        <div className="flex items-start gap-3 border-l-2 border-destructive bg-destructive/5 p-4" role="alert">
+        <div
+          className="flex items-start gap-3 border-l-2 border-destructive bg-destructive/5 p-4"
+          role="alert"
+        >
           <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-destructive" />
           <p className="text-sm">
             Zero em: <strong>{result.zeroTests.join(", ")}</strong>. Na tabela de referência,
@@ -87,8 +93,14 @@ export function TafPage() {
                   aria-label={`${test.label} — desempenho`}
                 />
               </label>
-              <p className={cn("font-tabular text-2xl font-semibold", points === 0 && values[test.id] ? "text-destructive" : "text-primary")}>
-                {points.toLocaleString("pt-BR")} <span className="text-sm text-muted-foreground">/ 5 pts</span>
+              <p
+                className={cn(
+                  "font-tabular text-2xl font-semibold",
+                  points === 0 && values[test.id] ? "text-destructive" : "text-primary",
+                )}
+              >
+                {points.toLocaleString("pt-BR")}{" "}
+                <span className="text-sm text-muted-foreground">/ 5 pts</span>
               </p>
               <table className="w-full text-xs text-muted-foreground">
                 <tbody>
@@ -98,7 +110,9 @@ export function TafPage() {
                         {test.direction === "higher" ? "≥" : "<"}{" "}
                         {threshold.toLocaleString("pt-BR")}
                       </td>
-                      <td className="py-1 text-right font-tabular">{value.toLocaleString("pt-BR")} pts</td>
+                      <td className="py-1 text-right font-tabular">
+                        {value.toLocaleString("pt-BR")} pts
+                      </td>
                     </tr>
                   ))}
                 </tbody>
@@ -112,8 +126,8 @@ export function TafPage() {
         <a className="underline" href={OPEN_DATA_URL} target="_blank" rel="noreferrer">
           {OPEN_DATA_ATTRIBUTION}
         </a>{" "}
-        · arquivo <span className="font-tabular">taf-prf.csv</span> do acervo. Ferramenta de
-        treino, sem vínculo oficial com a PRF ou com a banca.
+        · arquivo <span className="font-tabular">taf-prf.csv</span> do acervo. Ferramenta de treino,
+        sem vínculo oficial com a PRF ou com a banca.
       </p>
     </div>
   );

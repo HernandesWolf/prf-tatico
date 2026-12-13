@@ -1,11 +1,17 @@
 import { createFileRoute, redirect } from "@tanstack/react-router";
 import { supabase } from "@/integrations/supabase/client";
 import { EditorialConsole } from "@/components/pedagogy/EditorialConsole";
-import { editorialQuestionsQueryOptions, pedagogyQueryOptions, pedagogyHead } from "@/lib/pedagogy-queries";
+import {
+  editorialQuestionsQueryOptions,
+  pedagogyQueryOptions,
+  pedagogyHead,
+} from "@/lib/pedagogy-queries";
 
 export const Route = createFileRoute("/_authenticated/editorial")({
   beforeLoad: async () => {
-    const { data: { user } } = await supabase.auth.getUser();
+    const {
+      data: { user },
+    } = await supabase.auth.getUser();
     if (!user) {
       throw redirect({ to: "/auth", search: { mode: "login", redirect: "/editorial" } });
     }
@@ -23,6 +29,10 @@ export const Route = createFileRoute("/_authenticated/editorial")({
       context.queryClient.ensureQueryData(editorialQuestionsQueryOptions()),
     ]);
   },
-  head: () => pedagogyHead("Central Editorial", "Gestão de questões, proveniência, direitos e publicação do catálogo institucional."),
+  head: () =>
+    pedagogyHead(
+      "Central Editorial",
+      "Gestão de questões, proveniência, direitos e publicação do catálogo institucional.",
+    ),
   component: EditorialConsole,
 });

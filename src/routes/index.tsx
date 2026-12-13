@@ -51,78 +51,102 @@ export const Route = createFileRoute("/")({
 const PLATFORM_PILLARS = [
   {
     icon: Gauge,
-    title: "Central de Comando Real",
-    phase: "Fase 1 ativa",
-    active: true,
+    title: "Central de Comando",
+    phase: "Disponível",
     description:
-      "Horas estudadas, cobertura vs. domínio, taxa de acertos e indicador de prontidão calculados exclusivamente sobre seus registros reais.",
+      "Horas estudadas, cobertura, domínio, acertos e prontidão calculados sobre os seus próprios registros.",
+    links: [
+      { to: "/dashboard", label: "Abrir painel" },
+      { to: "/mentor", label: "Recomendações" },
+    ],
   },
   {
     icon: FileCheck2,
-    title: "Edital Verticalizado Multi-Ciclos",
-    phase: "Fase 1 ativa",
-    active: true,
-    description:
-      "Estrutura de acompanhamento do edital de referência PRF 2021, com espaço para incorporar novos editais e ciclos.",
-  },
-  {
-    icon: Compass,
-    title: "Onboarding & Estratégia Inicial",
-    phase: "Fase 1 ativa",
-    active: true,
-    description:
-      "Diagnóstico de disponibilidade, nível e disciplinas fortes/fracas que gera distribuição realista por ciclos ou cronograma.",
+    title: "Edital Verticalizado",
+    phase: "Disponível",
+    description: "Acompanhamento tópico a tópico, com o edital PRF 2021 como referência.",
+    links: [
+      { to: "/edital", label: "Abrir edital" },
+      { to: "/onboarding", label: "Definir estratégia" },
+    ],
   },
   {
     icon: Target,
-    title: "Banco de Questões & Caderno de Erros",
-    phase: "Fase 2 ativa",
-    active: true,
+    title: "Questões & Revisão",
+    phase: "Em ampliação",
     description:
-      "Questões próprias e autorizadas, respostas com histórico, registro automático de erros, flashcards e revisão espaçada adaptativa.",
+      "Questões com origem identificada, caderno de erros, flashcards e revisão espaçada. Hoje: Trânsito e Direito Constitucional, Penal e Administrativo.",
+    links: [
+      { to: "/questoes", label: "Resolver questões" },
+      { to: "/erros", label: "Caderno de erros" },
+      { to: "/revisoes", label: "Revisões" },
+    ],
   },
   {
     icon: Crosshair,
-    title: "Simulados & Inteligência de Banca",
-    phase: "Fases 3–4 — Roadmap",
-    active: false,
+    title: "Simulados & Banca",
+    phase: "Disponível",
     description:
-      "Motor configurável para provas passadas e futuras (2027+), cronômetro, recuperação de sessão e radar de pegadinhas.",
+      "Simulado cronometrado, folha de respostas e raio-x da PRF 2021 (amostra de uma prova).",
+    links: [
+      { to: "/simulado", label: "Fazer simulado" },
+      { to: "/provas", label: "Folha de respostas" },
+      { to: "/banca", label: "Ver a banca" },
+    ],
+  },
+  {
+    icon: BookOpen,
+    title: "Biblioteca",
+    phase: "Disponível",
+    description:
+      "Provas anteriores, editais, gabaritos e legislação, com link para a fonte oficial.",
+    links: [{ to: "/biblioteca", label: "Abrir biblioteca" }],
   },
   {
     icon: Brain,
-    title: "Biblioteca Documental & Mentor IA",
-    phase: "Fases 5–6 — Roadmap",
-    active: false,
+    title: "Redação & TAF",
+    phase: "Disponível",
     description:
-      "Gestão de legislação oficial atualizada, indexação documental com citações verificáveis e mentor contextualizado.",
+      "Temas de treino autorais com cronômetro e autoavaliação, e calculadora de pontuação do teste físico.",
+    links: [
+      { to: "/redacao", label: "Treinar redação" },
+      { to: "/taf", label: "Calcular TAF" },
+    ],
   },
-];
+] as const;
 
 const METHODOLOGY_STEPS = [
   {
     step: "01",
+    to: "/onboarding" as const,
+    cta: "Fazer diagnóstico",
     title: "Diagnóstico Operacional",
     detail:
       "Mapeamento honesto de carga horária semanal, dias disponíveis, experiência prévia e disciplinas críticas antes de montar qualquer grade.",
   },
   {
     step: "02",
+    to: "/edital" as const,
+    cta: "Abrir edital",
     title: "Verticalização Histórica → 2027+",
     detail:
       "Cada tópico é acompanhado separadamente em cobertura, revisões, questões resolvidas e vulnerabilidades — estudar uma vez não significa dominar.",
   },
   {
     step: "03",
+    to: "/dashboard" as const,
+    cta: "Ver painel",
     title: "Execução Mensurada",
     detail:
       "Cada sessão registrada alimenta imediatamente o painel de evolução, consistência semanal e a recomendação de Próxima Ação Estratégica.",
   },
   {
     step: "04",
+    to: "/mentor" as const,
+    cta: "Ver recomendações",
     title: "Correção de Rota Contínua",
     detail:
-      "Arquitetura pronta para incorporar novos editais de 2027 em diante mantendo seu histórico acumulado sem perder nenhum dado.",
+      "As recomendações mostram os dados que as motivaram. O modelo aceita novos editais sem apagar seu histórico.",
   },
 ];
 
@@ -141,7 +165,11 @@ const FAQ_ITEMS = [
   },
   {
     q: "Quais módulos já estão funcionais nesta versão?",
-    a: "A conta, o onboarding e a estrutura de acompanhamento estão em desenvolvimento. O banco de questões ainda está sendo ampliado e validado; questões autorais ou geradas com IA devem permanecer identificadas e não são apresentadas como questões oficiais.",
+    a: "Painel, edital verticalizado, banco de questões, caderno de erros, flashcards, revisão espaçada, simulado, folha de respostas, biblioteca, inteligência de banca, redação, TAF e recomendações de estudo. A conversa com IA generativa está desligada e o acervo de questões ainda cobre só parte do edital.",
+  },
+  {
+    q: "As questões são de provas oficiais?",
+    a: "As questões publicadas no banco institucional são inéditas, geradas com IA a partir do texto de lei, e identificadas como tal. Elas não passaram por revisão humana individual. Confira a fonte citada em cada uma.",
   },
 ];
 
@@ -182,12 +210,26 @@ function Index() {
           <div className="flex items-center gap-2">
             <ThemeToggle />
             {isSignedIn ? (
-              <Button asChild size="sm">
-                <Link to="/dashboard">
-                  Central de Comando
-                  <ArrowRight className="ml-1.5 h-4 w-4" />
-                </Link>
-              </Button>
+              <>
+                <Button
+                  type="button"
+                  variant="ghost"
+                  size="sm"
+                  onClick={async () => {
+                    await supabase.auth.signOut();
+                    setIsSignedIn(false);
+                  }}
+                >
+                  Sair
+                </Button>
+                <Button asChild size="sm">
+                  <Link to="/dashboard">
+                    <span className="hidden sm:inline">Central de Comando</span>
+                    <span className="sm:hidden">Painel</span>
+                    <ArrowRight className="ml-1.5 h-4 w-4" />
+                  </Link>
+                </Button>
+              </>
             ) : (
               <>
                 <Button asChild variant="ghost" size="sm">
@@ -204,6 +246,15 @@ function Index() {
             )}
           </div>
         </div>
+        <nav
+          aria-label="Seções da página"
+          className="flex gap-6 overflow-x-auto px-4 pb-2 text-sm text-muted-foreground md:hidden"
+        >
+          <a href="#arquitetura">Módulos</a>
+          <a href="#metodologia">Metodologia</a>
+          <a href="#prontidao">Inteligência</a>
+          <a href="#faq">FAQ</a>
+        </nav>
       </header>
 
       <section className="relative overflow-hidden border-b border-border">
@@ -235,7 +286,9 @@ function Index() {
               <span className="text-primary">PRF</span>.
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground sm:text-xl">
-              Organize sua preparação com acompanhamento do edital, planejamento de estudos e evolução mensurável. — com conteúdo e recursos ampliados por etapas, sempre com origem identificada.
+              Organize sua preparação com acompanhamento do edital, planejamento de estudos e
+              evolução mensurável, com conteúdo e recursos ampliados por etapas, sempre com origem
+              identificada.
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-3.5">
               <Button asChild size="lg" className="h-12 px-7 text-base font-semibold">
@@ -268,15 +321,15 @@ function Index() {
         </div>
       </section>
 
-      <section id="arquitetura" className="border-b border-border py-20 sm:py-24">
+      <section id="arquitetura" className="scroll-mt-24 border-b border-border py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
             <h2 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">
               Arquitetura modular orientada a dados reais
             </h2>
             <p className="mt-3 text-base text-muted-foreground">
-              Os módulos são integrados progressivamente. Recursos disponíveis e itens em desenvolvimento são identificados com
-              transparência.
+              Os módulos são integrados progressivamente. Recursos disponíveis e itens em
+              desenvolvimento são identificados com transparência.
             </p>
           </div>
 
@@ -295,13 +348,7 @@ function Index() {
                   <div>
                     <div className="flex items-center justify-between gap-3">
                       <Icon className="h-5 w-5 text-primary" />
-                      <span
-                        className={
-                          pillar.active
-                            ? "font-tabular rounded-full bg-primary/15 px-2.5 py-0.5 text-[11px] font-medium text-primary"
-                            : "font-tabular rounded-full bg-muted px-2.5 py-0.5 text-[11px] font-medium text-muted-foreground"
-                        }
-                      >
+                      <span className="font-tabular rounded-full bg-primary/15 px-2.5 py-0.5 text-[11px] font-medium text-primary">
                         {pillar.phase}
                       </span>
                     </div>
@@ -312,6 +359,18 @@ function Index() {
                       {pillar.description}
                     </p>
                   </div>
+                  <div className="mt-5 flex flex-wrap gap-x-4 gap-y-2 border-t border-border/60 pt-4">
+                    {pillar.links.map((link) => (
+                      <Link
+                        key={link.to}
+                        to={link.to}
+                        className="inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline"
+                      >
+                        {link.label}
+                        <ArrowRight className="h-3.5 w-3.5" />
+                      </Link>
+                    ))}
+                  </div>
                 </motion.div>
               );
             })}
@@ -319,7 +378,10 @@ function Index() {
         </div>
       </section>
 
-      <section id="metodologia" className="border-b border-border bg-muted/35 py-20 sm:py-24">
+      <section
+        id="metodologia"
+        className="scroll-mt-24 border-b border-border bg-muted/35 py-20 sm:py-24"
+      >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-12 lg:items-start">
             <div className="lg:col-span-4">
@@ -348,7 +410,11 @@ function Index() {
 
             <div className="grid gap-5 sm:grid-cols-2 lg:col-span-8">
               {METHODOLOGY_STEPS.map((item) => (
-                <div key={item.step} className="rounded-xl border border-border bg-card p-6">
+                <Link
+                  key={item.step}
+                  to={item.to}
+                  className="group block rounded-xl border border-border bg-card p-6 transition-colors hover:border-primary/50"
+                >
                   <span className="font-tabular text-xs font-semibold tracking-widest text-primary">
                     ETAPA {item.step}
                   </span>
@@ -358,14 +424,18 @@ function Index() {
                   <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                     {item.detail}
                   </p>
-                </div>
+                  <span className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary group-hover:underline">
+                    {item.cta}
+                    <ArrowRight className="h-3.5 w-3.5" />
+                  </span>
+                </Link>
               ))}
             </div>
           </div>
         </div>
       </section>
 
-      <section id="prontidao" className="border-b border-border py-20 sm:py-24">
+      <section id="prontidao" className="scroll-mt-24 border-b border-border py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-2">
             <div className="rounded-xl border border-border bg-card p-8">
@@ -413,10 +483,14 @@ function Index() {
                   Fontes oficiais, integridade e rastreabilidade
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  A arquitetura da Biblioteca Documental (Fase 5) prioriza fontes oficiais,
-                  controle de versões legislativas e organização dos materiais autorizados do
-                  próprio candidato, sem distribuição indevida de conteúdo protegido.
+                  A Biblioteca reúne provas, editais, gabaritos e legislação com link para a fonte
+                  oficial, sem distribuir cópias de conteúdo protegido.
                 </p>
+                <Button asChild variant="link" className="mt-3 px-0">
+                  <Link to="/biblioteca">
+                    Abrir biblioteca <ArrowRight className="ml-1 h-3.5 w-3.5" />
+                  </Link>
+                </Button>
               </div>
 
               <div className="rounded-xl border border-border bg-card p-7">
@@ -430,17 +504,21 @@ function Index() {
                   Assistência pedagógica sem inventar estatísticas
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  Cálculos, pontuação e métricas são sempre determinísticos. O Mentor IA (Fase 6)
-                  atua como apoio contextualizado com citações verificáveis e nunca torna a
-                  plataforma dependente de disponibilidade externa.
+                  Cálculos, pontuação e métricas são determinísticos. O Mentor recomenda o próximo
+                  passo a partir dos seus dados; a conversa com IA generativa está desligada.
                 </p>
+                <Button asChild variant="link" className="mt-3 px-0">
+                  <Link to="/uso-de-ia">
+                    Como usamos IA <ArrowRight className="ml-1 h-3.5 w-3.5" />
+                  </Link>
+                </Button>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="faq" className="border-b border-border py-20 sm:py-24">
+      <section id="faq" className="scroll-mt-24 border-b border-border py-20 sm:py-24">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="font-display text-3xl font-bold tracking-tight">Perguntas Frequentes</h2>
           <Accordion type="single" collapsible className="mt-8">
@@ -464,8 +542,8 @@ function Index() {
             Estruture sua preparação com rigor operacional
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-base text-muted-foreground">
-            Crie sua conta, calibre seu diagnóstico no onboarding e assuma o
-            controle real do edital rumo aos concursos de 2027 em diante.
+            Crie sua conta, calibre seu diagnóstico no onboarding e assuma o controle real do edital
+            rumo aos concursos de 2027 em diante.
           </p>
           <div className="mt-8 flex justify-center gap-3">
             <Button asChild size="lg" className="h-12 px-8 font-semibold">

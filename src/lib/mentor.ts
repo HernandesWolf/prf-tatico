@@ -55,7 +55,8 @@ export function buildMentorRecommendations(input: {
     priority: nextAction.priority,
     title: nextAction.title,
     evidence: nextAction.justification,
-    action: "É a próxima ação estratégica calculada pelo motor de prontidão a partir do seu edital, sessões e progresso.",
+    action:
+      "É a próxima ação estratégica calculada pelo motor de prontidão a partir do seu edital, sessões e progresso.",
     route: nextAction.ctaRoute,
     ctaLabel: nextAction.ctaLabel,
   });
@@ -65,7 +66,8 @@ export function buildMentorRecommendations(input: {
       priority: metrics.dueCards >= 20 ? "critica" : "alta",
       title: "Revisões espaçadas vencidas",
       evidence: `${metrics.dueCards} cartão(ões) com revisão vencida agora.`,
-      action: "Limpe a fila de revisões antes de conteúdo novo: retenção cai rápido quando o intervalo estoura.",
+      action:
+        "Limpe a fila de revisões antes de conteúdo novo: retenção cai rápido quando o intervalo estoura.",
       route: "/revisoes",
       ctaLabel: "Revisar agora",
     });
@@ -76,7 +78,8 @@ export function buildMentorRecommendations(input: {
       priority: "alta",
       title: "Erros reincidentes em aberto",
       evidence: `${metrics.recurringErrors} erro(s) repetido(s) mais de uma vez e ainda não resolvido(s), de ${metrics.openErrors} aberto(s).`,
-      action: "Abra o caderno de erros, identifique a causa-raiz de cada reincidência e refaça questões do tema.",
+      action:
+        "Abra o caderno de erros, identifique a causa-raiz de cada reincidência e refaça questões do tema.",
       route: "/erros",
       ctaLabel: "Abrir caderno de erros",
     });
@@ -95,7 +98,8 @@ export function buildMentorRecommendations(input: {
       priority: "alta",
       title: `Concentração de erros em ${worstSubject}`,
       evidence: `${worstCount} ocorrência(s) de erro em aberto nessa disciplina, a maior concentração atual.`,
-      action: "Priorize teoria curta + questões dessa disciplina na próxima sessão e registre a causa de cada erro novo.",
+      action:
+        "Priorize teoria curta + questões dessa disciplina na próxima sessão e registre a causa de cada erro novo.",
       route: "/questoes",
       ctaLabel: "Treinar questões",
     });
@@ -106,7 +110,8 @@ export function buildMentorRecommendations(input: {
       priority: "media",
       title: "Itens do edital marcados como vulneráveis",
       evidence: `${readiness.vulnerableItems} item(ns) vulnerável(is); cobertura atual de ${readiness.coveragePct}% e domínio de ${readiness.masteryPct}%.`,
-      action: "Revisite os itens vulneráveis no edital verticalizado e suba o status só com prática medida.",
+      action:
+        "Revisite os itens vulneráveis no edital verticalizado e suba o status só com prática medida.",
       route: "/edital",
       ctaLabel: "Ver edital",
     });
@@ -126,7 +131,8 @@ export function buildMentorRecommendations(input: {
       priority: "media",
       title: "Precisão abaixo de 60%",
       evidence: `${metrics.accuracy}% de acertos em ${metrics.answered} questões respondidas. Na regra Cebraspe (+1/−1/0), chutar sem base custa ponto.`,
-      action: "Treine em modo de estudo com explicação imediata e deixe itens sem convicção em branco no simulado.",
+      action:
+        "Treine em modo de estudo com explicação imediata e deixe itens sem convicção em branco no simulado.",
       route: "/simulado",
       ctaLabel: "Fazer simulado",
     });
@@ -137,7 +143,8 @@ export function buildMentorRecommendations(input: {
       priority: "media",
       title: "Meta semanal abaixo da metade",
       evidence: `${readiness.weeklyStudyMinutes} de ${readiness.weeklyGoalMinutes} minutos da meta semanal (${readiness.weeklyAdherencePct}%).`,
-      action: "Registre as sessões de estudo e ajuste a estratégia se a meta estiver fora da sua rotina real.",
+      action:
+        "Registre as sessões de estudo e ajuste a estratégia se a meta estiver fora da sua rotina real.",
       route: "/onboarding",
       ctaLabel: "Ajustar estratégia",
     });

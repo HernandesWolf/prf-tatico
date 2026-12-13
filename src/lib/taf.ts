@@ -30,8 +30,24 @@ export const TAF_TESTS: TafTest[] = [
     step: "1",
     direction: "higher",
     thresholds: {
-      masculino: [[3, 2], [4, 2.5], [5, 3], [6, 3.5], [7, 4], [8, 4.5], [9, 5]],
-      feminino: [[10, 2], [13, 2.5], [16, 3], [19, 3.5], [22, 4], [25, 4.5], [28, 5]],
+      masculino: [
+        [3, 2],
+        [4, 2.5],
+        [5, 3],
+        [6, 3.5],
+        [7, 4],
+        [8, 4.5],
+        [9, 5],
+      ],
+      feminino: [
+        [10, 2],
+        [13, 2.5],
+        [16, 3],
+        [19, 3.5],
+        [22, 4],
+        [25, 4.5],
+        [28, 5],
+      ],
     },
   },
   {
@@ -46,8 +62,24 @@ export const TAF_TESTS: TafTest[] = [
     direction: "lower",
     // Para "lower", o limiar é o teto exclusivo da faixa: tempo < limiar pontua.
     thresholds: {
-      masculino: [[14, 2], [13.5, 2.5], [13, 3], [12.5, 3.5], [12, 4], [11.5, 4.5], [11, 5]],
-      feminino: [[16, 2], [15.5, 2.5], [15, 3], [14.5, 3.5], [14, 4], [13.5, 4.5], [13, 5]],
+      masculino: [
+        [14, 2],
+        [13.5, 2.5],
+        [13, 3],
+        [12.5, 3.5],
+        [12, 4],
+        [11.5, 4.5],
+        [11, 5],
+      ],
+      feminino: [
+        [16, 2],
+        [15.5, 2.5],
+        [15, 3],
+        [14.5, 3.5],
+        [14, 4],
+        [13.5, 4.5],
+        [13, 5],
+      ],
     },
   },
   {
@@ -61,8 +93,24 @@ export const TAF_TESTS: TafTest[] = [
     step: "0.01",
     direction: "higher",
     thresholds: {
-      masculino: [[2.01, 2], [2.06, 2.5], [2.11, 3], [2.16, 3.5], [2.21, 4], [2.26, 4.5], [2.31, 5]],
-      feminino: [[1.61, 2], [1.66, 2.5], [1.71, 3], [1.76, 3.5], [1.81, 4], [1.86, 4.5], [1.91, 5]],
+      masculino: [
+        [2.01, 2],
+        [2.06, 2.5],
+        [2.11, 3],
+        [2.16, 3.5],
+        [2.21, 4],
+        [2.26, 4.5],
+        [2.31, 5],
+      ],
+      feminino: [
+        [1.61, 2],
+        [1.66, 2.5],
+        [1.71, 3],
+        [1.76, 3.5],
+        [1.81, 4],
+        [1.86, 4.5],
+        [1.91, 5],
+      ],
     },
   },
   {
@@ -76,8 +124,24 @@ export const TAF_TESTS: TafTest[] = [
     step: "1",
     direction: "higher",
     thresholds: {
-      masculino: [[35, 2], [39, 2.5], [43, 3], [47, 3.5], [51, 4], [55, 4.5], [59, 5]],
-      feminino: [[28, 2], [31, 2.5], [34, 3], [37, 3.5], [40, 4], [43, 4.5], [46, 5]],
+      masculino: [
+        [35, 2],
+        [39, 2.5],
+        [43, 3],
+        [47, 3.5],
+        [51, 4],
+        [55, 4.5],
+        [59, 5],
+      ],
+      feminino: [
+        [28, 2],
+        [31, 2.5],
+        [34, 3],
+        [37, 3.5],
+        [40, 4],
+        [43, 4.5],
+        [46, 5],
+      ],
     },
   },
   {
@@ -91,8 +155,24 @@ export const TAF_TESTS: TafTest[] = [
     step: "1",
     direction: "higher",
     thresholds: {
-      masculino: [[2301, 2], [2401, 2.5], [2501, 3], [2601, 3.5], [2701, 4], [2801, 4.5], [2901, 5]],
-      feminino: [[2001, 2], [2101, 2.5], [2201, 3], [2301, 3.5], [2401, 4], [2501, 4.5], [2601, 5]],
+      masculino: [
+        [2301, 2],
+        [2401, 2.5],
+        [2501, 3],
+        [2601, 3.5],
+        [2701, 4],
+        [2801, 4.5],
+        [2901, 5],
+      ],
+      feminino: [
+        [2001, 2],
+        [2101, 2.5],
+        [2201, 3],
+        [2301, 3.5],
+        [2401, 4],
+        [2501, 4.5],
+        [2601, 5],
+      ],
     },
   },
 ];
@@ -115,7 +195,10 @@ export interface TafResult {
   filled: number;
 }
 
-export function tafScore(sex: TafSex, performances: Partial<Record<TafTestId, number | null>>): TafResult {
+export function tafScore(
+  sex: TafSex,
+  performances: Partial<Record<TafTestId, number | null>>,
+): TafResult {
   const perTest = TAF_TESTS.map((test) => {
     const performance = performances[test.id] ?? null;
     return {

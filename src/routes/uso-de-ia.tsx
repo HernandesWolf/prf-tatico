@@ -12,7 +12,10 @@ export const Route = createFileRoute("/uso-de-ia")({
         content: "Diretrizes de transparência e limites no uso de IA dentro do PRF TÁTICO.",
       },
       { property: "og:title", content: "Uso de Inteligência Artificial — PRF TÁTICO" },
-      { property: "og:description", content: "Como a IA atua de forma transparente na plataforma." },
+      {
+        property: "og:description",
+        content: "Como a IA atua de forma transparente na plataforma.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],

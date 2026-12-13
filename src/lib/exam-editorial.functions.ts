@@ -12,7 +12,8 @@ export const loadExamEditorialOverview = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .handler(async ({ context }) => {
     const { data, error } = await context.supabase.rpc("get_exam_editorial_overview");
-    if (error) throw new Error("Acesso restrito ou não foi possível carregar a central de gabaritos.");
+    if (error)
+      throw new Error("Acesso restrito ou não foi possível carregar a central de gabaritos.");
     return examEditorialOverviewSchema.parse(data);
   });
 
@@ -45,13 +46,15 @@ export const draftAnswerKeyVersion = createServerFn({ method: "POST" })
       p_notes: data.notes,
     });
     if (error) throw new Error(error.message || "Não foi possível criar o rascunho do gabarito.");
-    return z.object({
-      version_id: z.uuid(),
-      version_number: z.number().int(),
-      key_status: z.string(),
-      items: z.number().int(),
-      source_url: z.string().url(),
-    }).parse(result);
+    return z
+      .object({
+        version_id: z.uuid(),
+        version_number: z.number().int(),
+        key_status: z.string(),
+        items: z.number().int(),
+        source_url: z.string().url(),
+      })
+      .parse(result);
   });
 
 export const publishAnswerKeyVersion = createServerFn({ method: "POST" })

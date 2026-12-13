@@ -55,11 +55,31 @@ export interface RubricCriterion {
 // Rubrica de autoavaliação de treino (0–5 por critério). Não é a grade oficial
 // de correção da banca; confira o padrão de resposta oficial na Biblioteca.
 export const ESSAY_RUBRIC: RubricCriterion[] = [
-  { id: "tema", label: "Atendimento ao tema", description: "Respondeu exatamente ao que o comando pediu, sem fuga nem tangência." },
-  { id: "argumentacao", label: "Argumentação", description: "Tese clara, argumentos consistentes e exemplos pertinentes." },
-  { id: "estrutura", label: "Estrutura e coesão", description: "Introdução, desenvolvimento e conclusão articulados, com conectivos adequados." },
-  { id: "norma", label: "Norma culta", description: "Ortografia, acentuação, concordância, regência e pontuação." },
-  { id: "conclusao", label: "Conclusão", description: "Fechamento que retoma a tese e, quando cabível, aponta encaminhamentos." },
+  {
+    id: "tema",
+    label: "Atendimento ao tema",
+    description: "Respondeu exatamente ao que o comando pediu, sem fuga nem tangência.",
+  },
+  {
+    id: "argumentacao",
+    label: "Argumentação",
+    description: "Tese clara, argumentos consistentes e exemplos pertinentes.",
+  },
+  {
+    id: "estrutura",
+    label: "Estrutura e coesão",
+    description: "Introdução, desenvolvimento e conclusão articulados, com conectivos adequados.",
+  },
+  {
+    id: "norma",
+    label: "Norma culta",
+    description: "Ortografia, acentuação, concordância, regência e pontuação.",
+  },
+  {
+    id: "conclusao",
+    label: "Conclusão",
+    description: "Fechamento que retoma a tese e, quando cabível, aponta encaminhamentos.",
+  },
 ];
 
 export interface EssayStats {

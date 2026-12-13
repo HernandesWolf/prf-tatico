@@ -8,8 +8,7 @@ import {
   OPEN_DATA_URL,
 } from "@/lib/library-catalog";
 
-const pct = (value: number) =>
-  `${value.toLocaleString("pt-BR", { maximumFractionDigits: 1 })}%`;
+const pct = (value: number) => `${value.toLocaleString("pt-BR", { maximumFractionDigits: 1 })}%`;
 
 export function BancaPage() {
   const insights = getBancaInsights();
@@ -56,7 +55,10 @@ export function BancaPage() {
         </CardHeader>
         <CardContent className="space-y-2">
           {insights.weights.map((entry) => (
-            <div key={entry.subject} className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 text-sm">
+            <div
+              key={entry.subject}
+              className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 text-sm"
+            >
               <div className="min-w-0">
                 <div className="flex flex-wrap gap-x-2">
                   <span className="font-medium">{entry.subject}</span>
@@ -74,7 +76,8 @@ export function BancaPage() {
                 </div>
               </div>
               <p className="font-tabular text-right">
-                {entry.items} <span className="text-xs text-muted-foreground">({pct(entry.pctOfExam)})</span>
+                {entry.items}{" "}
+                <span className="text-xs text-muted-foreground">({pct(entry.pctOfExam)})</span>
               </p>
             </div>
           ))}
@@ -118,7 +121,8 @@ export function BancaPage() {
             <ul className="mt-3 space-y-1 text-xs text-muted-foreground">
               {stats.cutoffs.map((row) => (
                 <li key={`${row.lista}-${row.fase}`}>
-                  {row.lista} · {row.fase}: mínima {row.nota_minima} de {row.pontuacao_maxima_da_fase}
+                  {row.lista} · {row.fase}: mínima {row.nota_minima} de{" "}
+                  {row.pontuacao_maxima_da_fase}
                 </li>
               ))}
             </ul>
@@ -162,9 +166,9 @@ export function BancaPage() {
             </table>
             <p className="text-xs text-muted-foreground">
               Leitura operacional: em 2021 foram{" "}
-              {stats.timeline.find((entry) => entry.ciclo === "2021")?.edital_para_prova_dias}{" "}
-              dias entre edital e prova objetiva. Quem espera o edital para começar estuda contra
-              o relógio; a preparação pré-edital é o que esta plataforma organiza.
+              {stats.timeline.find((entry) => entry.ciclo === "2021")?.edital_para_prova_dias} dias
+              entre edital e prova objetiva. Quem espera o edital para começar estuda contra o
+              relógio; a preparação pré-edital é o que esta plataforma organiza.
             </p>
           </CardContent>
         </Card>
@@ -174,9 +178,9 @@ export function BancaPage() {
         <a className="underline" href={OPEN_DATA_URL} target="_blank" rel="noreferrer">
           {OPEN_DATA_ATTRIBUTION}
         </a>{" "}
-        · arquivos peso-das-materias, notas-de-corte, concorrencia e linha-do-tempo do acervo.
-        Dados compilados por terceiro, pendentes de conferência item a item contra os documentos
-        oficiais da Cebraspe; trate como referência de estudo, não como dado oficial.
+        · arquivos peso-das-materias, notas-de-corte, concorrencia e linha-do-tempo do acervo. Dados
+        compilados por terceiro, pendentes de conferência item a item contra os documentos oficiais
+        da Cebraspe; trate como referência de estudo, não como dado oficial.
       </p>
     </div>
   );

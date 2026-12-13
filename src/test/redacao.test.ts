@@ -14,6 +14,9 @@ describe("redação", () => {
   it("temas são de treino autorais e a rubrica limita notas a 0–5", () => {
     expect(ESSAY_THEMES.length).toBeGreaterThanOrEqual(5);
     expect(new Set(ESSAY_THEMES.map((theme) => theme.id)).size).toBe(ESSAY_THEMES.length);
-    expect(rubricTotal({ tema: 5, argumentacao: 9, estrutura: -2 })).toEqual({ total: 10, max: 25 });
+    expect(rubricTotal({ tema: 5, argumentacao: 9, estrutura: -2 })).toEqual({
+      total: 10,
+      max: 25,
+    });
   });
 });

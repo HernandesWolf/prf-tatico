@@ -7,10 +7,19 @@ import { readFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
 
 const norm = (s) =>
-  s.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[“”"'’‘]/g, "").replace(/\s+/g, " ").toLowerCase().trim();
+  s
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .replace(/[“”"'’‘]/g, "")
+    .replace(/\s+/g, " ")
+    .toLowerCase()
+    .trim();
 
 const [file, dir = "data/legislation"] = process.argv.slice(2);
-if (!file) { console.error("Uso: verify-law-quotes.mjs <questoes.json> [pasta-leis]"); process.exit(2); }
+if (!file) {
+  console.error("Uso: verify-law-quotes.mjs <questoes.json> [pasta-leis]");
+  process.exit(2);
+}
 
 const laws = new Map();
 const lawText = (id) => {
@@ -21,16 +30,32 @@ const lawText = (id) => {
   return laws.get(id);
 };
 
-let ok = 0, bad = 0;
+let ok = 0,
+  bad = 0;
 for (const [i, q] of JSON.parse(readFileSync(file, "utf8")).entries()) {
   const ref = q.law_ref;
-  const fail = (why) => { bad += 1; console.log(`✗ #${i + 1}: ${why}`); };
-  if (!ref?.law || !ref.quote || !ref.article) { fail("sem law_ref (law, article, quote)"); continue; }
+  const fail = (why) => {
+    bad += 1;
+    console.log(`✗ #${i + 1}: ${why}`);
+  };
+  if (!ref?.law || !ref.quote || !ref.article) {
+    fail("sem law_ref (law, article, quote)");
+    continue;
+  }
   const text = lawText(ref.law);
-  if (!text) { fail(`texto da lei "${ref.law}" não encontrado em ${dir}`); continue; }
+  if (!text) {
+    fail(`texto da lei "${ref.law}" não encontrado em ${dir}`);
+    continue;
+  }
   const quote = norm(ref.quote);
-  if (quote.length < 25) { fail("trecho curto demais para verificar"); continue; }
-  if (!text.includes(quote)) { fail(`trecho NÃO encontrado em ${ref.law} (${ref.article})`); continue; }
+  if (quote.length < 25) {
+    fail("trecho curto demais para verificar");
+    continue;
+  }
+  if (!text.includes(quote)) {
+    fail(`trecho NÃO encontrado em ${ref.law} (${ref.article})`);
+    continue;
+  }
   ok += 1;
 }
 console.log(`\n${ok} verificadas, ${bad} reprovadas`);

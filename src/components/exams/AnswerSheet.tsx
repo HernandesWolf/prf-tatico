@@ -16,7 +16,10 @@ import {
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { PrintButton } from "@/components/PrintButton";
-import { examSheetOverviewQueryOptions, examSheetStatusQueryOptions } from "@/lib/exam-sheets-queries";
+import {
+  examSheetOverviewQueryOptions,
+  examSheetStatusQueryOptions,
+} from "@/lib/exam-sheets-queries";
 import { submitExamSheet } from "@/lib/exam-sheets.functions";
 import {
   bookletLabel,
@@ -81,9 +84,8 @@ export function AnswerSheetPage() {
           <ClipboardCheck className="h-10 w-10 text-primary/50" />
           <h2 className="text-xl font-semibold">Nenhuma prova liberada ainda</h2>
           <p className="max-w-md text-sm text-muted-foreground">
-            A correção só fica disponível depois que a equipe editorial confere e publica o
-            gabarito definitivo de cada prova. Assim você nunca é corrigido por um gabarito não
-            verificado.
+            A correção só fica disponível depois que a equipe editorial confere e publica o gabarito
+            definitivo de cada prova. Assim você nunca é corrigido por um gabarito não verificado.
           </p>
         </div>
       ) : (
@@ -112,7 +114,12 @@ export function AnswerSheetPage() {
 }
 
 function SessionSheet({ session }: { session: ExamSessionSummary }) {
-  const { data: status, isLoading, isError, refetch } = useQuery(examSheetStatusQueryOptions(session.id));
+  const {
+    data: status,
+    isLoading,
+    isError,
+    refetch,
+  } = useQuery(examSheetStatusQueryOptions(session.id));
   const [draft, setDraft] = useState<Draft | null>(() => readDraft(session.id));
   const [result, setResult] = useState<SheetResult | null>(null);
 
@@ -185,7 +192,9 @@ function StartPanel({
   status: BookletStatus[];
   onStart: (booklets: string[]) => void;
 }) {
-  const [selected, setSelected] = useState<string[]>(() => status.map((b) => b.booklet_code).slice(0, 1));
+  const [selected, setSelected] = useState<string[]>(() =>
+    status.map((b) => b.booklet_code).slice(0, 1),
+  );
   const edition = useMemo(
     () => listExamEditions().find((e) => e.examYear === session.exam_year),
     [session.exam_year],
@@ -227,8 +236,8 @@ function StartPanel({
                 <span className="space-y-1">
                   <span className="block font-medium">{bookletLabel(b.booklet_code)}</span>
                   <span className="block text-xs text-muted-foreground">
-                    {b.item_count} itens · gabarito {b.key_status === "rectified" ? "retificado" : "definitivo"} v
-                    {b.version_number}
+                    {b.item_count} itens · gabarito{" "}
+                    {b.key_status === "rectified" ? "retificado" : "definitivo"} v{b.version_number}
                     {b.annulled_count > 0 && ` · ${b.annulled_count} anulado(s)`}
                   </span>
                 </span>
@@ -350,7 +359,10 @@ function SheetForm({
         {items.map(({ item }) => {
           const value = draft.answers[String(item)];
           return (
-            <li key={item} className="flex items-center justify-between gap-3 border-b border-border/60 py-1.5">
+            <li
+              key={item}
+              className="flex items-center justify-between gap-3 border-b border-border/60 py-1.5"
+            >
               <span className="font-tabular w-10 text-sm text-muted-foreground">{item}</span>
               <div className="flex gap-1.5" role="group" aria-label={`Item ${item}`}>
                 {(["C", "E"] as const).map((m) => (
@@ -408,12 +420,12 @@ function ResultView({
   result: SheetResult;
   onRestart: () => void;
 }) {
-  const blueprint = useMemo(() => (session.contest_code === "PRF" && session.exam_year === 2021 ? getBlueprint() : null), [session]);
+  const blueprint = useMemo(
+    () => (session.contest_code === "PRF" && session.exam_year === 2021 ? getBlueprint() : null),
+    [session],
+  );
   const rows = useMemo(
-    () =>
-      blueprint
-        ? summarizeByDiscipline(result.item_results, blueprint.disciplines)
-        : [],
+    () => (blueprint ? summarizeByDiscipline(result.item_results, blueprint.disciplines) : []),
     [blueprint, result.item_results],
   );
   const wrong = result.item_results.filter((r) => r.result === "wrong");
@@ -528,14 +540,21 @@ function History({
         {attempts.map((a) => {
           const s = sessions.find((x) => x.id === a.exam_session_id);
           return (
-            <li key={a.id} className="flex flex-wrap items-center justify-between gap-2 py-3 text-sm">
+            <li
+              key={a.id}
+              className="flex flex-wrap items-center justify-between gap-2 py-3 text-sm"
+            >
               <span>
                 {s ? `${s.contest_code} ${s.exam_year}` : "Prova"} ·{" "}
-                {new Date(a.submitted_at).toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short" })}
+                {new Date(a.submitted_at).toLocaleString("pt-BR", {
+                  dateStyle: "short",
+                  timeStyle: "short",
+                })}
               </span>
               <span className="font-tabular text-muted-foreground">
-                líquida <strong className="text-foreground">{a.net_score}</strong> · {a.correct_count}C /{" "}
-                {a.wrong_count}E / {a.blank_count} branco · {formatDuration(a.duration_seconds)}
+                líquida <strong className="text-foreground">{a.net_score}</strong> ·{" "}
+                {a.correct_count}C / {a.wrong_count}E / {a.blank_count} branco ·{" "}
+                {formatDuration(a.duration_seconds)}
               </span>
             </li>
           );
