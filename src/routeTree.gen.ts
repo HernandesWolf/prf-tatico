@@ -16,6 +16,7 @@ import { Route as PrivacidadeRouteImport } from './routes/privacidade'
 import { Route as ResetPasswordRouteImport } from './routes/reset-password'
 import { Route as TermosRouteImport } from './routes/termos'
 import { Route as UsoDeIaRouteImport } from './routes/uso-de-ia'
+import { Route as AuthenticatedAudienciaRouteImport } from './routes/_authenticated/audiencia'
 import { Route as AuthenticatedBancaRouteImport } from './routes/_authenticated/banca'
 import { Route as AuthenticatedBibliotecaRouteImport } from './routes/_authenticated/biblioteca'
 import { Route as AuthenticatedDashboardRouteImport } from './routes/_authenticated/dashboard'
@@ -66,6 +67,11 @@ const UsoDeIaRoute = UsoDeIaRouteImport.update({
   id: '/uso-de-ia',
   path: '/uso-de-ia',
   getParentRoute: () => rootRouteImport,
+} as any)
+const AuthenticatedAudienciaRoute = AuthenticatedAudienciaRouteImport.update({
+  id: '/audiencia',
+  path: '/audiencia',
+  getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
 const AuthenticatedBancaRoute = AuthenticatedBancaRouteImport.update({
   id: '/banca',
@@ -155,6 +161,7 @@ export interface FileRoutesByFullPath {
   '/reset-password': typeof ResetPasswordRoute
   '/termos': typeof TermosRoute
   '/uso-de-ia': typeof UsoDeIaRoute
+  '/audiencia': typeof AuthenticatedAudienciaRoute
   '/banca': typeof AuthenticatedBancaRoute
   '/biblioteca': typeof AuthenticatedBibliotecaRoute
   '/dashboard': typeof AuthenticatedDashboardRoute
@@ -179,6 +186,7 @@ export interface FileRoutesByTo {
   '/reset-password': typeof ResetPasswordRoute
   '/termos': typeof TermosRoute
   '/uso-de-ia': typeof UsoDeIaRoute
+  '/audiencia': typeof AuthenticatedAudienciaRoute
   '/banca': typeof AuthenticatedBancaRoute
   '/biblioteca': typeof AuthenticatedBibliotecaRoute
   '/dashboard': typeof AuthenticatedDashboardRoute
@@ -205,6 +213,7 @@ export interface FileRoutesById {
   '/reset-password': typeof ResetPasswordRoute
   '/termos': typeof TermosRoute
   '/uso-de-ia': typeof UsoDeIaRoute
+  '/_authenticated/audiencia': typeof AuthenticatedAudienciaRoute
   '/_authenticated/banca': typeof AuthenticatedBancaRoute
   '/_authenticated/biblioteca': typeof AuthenticatedBibliotecaRoute
   '/_authenticated/dashboard': typeof AuthenticatedDashboardRoute
@@ -231,6 +240,7 @@ export interface FileRouteTypes {
     | '/reset-password'
     | '/termos'
     | '/uso-de-ia'
+    | '/audiencia'
     | '/banca'
     | '/biblioteca'
     | '/dashboard'
@@ -255,6 +265,7 @@ export interface FileRouteTypes {
     | '/reset-password'
     | '/termos'
     | '/uso-de-ia'
+    | '/audiencia'
     | '/banca'
     | '/biblioteca'
     | '/dashboard'
@@ -280,6 +291,7 @@ export interface FileRouteTypes {
     | '/reset-password'
     | '/termos'
     | '/uso-de-ia'
+    | '/_authenticated/audiencia'
     | '/_authenticated/banca'
     | '/_authenticated/biblioteca'
     | '/_authenticated/dashboard'
@@ -358,6 +370,13 @@ declare module '@tanstack/react-router' {
       fullPath: '/uso-de-ia'
       preLoaderRoute: typeof UsoDeIaRouteImport
       parentRoute: typeof rootRouteImport
+    }
+    '/_authenticated/audiencia': {
+      id: '/_authenticated/audiencia'
+      path: '/audiencia'
+      fullPath: '/audiencia'
+      preLoaderRoute: typeof AuthenticatedAudienciaRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
     }
     '/_authenticated/banca': {
       id: '/_authenticated/banca'
@@ -475,6 +494,7 @@ declare module '@tanstack/react-router' {
 }
 
 interface AuthenticatedRouteRouteChildren {
+  AuthenticatedAudienciaRoute: typeof AuthenticatedAudienciaRoute
   AuthenticatedBancaRoute: typeof AuthenticatedBancaRoute
   AuthenticatedBibliotecaRoute: typeof AuthenticatedBibliotecaRoute
   AuthenticatedDashboardRoute: typeof AuthenticatedDashboardRoute
@@ -494,6 +514,7 @@ interface AuthenticatedRouteRouteChildren {
 }
 
 const AuthenticatedRouteRouteChildren: AuthenticatedRouteRouteChildren = {
+  AuthenticatedAudienciaRoute: AuthenticatedAudienciaRoute,
   AuthenticatedBancaRoute: AuthenticatedBancaRoute,
   AuthenticatedBibliotecaRoute: AuthenticatedBibliotecaRoute,
   AuthenticatedDashboardRoute: AuthenticatedDashboardRoute,

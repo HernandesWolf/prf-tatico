@@ -8,7 +8,7 @@ import {
 } from "@tanstack/react-router";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useState } from "react";
-import { BookOpen, LogOut, Menu, ShieldCheck, X } from "lucide-react";
+import { BarChart3, BookOpen, LogOut, Menu, ShieldCheck, X } from "lucide-react";
 import { BrandMark } from "@/components/BrandMark";
 import { QuickSearch } from "@/components/QuickSearch";
 import { NAV_GROUPS } from "@/lib/navigation";
@@ -60,6 +60,7 @@ function AuthenticatedLayout() {
   const canManageEditorial = editorialRoles.some(
     (role) => role === "admin" || role === "moderator",
   );
+  const isAdmin = editorialRoles.includes("admin");
 
   async function handleSignOut() {
     await queryClient.cancelQueries();
@@ -111,6 +112,21 @@ function AuthenticatedLayout() {
                 ))}
               </div>
             ))}
+            {isAdmin && (
+              <Link
+                to="/audiencia"
+                onClick={() => setMobileOpen(false)}
+                className={cn(
+                  "flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition-colors",
+                  pathname === "/audiencia"
+                    ? "bg-primary/15 text-primary"
+                    : "text-sidebar-foreground/80 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground",
+                )}
+              >
+                <BarChart3 className="h-4 w-4 shrink-0" />
+                <span>Audiência</span>
+              </Link>
+            )}
             {canManageEditorial && (
               <Link
                 to="/editorial"
