@@ -173,7 +173,7 @@ export function ExamEditorialWorkbench() {
               setReviewVersionId(null);
               setReviewItems(null);
             }}
-            className="h-10 w-full rounded-md border border-input bg-background px-3"
+            className="h-10 w-full cursor-pointer rounded-md border border-input bg-background px-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
           >
             {data.sessions.map((entry) => (
               <option key={entry.id} value={entry.id}>
@@ -188,7 +188,7 @@ export function ExamEditorialWorkbench() {
           <select
             value={selectedDocument?.id ?? ""}
             onChange={(event) => setDocumentId(event.target.value)}
-            className="h-10 w-full rounded-md border border-input bg-background px-3"
+            className="h-10 w-full cursor-pointer rounded-md border border-input bg-background px-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
             disabled={!keyDocuments.length}
           >
             {keyDocuments.map((document) => (
@@ -218,7 +218,7 @@ export function ExamEditorialWorkbench() {
             href={selectedDocument.source_url}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-xs text-primary hover:underline"
+            className="rounded text-xs font-medium text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
           >
             Abrir fonte oficial
           </a>
@@ -283,7 +283,12 @@ export function ExamEditorialWorkbench() {
                 key={version.id}
                 className="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-border p-3"
               >
-                <div className="min-w-0">
+                <button
+                  type="button"
+                  onClick={() => void inspectVersion(version.id)}
+                  aria-label={`Conferir itens da versão ${version.booklet_code} v${version.version_number}`}
+                  className="group -m-2 min-w-0 flex-1 cursor-pointer rounded-lg p-2 text-left transition-colors hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                >
                   <div className="flex flex-wrap items-center gap-2">
                     <strong className="text-sm">
                       {version.booklet_code} · v{version.version_number}
@@ -303,7 +308,7 @@ export function ExamEditorialWorkbench() {
                       ? `Revisado em ${new Date(version.reviewed_at).toLocaleString("pt-BR")}`
                       : "Aguardando revisão editorial"}
                   </p>
-                </div>
+                </button>
                 <div className="flex flex-wrap gap-2">
                   <Button
                     size="sm"

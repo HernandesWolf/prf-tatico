@@ -1,8 +1,17 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useQuery, useQueryClient, useSuspenseQuery } from "@tanstack/react-query";
 import { useServerFn } from "@tanstack/react-start";
+import { Link } from "@tanstack/react-router";
 import { toast } from "sonner";
-import { CheckCircle2, ClipboardCheck, ExternalLink, Play, RotateCcw, Timer } from "lucide-react";
+import {
+  CheckCircle2,
+  ChevronRight,
+  ClipboardCheck,
+  ExternalLink,
+  Play,
+  RotateCcw,
+  Timer,
+} from "lucide-react";
 import {
   AlertDialog,
   AlertDialogAction,
@@ -87,6 +96,13 @@ export function AnswerSheetPage() {
             A correção só fica disponível depois que a equipe editorial confere e publica o gabarito
             definitivo de cada prova. Assim você nunca é corrigido por um gabarito não verificado.
           </p>
+          <Link
+            to="/biblioteca"
+            className="inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+          >
+            Enquanto isso, veja as provas na Biblioteca
+            <ChevronRight className="h-4 w-4" />
+          </Link>
         </div>
       ) : (
         <>
@@ -106,7 +122,14 @@ export function AnswerSheetPage() {
             </div>
           )}
           {session && <SessionSheet key={session.id} session={session} />}
-          <History sessions={overview.sessions} attempts={overview.attempts} />
+          <History
+            sessions={overview.sessions}
+            attempts={overview.attempts}
+            onOpen={(id) => {
+              setSessionId(id);
+              window.scrollTo({ top: 0, behavior: "smooth" });
+            }}
+          />
         </>
       )}
     </div>
@@ -222,11 +245,11 @@ function StartPanel({
             <div
               key={b.booklet_code}
               className={cn(
-                "space-y-3 rounded-lg border p-4 transition-colors",
-                on ? "border-primary bg-primary/5" : "border-border",
+                "space-y-3 rounded-lg border p-4 transition-colors focus-within:ring-2 focus-within:ring-primary",
+                on ? "border-primary bg-primary/5" : "border-border hover:border-primary/60",
               )}
             >
-              <label className="flex cursor-pointer items-start gap-3">
+              <label className="-m-2 flex cursor-pointer items-start gap-3 rounded-md p-2">
                 <input
                   type="checkbox"
                   className="mt-1 h-4 w-4 accent-[var(--primary)]"
@@ -247,7 +270,7 @@ function StartPanel({
                   href={official.sourceUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-xs text-primary hover:underline"
+                  className="inline-flex items-center gap-1.5 rounded text-xs text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                 >
                   Abrir caderno oficial <ExternalLink className="h-3 w-3" />
                 </a>
@@ -373,10 +396,10 @@ function SheetForm({
                     aria-label={`Item ${item}: ${m === "C" ? "Certo" : "Errado"}`}
                     onClick={() => mark(item, m)}
                     className={cn(
-                      "h-9 w-12 rounded-md border text-sm font-semibold transition-colors",
+                      "h-9 w-12 cursor-pointer rounded-md border text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary",
                       value === m
                         ? "border-primary bg-primary text-primary-foreground"
-                        : "border-border hover:border-primary/60",
+                        : "border-border hover:border-primary/60 hover:bg-muted/60",
                     )}
                   >
                     {m}
@@ -434,18 +457,35 @@ function ResultView({
   return (
     <section className="space-y-8">
       <div className="grid grid-cols-2 gap-y-4 border-b border-border pb-6 sm:grid-cols-5">
-        {[
-          ["Nota líquida", result.net_score],
-          ["Acertos", result.correct_count],
-          ["Erros", result.wrong_count],
-          ["Em branco", result.blank_count],
-          ["Tempo", formatDuration(result.duration_seconds)],
-        ].map(([label, value]) => (
-          <div key={label} className="border-l-2 border-primary/40 pl-3">
-            <p className="font-tabular text-3xl text-primary">{value}</p>
-            <p className="mt-1 text-xs text-muted-foreground">{label}</p>
-          </div>
-        ))}
+        {(
+          [
+            ["Nota líquida", result.net_score],
+            ["Acertos", result.correct_count],
+            ["Erros", result.wrong_count],
+            ["Em branco", result.blank_count],
+            ["Tempo", formatDuration(result.duration_seconds)],
+          ] as const
+        ).map(([label, value]) =>
+          label === "Erros" && result.wrong_count > 0 ? (
+            <Link
+              key={label}
+              to="/erros"
+              aria-label={`Ver seus ${result.wrong_count} erros no Caderno de Erros`}
+              className="group border-l-2 border-primary/40 pl-3 transition-colors hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            >
+              <p className="font-tabular text-3xl text-primary">{value}</p>
+              <p className="mt-1 flex items-center gap-0.5 text-xs text-muted-foreground group-hover:text-primary">
+                {label}
+                <ChevronRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
+              </p>
+            </Link>
+          ) : (
+            <div key={label} className="border-l-2 border-primary/40 pl-3">
+              <p className="font-tabular text-3xl text-primary">{value}</p>
+              <p className="mt-1 text-xs text-muted-foreground">{label}</p>
+            </div>
+          ),
+        )}
       </div>
       <p className="text-xs text-muted-foreground">
         Regra aplicada: concordância com o gabarito +1, discordância −1, branco 0.
@@ -456,6 +496,9 @@ function ResultView({
       {rows.length > 0 && (
         <div className="space-y-3">
           <h2 className="text-xl font-semibold">Por disciplina</h2>
+          <p className="text-xs text-muted-foreground">
+            Toque numa disciplina para praticar questões dela agora.
+          </p>
           <div className="overflow-x-auto">
             <table className="w-full text-sm">
               <thead className="text-left text-xs text-muted-foreground">
@@ -470,8 +513,18 @@ function ResultView({
               </thead>
               <tbody className="divide-y divide-border">
                 {rows.map((r) => (
-                  <tr key={r.discipline}>
-                    <td className="py-2 pr-4">{r.discipline}</td>
+                  <tr key={r.discipline} className="transition-colors hover:bg-muted/50">
+                    <td className="py-2 pr-4">
+                      <Link
+                        to="/questoes"
+                        search={{ disciplina: r.discipline }}
+                        aria-label={`Praticar questões de ${r.discipline} no Banco de Questões`}
+                        className="group inline-flex items-center gap-1 font-medium hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                      >
+                        {r.discipline}
+                        <ChevronRight className="h-3.5 w-3.5 text-muted-foreground transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
+                      </Link>
+                    </td>
                     <td className="font-tabular px-2">{r.total}</td>
                     <td className="font-tabular px-2">{r.correct}</td>
                     <td className="font-tabular px-2">{r.wrong}</td>
@@ -501,6 +554,13 @@ function ResultView({
               </li>
             ))}
           </ul>
+          <Link
+            to="/erros"
+            className="inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+          >
+            Transformar esses erros em acertos no Caderno de Erros
+            <ChevronRight className="h-4 w-4" />
+          </Link>
         </div>
       )}
       {annulled.length > 0 && (
@@ -519,8 +579,10 @@ function ResultView({
 function History({
   sessions,
   attempts,
+  onOpen,
 }: {
   sessions: ExamSessionSummary[];
+  onOpen: (sessionId: string) => void;
   attempts: Array<{
     id: string;
     exam_session_id: string;
@@ -536,26 +598,35 @@ function History({
   return (
     <section className="space-y-3">
       <h2 className="text-xl font-semibold">Seu histórico</h2>
+      <p className="text-xs text-muted-foreground">
+        Toque numa tentativa para abrir a prova e refazê-la quando quiser.
+      </p>
       <ul className="divide-y divide-border">
         {attempts.map((a) => {
           const s = sessions.find((x) => x.id === a.exam_session_id);
+          const label = s ? `${s.contest_code} ${s.exam_year}` : "Prova";
           return (
-            <li
-              key={a.id}
-              className="flex flex-wrap items-center justify-between gap-2 py-3 text-sm"
-            >
-              <span>
-                {s ? `${s.contest_code} ${s.exam_year}` : "Prova"} ·{" "}
-                {new Date(a.submitted_at).toLocaleString("pt-BR", {
-                  dateStyle: "short",
-                  timeStyle: "short",
-                })}
-              </span>
-              <span className="font-tabular text-muted-foreground">
-                líquida <strong className="text-foreground">{a.net_score}</strong> ·{" "}
-                {a.correct_count}C / {a.wrong_count}E / {a.blank_count} branco ·{" "}
-                {formatDuration(a.duration_seconds)}
-              </span>
+            <li key={a.id}>
+              <button
+                type="button"
+                onClick={() => onOpen(a.exam_session_id)}
+                aria-label={`Abrir a prova ${label} para refazer`}
+                className="group -mx-2 flex w-[calc(100%+1rem)] cursor-pointer flex-wrap items-center justify-between gap-2 rounded-lg px-2 py-3 text-left text-sm transition-colors hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              >
+                <span>
+                  {label} ·{" "}
+                  {new Date(a.submitted_at).toLocaleString("pt-BR", {
+                    dateStyle: "short",
+                    timeStyle: "short",
+                  })}
+                </span>
+                <span className="flex items-center gap-1 font-tabular text-muted-foreground">
+                  líquida <strong className="text-foreground">{a.net_score}</strong> ·{" "}
+                  {a.correct_count}C / {a.wrong_count}E / {a.blank_count} branco ·{" "}
+                  {formatDuration(a.duration_seconds)}
+                  <ChevronRight className="h-4 w-4 transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
+                </span>
+              </button>
             </li>
           );
         })}
