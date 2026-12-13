@@ -43,3 +43,7 @@ The Supabase client currently reads `VITE_SUPABASE_URL`, `VITE_SUPABASE_PUBLISHA
 ## Independence boundary
 
 Supabase is an external backend dependency, not a Lovable dependency. The project is not considered operationally independent until authentication, preview-specific storage, build configuration, environment setup, and deployment are validated without Lovable services.
+
+## Supabase project of record
+
+The application uses project `zysemzbkyxvyyeieemig` (named `PRF-TATICO`, us-west-2); see `src/integrations/supabase/public-config.ts`. A second project named `prf-tatico` (`wbvfdniykzhcvbwqpvlo`, sa-east-1) is not used by the application. Do not run migrations or publish content there.

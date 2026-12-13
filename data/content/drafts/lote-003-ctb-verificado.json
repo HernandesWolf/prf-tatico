@@ -726,7 +726,7 @@
     }
   },
   {
-    "prompt": "O infrator pode ser submetido a curso de reciclagem, a qualquer tempo, se for constatado que está colocando em risco a segurança do trânsito.",
+    "prompt": "O infrator será submetido a curso de reciclagem, a qualquer tempo, se for constatado que está colocando em risco a segurança do trânsito.",
     "options": [
       "Certo",
       "Errado"
