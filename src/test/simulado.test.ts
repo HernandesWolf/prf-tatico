@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { formatClock, scoreSimulado, shuffle } from "@/lib/simulado";
+import { classifySimuladoFinish, formatClock, scoreSimulado, shuffle } from "@/lib/simulado";
 
 describe("simulado", () => {
   it("calcula a nota líquida geral e por disciplina", () => {
@@ -28,5 +28,11 @@ describe("simulado", () => {
     expect(formatClock(75)).toBe("01:15");
     expect(formatClock(3661)).toBe("1:01:01");
     expect(formatClock(-5)).toBe("00:00");
+  });
+  it("classifica a intenção: vazio descarta, parcial exige escolha, completo registra", () => {
+    expect(classifySimuladoFinish(0, 20)).toBe("vazio");
+    expect(classifySimuladoFinish(1, 20)).toBe("parcial");
+    expect(classifySimuladoFinish(19, 20)).toBe("parcial");
+    expect(classifySimuladoFinish(20, 20)).toBe("completo");
   });
 });

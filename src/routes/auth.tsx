@@ -1,7 +1,7 @@
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useEffect, useState, type FormEvent } from "react";
 import { motion } from "framer-motion";
-import { ArrowLeft, CheckCircle2, Loader2, MailCheck } from "lucide-react";
+import { ArrowLeft, CheckCircle2, Eye, EyeOff, Loader2, MailCheck } from "lucide-react";
 import { toast } from "sonner";
 import { BrandMark } from "@/components/BrandMark";
 import { ThemeToggle } from "@/components/ThemeToggle";
@@ -9,6 +9,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { supabase } from "@/integrations/supabase/client";
+import { classifyAuthError, friendlyAuthError } from "@/lib/auth-errors";
 import { useTheme } from "@/lib/theme";
 
 type AuthMode = "login" | "signup" | "forgot";
@@ -59,6 +60,10 @@ function AuthPage() {
   const [oauthLoading, setOauthLoading] = useState<"google" | null>(null);
   const [confirmationSent, setConfirmationSent] = useState(false);
   const [resetSent, setResetSent] = useState(false);
+  const [showPassword, setShowPassword] = useState(false);
+  const [formError, setFormError] = useState<string | null>(null);
+  const [needsConfirmation, setNeedsConfirmation] = useState(false);
+  const [resending, setResending] = useState(false);
 
   useEffect(() => {
     setMode(search.mode);
@@ -79,8 +84,10 @@ function AuthPage() {
   async function handleSubmit(e: FormEvent) {
     e.preventDefault();
     const cleanEmail = email.trim();
+    setFormError(null);
+    setNeedsConfirmation(false);
     if (!cleanEmail) {
-      toast.error("Informe um e-mail válido.");
+      setFormError("Informe um e-mail válido.");
       return;
     }
 
@@ -97,13 +104,13 @@ function AuthPage() {
       }
 
       if (password.length < 6) {
-        toast.error("A senha deve ter pelo menos 6 caracteres.");
+        setFormError("A senha deve ter pelo menos 6 caracteres.");
         return;
       }
 
       if (mode === "signup") {
         if (!fullName.trim()) {
-          toast.error("Informe seu nome completo.");
+          setFormError("Informe seu nome completo.");
           return;
         }
         const { data, error } = await supabase.auth.signUp({
@@ -132,10 +139,31 @@ function AuthPage() {
         navigate({ to: sanitizeRedirect(search.redirect), replace: true });
       }
     } catch (err) {
-      const message = err instanceof Error ? err.message : "Erro ao processar autenticação.";
-      toast.error(message);
+      const message = friendlyAuthError(err);
+      setFormError(message);
+      if (err instanceof Error && classifyAuthError(err.message) === "email_nao_confirmado") {
+        setNeedsConfirmation(true);
+      }
     } finally {
       setLoading(false);
+    }
+  }
+
+  async function handleResendConfirmation() {
+    setResending(true);
+    try {
+      const { error } = await supabase.auth.resend({
+        type: "signup",
+        email: email.trim(),
+        options: { emailRedirectTo: window.location.origin },
+      });
+      if (error) throw error;
+      setNeedsConfirmation(false);
+      setConfirmationSent(true);
+    } catch (err) {
+      setFormError(friendlyAuthError(err));
+    } finally {
+      setResending(false);
     }
   }
 
@@ -333,16 +361,50 @@ function AuthPage() {
                         </button>
                       )}
                     </div>
-                    <Input
-                      id="password"
-                      type="password"
-                      value={password}
-                      onChange={(e) => setPassword(e.target.value)}
-                      placeholder="Mínimo 6 caracteres"
-                      autoComplete={mode === "signup" ? "new-password" : "current-password"}
-                      minLength={6}
-                      required
-                    />
+                    <div className="relative">
+                      <Input
+                        id="password"
+                        type={showPassword ? "text" : "password"}
+                        value={password}
+                        onChange={(e) => setPassword(e.target.value)}
+                        placeholder="Mínimo 6 caracteres"
+                        autoComplete={mode === "signup" ? "new-password" : "current-password"}
+                        minLength={6}
+                        required
+                        className="pr-10"
+                      />
+                      <button
+                        type="button"
+                        onClick={() => setShowPassword((v) => !v)}
+                        aria-label={showPassword ? "Ocultar senha" : "Mostrar senha"}
+                        className="absolute top-1/2 right-2 -translate-y-1/2 rounded p-1 text-muted-foreground hover:text-foreground"
+                      >
+                        {showPassword ? (
+                          <EyeOff className="h-4 w-4" />
+                        ) : (
+                          <Eye className="h-4 w-4" />
+                        )}
+                      </button>
+                    </div>
+                  </div>
+                )}
+
+                {formError && (
+                  <div
+                    role="alert"
+                    className="rounded-md border border-destructive/40 bg-destructive/10 px-3 py-2 text-sm text-destructive"
+                  >
+                    <p>{formError}</p>
+                    {needsConfirmation && (
+                      <button
+                        type="button"
+                        disabled={resending}
+                        onClick={() => void handleResendConfirmation()}
+                        className="mt-1 font-medium underline underline-offset-2 disabled:opacity-60"
+                      >
+                        {resending ? "Reenviando…" : "Reenviar e-mail de confirmação"}
+                      </button>
+                    )}
                   </div>
                 )}
 
