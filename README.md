@@ -1,4 +1,4 @@
-<p align="center"><a href="https://prf-tatico.vercel.app"><img src="assets/prf-tatico-capa-oficial.svg" alt="PRF TÁTICO — Estude com método. Avance com precisão. Clique para testar a plataforma" width="100%" /></a></p>
+<p align="center"><a href="https://prf-tatico.vercel.app"><img src="assets/prf-tatico-capa-oficial.svg" alt="PRF TÁTICO — Estude com método. Avance com precisão. Clique para testar a plataforma" width="640" /></a></p>
 
 # PRF TÁTICO
 
