@@ -9,6 +9,22 @@ const mocks = vi.hoisted(() => ({
 }));
 
 vi.mock("@tanstack/react-start", () => ({ useServerFn: (fn: unknown) => fn }));
+vi.mock("@tanstack/react-router", () => ({
+  Link: ({
+    to,
+    search,
+    children,
+    ...props
+  }: {
+    to: string;
+    search?: Record<string, string>;
+    children: React.ReactNode;
+  }) => (
+    <a href={search ? `${to}?${new URLSearchParams(search)}` : to} {...props}>
+      {children}
+    </a>
+  ),
+}));
 vi.mock("@/lib/pedagogy.functions", () => mocks);
 vi.mock("@/lib/pedagogy-queries", () => ({
   questionCatalogPageQueryOptions: () => ({
@@ -54,6 +70,9 @@ describe("SimuladoPage", () => {
     expect(mocks.submitAnswer).toHaveBeenCalledTimes(1);
     expect(screen.getByText(/Porque sim\./)).toBeTruthy();
     expect(screen.getByText(/1 C · 0 E · 1 em branco · líquida 1/)).toBeTruthy();
+    expect(
+      screen.getByRole("link", { name: /praticar questões de informática/i }).getAttribute("href"),
+    ).toBe("/questoes?disciplina=Inform%C3%A1tica");
   });
   it("finalizar sem responder descarta sem registrar nem mostrar nota zero", async () => {
     render(

@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useServerFn } from "@tanstack/react-start";
-import { Pause, PenLine, Play, RotateCcw, Save, Trash2 } from "lucide-react";
+import { Link } from "@tanstack/react-router";
+import { ChevronRight, Pause, PenLine, Play, RotateCcw, Save, Trash2 } from "lucide-react";
 import { toast } from "sonner";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -31,6 +32,12 @@ export function RedacaoPage() {
   const [seconds, setSeconds] = useState(0);
   const [running, setRunning] = useState(false);
   const startedAt = useRef<number | null>(null);
+  const editorRef = useRef<HTMLDivElement>(null);
+  const themesRef = useRef<HTMLDivElement>(null);
+
+  function goToEditor() {
+    editorRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
 
   const theme = ESSAY_THEMES.find((entry) => entry.id === themeId) ?? ESSAY_THEMES[0];
   const stats = useMemo(() => essayStats(body), [body]);
@@ -88,6 +95,14 @@ export function RedacaoPage() {
       toast.error(error instanceof Error ? error.message : "Não foi possível salvar."),
   });
 
+  function reopen(entry: (typeof history)[number]) {
+    setThemeId(entry.theme_id);
+    setBody(entry.body);
+    setRubric(entry.rubric);
+    setSeconds(entry.duration_seconds);
+    goToEditor();
+  }
+
   const deleteMutation = useMutation({
     mutationFn: (id: string) => remove({ data: { id } }),
     onSuccess: async () => {
@@ -107,13 +122,20 @@ export function RedacaoPage() {
         <p className="mt-2 max-w-3xl text-sm text-muted-foreground">
           Temas de treino autorais da plataforma, inspirados nas áreas da PRF — não são temas
           oficiais da Cebraspe. A prova discursiva e o padrão de resposta oficiais de 2021 estão
-          referenciados na Biblioteca. A rubrica abaixo é autoavaliação de treino, não a grade
-          oficial de correção.
+          referenciados na{" "}
+          <Link
+            to="/biblioteca"
+            className="font-medium text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+          >
+            Biblioteca
+          </Link>
+          . A rubrica abaixo é autoavaliação de treino, não a grade oficial de correção.
         </p>
       </header>
 
       <div
-        className="grid gap-3 md:grid-cols-2 xl:grid-cols-3"
+        ref={themesRef}
+        className="grid scroll-mt-4 gap-3 md:grid-cols-2 xl:grid-cols-3"
         role="group"
         aria-label="Temas de treino"
       >
@@ -121,23 +143,31 @@ export function RedacaoPage() {
           <button
             key={entry.id}
             type="button"
-            onClick={() => setThemeId(entry.id)}
+            onClick={() => {
+              setThemeId(entry.id);
+              goToEditor();
+            }}
             aria-pressed={themeId === entry.id}
+            aria-label={`Escrever sobre o tema ${entry.title}`}
             className={cn(
-              "rounded-lg border p-4 text-left transition-colors",
+              "group cursor-pointer rounded-lg border p-4 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary",
               themeId === entry.id
                 ? "border-primary bg-primary/10"
-                : "border-border hover:bg-muted/50",
+                : "border-border hover:border-primary/60 hover:bg-muted/50",
             )}
           >
             <Badge variant="secondary">{entry.area}</Badge>
             <p className="mt-2 font-medium">{entry.title}</p>
             <p className="mt-1 text-xs text-muted-foreground">{entry.prompt}</p>
+            <p className="mt-3 flex items-center gap-1 text-xs font-medium text-primary">
+              {themeId === entry.id ? "Tema no editor abaixo" : "Escrever sobre este tema"}
+              <ChevronRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
+            </p>
           </button>
         ))}
       </div>
 
-      <Card>
+      <Card ref={editorRef} className="scroll-mt-4">
         <CardHeader className="pb-2">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <CardTitle className="text-base">{theme?.title}</CardTitle>
@@ -246,31 +276,40 @@ export function RedacaoPage() {
             banco, o salvamento passa a funcionar depois do deploy do banco.
           </p>
         ) : history.length === 0 ? (
-          <p className="text-sm text-muted-foreground">Nenhuma redação salva ainda.</p>
+          <p className="text-sm text-muted-foreground">
+            Nenhuma redação salva ainda.{" "}
+            <button
+              type="button"
+              onClick={() =>
+                themesRef.current?.scrollIntoView({ behavior: "smooth", block: "start" })
+              }
+              className="cursor-pointer font-medium text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            >
+              Escolher um tema para começar
+            </button>
+          </p>
         ) : (
           history.map((entry) => (
             <Card key={entry.id}>
               <CardContent className="flex flex-wrap items-center justify-between gap-3 pt-6">
-                <div>
-                  <p className="font-medium">{entry.theme_title}</p>
+                <button
+                  type="button"
+                  onClick={() => reopen(entry)}
+                  aria-label={`Reabrir a redação ${entry.theme_title} no editor`}
+                  className="group -m-2 min-w-0 flex-1 cursor-pointer rounded-lg p-2 text-left transition-colors hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                >
+                  <p className="flex items-center gap-1 font-medium">
+                    {entry.theme_title}
+                    <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
+                  </p>
                   <p className="text-xs text-muted-foreground">
                     {new Date(entry.created_at).toLocaleString("pt-BR")} · {entry.word_count}{" "}
                     palavras · {formatClock(entry.duration_seconds)} · rubrica{" "}
                     {rubricTotal(entry.rubric).total}/{rubricTotal(entry.rubric).max}
                   </p>
-                </div>
+                </button>
                 <div className="flex gap-2">
-                  <Button
-                    type="button"
-                    size="sm"
-                    variant="outline"
-                    onClick={() => {
-                      setThemeId(entry.theme_id);
-                      setBody(entry.body);
-                      setRubric(entry.rubric);
-                      setSeconds(entry.duration_seconds);
-                    }}
-                  >
+                  <Button type="button" size="sm" variant="outline" onClick={() => reopen(entry)}>
                     Reabrir
                   </Button>
                   <Button

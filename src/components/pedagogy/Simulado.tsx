@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useServerFn } from "@tanstack/react-start";
+import { Link } from "@tanstack/react-router";
 import { ChevronLeft, ChevronRight, Clock, Flag, Play } from "lucide-react";
 import { toast } from "sonner";
 import { z } from "zod";
@@ -187,6 +188,15 @@ function Setup({ onStart }: { onStart: (exam: Exam) => void }) {
             ? `Este simulado terá ${count} ${count === 1 ? "item" : "itens"}.`
             : "Ainda não há questões Certo/Errado para esta disciplina."}
       </p>
+      {!catalog.isPending && !count && (
+        <Link
+          to="/questoes"
+          className="inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+        >
+          Ver o Banco de Questões
+          <ChevronRight className="h-4 w-4" />
+        </Link>
+      )}
       <Button onClick={start} disabled={!count}>
         <Play />
         Iniciar simulado
@@ -266,6 +276,7 @@ function Running({ exam, onChange }: { exam: Exam; onChange: (exam: Exam | null)
             variant={e.selected !== null ? "secondary" : "ghost"}
             className={cn("font-tabular w-10", i === exam.current && "border border-primary")}
             aria-current={i === exam.current ? "step" : undefined}
+            aria-label={`Ir para o item ${i + 1}, ${e.selected !== null ? "respondido" : "em branco"}`}
             onClick={() => goTo(i)}
           >
             {i + 1}
@@ -446,29 +457,56 @@ function Result({ exam, onClose }: { exam: Exam; onClose: () => void }) {
   return (
     <section className="space-y-6" aria-live="polite">
       <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
-        {[
-          ["Nota líquida", overall.net],
-          ["Acertos", overall.correct],
-          ["Erros", overall.wrong],
-          ["Em branco", overall.blank],
-        ].map(([label, value]) => (
-          <div key={label} className="border-l-2 border-primary/30 pl-4">
-            <div className="font-tabular text-2xl font-semibold">{value}</div>
-            <p className="mt-1 text-xs text-muted-foreground">{label}</p>
-          </div>
-        ))}
+        {(
+          [
+            ["Nota líquida", overall.net],
+            ["Acertos", overall.correct],
+            ["Erros", overall.wrong],
+            ["Em branco", overall.blank],
+          ] as const
+        ).map(([label, value]) =>
+          label === "Erros" && overall.wrong > 0 ? (
+            <Link
+              key={label}
+              to="/erros"
+              aria-label={`Ver seus ${overall.wrong} erros no Caderno de Erros`}
+              className="group border-l-2 border-primary/30 pl-4 transition-colors hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            >
+              <div className="font-tabular text-2xl font-semibold">{value}</div>
+              <p className="mt-1 flex items-center gap-0.5 text-xs text-muted-foreground group-hover:text-primary">
+                {label}
+                <ChevronRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
+              </p>
+            </Link>
+          ) : (
+            <div key={label} className="border-l-2 border-primary/30 pl-4">
+              <div className="font-tabular text-2xl font-semibold">{value}</div>
+              <p className="mt-1 text-xs text-muted-foreground">{label}</p>
+            </div>
+          ),
+        )}
       </div>
 
       <div>
         <h2 className="text-lg font-semibold">Por disciplina</h2>
+        <p className="mt-1 text-xs text-muted-foreground">
+          Toque numa disciplina para continuar praticando nela — cada clique vira treino.
+        </p>
         <div className="mt-2 divide-y divide-border">
           {bySubject.map((s) => (
-            <div key={s.subject} className="flex flex-wrap justify-between gap-2 py-3 text-sm">
-              <span>{s.subject}</span>
-              <span className="font-tabular text-muted-foreground">
+            <Link
+              key={s.subject}
+              to="/questoes"
+              search={{ disciplina: s.subject }}
+              aria-label={`Praticar questões de ${s.subject} no Banco de Questões`}
+              className="group -mx-2 flex flex-wrap items-center justify-between gap-2 rounded-lg px-2 py-3 text-sm transition-colors hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            >
+              <span className="font-medium">{s.subject}</span>
+              <span className="flex items-center gap-1 font-tabular text-muted-foreground">
                 {s.correct} C · {s.wrong} E · {s.blank} em branco · líquida {s.net}
+                <ChevronRight className="h-4 w-4 transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
               </span>
-            </div>
+            </Link>
           ))}
         </div>
       </div>
@@ -498,6 +536,15 @@ function Result({ exam, onClose }: { exam: Exam; onClose: () => void }) {
                 </p>
               )}
               <p className="mt-2 text-xs text-muted-foreground">Fonte: {e.question.source}</p>
+              <Link
+                to="/questoes"
+                search={{ disciplina: e.question.subject }}
+                aria-label={`Praticar mais questões de ${e.question.subject}`}
+                className="mt-3 inline-flex items-center gap-1 text-xs font-medium text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              >
+                Praticar {e.question.subject}
+                <ChevronRight className="h-3.5 w-3.5" />
+              </Link>
             </div>
           );
         })}
