@@ -1,10 +1,12 @@
 import { createFileRoute, Link, useSearch } from "@tanstack/react-router";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
-import { useMemo, useState, type FormEvent } from "react";
+import { useEffect, useMemo, useState, type FormEvent } from "react";
 import {
   AlertTriangle,
+  ArrowRight,
   BookOpenCheck,
   CheckCircle2,
+  ChevronRight,
   Filter,
   Info,
   Loader2,
@@ -46,12 +48,16 @@ import type {
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/_authenticated/edital")({
-  validateSearch: (search: Record<string, unknown>): { bloco?: string } =>
-    search["bloco"] === "Bloco I" ||
+  validateSearch: (search: Record<string, unknown>): { bloco?: string; disciplina?: string } => ({
+    ...(search["bloco"] === "Bloco I" ||
     search["bloco"] === "Bloco II" ||
     search["bloco"] === "Bloco III"
-      ? { bloco: search["bloco"] }
-      : {},
+      ? { bloco: search["bloco"] as string }
+      : {}),
+    ...(typeof search["disciplina"] === "string" && search["disciplina"]
+      ? { disciplina: search["disciplina"] }
+      : {}),
+  }),
   head: () => ({
     meta: [
       { title: "Edital Verticalizado — PRF TÁTICO" },
@@ -109,10 +115,17 @@ function EditalPage() {
     editalProgressQueryOptions(),
   );
 
-  const { bloco } = useSearch({ from: "/_authenticated/edital" });
+  const { bloco, disciplina } = useSearch({ from: "/_authenticated/edital" });
   const [search, setSearch] = useState("");
   const [blockFilter, setBlockFilter] = useState(bloco ?? "all");
-  const [subjectFilter, setSubjectFilter] = useState("all");
+  const [subjectFilter, setSubjectFilter] = useState(disciplina ?? "all");
+  // Links vindos de outras abas (Banca, Banco de Questões) filtram sem remontar a página.
+  useEffect(() => {
+    if (bloco) setBlockFilter(bloco);
+  }, [bloco]);
+  useEffect(() => {
+    if (disciplina) setSubjectFilter(disciplina);
+  }, [disciplina]);
   const [statusFilter, setStatusFilter] = useState("all");
 
   const [editingItem, setEditingItem] = useState<EditalItemRecord | null>(null);
@@ -316,45 +329,65 @@ function EditalPage() {
           type="button"
           onClick={() => setStatusFilter(statusFilter === "estudado" ? "all" : "estudado")}
           aria-pressed={statusFilter === "estudado"}
-          className="rounded-xl border border-border bg-card p-4 text-left transition-colors hover:border-primary/50 aria-pressed:border-primary"
+          aria-label="Filtrar o edital por cobertura (tópicos estudados ou além) — toque de novo para limpar o filtro"
+          className="group cursor-pointer rounded-xl border border-border bg-card p-4 text-left transition-colors hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary aria-pressed:border-primary"
         >
           <span className="block text-xs text-muted-foreground">Cobertura (Estudado+)</span>
           <p className="font-tabular mt-1 text-2xl font-bold">{summary.coveragePct}%</p>
           <span className="text-[11px] text-muted-foreground">
             {summary.covered} de {summary.total} tópicos
           </span>
+          <span className="mt-2 flex items-center gap-1 text-[11px] font-medium text-primary">
+            {statusFilter === "estudado" ? "Limpar filtro" : "Ver esses tópicos"}
+            <ChevronRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" />
+          </span>
         </button>
         <button
           type="button"
           onClick={() => setStatusFilter(statusFilter === "dominado" ? "all" : "dominado")}
           aria-pressed={statusFilter === "dominado"}
-          className="rounded-xl border border-border bg-card p-4 text-left transition-colors hover:border-primary/50 aria-pressed:border-primary"
+          aria-label="Filtrar o edital por domínio efetivo (tópicos dominados) — toque de novo para limpar o filtro"
+          className="group cursor-pointer rounded-xl border border-border bg-card p-4 text-left transition-colors hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary aria-pressed:border-primary"
         >
           <span className="block text-xs text-muted-foreground">Domínio Efetivo</span>
           <p className="font-tabular mt-1 text-2xl font-bold text-success">{summary.masteryPct}%</p>
           <span className="text-[11px] text-muted-foreground">
             {summary.mastered} tópicos dominados
           </span>
+          <span className="mt-2 flex items-center gap-1 text-[11px] font-medium text-primary">
+            {statusFilter === "dominado" ? "Limpar filtro" : "Ver suas conquistas"}
+            <ChevronRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" />
+          </span>
         </button>
         <button
           type="button"
           onClick={() => setStatusFilter(statusFilter === "vulneravel" ? "all" : "vulneravel")}
           aria-pressed={statusFilter === "vulneravel"}
-          className="rounded-xl border border-border bg-card p-4 text-left transition-colors hover:border-primary/50 aria-pressed:border-primary"
+          aria-label="Filtrar o edital por itens para fortalecer — toque de novo para limpar o filtro"
+          className="group cursor-pointer rounded-xl border border-border bg-card p-4 text-left transition-colors hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary aria-pressed:border-primary"
         >
           <span className="block text-xs text-muted-foreground">Itens para Fortalecer</span>
           <p className="font-tabular mt-1 text-2xl font-bold text-destructive">
             {summary.vulnerable}
           </p>
           <span className="text-[11px] text-muted-foreground">Prioridade máxima de reforço</span>
+          <span className="mt-2 flex items-center gap-1 text-[11px] font-medium text-primary">
+            {statusFilter === "vulneravel" ? "Limpar filtro" : "Fortalecer agora"}
+            <ChevronRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" />
+          </span>
         </button>
         <Link
           to="/revisoes"
-          className="rounded-xl border border-border bg-card p-4 transition-colors hover:border-primary/50"
+          aria-label="Abrir as revisões agendadas até hoje"
+          className="group cursor-pointer rounded-xl border border-border bg-card p-4 transition-colors hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
         >
           <span className="text-xs text-muted-foreground">Revisões Vencidas</span>
           <p className="font-tabular mt-1 text-2xl font-bold text-primary">{summary.dueReviews}</p>
           <span className="text-[11px] text-muted-foreground">Agendadas até hoje</span>
+          <span className="mt-2 flex items-center gap-1 text-[11px] font-medium text-primary">
+            Revisar agora
+            <ArrowRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" />
+          </span>
         </Link>
       </div>
 
@@ -415,7 +448,21 @@ function EditalPage() {
       {/* Grouped Syllabus */}
       {grouped.length === 0 ? (
         <div className="rounded-xl border border-dashed border-border p-10 text-center text-sm text-muted-foreground">
-          Nenhum item do edital corresponde aos filtros selecionados.
+          <p>Nenhum item do edital corresponde aos filtros selecionados.</p>
+          <Button
+            type="button"
+            variant="secondary"
+            size="sm"
+            className="mt-4"
+            onClick={() => {
+              setSearch("");
+              setBlockFilter("all");
+              setSubjectFilter("all");
+              setStatusFilter("all");
+            }}
+          >
+            Limpar filtros e ver o edital inteiro
+          </Button>
         </div>
       ) : (
         <div className="space-y-5">
@@ -424,25 +471,43 @@ function EditalPage() {
               key={`${group.block}-${group.subject}`}
               className="rounded-xl border border-border bg-card"
             >
-              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-border px-5 py-3.5">
-                <div>
-                  <span className="font-tabular text-[11px] font-semibold tracking-wider text-primary uppercase">
+              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-border px-3 py-2 sm:px-4">
+                <div className="min-w-0">
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setBlockFilter(blockFilter === group.block ? "all" : group.block)
+                    }
+                    aria-pressed={blockFilter === group.block}
+                    aria-label={`Filtrar o edital pelo ${group.block} (toque de novo para ver todos os blocos)`}
+                    className="font-tabular cursor-pointer rounded px-1 py-0.5 text-[11px] font-semibold tracking-wider text-primary uppercase transition-colors hover:bg-primary/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                  >
                     {group.block}
-                  </span>
+                  </button>
                   <h2 className="font-display text-base font-semibold text-foreground">
-                    {group.subject}
+                    <Link
+                      to="/questoes"
+                      search={{ disciplina: group.subject }}
+                      aria-label={`Praticar questões de ${group.subject} no Banco de Questões`}
+                      className="group flex cursor-pointer items-center gap-1 rounded px-1 py-0.5 transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                    >
+                      {group.subject}
+                      <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
+                    </Link>
                   </h2>
                 </div>
-                <div className="flex items-center gap-4">
+                <div className="flex items-center gap-4 px-1">
                   <span className="font-tabular text-xs text-muted-foreground">
                     {group.items.length} tópico(s)
                   </span>
                   <Link
                     to="/questoes"
                     search={{ disciplina: group.subject }}
-                    className="text-xs font-medium text-primary hover:underline"
+                    aria-label={`Praticar questões de ${group.subject} no Banco de Questões`}
+                    className="flex cursor-pointer items-center gap-1 rounded px-1 py-1 text-xs font-medium text-primary transition-colors hover:bg-primary/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                   >
                     Praticar questões
+                    <ArrowRight className="h-3.5 w-3.5" />
                   </Link>
                 </div>
               </div>
@@ -458,18 +523,12 @@ function EditalPage() {
                       : null;
 
                   return (
-                    <div
+                    <button
                       key={item.id}
+                      type="button"
                       onClick={() => openItemEditor(item)}
-                      role="button"
-                      tabIndex={0}
-                      onKeyDown={(e) => {
-                        if (e.key === "Enter" || e.key === " ") {
-                          e.preventDefault();
-                          openItemEditor(item);
-                        }
-                      }}
-                      className="flex cursor-pointer flex-col justify-between gap-3 px-5 py-3.5 transition-colors hover:bg-muted/40 sm:flex-row sm:items-center"
+                      aria-label={`Registrar progresso no tópico ${item.topic_code}, ${item.topic_title}`}
+                      className="group flex w-full cursor-pointer flex-col justify-between gap-3 px-5 py-3.5 text-left transition-colors hover:bg-muted/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-inset sm:flex-row sm:items-center"
                     >
                       <div className="min-w-0 flex-1">
                         <div className="flex flex-wrap items-center gap-2">
@@ -506,8 +565,9 @@ function EditalPage() {
                         >
                           {meta.label}
                         </span>
+                        <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
                       </div>
-                    </div>
+                    </button>
                   );
                 })}
               </div>
@@ -639,6 +699,16 @@ function EditalPage() {
                     placeholder="Anote pegadinhas, artigos importantes ou dúvidas para a próxima revisão..."
                   />
                 </div>
+
+                <Link
+                  to="/questoes"
+                  search={{ disciplina: editingItem.subject_name }}
+                  aria-label={`Praticar questões de ${editingItem.subject_name} no Banco de Questões`}
+                  className="flex cursor-pointer items-center justify-between gap-2 rounded-lg border border-primary/30 bg-primary/5 px-3 py-2.5 text-sm font-medium text-primary transition-colors hover:bg-primary/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                >
+                  Transformar este tópico em prática: questões de {editingItem.subject_name}
+                  <ArrowRight className="h-4 w-4 shrink-0" />
+                </Link>
 
                 <div className="flex items-center justify-between pt-2">
                   <span className="inline-flex items-center gap-1 text-[11px] text-muted-foreground">

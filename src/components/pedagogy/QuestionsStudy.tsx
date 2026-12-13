@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useServerFn } from "@tanstack/react-start";
-import { useSearch } from "@tanstack/react-router";
-import { Check, ChevronLeft, ChevronRight, Clock, Star, RotateCcw } from "lucide-react";
+import { Link, useSearch } from "@tanstack/react-router";
+import { ArrowRight, Check, ChevronLeft, ChevronRight, Clock, Star, RotateCcw } from "lucide-react";
 import { z } from "zod";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
@@ -11,12 +11,13 @@ import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { Label } from "@/components/ui/label";
 import { revealQuestionAnswer, submitAnswer, toggleFavorite } from "@/lib/pedagogy.functions";
 import {
+  pedagogyMetricsQueryOptions,
   questionActivityQueryOptions,
   questionCatalogPageQueryOptions,
 } from "@/lib/pedagogy-queries";
 import type { PracticeQuestionCatalogItem } from "@/lib/pedagogy.functions";
 import { CardForm } from "./StudyForms";
-import { StudyHeader, StudyMetrics, StudySelect, EmptyStudy, formatStudyDate } from "./StudyShared";
+import { StudyHeader, StudySelect, EmptyStudy, formatStudyDate } from "./StudyShared";
 import { PrintButton } from "@/components/PrintButton";
 import { cn } from "@/lib/utils";
 
@@ -25,10 +26,17 @@ export function QuestionsStudy() {
   const favoriteFn = useServerFn(toggleFavorite);
   const [search, setSearch] = useState("");
   const [debouncedSearch, setDebouncedSearch] = useState("");
-  const { disciplina } = useSearch({ from: "/_authenticated/questoes" });
+  const { disciplina, historico } = useSearch({ from: "/_authenticated/questoes" });
   const [subject, setSubject] = useState(disciplina ?? "all");
   const [cycle, setCycle] = useState("all");
-  const [status, setStatus] = useState<"all" | "new" | "wrong" | "favorite">("all");
+  const [status, setStatus] = useState<"all" | "new" | "wrong" | "favorite">(historico ?? "all");
+  // Links vindos de outras abas filtram sem remontar a página.
+  useEffect(() => {
+    if (disciplina) setSubject(disciplina);
+  }, [disciplina]);
+  useEffect(() => {
+    if (historico) setStatus(historico);
+  }, [historico]);
   const [difficulty, setDifficulty] = useState("all");
   const [board, setBoard] = useState("all");
   const [type, setType] = useState("all");
@@ -113,7 +121,10 @@ export function QuestionsStudy() {
       <StudyHeader title="Banco de Questões" active="/questoes">
         <PrintButton label="Imprimir caderno / PDF" />
       </StudyHeader>
-      <StudyMetrics />
+      <ClickableMetrics
+        onShowAll={() => setStatus("all")}
+        onStrengthen={() => setStatus("wrong")}
+      />
       <section className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
         <div className="space-y-1.5">
           <label className="text-xs text-muted-foreground" htmlFor="question-search">
@@ -197,13 +208,43 @@ export function QuestionsStudy() {
         <div className="min-h-64 animate-pulse rounded-lg border border-border bg-muted/30" />
       ) : !selected ? (
         <EmptyStudy
-          title={total ? "Nenhuma questão encontrada" : "Acervo em preparação"}
-          detail={
-            total
-              ? "Nenhuma questão corresponde aos filtros selecionados."
-              : "O catálogo institucional ainda não possui questões publicadas para os filtros selecionados. Novos conteúdos serão disponibilizados após validação editorial."
+          title={
+            subject !== "all"
+              ? `Acervo de ${subject} em construção`
+              : "Nenhuma questão com esses filtros — ainda"
           }
-        />
+          detail={
+            subject !== "all"
+              ? "Estamos construindo esse acervo lote a lote, com validação editorial antes de publicar. Enquanto ele cresce, avance pelo edital da disciplina ou pratique outra frente: cada questão respondida é um passo a mais."
+              : "Ajuste um filtro ou limpe todos para voltar ao acervo completo e seguir avançando."
+          }
+        >
+          <div className="flex flex-wrap justify-center gap-2">
+            <Button onClick={clear}>Ver todas as questões</Button>
+            {subject !== "all" && (
+              <>
+                <Button asChild variant="secondary">
+                  <Link
+                    to="/edital"
+                    search={{ disciplina: subject }}
+                    aria-label={`Ver ${subject} no Edital Verticalizado`}
+                  >
+                    Ver no edital <ArrowRight />
+                  </Link>
+                </Button>
+                <Button asChild variant="ghost">
+                  <Link
+                    to="/biblioteca"
+                    search={{ aba: "legislacao" }}
+                    aria-label="Abrir a legislação na Biblioteca"
+                  >
+                    Legislação na Biblioteca <ArrowRight />
+                  </Link>
+                </Button>
+              </>
+            )}
+          </div>
+        </EmptyStudy>
       ) : (
         <div className="grid gap-6 xl:grid-cols-[260px_minmax(0,1fr)]">
           <aside className="space-y-1">
@@ -213,18 +254,21 @@ export function QuestionsStudy() {
                   key={q.id}
                   variant="ghost"
                   onClick={() => setSelectedId(q.id)}
+                  aria-current={q.id === selected.id ? "true" : undefined}
+                  aria-label={`Abrir a questão ${currentPage * 8 + i + 1}, de ${q.subject}`}
                   className={cn(
-                    "h-auto min-h-20 w-full justify-start whitespace-normal rounded-none px-3 py-3 text-left",
+                    "group h-auto min-h-20 w-full cursor-pointer justify-start whitespace-normal rounded-none px-3 py-3 text-left hover:bg-muted/60 focus-visible:ring-2 focus-visible:ring-primary",
                     q.id === selected.id && "border-l-2 border-primary bg-secondary",
                   )}
                 >
                   <span className="font-tabular shrink-0 text-xs text-primary">
                     {String(currentPage * 8 + i + 1).padStart(2, "0")}
                   </span>
-                  <span className="min-w-0">
+                  <span className="min-w-0 flex-1">
                     <span className="block text-xs text-muted-foreground">{q.subject}</span>
                     <span className="mt-1 line-clamp-2 text-sm">{q.topic || q.prompt}</span>
                   </span>
+                  <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
                 </Button>
               ))}
             </div>
@@ -254,11 +298,45 @@ export function QuestionsStudy() {
           </aside>
           <div className="min-w-0">
             <div className="mb-3 flex items-start justify-between gap-2">
-              <div className="text-xs text-muted-foreground">
-                {selected.board} · {selected.exam_year ?? "Autoral"} · {selected.edital_code}
-                <p className="mt-1 text-primary">
-                  {selected.subject} / {selected.topic || "Tema geral"}
-                </p>
+              <div className="flex flex-wrap items-center gap-1.5 text-xs">
+                <FilterChip
+                  label={selected.board}
+                  ariaLabel={`Filtrar questões da banca ${selected.board}`}
+                  active={board === selected.board}
+                  onClick={() => setBoard(board === selected.board ? "all" : selected.board)}
+                />
+                {selected.exam_year ? (
+                  <FilterChip
+                    label={String(selected.exam_year)}
+                    ariaLabel={`Filtrar questões do ano ${selected.exam_year}`}
+                    active={year === String(selected.exam_year)}
+                    onClick={() =>
+                      setYear(
+                        year === String(selected.exam_year) ? "all" : String(selected.exam_year),
+                      )
+                    }
+                  />
+                ) : (
+                  <span className="px-1 text-muted-foreground">Autoral</span>
+                )}
+                <FilterChip
+                  label={selected.edital_code}
+                  ariaLabel={`Filtrar questões do ciclo ${selected.edital_code}`}
+                  active={cycle === selected.edital_code}
+                  onClick={() =>
+                    setCycle(cycle === selected.edital_code ? "all" : selected.edital_code)
+                  }
+                />
+                <span className="basis-full" />
+                <FilterChip
+                  label={selected.subject}
+                  ariaLabel={`Filtrar questões de ${selected.subject}`}
+                  active={subject === selected.subject}
+                  onClick={() =>
+                    setSubject(subject === selected.subject ? "all" : selected.subject)
+                  }
+                />
+                <span className="text-muted-foreground">/ {selected.topic || "Tema geral"}</span>
               </div>
               <Button
                 variant="ghost"
@@ -384,7 +462,7 @@ function QuestionSolver({
               key={i}
               htmlFor={`answer-${q.id}-${i}`}
               className={cn(
-                "flex min-h-12 cursor-pointer items-center gap-3 rounded-md border border-border p-3 text-sm",
+                "flex min-h-12 cursor-pointer items-center gap-3 rounded-md border border-border p-3 text-sm transition-colors hover:border-primary/50 hover:bg-muted/40 focus-within:ring-2 focus-within:ring-primary",
                 selection === String(i) && "border-primary bg-primary/10",
                 result !== null && answerKey?.correct_index === i && "border-success text-success",
               )}
@@ -465,5 +543,119 @@ function QuestionSolver({
         )}
       </div>
     </section>
+  );
+}
+
+function FilterChip({
+  label,
+  ariaLabel,
+  active,
+  onClick,
+}: {
+  label: string;
+  ariaLabel: string;
+  active: boolean;
+  onClick: () => void;
+}) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      aria-pressed={active}
+      aria-label={`${ariaLabel} (toque de novo para limpar o filtro)`}
+      className={cn(
+        "cursor-pointer rounded-full border px-2 py-0.5 font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary",
+        active
+          ? "border-primary bg-primary/15 text-primary"
+          : "border-border text-muted-foreground hover:border-primary/60 hover:text-primary",
+      )}
+    >
+      {label}
+    </button>
+  );
+}
+
+/**
+ * Métricas do banco como ação: cada número leva ao próximo passo.
+ * Local a esta tela (StudyShared fica intocado) reusando a mesma query.
+ */
+function ClickableMetrics({
+  onShowAll,
+  onStrengthen,
+}: {
+  onShowAll: () => void;
+  onStrengthen: () => void;
+}) {
+  const { data: m, isPending, isError, refetch } = useQuery(pedagogyMetricsQueryOptions());
+  if (isPending) {
+    return (
+      <div className="border-b border-border py-5">
+        <p className="text-xs text-muted-foreground" role="status">
+          Carregando indicadores…
+        </p>
+      </div>
+    );
+  }
+  if (isError || !m) {
+    return (
+      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-border py-5 text-xs text-muted-foreground">
+        <span>
+          Indicadores temporariamente indisponíveis. O banco de questões continua disponível.
+        </span>
+        <Button type="button" variant="ghost" size="sm" onClick={() => void refetch()}>
+          Tentar novamente
+        </Button>
+      </div>
+    );
+  }
+  const cellClass =
+    "group block cursor-pointer rounded-lg border-l-2 border-primary/30 px-4 py-2 text-left transition-colors hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary";
+  return (
+    <div className="grid grid-cols-2 gap-2 border-b border-border py-4 sm:grid-cols-4">
+      <button
+        type="button"
+        onClick={onShowAll}
+        aria-label="Ver todas as questões do banco, sem filtro de histórico"
+        className={cellClass}
+      >
+        <span className="font-tabular block text-2xl font-semibold">{m.answered}</span>
+        <span className="mt-1 flex items-center gap-1 text-xs text-muted-foreground">
+          Respondidas
+          <ChevronRight className="h-3 w-3 transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
+        </span>
+        <span className="text-[11px] font-medium text-primary">Ver o banco inteiro</span>
+      </button>
+      <button
+        type="button"
+        onClick={onStrengthen}
+        aria-label="Filtrar as questões para fortalecer e transformar em acerto"
+        className={cellClass}
+      >
+        <span className="font-tabular block text-2xl font-semibold">
+          {m.accuracy === null ? "—" : `${m.accuracy}%`}
+        </span>
+        <span className="mt-1 flex items-center gap-1 text-xs text-muted-foreground">
+          Acertos
+          <ChevronRight className="h-3 w-3 transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
+        </span>
+        <span className="text-[11px] font-medium text-primary">Fortalecer no banco</span>
+      </button>
+      <Link to="/erros" aria-label="Abrir o Caderno de Erros para revisar" className={cellClass}>
+        <span className="font-tabular block text-2xl font-semibold">{m.openErrors}</span>
+        <span className="mt-1 flex items-center gap-1 text-xs text-muted-foreground">
+          Para revisar
+          <ArrowRight className="h-3 w-3 transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
+        </span>
+        <span className="text-[11px] font-medium text-primary">Abrir caderno de erros</span>
+      </Link>
+      <Link to="/revisoes" aria-label="Abrir as revisões pendentes" className={cellClass}>
+        <span className="font-tabular block text-2xl font-semibold">{m.dueCards}</span>
+        <span className="mt-1 flex items-center gap-1 text-xs text-muted-foreground">
+          Revisões pendentes
+          <ArrowRight className="h-3 w-3 transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
+        </span>
+        <span className="text-[11px] font-medium text-primary">Revisar agora</span>
+      </Link>
+    </div>
   );
 }
