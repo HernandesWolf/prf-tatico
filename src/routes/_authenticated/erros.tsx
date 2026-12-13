@@ -5,7 +5,7 @@ export const Route = createFileRoute("/_authenticated/erros")({
   head: () =>
     pedagogyHead(
       "Caderno de Erros",
-      "Análise de causa-raiz, reincidência e correção de erros nos estudos para a PRF.",
+      "Análise de causa-raiz e transformação de erros em acertos nos estudos para a PRF.",
     ),
   loader: ({ context }) => context.queryClient.ensureQueryData(pedagogyQueryOptions()),
   component: ErrorsStudy,

@@ -87,8 +87,8 @@ export function ErrorsStudy() {
       </StudyHeader>
       <div className="flex flex-wrap gap-8 border-b border-border py-4">
         {[
-          ["Erros abertos", m.openErrors],
-          ["Reincidentes", m.recurringErrors],
+          ["Para revisar", m.openErrors],
+          ["Para transformar em acerto", m.recurringErrors],
           ["Resolvidos", data.errors.filter((e) => e.resolved).length],
         ].map(([label, value]) => (
           <div key={label}>
@@ -98,11 +98,12 @@ export function ErrorsStudy() {
         ))}
       </div>
       {m.recurringErrors > 0 && (
-        <div className="flex items-start gap-3 border-l-2 border-destructive bg-destructive/5 p-4">
-          <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-destructive" />
+        <div className="flex items-start gap-3 border-l-2 border-primary bg-primary/5 p-4">
+          <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
           <p className="text-sm">
-            {m.recurringErrors} erro(s) reincidente(s) em aberto. Revise a fundamentação e
-            identifique a causa antes de repetir as questões.
+            {m.recurringErrors} erro(s) voltaram mais de uma vez — é o mapa mais direto do que
+            fortalecer. Revise a fundamentação, identifique a causa e transforme em acerto antes de
+            repetir as questões.
           </p>
         </div>
       )}
@@ -148,10 +149,10 @@ export function ErrorsStudy() {
           value={status}
           onChange={setStatus}
           options={[
-            { value: "open", label: "Em aberto" },
+            { value: "open", label: "Para revisar" },
             { value: "all", label: "Todos" },
             { value: "resolved", label: "Resolvidos" },
-            { value: "recurring", label: "Reincidentes" },
+            { value: "recurring", label: "Para transformar em acerto" },
           ]}
         />
       </div>

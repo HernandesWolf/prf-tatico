@@ -124,7 +124,7 @@ export function StudyMetrics() {
         [
           ["Respondidas", m.answered],
           ["Acertos", m.accuracy === null ? "—" : `${m.accuracy}%`],
-          ["Erros abertos", m.openErrors],
+          ["Para revisar", m.openErrors],
           ["Revisões pendentes", m.dueCards],
         ].map(([label, value]) => (
           <div key={String(label)} className="border-l-2 border-primary/30 pl-4">
