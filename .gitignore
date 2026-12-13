@@ -38,3 +38,7 @@ dist-ssr
 
 # textos baixados de terceiros (CC BY 4.0 / dominio publico): nao versionar
 data/legislation/*.txt
+
+# gerado no build por scripts/generate-og-image.mjs
+
+public/og-image.jpg

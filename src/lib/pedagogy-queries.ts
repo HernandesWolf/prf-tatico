@@ -17,7 +17,13 @@ export function pedagogyHead(title: string, description: string) {
       { property: "og:title", content: `${title} — PRF TÁTICO` },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
+      { property: "og:url", content: "https://prf-tatico.vercel.app/" },
+      { property: "og:image", content: "https://prf-tatico.vercel.app/og-image.jpg" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { property: "og:image:alt", content: "PRF TÁTICO — Estude com método. Avance com precisão." },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: "https://prf-tatico.vercel.app/og-image.jpg" },
     ],
   };
 }
