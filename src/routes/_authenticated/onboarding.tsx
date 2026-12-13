@@ -2,7 +2,15 @@ import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useEffect, useMemo, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowLeft, ArrowRight, CheckCircle2, Compass, Loader2, Sparkles } from "lucide-react";
+import {
+  ArrowLeft,
+  ArrowRight,
+  CheckCircle2,
+  ChevronRight,
+  Compass,
+  Loader2,
+  Sparkles,
+} from "lucide-react";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -18,6 +26,10 @@ import {
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/_authenticated/onboarding")({
+  validateSearch: (search: Record<string, unknown>): { etapa?: 1 | 2 | 3 | 4 } => {
+    const etapa = Number(search["etapa"]);
+    return etapa === 1 || etapa === 2 || etapa === 3 || etapa === 4 ? { etapa } : {};
+  },
   head: () => ({
     meta: [
       { title: "Onboarding Estratégico — PRF TÁTICO" },
@@ -44,12 +56,15 @@ const WEEK_DAYS = [
   { id: "dom", label: "Dom" },
 ];
 
+const STEP_LABELS = ["Nível e horizonte", "Disponibilidade", "Nível por disciplina", "Estratégia"];
+
 function OnboardingPage() {
+  const { etapa } = Route.useSearch();
   const navigate = useNavigate();
   const queryClient = useQueryClient();
   const { data: profile, isLoading } = useQuery(profileQueryOptions());
 
-  const [step, setStep] = useState(1);
+  const [step, setStep] = useState<number>(etapa ?? 1);
   const [experienceLevel, setExperienceLevel] = useState<
     "iniciante" | "intermediario" | "avancado"
   >("iniciante");
@@ -212,18 +227,34 @@ function OnboardingPage() {
         </p>
       </div>
 
-      {/* Step progress bar */}
-      <div className="grid grid-cols-4 gap-2">
+      {/* Step progress bar — cada etapa é navegável sem perder o que já foi preenchido */}
+      <nav aria-label="Etapas da estratégia" className="grid grid-cols-4 gap-2">
         {[1, 2, 3, 4].map((n) => (
-          <div
+          <button
             key={n}
-            className={cn(
-              "h-1.5 rounded-full transition-colors",
-              n <= step ? "bg-primary" : "bg-muted",
-            )}
-          />
+            type="button"
+            onClick={() => setStep(n)}
+            aria-current={step === n ? "step" : undefined}
+            aria-label={`Ir para a etapa ${n}: ${STEP_LABELS[n - 1]}`}
+            className="group cursor-pointer rounded-lg px-1 py-2 text-left transition-colors hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+          >
+            <span
+              className={cn(
+                "block h-1.5 rounded-full transition-colors",
+                n <= step ? "bg-primary" : "bg-muted group-hover:bg-primary/40",
+              )}
+            />
+            <span
+              className={cn(
+                "mt-1.5 hidden text-[11px] sm:block",
+                step === n ? "font-semibold text-primary" : "text-muted-foreground",
+              )}
+            >
+              {n}. {STEP_LABELS[n - 1]}
+            </span>
+          </button>
         ))}
-      </div>
+      </nav>
 
       <div className="rounded-xl border border-border bg-card p-6 sm:p-7">
         <AnimatePresence mode="wait">
@@ -251,9 +282,10 @@ function OnboardingPage() {
                     <button
                       key={val}
                       type="button"
+                      aria-pressed={experienceLevel === val}
                       onClick={() => setExperienceLevel(val)}
                       className={cn(
-                        "rounded-lg border p-3.5 text-left transition-colors",
+                        "cursor-pointer rounded-lg border p-3.5 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary",
                         experienceLevel === val
                           ? "border-primary bg-primary/10"
                           : "border-border hover:border-primary/40",
@@ -279,9 +311,10 @@ function OnboardingPage() {
                       <button
                         key={val}
                         type="button"
+                        aria-pressed={preparationPhase === val}
                         onClick={() => setPreparationPhase(val)}
                         className={cn(
-                          "rounded-lg border px-3 py-2 text-xs font-medium",
+                          "cursor-pointer rounded-lg border px-3 py-2 text-xs font-medium transition-colors hover:border-primary/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary",
                           preparationPhase === val
                             ? "border-primary bg-primary/10 text-primary"
                             : "border-border text-muted-foreground",
@@ -364,9 +397,11 @@ function OnboardingPage() {
                       <button
                         key={d.id}
                         type="button"
+                        aria-pressed={active}
+                        aria-label={`${active ? "Remover" : "Adicionar"} ${d.label} dos dias disponíveis`}
                         onClick={() => toggleDay(d.id)}
                         className={cn(
-                          "font-tabular rounded-lg border px-3.5 py-2 text-xs font-semibold transition-colors",
+                          "font-tabular cursor-pointer rounded-lg border px-3.5 py-2 text-xs font-semibold transition-colors hover:border-primary/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary",
                           active
                             ? "border-primary bg-primary text-primary-foreground"
                             : "border-border bg-background text-muted-foreground",
@@ -399,9 +434,10 @@ function OnboardingPage() {
                     <button
                       key={val}
                       type="button"
+                      aria-pressed={studyMode === val}
                       onClick={() => setStudyMode(val)}
                       className={cn(
-                        "rounded-lg border p-3.5 text-left transition-colors",
+                        "cursor-pointer rounded-lg border p-3.5 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary",
                         studyMode === val
                           ? "border-primary bg-primary/10"
                           : "border-border hover:border-primary/40",
@@ -476,7 +512,7 @@ function OnboardingPage() {
                             aria-pressed={level === option.value}
                             onClick={() => setSubjectLevel(s.name, option.value)}
                             className={cn(
-                              "rounded-md border px-2.5 py-1 text-xs font-medium transition-colors",
+                              "cursor-pointer rounded-md border px-2.5 py-1 text-xs font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary",
                               level === option.value
                                 ? option.activeClass
                                 : "border-border text-muted-foreground hover:text-foreground",
@@ -534,26 +570,38 @@ function OnboardingPage() {
                 </div>
               </div>
 
-              <div className="divide-y divide-border/70 rounded-lg border border-border">
-                {strategy.allocations.map((alloc) => (
-                  <div
-                    key={alloc.subject}
-                    className="flex flex-col justify-between gap-1 px-4 py-3 sm:flex-row sm:items-center"
-                  >
-                    <div>
-                      <p className="text-sm font-semibold text-foreground">{alloc.subject}</p>
-                      <p className="text-xs text-muted-foreground">{alloc.focus}</p>
-                    </div>
-                    <div className="flex items-center gap-3">
-                      <span className="font-tabular rounded bg-primary/15 px-2 py-0.5 text-xs font-semibold text-primary">
-                        {alloc.weeklyHours}h/sem
+              <div>
+                <p className="mb-2 text-xs text-muted-foreground">
+                  Toque numa disciplina para ajustar seu nível na etapa 3 — a distribuição se
+                  recalcula na hora, sem perder o restante da calibragem.
+                </p>
+                <div className="divide-y divide-border/70 rounded-lg border border-border">
+                  {strategy.allocations.map((alloc) => (
+                    <button
+                      key={alloc.subject}
+                      type="button"
+                      onClick={() => setStep(3)}
+                      aria-label={`Ajustar o nível de ${alloc.subject} na etapa 3`}
+                      className="group flex w-full cursor-pointer flex-col justify-between gap-1 px-4 py-3 text-left transition-colors hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary sm:flex-row sm:items-center"
+                    >
+                      <span>
+                        <span className="block text-sm font-semibold text-foreground">
+                          {alloc.subject}
+                        </span>
+                        <span className="block text-xs text-muted-foreground">{alloc.focus}</span>
                       </span>
-                      <span className="font-tabular text-[11px] text-muted-foreground uppercase">
-                        {alloc.priority}
+                      <span className="flex items-center gap-3">
+                        <span className="font-tabular rounded bg-primary/15 px-2 py-0.5 text-xs font-semibold text-primary">
+                          {alloc.weeklyHours}h/sem
+                        </span>
+                        <span className="font-tabular text-[11px] text-muted-foreground uppercase">
+                          {alloc.priority}
+                        </span>
+                        <ChevronRight className="h-4 w-4 text-muted-foreground transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
                       </span>
-                    </div>
-                  </div>
-                ))}
+                    </button>
+                  ))}
+                </div>
               </div>
             </motion.div>
           )}

@@ -2,7 +2,16 @@ import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useServerFn } from "@tanstack/react-start";
 import { useEffect, useState, type FormEvent } from "react";
-import { Download, Eraser, KeyRound, Loader2, Save, ShieldAlert, Trash2 } from "lucide-react";
+import {
+  ChevronRight,
+  Download,
+  Eraser,
+  KeyRound,
+  Loader2,
+  Save,
+  ShieldAlert,
+  Trash2,
+} from "lucide-react";
 import { toast } from "sonner";
 import {
   AlertDialog,
@@ -38,7 +47,21 @@ import {
 } from "@/lib/queries";
 import { useTheme } from "@/lib/theme";
 
+const PROFILE_FIELDS = [
+  "pf-name",
+  "pf-edital",
+  "pf-hours",
+  "pf-date",
+  "pf-mode",
+  "pf-theme",
+  "pf-obj",
+] as const;
+
 export const Route = createFileRoute("/_authenticated/perfil")({
+  validateSearch: (search: Record<string, unknown>): { campo?: (typeof PROFILE_FIELDS)[number] } =>
+    PROFILE_FIELDS.includes(search["campo"] as (typeof PROFILE_FIELDS)[number])
+      ? { campo: search["campo"] as (typeof PROFILE_FIELDS)[number] }
+      : {},
   head: () => ({
     meta: [
       { title: "Perfil, Metas e Privacidade — PRF TÁTICO" },
@@ -52,7 +75,15 @@ export const Route = createFileRoute("/_authenticated/perfil")({
   component: PerfilPage,
 });
 
+function focusProfileField(id: string) {
+  const field = document.getElementById(id);
+  if (!field) return;
+  field.scrollIntoView({ behavior: "smooth", block: "center" });
+  field.focus({ preventScroll: true });
+}
+
 function PerfilPage() {
+  const { campo } = Route.useSearch();
   const queryClient = useQueryClient();
   const navigate = useNavigate();
   const { theme, setTheme } = useTheme();
@@ -81,6 +112,10 @@ function PerfilPage() {
   const [resetOpen, setResetOpen] = useState(false);
   const [resetTyped, setResetTyped] = useState("");
   const [resetting, setResetting] = useState(false);
+
+  useEffect(() => {
+    if (campo && !isLoading) focusProfileField(campo);
+  }, [campo, isLoading]);
 
   useEffect(() => {
     if (!profile) return;
@@ -236,6 +271,46 @@ function PerfilPage() {
         </h1>
       </div>
 
+      <section aria-label="Suas metas — toque para editar" className="space-y-2">
+        <p className="text-xs text-muted-foreground">
+          Suas metas em um olhar — toque num item para editar o campo correspondente.
+        </p>
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+          {[
+            ["Nome", fullName || "Definir nome", "pf-name"],
+            ["Meta semanal", `${weeklyHours || "—"}h por semana`, "pf-hours"],
+            [
+              "Data da prova",
+              examDate
+                ? new Date(`${examDate}T12:00:00`).toLocaleDateString("pt-BR")
+                : "Definir data",
+              "pf-date",
+            ],
+            ["Ciclo ativo", activeEditalCode, "pf-edital"],
+            [
+              "Formato de estudo",
+              studyMode === "cronograma" ? "Cronograma Semanal" : "Ciclos de Estudo",
+              "pf-mode",
+            ],
+            ["Objetivo", objective || "Definir objetivo", "pf-obj"],
+          ].map(([label = "", value = "", fieldId = ""]) => (
+            <button
+              key={fieldId}
+              type="button"
+              onClick={() => focusProfileField(fieldId)}
+              aria-label={`Editar ${label.toLowerCase()}: ${value}`}
+              className="group cursor-pointer rounded-xl border border-border bg-card p-4 text-left transition-colors hover:border-primary/60 hover:bg-muted/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            >
+              <span className="flex items-center justify-between gap-1 text-xs text-muted-foreground">
+                {label}
+                <ChevronRight className="h-4 w-4 shrink-0 transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
+              </span>
+              <span className="mt-1 line-clamp-2 block text-sm font-semibold">{value}</span>
+            </button>
+          ))}
+        </div>
+      </section>
+
       <form
         onSubmit={handleSaveProfile}
         className="space-y-4 rounded-xl border border-border bg-card p-6"
@@ -254,9 +329,9 @@ function PerfilPage() {
 
         <div className="grid gap-4 sm:grid-cols-2">
           <div className="space-y-1.5">
-            <Label>Ciclo / Edital Ativo</Label>
+            <Label htmlFor="pf-edital">Ciclo / Edital Ativo</Label>
             <Select value={activeEditalCode} onValueChange={setActiveEditalCode}>
-              <SelectTrigger>
+              <SelectTrigger id="pf-edital" aria-label="Ciclo / Edital Ativo">
                 <SelectValue />
               </SelectTrigger>
               <SelectContent>
@@ -292,9 +367,9 @@ function PerfilPage() {
             />
           </div>
           <div className="space-y-1.5">
-            <Label>Formato de estudo</Label>
+            <Label htmlFor="pf-mode">Formato de estudo</Label>
             <Select value={studyMode} onValueChange={setStudyMode}>
-              <SelectTrigger>
+              <SelectTrigger id="pf-mode" aria-label="Formato de estudo">
                 <SelectValue />
               </SelectTrigger>
               <SelectContent>
@@ -304,9 +379,9 @@ function PerfilPage() {
             </Select>
           </div>
           <div className="space-y-1.5">
-            <Label>Tema visual</Label>
+            <Label htmlFor="pf-theme">Tema visual</Label>
             <Select value={theme} onValueChange={(v) => setTheme(v as "dark" | "light")}>
-              <SelectTrigger>
+              <SelectTrigger id="pf-theme" aria-label="Tema visual">
                 <SelectValue />
               </SelectTrigger>
               <SelectContent>
