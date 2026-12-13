@@ -19,7 +19,7 @@ export function PedagogyDashboard() {
     );
   const m = calculatePedagogyMetrics(data);
   return (
-    <section className="grid gap-4 border-y border-border py-5 sm:grid-cols-3">
+    <section className="grid gap-2 sm:grid-cols-3 sm:gap-6">
       {[
         {
           label: "Questões disponíveis para treinar",
@@ -43,14 +43,14 @@ export function PedagogyDashboard() {
         <Link
           key={x.to}
           to={x.to}
-          className="group block space-y-2 rounded-lg p-3 transition-colors hover:bg-muted/50"
+          className="group block space-y-1.5 rounded-xl px-3 py-3 transition-colors hover:bg-muted/40 sm:px-4"
         >
           <p className="text-xs text-muted-foreground">{x.label}</p>
-          <p className="font-tabular text-2xl font-bold text-primary">{x.value}</p>
+          <p className="font-tabular text-xl font-semibold text-foreground">{x.value}</p>
           <p className="text-xs text-muted-foreground">{x.detail}</p>
-          <span className="inline-flex items-center gap-1 text-sm font-medium group-hover:text-primary">
+          <span className="inline-flex items-center gap-1 pt-1 text-[13px] font-medium text-muted-foreground transition-colors group-hover:text-primary">
             Abrir
-            <ArrowRight className="h-4 w-4" />
+            <ArrowRight className="h-3.5 w-3.5" />
           </span>
         </Link>
       ))}

@@ -186,14 +186,14 @@ function DashboardPage() {
   const strokeDashoffset = 251.2 - (251.2 * metrics.readinessScore) / 100;
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-8 sm:space-y-10">
       {/* Header */}
       <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
         <div>
-          <p className="font-tabular text-xs font-medium tracking-[0.18em] text-primary uppercase">
+          <p className="text-xs font-medium tracking-wide text-muted-foreground uppercase">
             Central de Comando · {activeEditalCode}
           </p>
-          <h1 className="font-display mt-1 text-2xl font-bold tracking-tight sm:text-3xl">
+          <h1 className="font-display mt-1.5 text-xl font-semibold tracking-tight sm:text-2xl">
             Operação de {profile?.full_name?.split(" ")[0] || "Candidato"}
           </h1>
         </div>
@@ -217,25 +217,25 @@ function DashboardPage() {
 
       {/* Next Strategic Action + Readiness Gauge */}
       {stage !== "novo" && (
-        <div className="grid gap-5 lg:grid-cols-12">
+        <div className="grid gap-4 lg:grid-cols-12">
           <motion.section
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.35 }}
-            className="flex flex-col justify-between rounded-xl border border-primary/35 bg-card p-6 lg:col-span-8"
+            className="flex flex-col justify-between rounded-2xl border border-primary/25 bg-primary/[0.03] p-6 sm:p-7 lg:col-span-8"
           >
             <div>
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <span className="font-tabular inline-flex items-center gap-2 text-xs font-semibold tracking-[0.16em] text-primary uppercase">
-                  <Crosshair className="h-3.5 w-3.5" />
+                <span className="inline-flex items-center gap-2 text-xs font-medium tracking-wide text-muted-foreground uppercase">
+                  <Crosshair className="h-3.5 w-3.5 text-primary" />
                   Próxima Ação Estratégica
                 </span>
-                <span className="font-tabular rounded-full bg-primary/15 px-2.5 py-0.5 text-[11px] font-medium text-primary uppercase">
+                <span className="rounded-full bg-muted px-2.5 py-0.5 text-[11px] font-medium text-muted-foreground">
                   Prioridade {nextAction.priority}
                 </span>
               </div>
 
-              <h2 className="font-display mt-3 text-xl font-bold text-foreground sm:text-2xl">
+              <h2 className="font-display mt-3 text-lg font-semibold tracking-tight text-foreground sm:text-xl">
                 {nextAction.title}
               </h2>
               {nextAction.subject && (
@@ -244,7 +244,7 @@ function DashboardPage() {
                   {nextAction.topicCode ? ` · ${nextAction.topicCode}` : ""}
                 </p>
               )}
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+              <p className="mt-2.5 max-w-prose text-sm leading-relaxed text-muted-foreground">
                 {nextAction.justification}
               </p>
             </div>
@@ -269,17 +269,17 @@ function DashboardPage() {
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.35, delay: 0.06 }}
-            className="flex flex-col justify-between rounded-xl border border-border bg-card p-6 lg:col-span-4"
+            className="flex flex-col justify-between rounded-2xl border border-border/60 bg-card p-6 sm:p-7 lg:col-span-4"
           >
             <div className="flex items-center justify-between">
-              <span className="font-tabular text-xs font-semibold tracking-wider text-muted-foreground uppercase">
+              <span className="text-xs font-medium tracking-wide text-muted-foreground uppercase">
                 Indicador de Prontidão
               </span>
               <Dialog>
                 <DialogTrigger asChild>
                   <button
                     type="button"
-                    className="inline-flex items-center gap-1 text-xs text-primary hover:underline"
+                    className="inline-flex items-center gap-1 rounded text-xs text-muted-foreground transition-colors hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
                   >
                     <Info className="h-3.5 w-3.5" />
                     Metodologia
@@ -346,7 +346,7 @@ function DashboardPage() {
                     cy="50"
                     r="40"
                     fill="none"
-                    strokeWidth="8"
+                    strokeWidth="6"
                     className="stroke-muted"
                   />
                   <motion.circle
@@ -354,7 +354,7 @@ function DashboardPage() {
                     cy="50"
                     r="40"
                     fill="none"
-                    strokeWidth="8"
+                    strokeWidth="6"
                     strokeLinecap="round"
                     strokeDasharray="251.2"
                     initial={{ strokeDashoffset: 251.2 }}
@@ -364,7 +364,7 @@ function DashboardPage() {
                   />
                 </svg>
                 <div className="absolute text-center">
-                  <span className="font-tabular text-3xl font-bold text-foreground">
+                  <span className="font-tabular text-2xl font-semibold text-foreground">
                     {metrics.readinessScore}
                   </span>
                   <span className="block text-[10px] tracking-wider text-muted-foreground uppercase">
@@ -384,23 +384,23 @@ function DashboardPage() {
       {stage !== "novo" && (
         <>
           {/* KPI Strip */}
-          <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <section className="grid overflow-hidden rounded-2xl border border-border/60 bg-card sm:grid-cols-2 lg:grid-cols-4">
             <Link
               to="/edital"
               title="Ver edital"
-              className="block rounded-xl border border-border bg-card p-5 transition-colors hover:border-primary/50"
+              className="block border-border/50 p-5 transition-colors hover:bg-muted/40 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring max-lg:odd:border-r max-sm:not-last:border-b sm:max-lg:[&:nth-child(-n+2)]:border-b lg:not-last:border-r sm:p-6"
             >
               <div className="flex items-center justify-between text-xs text-muted-foreground">
                 <span>Horas (7 dias)</span>
-                <Clock className="h-4 w-4 text-primary" />
+                <Clock className="h-4 w-4 text-muted-foreground/70" />
               </div>
-              <p className="font-tabular mt-2 text-2xl font-bold">
+              <p className="font-tabular mt-2.5 text-xl font-semibold tracking-tight">
                 {formatHours(metrics.weeklyStudyMinutes)}
               </p>
               <p className="mt-1 text-xs text-muted-foreground">
                 Meta: {profile?.weekly_hours_goal ?? 20}h · {metrics.weeklyAdherencePct}% cumprido
               </p>
-              <p className="mt-2 text-[11px] leading-snug text-muted-foreground">
+              <p className="mt-3 text-[11px] leading-relaxed text-muted-foreground/80">
                 {METRIC_EXPLANATIONS.horas.text}
               </p>
             </Link>
@@ -408,13 +408,13 @@ function DashboardPage() {
             <Link
               to="/edital"
               title="Ver cobertura por tópico"
-              className="block rounded-xl border border-border bg-card p-5 transition-colors hover:border-primary/50"
+              className="block border-border/50 p-5 transition-colors hover:bg-muted/40 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring max-lg:odd:border-r max-sm:not-last:border-b sm:max-lg:[&:nth-child(-n+2)]:border-b lg:not-last:border-r sm:p-6"
             >
               <div className="flex items-center justify-between text-xs text-muted-foreground">
                 <span>Cobertura vs. Domínio</span>
-                <CheckCircle2 className="h-4 w-4 text-primary" />
+                <CheckCircle2 className="h-4 w-4 text-muted-foreground/70" />
               </div>
-              <p className="font-tabular mt-2 text-2xl font-bold">
+              <p className="font-tabular mt-2.5 text-xl font-semibold tracking-tight">
                 {metrics.coveragePct}%{" "}
                 <span className="text-base font-medium text-muted-foreground">
                   / {metrics.masteryPct}%
@@ -425,7 +425,7 @@ function DashboardPage() {
                 {metrics.masteredItems} dominados · {guideInput.subjectsTouched}/
                 {guideInput.totalSubjects} disciplinas tocadas
               </p>
-              <p className="mt-2 text-[11px] leading-snug text-muted-foreground">
+              <p className="mt-3 text-[11px] leading-relaxed text-muted-foreground/80">
                 Cobertura é já ter estudado o tópico; domínio é acertar e revisar até fixar.
               </p>
             </Link>
@@ -433,13 +433,13 @@ function DashboardPage() {
             <Link
               to="/questoes"
               title="Resolver questões"
-              className="block rounded-xl border border-border bg-card p-5 transition-colors hover:border-primary/50"
+              className="block border-border/50 p-5 transition-colors hover:bg-muted/40 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring max-lg:odd:border-r max-sm:not-last:border-b sm:max-lg:[&:nth-child(-n+2)]:border-b lg:not-last:border-r sm:p-6"
             >
               <div className="flex items-center justify-between text-xs text-muted-foreground">
                 <span>Questões & Acertos</span>
-                <Target className="h-4 w-4 text-primary" />
+                <Target className="h-4 w-4 text-muted-foreground/70" />
               </div>
-              <p className="font-tabular mt-2 text-2xl font-bold">
+              <p className="font-tabular mt-2.5 text-xl font-semibold tracking-tight">
                 {metrics.accuracyPct !== null ? `${metrics.accuracyPct}%` : "—"}
               </p>
               <p className="mt-1 text-xs text-muted-foreground">
@@ -447,7 +447,7 @@ function DashboardPage() {
                   ? `${metrics.totalCorrect} acertos em ${metrics.totalQuestions} questões`
                   : "Nenhuma questão registrada ainda"}
               </p>
-              <p className="mt-2 text-[11px] leading-snug text-muted-foreground">
+              <p className="mt-3 text-[11px] leading-relaxed text-muted-foreground/80">
                 {METRIC_EXPLANATIONS.acertos.text}
               </p>
             </Link>
@@ -455,13 +455,13 @@ function DashboardPage() {
             <Link
               to="/revisoes"
               title="Ver revisões"
-              className="block rounded-xl border border-border bg-card p-5 transition-colors hover:border-primary/50"
+              className="block border-border/50 p-5 transition-colors hover:bg-muted/40 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring max-lg:odd:border-r max-sm:not-last:border-b sm:max-lg:[&:nth-child(-n+2)]:border-b lg:not-last:border-r sm:p-6"
             >
               <div className="flex items-center justify-between text-xs text-muted-foreground">
                 <span>Consistência & Alertas</span>
-                <Flame className="h-4 w-4 text-primary" />
+                <Flame className="h-4 w-4 text-muted-foreground/70" />
               </div>
-              <p className="font-tabular mt-2 text-2xl font-bold">
+              <p className="font-tabular mt-2.5 text-xl font-semibold tracking-tight">
                 {metrics.activeDaysLast7}{" "}
                 <span className="text-base font-medium text-muted-foreground">dias ativos</span>
               </p>
@@ -469,30 +469,30 @@ function DashboardPage() {
                 {metrics.vulnerableItems} pontos vulneráveis · {metrics.dueReviewsCount} revisões
                 vencidas
               </p>
-              <p className="mt-2 text-[11px] leading-snug text-muted-foreground">
+              <p className="mt-3 text-[11px] leading-relaxed text-muted-foreground/80">
                 {METRIC_EXPLANATIONS.consistencia.text}
               </p>
             </Link>
           </section>
 
           {/* Real Charts */}
-          <div className="grid gap-5 lg:grid-cols-2">
-            <section className="rounded-xl border border-border bg-card p-5">
-              <h3 className="font-display text-base font-semibold">
+          <div className="grid gap-4 lg:grid-cols-2">
+            <section className="rounded-2xl border border-border/60 bg-card p-5 sm:p-6">
+              <h3 className="font-display text-sm font-semibold tracking-tight">
                 Evolução de Estudo (Últimos 14 dias)
               </h3>
               <p className="text-xs text-muted-foreground">
                 Horas efetivamente registradas por dia. Registre sessões para ver sua constância.
               </p>
               {sessions.length === 0 ? (
-                <div className="mt-4 flex h-60 items-center justify-center rounded-lg border border-dashed border-border p-6 text-center">
+                <div className="mt-2 flex h-44 items-center justify-center p-6 text-center">
                   <p className="max-w-xs text-sm text-muted-foreground">
                     Ainda sem sessões registradas. Assim que você registrar a primeira, este gráfico
                     mostra seus dias de estudo.
                   </p>
                 </div>
               ) : (
-                <div className="mt-4 h-60 w-full">
+                <div className="mt-4 h-52 w-full">
                   <ResponsiveContainer width="100%" height="100%">
                     <BarChart
                       data={last14DaysChart}
@@ -501,6 +501,7 @@ function DashboardPage() {
                       <CartesianGrid
                         strokeDasharray="3 3"
                         stroke="var(--color-border)"
+                        strokeOpacity={0.45}
                         vertical={false}
                       />
                       <XAxis
@@ -512,7 +513,8 @@ function DashboardPage() {
                         contentStyle={{
                           backgroundColor: "var(--color-popover)",
                           borderColor: "var(--color-border)",
-                          borderRadius: "8px",
+                          borderRadius: "10px",
+                          boxShadow: "none",
                           fontSize: "12px",
                         }}
                       />
@@ -520,7 +522,7 @@ function DashboardPage() {
                         dataKey="horas"
                         name="Horas"
                         fill="var(--color-chart-1)"
-                        radius={[4, 4, 0, 0]}
+                        radius={[6, 6, 0, 0]}
                       />
                     </BarChart>
                   </ResponsiveContainer>
@@ -528,22 +530,22 @@ function DashboardPage() {
               )}
             </section>
 
-            <section className="rounded-xl border border-border bg-card p-5">
-              <h3 className="font-display text-base font-semibold">
+            <section className="rounded-2xl border border-border/60 bg-card p-5 sm:p-6">
+              <h3 className="font-display text-sm font-semibold tracking-tight">
                 Cobertura vs. Domínio por Disciplina (%)
               </h3>
               <p className="text-xs text-muted-foreground">
                 Cobertura: tópicos já estudados. Domínio: tópicos fixados com revisão e acertos.
               </p>
               {metrics.coveredItems === 0 ? (
-                <div className="mt-4 flex h-60 items-center justify-center rounded-lg border border-dashed border-border p-6 text-center">
+                <div className="mt-2 flex h-44 items-center justify-center p-6 text-center">
                   <p className="max-w-xs text-sm text-muted-foreground">
                     Nenhum tópico coberto ainda. Estude o primeiro tópico no edital e este gráfico
                     passa a mostrar seu avanço por disciplina.
                   </p>
                 </div>
               ) : (
-                <div className="mt-4 h-60 w-full">
+                <div className="mt-4 h-52 w-full">
                   <ResponsiveContainer width="100%" height="100%">
                     <BarChart
                       data={subjectChartData}
@@ -552,6 +554,7 @@ function DashboardPage() {
                       <CartesianGrid
                         strokeDasharray="3 3"
                         stroke="var(--color-border)"
+                        strokeOpacity={0.45}
                         vertical={false}
                       />
                       <XAxis
@@ -570,7 +573,8 @@ function DashboardPage() {
                         contentStyle={{
                           backgroundColor: "var(--color-popover)",
                           borderColor: "var(--color-border)",
-                          borderRadius: "8px",
+                          borderRadius: "10px",
+                          boxShadow: "none",
                           fontSize: "12px",
                         }}
                       />
@@ -578,13 +582,13 @@ function DashboardPage() {
                         dataKey="cobertura"
                         name="Cobertura %"
                         fill="var(--color-chart-3)"
-                        radius={[4, 4, 0, 0]}
+                        radius={[6, 6, 0, 0]}
                       />
                       <Bar
                         dataKey="dominio"
                         name="Domínio %"
                         fill="var(--color-chart-2)"
-                        radius={[4, 4, 0, 0]}
+                        radius={[6, 6, 0, 0]}
                       />
                     </BarChart>
                   </ResponsiveContainer>
@@ -594,10 +598,10 @@ function DashboardPage() {
           </div>
 
           {/* Recent Sessions */}
-          <section className="rounded-xl border border-border bg-card p-5">
+          <section className="rounded-2xl border border-border/60 bg-card p-5 sm:p-6">
             <div className="flex items-center justify-between gap-3">
               <div>
-                <h3 className="font-display text-base font-semibold">
+                <h3 className="font-display text-sm font-semibold tracking-tight">
                   Sessões Recentes Registradas
                 </h3>
                 <p className="text-xs text-muted-foreground">
@@ -616,7 +620,7 @@ function DashboardPage() {
             </div>
 
             {sessions.length === 0 ? (
-              <div className="mt-5 rounded-lg border border-dashed border-border p-8 text-center">
+              <div className="mt-2 p-8 text-center">
                 <p className="text-sm font-medium text-foreground">
                   Nenhuma sessão registrada até o momento.
                 </p>
@@ -625,18 +629,18 @@ function DashboardPage() {
                 </p>
               </div>
             ) : (
-              <div className="mt-4 divide-y divide-border/70">
+              <div className="mt-2 divide-y divide-border/50">
                 {sessions.slice(0, 8).map((s) => (
                   <div
                     key={s.id}
-                    className="flex flex-col justify-between gap-2 py-3 sm:flex-row sm:items-center"
+                    className="flex flex-col justify-between gap-2 py-3.5 sm:flex-row sm:items-center"
                   >
                     <div className="min-w-0">
                       <div className="flex flex-wrap items-center gap-2">
                         <span className="text-sm font-medium text-foreground">
                           {s.subject_name}
                         </span>
-                        <span className="font-tabular rounded bg-muted px-2 py-0.5 text-[11px] text-muted-foreground">
+                        <span className="rounded-full bg-muted/70 px-2 py-0.5 text-[11px] text-muted-foreground">
                           {SESSION_TYPE_LABELS[s.session_type] ?? s.session_type}
                         </span>
                       </div>
@@ -645,7 +649,7 @@ function DashboardPage() {
                       )}
                     </div>
                     <div className="flex items-center gap-4 text-xs">
-                      <span className="font-tabular font-semibold text-foreground">
+                      <span className="font-tabular font-medium text-foreground">
                         {formatHours(s.duration_minutes)}
                       </span>
                       {s.questions_answered > 0 && (
@@ -661,7 +665,7 @@ function DashboardPage() {
                         disabled={deletingId === s.id}
                         onClick={() => handleDeleteSession(s.id)}
                         aria-label="Excluir sessão"
-                        className="rounded p-1 text-muted-foreground hover:text-destructive"
+                        className="rounded p-1 text-muted-foreground/70 transition-colors hover:text-destructive focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
                       >
                         <Trash2 className="h-3.5 w-3.5" />
                       </button>

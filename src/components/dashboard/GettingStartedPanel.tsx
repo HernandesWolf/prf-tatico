@@ -26,15 +26,15 @@ export function GettingStartedPanel({ firstName, steps, variant }: GettingStarte
   return (
     <section
       aria-label="Primeiros passos"
-      className="rounded-xl border border-primary/35 bg-card p-6"
+      className="rounded-2xl border border-border/60 bg-card p-6 sm:p-8"
     >
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="max-w-2xl">
-          <span className="font-tabular inline-flex items-center gap-2 text-xs font-semibold tracking-[0.16em] text-primary uppercase">
-            <Compass className="h-3.5 w-3.5" />
+          <span className="inline-flex items-center gap-2 text-xs font-medium tracking-wide text-muted-foreground uppercase">
+            <Compass className="h-3.5 w-3.5 text-primary" />
             Primeiros passos
           </span>
-          <h2 className="font-display mt-2 text-xl font-bold text-foreground sm:text-2xl">
+          <h2 className="font-display mt-2 text-lg font-semibold tracking-tight text-foreground sm:text-xl">
             {variant === "full"
               ? `Bem-vindo${firstName ? `, ${firstName}` : ""}! Sua evolução começa aqui`
               : "Você já começou — faltam poucos passos"}
@@ -46,7 +46,7 @@ export function GettingStartedPanel({ firstName, steps, variant }: GettingStarte
           </p>
         </div>
         <div className="text-right">
-          <p className="font-tabular text-2xl font-bold text-foreground">
+          <p className="font-tabular text-xl font-semibold text-foreground">
             {progress.done}/{progress.total}
           </p>
           <p className="text-xs text-muted-foreground">passos concluídos</p>
@@ -54,7 +54,7 @@ export function GettingStartedPanel({ firstName, steps, variant }: GettingStarte
       </div>
 
       <div
-        className="mt-4 h-2 overflow-hidden rounded-full bg-muted"
+        className="mt-6 h-1.5 overflow-hidden rounded-full bg-muted"
         role="progressbar"
         aria-valuenow={progress.pct}
         aria-valuemin={0}
@@ -67,18 +67,14 @@ export function GettingStartedPanel({ firstName, steps, variant }: GettingStarte
         />
       </div>
 
-      <ol className="mt-5 space-y-3">
+      <ol className="mt-2 divide-y divide-border/50">
         {steps.map((step) => {
           const isNext = nextStep?.id === step.id;
           return (
             <li
               key={step.id}
-              className={`flex flex-col gap-3 rounded-lg border p-4 sm:flex-row sm:items-center ${
-                step.done
-                  ? "border-border/60 bg-muted/30"
-                  : isNext
-                    ? "border-primary/50 bg-primary/5"
-                    : "border-border"
+              className={`flex flex-col gap-3 py-4 sm:flex-row sm:items-center ${
+                isNext && !step.done ? "-mx-3 rounded-xl bg-primary/5 px-3" : ""
               }`}
             >
               <div className="flex min-w-0 flex-1 items-start gap-3">
@@ -89,13 +85,13 @@ export function GettingStartedPanel({ firstName, steps, variant }: GettingStarte
                 )}
                 <div className="min-w-0">
                   <p
-                    className={`text-sm font-semibold ${
+                    className={`text-sm font-medium ${
                       step.done ? "text-muted-foreground line-through" : "text-foreground"
                     }`}
                   >
                     {step.title}
                     {isNext && (
-                      <span className="font-tabular ml-2 rounded-full bg-primary/15 px-2 py-0.5 text-[11px] font-medium text-primary uppercase no-underline">
+                      <span className="ml-2 rounded-full bg-primary/10 px-2 py-0.5 text-[11px] font-medium text-primary no-underline">
                         Próximo passo
                       </span>
                     )}
@@ -124,17 +120,17 @@ export function GettingStartedPanel({ firstName, steps, variant }: GettingStarte
       </ol>
 
       {variant === "full" && (
-        <div className="mt-6 border-t border-border pt-5">
-          <h3 className="font-display text-base font-semibold">
+        <div className="mt-8 border-t border-border/50 pt-6">
+          <h3 className="font-display text-sm font-semibold tracking-tight">
             O que cada número desta tela significa
           </h3>
           <p className="mt-1 text-xs text-muted-foreground">
             Sem jargão: é isto que você vai acompanhar conforme estuda.
           </p>
-          <dl className="mt-4 grid gap-4 sm:grid-cols-2">
+          <dl className="mt-5 grid gap-x-8 gap-y-5 sm:grid-cols-2">
             {Object.values(METRIC_EXPLANATIONS).map((metric) => (
               <div key={metric.title}>
-                <dt className="text-sm font-semibold text-foreground">{metric.title}</dt>
+                <dt className="text-[13px] font-medium text-foreground">{metric.title}</dt>
                 <dd className="mt-0.5 text-xs leading-relaxed text-muted-foreground">
                   {metric.text}
                 </dd>
