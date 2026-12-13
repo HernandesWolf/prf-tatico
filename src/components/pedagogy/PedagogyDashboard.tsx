@@ -22,22 +22,22 @@ export function PedagogyDashboard() {
     <section className="grid gap-4 border-y border-border py-5 sm:grid-cols-3">
       {[
         {
-          label: "Questões no banco",
+          label: "Questões disponíveis para treinar",
           value: data.questions.length,
           to: "/questoes" as const,
-          detail: `${m.answered} respostas · ${m.accuracy === null ? "Sem acertos medidos" : `${m.accuracy}% de acertos`}`,
+          detail: `Você respondeu ${m.answered} · ${m.accuracy === null ? "taxa de acertos aparece após o primeiro treino" : `${m.accuracy}% de acertos`}`,
         },
         {
           label: "Caderno de erros",
           value: m.openErrors,
           to: "/erros" as const,
-          detail: `${m.recurringErrors} reincidentes em aberto`,
+          detail: `${m.recurringErrors} erros repetidos em aberto — revisar aqui evita perder o mesmo ponto de novo`,
         },
         {
-          label: "Revisões de flashcards",
+          label: "Flashcards para revisar hoje",
           value: m.dueCards,
           to: "/revisoes" as const,
-          detail: `${m.reviewed} revisões concluídas`,
+          detail: `${m.reviewed} revisões já concluídas`,
         },
       ].map((x) => (
         <Link
