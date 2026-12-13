@@ -40,4 +40,5 @@ dist-ssr
 data/legislation/*.txt
 
 # gerado no build por scripts/generate-og-image.mjs
-public/og-image.png
+
+public/og-image.jpg
