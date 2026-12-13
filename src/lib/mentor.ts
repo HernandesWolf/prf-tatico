@@ -79,7 +79,7 @@ export function buildMentorRecommendations(input: {
       title: "Erros para transformar em acerto",
       evidence: `${metrics.recurringErrors} erro(s) repetido(s) mais de uma vez e ainda não resolvido(s), de ${metrics.openErrors} aberto(s).`,
       action:
-        "Abra o caderno de erros, identifique a causa-raiz de cada reincidência e refaça questões do tema.",
+        "Abra o caderno de erros, identifique a causa-raiz de cada erro que voltou e refaça questões do tema.",
       route: "/erros",
       ctaLabel: "Abrir caderno de erros",
     });
