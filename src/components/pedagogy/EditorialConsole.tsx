@@ -1,4 +1,6 @@
+import { useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
+import { ChevronRight, ExternalLink } from "lucide-react";
 import { useServerFn } from "@tanstack/react-start";
 import { toast } from "sonner";
 import { Badge } from "@/components/ui/badge";
@@ -16,7 +18,16 @@ const STATUS_LABELS: Record<string, string> = {
   retired: "Retirado",
 };
 
-export function EditorialConsole() {
+export type EditorialStatusFilter = "all" | "draft" | "in_review" | "published" | "rejected";
+
+export function EditorialConsole({
+  initialStatus = "all",
+}: {
+  initialStatus?: EditorialStatusFilter;
+}) {
+  const [statusFilter, setStatusFilter] = useState<string>(initialStatus);
+  const [subjectFilter, setSubjectFilter] = useState<string | null>(null);
+  const [expandedId, setExpandedId] = useState<string | null>(null);
   const queryClient = useQueryClient();
   const {
     data: questions = [],
@@ -51,6 +62,13 @@ export function EditorialConsole() {
       toast.error(error instanceof Error ? error.message : "Não foi possível atualizar a questão."),
   });
 
+  const visibleQuestions = questions.filter(
+    (question) =>
+      (statusFilter === "all" || question.editorial_status === statusFilter) &&
+      (!subjectFilter || question.subject === subjectFilter),
+  );
+  const hasQueueFilter = statusFilter !== "all" || subjectFilter !== null;
+
   return (
     <div className="space-y-6">
       <header className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
@@ -82,12 +100,22 @@ export function EditorialConsole() {
 
       <section className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         {(["draft", "in_review", "published", "rejected"] as const).map((status) => (
-          <div key={status} className="rounded-lg border border-border bg-card p-4">
-            <p className="text-xs text-muted-foreground">{STATUS_LABELS[status]}</p>
-            <p className="font-tabular mt-1 text-2xl font-semibold">
+          <button
+            key={status}
+            type="button"
+            onClick={() => setStatusFilter(statusFilter === status ? "all" : status)}
+            aria-pressed={statusFilter === status}
+            aria-label={`Filtrar a fila editorial por ${(STATUS_LABELS[status] ?? status).toLowerCase()}`}
+            className="group cursor-pointer rounded-lg border border-border bg-card p-4 text-left transition-colors hover:border-primary/60 hover:bg-muted/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+          >
+            <span className="flex items-center justify-between gap-1 text-xs text-muted-foreground">
+              {STATUS_LABELS[status]}
+              <ChevronRight className="h-4 w-4 transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
+            </span>
+            <span className="font-tabular mt-1 block text-2xl font-semibold">
               {questions.filter((question) => question.editorial_status === status).length}
-            </p>
-          </div>
+            </span>
+          </button>
         ))}
       </section>
 
@@ -97,7 +125,22 @@ export function EditorialConsole() {
             <h2 className="text-lg font-semibold">Fila de conteúdo</h2>
             <p className="text-xs text-muted-foreground">
               Até 100 registros mais recentes do catálogo institucional.
+              {hasQueueFilter &&
+                ` Mostrando ${visibleQuestions.length} de ${questions.length} nesta seleção.`}
             </p>
+            {hasQueueFilter && (
+              <button
+                type="button"
+                onClick={() => {
+                  setStatusFilter("all");
+                  setSubjectFilter(null);
+                }}
+                className="mt-1 cursor-pointer rounded-md px-1.5 py-0.5 text-xs font-medium text-primary underline-offset-2 transition-colors hover:bg-muted/60 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              >
+                Limpar filtros da fila
+                {subjectFilter ? ` (disciplina: ${subjectFilter})` : ""}
+              </button>
+            )}
           </div>
           <Button type="button" variant="outline" size="sm" onClick={() => void refetch()}>
             Atualizar fila
@@ -127,36 +170,99 @@ export function EditorialConsole() {
             <p className="mt-1 text-sm text-muted-foreground">
               Use “Nova questão” para iniciar o acervo da plataforma.
             </p>
+            <div className="mt-4 flex justify-center">
+              <QuestionForm />
+            </div>
+          </div>
+        ) : visibleQuestions.length === 0 ? (
+          <div className="rounded-lg border border-dashed border-border p-8 text-center">
+            <p className="font-medium">Nenhum item nesta seleção da fila.</p>
+            <Button
+              type="button"
+              variant="outline"
+              size="sm"
+              className="mt-3"
+              onClick={() => {
+                setStatusFilter("all");
+                setSubjectFilter(null);
+              }}
+            >
+              Limpar filtros e ver a fila completa
+            </Button>
           </div>
         ) : (
           <div className="space-y-3">
-            {questions.map((question) => (
+            {visibleQuestions.map((question) => (
               <article
                 key={question.id}
                 className="rounded-lg border border-border bg-card p-4 sm:p-5"
               >
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div className="flex flex-wrap items-center gap-2">
-                    <Badge variant="outline">
-                      {STATUS_LABELS[question.editorial_status] ?? question.editorial_status}
-                    </Badge>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setStatusFilter(
+                          statusFilter === question.editorial_status
+                            ? "all"
+                            : question.editorial_status,
+                        )
+                      }
+                      aria-label={`Filtrar a fila por ${STATUS_LABELS[question.editorial_status] ?? question.editorial_status}`}
+                      className="cursor-pointer rounded-full transition-colors hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                    >
+                      <Badge variant="outline">
+                        {STATUS_LABELS[question.editorial_status] ?? question.editorial_status}
+                      </Badge>
+                    </button>
                     <span className="text-xs text-muted-foreground">
                       {question.origin_type} · {question.rights}
                     </span>
-                    <span className="text-xs text-muted-foreground">
-                      {question.edital_code} · {question.subject}
+                    <span className="flex items-center gap-1 text-xs text-muted-foreground">
+                      {question.edital_code} ·
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setSubjectFilter(
+                            subjectFilter === question.subject ? null : question.subject,
+                          )
+                        }
+                        aria-label={`Filtrar a fila editorial por ${question.subject}`}
+                        className="cursor-pointer rounded-md px-1.5 py-0.5 underline-offset-2 transition-colors hover:bg-muted/60 hover:text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                      >
+                        {question.subject}
+                      </button>
                     </span>
                   </div>
                   <span className="font-tabular text-xs text-muted-foreground">
                     {new Date(question.created_at).toLocaleDateString("pt-BR")}
                   </span>
                 </div>
-                <h3 className="mt-3 font-medium leading-relaxed">{question.prompt}</h3>
+                <h3 className="mt-3 font-medium leading-relaxed">
+                  <button
+                    type="button"
+                    onClick={() => setExpandedId(expandedId === question.id ? null : question.id)}
+                    aria-expanded={expandedId === question.id}
+                    aria-label={`${expandedId === question.id ? "Fechar" : "Abrir"} fonte e direitos desta questão`}
+                    className="group flex w-full cursor-pointer items-start justify-between gap-2 rounded-lg px-2 py-1.5 text-left transition-colors hover:bg-muted/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                  >
+                    <span>{question.prompt}</span>
+                    <ChevronRight
+                      className={`mt-1 h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover:text-primary ${expandedId === question.id ? "rotate-90" : ""}`}
+                    />
+                  </button>
+                </h3>
                 <p className="mt-2 text-sm text-muted-foreground">
                   {question.topic || "Sem tópico específico"} · {question.board}
                 </p>
-                <details className="mt-3 text-sm">
-                  <summary className="cursor-pointer text-primary">Ver fonte e direitos</summary>
+                <details
+                  className="mt-3 text-sm"
+                  open={expandedId === question.id}
+                  onToggle={(event) => setExpandedId(event.currentTarget.open ? question.id : null)}
+                >
+                  <summary className="cursor-pointer rounded-md px-1.5 py-1 text-primary transition-colors hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                    Ver fonte e direitos
+                  </summary>
                   <dl className="mt-2 grid gap-2 rounded-md bg-muted/40 p-3 sm:grid-cols-2">
                     <div>
                       <dt className="text-xs text-muted-foreground">Fonte</dt>
@@ -164,7 +270,22 @@ export function EditorialConsole() {
                     </div>
                     <div>
                       <dt className="text-xs text-muted-foreground">URL</dt>
-                      <dd className="break-all">{question.source_url || "Não informada"}</dd>
+                      <dd className="break-all">
+                        {question.source_url && /^https?:\/\//i.test(question.source_url) ? (
+                          <a
+                            href={question.source_url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Abrir a fonte desta questão em nova aba"
+                            className="inline-flex cursor-pointer items-center gap-1 rounded-md text-primary underline-offset-2 transition-colors hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                          >
+                            {question.source_url}
+                            <ExternalLink className="h-3.5 w-3.5 shrink-0" />
+                          </a>
+                        ) : (
+                          question.source_url || "Não informada"
+                        )}
+                      </dd>
                     </div>
                     <div>
                       <dt className="text-xs text-muted-foreground">Evidência de direitos</dt>

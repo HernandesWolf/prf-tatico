@@ -1,7 +1,8 @@
 import { useState, type FormEvent } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { useServerFn } from "@tanstack/react-start";
-import { Eye, Play, Settings2, CheckCircle2 } from "lucide-react";
+import { Link } from "@tanstack/react-router";
+import { ChevronRight, Eye, Play, Settings2, CheckCircle2 } from "lucide-react";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -20,11 +21,15 @@ import { profileQueryOptions } from "@/lib/queries";
 import { calculatePedagogyMetrics } from "@/lib/readiness-engine";
 import { reviewQueue } from "@/lib/review-engine";
 import { StudyHeader, StudySelect, EmptyStudy, useStudy, formatStudyDate } from "./StudyShared";
-export function ReviewsStudy() {
+const metricButtonClass =
+  "group cursor-pointer rounded-lg px-3 py-2 text-left transition-colors hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary disabled:cursor-not-allowed disabled:opacity-60";
+
+export function ReviewsStudy({ initialSubject = "all" }: { initialSubject?: string }) {
   const { data, act } = useStudy();
   const { data: profile } = useQuery(profileQueryOptions());
   const run = useServerFn(reviewCard);
-  const [subject, setSubject] = useState("all");
+  const [subject, setSubject] = useState(initialSubject);
+  const [settingsOpen, setSettingsOpen] = useState(false);
   const [session, setSession] = useState<string[] | null>(null);
   const [total, setTotal] = useState(0);
   const [revealed, setRevealed] = useState(false);
@@ -37,10 +42,13 @@ export function ReviewsStudy() {
     profile?.review_daily_limit ?? 20,
   );
   const current = session?.length ? data.cards.find((c) => c.id === session[0]) : undefined;
-  function start() {
+  function start(firstId?: string) {
     const ids = due.map((c) => c.id);
-    setSession(ids);
-    setTotal(ids.length);
+    // Clicar num cartão da fila começa por ele, sem mudar o conjunto da sessão.
+    const ordered =
+      firstId && ids.includes(firstId) ? [firstId, ...ids.filter((id) => id !== firstId)] : ids;
+    setSession(ordered);
+    setTotal(ordered.length);
     setRevealed(false);
     setLastDue("");
   }
@@ -60,20 +68,57 @@ export function ReviewsStudy() {
   return (
     <div className="space-y-6">
       <StudyHeader title="Revisão Espaçada" active="/revisoes">
-        <ReviewSettings />
+        <ReviewSettings open={settingsOpen} onOpenChange={setSettingsOpen} />
       </StudyHeader>
-      <div className="grid grid-cols-2 gap-4 border-b border-border py-4 sm:grid-cols-4">
-        {[
-          ["Pendentes", m.dueCards],
-          ["Revisões concluídas", m.reviewed],
-          ["Recordação declarada", m.recall === null ? "—" : `${m.recall}%`],
-          ["Limite por sessão", profile?.review_daily_limit ?? 20],
-        ].map(([label, value]) => (
-          <div key={label}>
-            <p className="font-tabular text-3xl text-primary">{value}</p>
-            <p className="mt-1 text-xs text-muted-foreground">{label}</p>
-          </div>
-        ))}
+      <div className="grid grid-cols-2 gap-2 border-b border-border py-4 sm:grid-cols-4 sm:gap-4">
+        <button
+          type="button"
+          onClick={() => start()}
+          disabled={session !== null || !due.length}
+          aria-label={
+            due.length
+              ? `Iniciar revisão dos ${due.length} cartões pendentes desta seleção`
+              : "Nenhum cartão pendente nesta seleção"
+          }
+          className={metricButtonClass}
+        >
+          <span className="font-tabular flex items-center gap-1 text-3xl text-primary">
+            {m.dueCards}
+            <ChevronRight className="h-5 w-5 text-muted-foreground transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
+          </span>
+          <span className="mt-1 block text-xs text-muted-foreground">
+            Pendentes{due.length ? " · iniciar agora" : ""}
+          </span>
+        </button>
+        <a
+          href="#historico-revisoes"
+          aria-label="Ver o histórico de revisões concluídas"
+          className={metricButtonClass}
+        >
+          <span className="font-tabular flex items-center gap-1 text-3xl text-primary">
+            {m.reviewed}
+            <ChevronRight className="h-5 w-5 text-muted-foreground transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
+          </span>
+          <span className="mt-1 block text-xs text-muted-foreground">Revisões concluídas</span>
+        </a>
+        <div className="px-3 py-2">
+          <p className="font-tabular text-3xl text-primary">
+            {m.recall === null ? "—" : `${m.recall}%`}
+          </p>
+          <p className="mt-1 text-xs text-muted-foreground">Recordação declarada</p>
+        </div>
+        <button
+          type="button"
+          onClick={() => setSettingsOpen(true)}
+          aria-label="Editar o limite de cartões por sessão nas preferências de revisão"
+          className={metricButtonClass}
+        >
+          <span className="font-tabular flex items-center gap-1 text-3xl text-primary">
+            {profile?.review_daily_limit ?? 20}
+            <ChevronRight className="h-5 w-5 text-muted-foreground transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
+          </span>
+          <span className="mt-1 block text-xs text-muted-foreground">Limite por sessão</span>
+        </button>
       </div>
       {session === null ? (
         <>
@@ -90,7 +135,7 @@ export function ReviewsStudy() {
                 })),
               ]}
             />
-            <Button onClick={start} disabled={!due.length}>
+            <Button onClick={() => start()} disabled={!due.length}>
               <Play />
               Iniciar revisão · {due.length}
             </Button>
@@ -103,23 +148,37 @@ export function ReviewsStudy() {
                   ? "Seus cartões aguardam a próxima data de revisão."
                   : "Nenhum cartão cadastrado. Crie um flashcard para iniciar sua fila."
               }
-            />
+            >
+              <Button asChild variant="outline">
+                <Link to="/flashcards">
+                  Ver flashcards
+                  <ChevronRight />
+                </Link>
+              </Button>
+            </EmptyStudy>
           ) : (
             <div className="divide-y divide-border">
               {due.map((c) => (
-                <div key={c.id} className="flex flex-wrap justify-between gap-3 py-4">
-                  <div>
-                    <p className="text-sm font-medium">
+                <button
+                  key={c.id}
+                  type="button"
+                  onClick={() => start(c.id)}
+                  aria-label={`Revisar agora: ${c.subject}, ${c.topic || "tema geral"}`}
+                  className="group -mx-2 flex w-[calc(100%+1rem)] cursor-pointer flex-wrap items-center justify-between gap-3 rounded-lg px-2 py-4 text-left transition-colors hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                >
+                  <span className="min-w-0">
+                    <span className="block text-sm font-medium">
                       {c.subject} · {c.topic || "Tema geral"}
-                    </p>
-                    <p className="mt-1 line-clamp-1 max-w-xl text-xs text-muted-foreground">
+                    </span>
+                    <span className="mt-1 line-clamp-1 block max-w-xl text-xs text-muted-foreground">
                       {c.front}
-                    </p>
-                  </div>
-                  <span className="font-tabular text-xs text-muted-foreground">
-                    {formatStudyDate(c.due_at)}
+                    </span>
                   </span>
-                </div>
+                  <span className="flex items-center gap-1 font-tabular text-xs text-muted-foreground">
+                    {formatStudyDate(c.due_at)}
+                    <ChevronRight className="h-4 w-4 transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
+                  </span>
+                </button>
               ))}
             </div>
           )}
@@ -135,9 +194,25 @@ export function ReviewsStudy() {
             </Button>
           </div>
           <div className="flex min-h-80 flex-col justify-between rounded-lg border border-border bg-card p-6 sm:p-8">
-            <p className="whitespace-pre-wrap break-words text-xl leading-relaxed">
-              {current.front}
-            </p>
+            {revealed ? (
+              <p className="whitespace-pre-wrap break-words text-xl leading-relaxed">
+                {current.front}
+              </p>
+            ) : (
+              <button
+                type="button"
+                onClick={() => setRevealed(true)}
+                aria-label="Revelar a resposta deste cartão"
+                className="cursor-pointer rounded-lg px-2 py-2 text-left transition-colors hover:bg-muted/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              >
+                <span className="block whitespace-pre-wrap break-words text-xl leading-relaxed">
+                  {current.front}
+                </span>
+                <span className="mt-3 block text-xs font-medium text-primary">
+                  Toque no cartão para revelar a resposta
+                </span>
+              </button>
+            )}
             {revealed ? (
               <div className="mt-8 border-t border-border pt-6">
                 <p className="text-xs font-semibold text-success">Resposta</p>
@@ -182,27 +257,55 @@ export function ReviewsStudy() {
               Último cartão reagendado para {formatStudyDate(lastDue)}.
             </p>
           )}
-          <Button className="mt-6" variant="outline" onClick={() => setSession(null)}>
-            Voltar à fila
-          </Button>
+          <div className="mt-6 flex flex-wrap justify-center gap-2">
+            <Button variant="outline" onClick={() => setSession(null)}>
+              Voltar à fila
+            </Button>
+            <Button asChild>
+              <Link to="/flashcards">
+                Ver flashcards
+                <ChevronRight />
+              </Link>
+            </Button>
+          </div>
         </div>
       )}
-      <section className="border-t border-border pt-5">
+      <section id="historico-revisoes" className="scroll-mt-6 border-t border-border pt-5">
         <h2 className="text-lg font-semibold">Histórico de revisões</h2>
         {data.reviews.length ? (
           <div className="mt-3 divide-y divide-border">
-            {data.reviews.slice(0, 15).map((r) => (
-              <div key={r.id} className="flex flex-wrap justify-between gap-2 py-3 text-xs">
-                <span>
-                  {formatStudyDate(r.created_at)} ·{" "}
-                  {data.cards.find((c) => c.id === r.card_id)?.subject ?? "Cartão"}
-                </span>
-                <span className="text-muted-foreground">
-                  {["", "Esqueci", "Difícil", "Lembrei", "Fácil"][r.rating]} →{" "}
-                  {formatStudyDate(r.due_at)}
-                </span>
-              </div>
-            ))}
+            {data.reviews.slice(0, 15).map((r) => {
+              const card = data.cards.find((c) => c.id === r.card_id);
+              const content = (
+                <>
+                  <span>
+                    {formatStudyDate(r.created_at)} · {card?.subject ?? "Cartão"}
+                  </span>
+                  <span className="flex items-center gap-1 text-muted-foreground">
+                    {["", "Esqueci", "Difícil", "Lembrei", "Fácil"][r.rating]} →{" "}
+                    {formatStudyDate(r.due_at)}
+                    {card && (
+                      <ChevronRight className="h-3.5 w-3.5 transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
+                    )}
+                  </span>
+                </>
+              );
+              return card ? (
+                <Link
+                  key={r.id}
+                  to="/flashcards"
+                  search={{ disciplina: card.subject }}
+                  aria-label={`Ver os flashcards de ${card.subject}`}
+                  className="group -mx-2 flex cursor-pointer flex-wrap justify-between gap-2 rounded-lg px-2 py-3 text-xs transition-colors hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                >
+                  {content}
+                </Link>
+              ) : (
+                <div key={r.id} className="flex flex-wrap justify-between gap-2 py-3 text-xs">
+                  {content}
+                </div>
+              );
+            })}
           </div>
         ) : (
           <p className="mt-3 text-sm text-muted-foreground">Nenhuma revisão concluída.</p>
@@ -211,17 +314,22 @@ export function ReviewsStudy() {
     </div>
   );
 }
-function ReviewSettings() {
+function ReviewSettings({
+  open,
+  onOpenChange,
+}: {
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+}) {
   const { act } = useStudy();
   const { data: profile } = useQuery(profileQueryOptions());
   const run = useServerFn(saveReviewSettings);
-  const [open, setOpen] = useState(false);
   const [retention, setRetention] = useState("90");
   const [limit, setLimit] = useState("20");
   const [max, setMax] = useState("365");
   const [busy, setBusy] = useState(false);
   function changeOpen(value: boolean) {
-    setOpen(value);
+    onOpenChange(value);
     if (value) {
       setRetention(String(Math.round(Number(profile?.review_retention ?? 0.9) * 100)));
       setLimit(String(profile?.review_daily_limit ?? 20));
@@ -240,7 +348,7 @@ function ReviewSettings() {
       return;
     }
     setBusy(true);
-    if (await act(() => run({ data: parsed.data }), "Preferências salvas.")) setOpen(false);
+    if (await act(() => run({ data: parsed.data }), "Preferências salvas.")) onOpenChange(false);
     setBusy(false);
   }
   return (
