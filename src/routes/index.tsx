@@ -64,8 +64,7 @@ const PLATFORM_PILLARS = [
     icon: FileCheck2,
     title: "Edital Verticalizado",
     phase: "Disponível",
-    description:
-      "Acompanhamento tópico a tópico, com o edital PRF 2021 como referência.",
+    description: "Acompanhamento tópico a tópico, com o edital PRF 2021 como referência.",
     links: [
       { to: "/edital", label: "Abrir edital" },
       { to: "/onboarding", label: "Definir estratégia" },
@@ -101,9 +100,7 @@ const PLATFORM_PILLARS = [
     phase: "Disponível",
     description:
       "Provas anteriores, editais, gabaritos e legislação, com link para a fonte oficial.",
-    links: [
-      { to: "/biblioteca", label: "Abrir biblioteca" },
-    ],
+    links: [{ to: "/biblioteca", label: "Abrir biblioteca" }],
   },
   {
     icon: Brain,
@@ -275,7 +272,9 @@ function Index() {
               <span className="text-primary">PRF</span>.
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground sm:text-xl">
-              Organize sua preparação com acompanhamento do edital, planejamento de estudos e evolução mensurável, com conteúdo e recursos ampliados por etapas, sempre com origem identificada.
+              Organize sua preparação com acompanhamento do edital, planejamento de estudos e
+              evolução mensurável, com conteúdo e recursos ampliados por etapas, sempre com origem
+              identificada.
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-3.5">
               <Button asChild size="lg" className="h-12 px-7 text-base font-semibold">
@@ -315,8 +314,8 @@ function Index() {
               Arquitetura modular orientada a dados reais
             </h2>
             <p className="mt-3 text-base text-muted-foreground">
-              Os módulos são integrados progressivamente. Recursos disponíveis e itens em desenvolvimento são identificados com
-              transparência.
+              Os módulos são integrados progressivamente. Recursos disponíveis e itens em
+              desenvolvimento são identificados com transparência.
             </p>
           </div>
 
@@ -365,7 +364,10 @@ function Index() {
         </div>
       </section>
 
-      <section id="metodologia" className="scroll-mt-24 border-b border-border bg-muted/35 py-20 sm:py-24">
+      <section
+        id="metodologia"
+        className="scroll-mt-24 border-b border-border bg-muted/35 py-20 sm:py-24"
+      >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-12 lg:items-start">
             <div className="lg:col-span-4">
@@ -467,8 +469,8 @@ function Index() {
                   Fontes oficiais, integridade e rastreabilidade
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  A Biblioteca reúne provas, editais, gabaritos e legislação com link para a
-                  fonte oficial, sem distribuir cópias de conteúdo protegido.
+                  A Biblioteca reúne provas, editais, gabaritos e legislação com link para a fonte
+                  oficial, sem distribuir cópias de conteúdo protegido.
                 </p>
                 <Button asChild variant="link" className="mt-3 px-0">
                   <Link to="/biblioteca">
@@ -526,8 +528,8 @@ function Index() {
             Estruture sua preparação com rigor operacional
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-base text-muted-foreground">
-            Crie sua conta, calibre seu diagnóstico no onboarding e assuma o
-            controle real do edital rumo aos concursos de 2027 em diante.
+            Crie sua conta, calibre seu diagnóstico no onboarding e assuma o controle real do edital
+            rumo aos concursos de 2027 em diante.
           </p>
           <div className="mt-8 flex justify-center gap-3">
             <Button asChild size="lg" className="h-12 px-8 font-semibold">

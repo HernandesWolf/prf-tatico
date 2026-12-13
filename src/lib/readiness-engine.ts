@@ -1,9 +1,4 @@
-export type EditalItemStatus =
-  | "nao_iniciado"
-  | "estudado"
-  | "revisado"
-  | "dominado"
-  | "vulneravel";
+export type EditalItemStatus = "nao_iniciado" | "estudado" | "revisado" | "dominado" | "vulneravel";
 
 export interface EditalItemRecord {
   id: string;
@@ -261,14 +256,19 @@ export function calculateReadinessMetrics(params: {
   const progressCorrect = params.progressList.reduce((acc, p) => acc + p.questions_correct, 0);
   const totalQuestions = Math.max(sessionQuestions, progressQuestions);
   const totalCorrect =
-    sessionQuestions >= progressQuestions ? sessionCorrect : Math.min(progressCorrect, totalQuestions);
+    sessionQuestions >= progressQuestions
+      ? sessionCorrect
+      : Math.min(progressCorrect, totalQuestions);
 
   const coveragePct = totalItems > 0 ? Math.round((coveredItems / totalItems) * 100) : 0;
   const masteryPct = totalItems > 0 ? Math.round((masteredItems / totalItems) * 100) : 0;
   const accuracyPct = totalQuestions > 0 ? Math.round((totalCorrect / totalQuestions) * 100) : null;
 
   const weeklyGoalMinutes = Math.max(60, Math.round(params.weeklyHoursGoal * 60));
-  const weeklyAdherencePct = Math.min(100, Math.round((weeklyStudyMinutes / weeklyGoalMinutes) * 100));
+  const weeklyAdherencePct = Math.min(
+    100,
+    Math.round((weeklyStudyMinutes / weeklyGoalMinutes) * 100),
+  );
 
   const targetDays = Math.max(1, Math.min(7, params.availableDaysCount || 5));
   const activeDaysLast7 = activeDayKeys.size;
@@ -414,7 +414,9 @@ export function computeNextStrategicAction(params: {
   // 4. Highest-weight unstarted item overall (e.g., Legislação de Trânsito Bloco II)
   const highWeightUnstarted = [...params.items]
     .sort((a, b) => b.weight_priority - a.weight_priority || a.display_order - b.display_order)
-    .find((item) => !progressMap.has(item.id) || progressMap.get(item.id)?.status === "nao_iniciado");
+    .find(
+      (item) => !progressMap.has(item.id) || progressMap.get(item.id)?.status === "nao_iniciado",
+    );
 
   if (highWeightUnstarted) {
     return {
@@ -443,23 +445,28 @@ export function computeNextStrategicAction(params: {
   };
 }
 
-export function calculatePedagogyMetrics(data: {
-  attempts: Array<{ is_correct: boolean; duration_seconds: number }>;
-  errors: Array<{ resolved: boolean; occurrences: number }>;
-  cards: Array<{ due_at: string }>;
-  reviews: Array<{ rating: number }>;
-}, now = new Date()) {
-  const correct = data.attempts.filter(a => a.is_correct).length;
+export function calculatePedagogyMetrics(
+  data: {
+    attempts: Array<{ is_correct: boolean; duration_seconds: number }>;
+    errors: Array<{ resolved: boolean; occurrences: number }>;
+    cards: Array<{ due_at: string }>;
+    reviews: Array<{ rating: number }>;
+  },
+  now = new Date(),
+) {
+  const correct = data.attempts.filter((a) => a.is_correct).length;
   return {
     answered: data.attempts.length,
     correct,
-    accuracy: data.attempts.length ? Math.round(correct / data.attempts.length * 100) : null,
+    accuracy: data.attempts.length ? Math.round((correct / data.attempts.length) * 100) : null,
     seconds: data.attempts.reduce((sum, a) => sum + a.duration_seconds, 0),
-    openErrors: data.errors.filter(e => !e.resolved).length,
-    recurringErrors: data.errors.filter(e => e.occurrences > 1 && !e.resolved).length,
-    dueCards: data.cards.filter(c => new Date(c.due_at) <= now).length,
+    openErrors: data.errors.filter((e) => !e.resolved).length,
+    recurringErrors: data.errors.filter((e) => e.occurrences > 1 && !e.resolved).length,
+    dueCards: data.cards.filter((c) => new Date(c.due_at) <= now).length,
     reviewed: data.reviews.length,
-    recall: data.reviews.length ? Math.round(data.reviews.filter(r => r.rating >= 3).length / data.reviews.length * 100) : null,
+    recall: data.reviews.length
+      ? Math.round((data.reviews.filter((r) => r.rating >= 3).length / data.reviews.length) * 100)
+      : null,
   };
 }
 

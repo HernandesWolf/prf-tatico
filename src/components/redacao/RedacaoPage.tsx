@@ -112,7 +112,11 @@ export function RedacaoPage() {
         </p>
       </header>
 
-      <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-3" role="group" aria-label="Temas de treino">
+      <div
+        className="grid gap-3 md:grid-cols-2 xl:grid-cols-3"
+        role="group"
+        aria-label="Temas de treino"
+      >
         {ESSAY_THEMES.map((entry) => (
           <button
             key={entry.id}
@@ -141,7 +145,12 @@ export function RedacaoPage() {
               <span className="font-tabular text-2xl font-semibold" aria-label="Cronômetro">
                 {formatClock(seconds)}
               </span>
-              <Button type="button" size="sm" variant="outline" onClick={() => setRunning((value) => !value)}>
+              <Button
+                type="button"
+                size="sm"
+                variant="outline"
+                onClick={() => setRunning((value) => !value)}
+              >
                 {running ? <Pause className="h-4 w-4" /> : <Play className="h-4 w-4" />}
                 {running ? "Pausar" : "Iniciar"}
               </Button>
@@ -170,9 +179,15 @@ export function RedacaoPage() {
             className="leading-7"
           />
           <div className="flex flex-wrap gap-x-6 gap-y-1 text-xs text-muted-foreground">
-            <span><strong className="text-foreground">{stats.words}</strong> palavras</span>
-            <span><strong className="text-foreground">{stats.paragraphs}</strong> parágrafos</span>
-            <span><strong className="text-foreground">{stats.typedLines}</strong> linhas digitadas</span>
+            <span>
+              <strong className="text-foreground">{stats.words}</strong> palavras
+            </span>
+            <span>
+              <strong className="text-foreground">{stats.paragraphs}</strong> parágrafos
+            </span>
+            <span>
+              <strong className="text-foreground">{stats.typedLines}</strong> linhas digitadas
+            </span>
             <span>
               ≈ <strong className="text-foreground">{stats.estimatedLines}</strong> linhas
               manuscritas estimadas (65 caracteres/linha)
@@ -189,14 +204,20 @@ export function RedacaoPage() {
                   <p className="text-sm font-medium">{criterion.label}</p>
                   <p className="text-xs text-muted-foreground">{criterion.description}</p>
                 </div>
-                <div className="flex gap-1" role="group" aria-label={`Nota para ${criterion.label}`}>
+                <div
+                  className="flex gap-1"
+                  role="group"
+                  aria-label={`Nota para ${criterion.label}`}
+                >
                   {[0, 1, 2, 3, 4, 5].map((value) => (
                     <Button
                       key={value}
                       type="button"
                       size="sm"
                       variant={(rubric[criterion.id] ?? 0) === value ? "default" : "outline"}
-                      onClick={() => setRubric((current) => ({ ...current, [criterion.id]: value }))}
+                      onClick={() =>
+                        setRubric((current) => ({ ...current, [criterion.id]: value }))
+                      }
                       aria-pressed={(rubric[criterion.id] ?? 0) === value}
                     >
                       {value}

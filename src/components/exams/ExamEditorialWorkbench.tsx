@@ -2,7 +2,16 @@ import { useEffect, useMemo, useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useServerFn } from "@tanstack/react-start";
 import { toast } from "sonner";
-import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from "@/components/ui/alert-dialog";
+import {
+  AlertDialog,
+  AlertDialogAction,
+  AlertDialogCancel,
+  AlertDialogContent,
+  AlertDialogDescription,
+  AlertDialogFooter,
+  AlertDialogHeader,
+  AlertDialogTitle,
+} from "@/components/ui/alert-dialog";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { examEditorialOverviewQueryOptions } from "@/lib/exam-editorial-queries";
@@ -18,7 +27,11 @@ const documentKindLabel: Record<string, string> = {
   answer_key_rectified: "Gabarito retificado",
 };
 
-function statusLabel(version: { key_status: string; is_current: boolean; reviewed_at: string | null }) {
+function statusLabel(version: {
+  key_status: string;
+  is_current: boolean;
+  reviewed_at: string | null;
+}) {
   if (!version.reviewed_at) return "Rascunho";
   if (version.is_current) return "Vigente";
   if (version.key_status === "rectified") return "Retificado · histórico";
@@ -52,7 +65,8 @@ export function ExamEditorialWorkbench() {
     if (!sessionId && data?.sessions[0]) setSessionId(data.sessions[0].id);
   }, [data, sessionId]);
 
-  const session = data?.sessions.find((entry) => entry.id === sessionId) ?? data?.sessions[0] ?? null;
+  const session =
+    data?.sessions.find((entry) => entry.id === sessionId) ?? data?.sessions[0] ?? null;
   const keyDocuments = useMemo(
     () =>
       data?.documents.filter(
@@ -85,9 +99,12 @@ export function ExamEditorialWorkbench() {
       setAnswerText("");
       setNotes("");
       await queryClient.invalidateQueries({ queryKey: ["exam-editorial-overview"] });
-      toast.success(`Rascunho v${result.version_number} criado com ${result.items} itens. Ainda não está publicado.`);
+      toast.success(
+        `Rascunho v${result.version_number} criado com ${result.items} itens. Ainda não está publicado.`,
+      );
     },
-    onError: (error) => toast.error(error instanceof Error ? error.message : "Não foi possível criar o rascunho."),
+    onError: (error) =>
+      toast.error(error instanceof Error ? error.message : "Não foi possível criar o rascunho."),
   });
 
   const publishMutation = useMutation({
@@ -98,7 +115,8 @@ export function ExamEditorialWorkbench() {
       toast.success(`Versão publicada após revisão: ${result.items} itens.`);
       setPublishVersionId(null);
     },
-    onError: (error) => toast.error(error instanceof Error ? error.message : "Não foi possível publicar o gabarito."),
+    onError: (error) =>
+      toast.error(error instanceof Error ? error.message : "Não foi possível publicar o gabarito."),
   });
 
   async function inspectVersion(versionId: string) {
@@ -114,13 +132,19 @@ export function ExamEditorialWorkbench() {
   }
 
   if (isLoading) {
-    return <div className="rounded-lg border border-border p-6 text-sm text-muted-foreground">Carregando catálogo de provas e gabaritos…</div>;
+    return (
+      <div className="rounded-lg border border-border p-6 text-sm text-muted-foreground">
+        Carregando catálogo de provas e gabaritos…
+      </div>
+    );
   }
   if (isError || !data) {
     return (
       <div className="rounded-lg border border-destructive/40 p-6">
         <p className="text-sm">Não foi possível carregar o catálogo editorial de provas.</p>
-        <Button className="mt-3" size="sm" variant="outline" onClick={() => void refetch()}>Tentar novamente</Button>
+        <Button className="mt-3" size="sm" variant="outline" onClick={() => void refetch()}>
+          Tentar novamente
+        </Button>
       </div>
     );
   }
@@ -128,11 +152,13 @@ export function ExamEditorialWorkbench() {
   return (
     <section className="space-y-5 rounded-xl border border-border bg-card p-4 sm:p-6">
       <header>
-        <p className="font-tabular text-xs tracking-[0.16em] text-primary uppercase">Provas históricas</p>
+        <p className="font-tabular text-xs tracking-[0.16em] text-primary uppercase">
+          Provas históricas
+        </p>
         <h2 className="mt-1 text-xl font-semibold">Revisão e publicação de gabaritos</h2>
         <p className="mt-2 max-w-3xl text-sm text-muted-foreground">
-          Transcreva o gabarito a partir do documento oficial, confira os itens e só então publique a versão vigente.
-          O sistema registra a referência; não baixa nem hospeda o PDF.
+          Transcreva o gabarito a partir do documento oficial, confira os itens e só então publique
+          a versão vigente. O sistema registra a referência; não baixa nem hospeda o PDF.
         </p>
       </header>
 
@@ -177,13 +203,23 @@ export function ExamEditorialWorkbench() {
       {selectedDocument ? (
         <div className="flex flex-wrap items-center justify-between gap-3 rounded-lg bg-muted/40 p-3 text-sm">
           <div className="min-w-0">
-            <p className="font-medium">{documentKindLabel[selectedDocument.document_kind] ?? selectedDocument.document_kind}</p>
-            <p className="text-xs text-muted-foreground">
-              Direitos: {selectedDocument.rights_status} · Situação: {selectedDocument.publication_status}
+            <p className="font-medium">
+              {documentKindLabel[selectedDocument.document_kind] ?? selectedDocument.document_kind}
             </p>
-            <p className="mt-1 break-all text-xs text-muted-foreground">{selectedDocument.rights_evidence}</p>
+            <p className="text-xs text-muted-foreground">
+              Direitos: {selectedDocument.rights_status} · Situação:{" "}
+              {selectedDocument.publication_status}
+            </p>
+            <p className="mt-1 break-all text-xs text-muted-foreground">
+              {selectedDocument.rights_evidence}
+            </p>
           </div>
-          <a href={selectedDocument.source_url} target="_blank" rel="noopener noreferrer" className="text-xs text-primary hover:underline">
+          <a
+            href={selectedDocument.source_url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-xs text-primary hover:underline"
+          >
             Abrir fonte oficial
           </a>
         </div>
@@ -205,7 +241,8 @@ export function ExamEditorialWorkbench() {
             className="w-full rounded-md border border-input bg-background px-3 py-2 font-mono text-sm"
           />
           <span className="block text-xs text-muted-foreground">
-            Use um item por linha no formato número:C, número:E ou número:X (anulado). Também aceita vírgulas e ponto e vírgula.
+            Use um item por linha no formato número:C, número:E ou número:X (anulado). Também aceita
+            vírgulas e ponto e vírgula.
           </span>
         </label>
         <label className="block space-y-1.5 text-sm">
@@ -231,31 +268,56 @@ export function ExamEditorialWorkbench() {
       <div className="space-y-3 border-t border-border pt-4">
         <div>
           <h3 className="font-semibold">Versões registradas</h3>
-          <p className="text-xs text-muted-foreground">Versões revisadas são preservadas; retificações criam uma nova versão.</p>
+          <p className="text-xs text-muted-foreground">
+            Versões revisadas são preservadas; retificações criam uma nova versão.
+          </p>
         </div>
         {!versions.length ? (
-          <p className="rounded-lg border border-dashed border-border p-4 text-sm text-muted-foreground">Nenhuma versão cadastrada para esta prova.</p>
+          <p className="rounded-lg border border-dashed border-border p-4 text-sm text-muted-foreground">
+            Nenhuma versão cadastrada para esta prova.
+          </p>
         ) : (
           <div className="space-y-2">
             {versions.map((version) => (
-              <article key={version.id} className="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-border p-3">
+              <article
+                key={version.id}
+                className="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-border p-3"
+              >
                 <div className="min-w-0">
                   <div className="flex flex-wrap items-center gap-2">
-                    <strong className="text-sm">{version.booklet_code} · v{version.version_number}</strong>
-                    <Badge variant={version.is_current ? "default" : "outline"}>{statusLabel(version)}</Badge>
-                    <span className="text-xs text-muted-foreground">{version.item_count} itens</span>
+                    <strong className="text-sm">
+                      {version.booklet_code} · v{version.version_number}
+                    </strong>
+                    <Badge variant={version.is_current ? "default" : "outline"}>
+                      {statusLabel(version)}
+                    </Badge>
+                    <span className="text-xs text-muted-foreground">
+                      {version.item_count} itens
+                    </span>
                   </div>
-                  <p className="mt-1 truncate text-xs text-muted-foreground">{version.source_document_title ?? "Fonte não identificada"}</p>
+                  <p className="mt-1 truncate text-xs text-muted-foreground">
+                    {version.source_document_title ?? "Fonte não identificada"}
+                  </p>
                   <p className="text-xs text-muted-foreground">
-                    {version.reviewed_at ? `Revisado em ${new Date(version.reviewed_at).toLocaleString("pt-BR")}` : "Aguardando revisão editorial"}
+                    {version.reviewed_at
+                      ? `Revisado em ${new Date(version.reviewed_at).toLocaleString("pt-BR")}`
+                      : "Aguardando revisão editorial"}
                   </p>
                 </div>
                 <div className="flex flex-wrap gap-2">
-                  <Button size="sm" variant="outline" onClick={() => void inspectVersion(version.id)}>
+                  <Button
+                    size="sm"
+                    variant="outline"
+                    onClick={() => void inspectVersion(version.id)}
+                  >
                     Conferir itens
                   </Button>
                   {!version.reviewed_at && (
-                    <Button size="sm" disabled={publishMutation.isPending} onClick={() => setPublishVersionId(version.id)}>
+                    <Button
+                      size="sm"
+                      disabled={publishMutation.isPending}
+                      onClick={() => setPublishVersionId(version.id)}
+                    >
                       Publicar versão
                     </Button>
                   )}
@@ -270,16 +332,30 @@ export function ExamEditorialWorkbench() {
         <div className="space-y-2 rounded-lg border border-border p-3">
           <div className="flex items-center justify-between gap-2">
             <h3 className="font-semibold">Conferência dos itens</h3>
-            <Button size="sm" variant="ghost" onClick={() => { setReviewVersionId(null); setReviewItems(null); }}>Fechar</Button>
+            <Button
+              size="sm"
+              variant="ghost"
+              onClick={() => {
+                setReviewVersionId(null);
+                setReviewItems(null);
+              }}
+            >
+              Fechar
+            </Button>
           </div>
           {!reviewItems ? (
             <p className="text-sm text-muted-foreground">Carregando itens…</p>
           ) : (
             <div className="grid gap-1 sm:grid-cols-2 lg:grid-cols-4">
               {reviewItems.map((item) => (
-                <div key={item.item_number} className="flex items-center justify-between rounded bg-muted/40 px-2 py-1.5 text-sm">
+                <div
+                  key={item.item_number}
+                  className="flex items-center justify-between rounded bg-muted/40 px-2 py-1.5 text-sm"
+                >
                   <span className="font-tabular">{item.item_number}</span>
-                  <span className="font-semibold">{item.item_status === "annulled" ? "Anulado" : item.answer_value ?? "—"}</span>
+                  <span className="font-semibold">
+                    {item.item_status === "annulled" ? "Anulado" : (item.answer_value ?? "—")}
+                  </span>
                 </div>
               ))}
             </div>
@@ -287,12 +363,19 @@ export function ExamEditorialWorkbench() {
         </div>
       )}
 
-      <AlertDialog open={Boolean(publishVersionId)} onOpenChange={(open) => { if (!open) setPublishVersionId(null); }}>
+      <AlertDialog
+        open={Boolean(publishVersionId)}
+        onOpenChange={(open) => {
+          if (!open) setPublishVersionId(null);
+        }}
+      >
         <AlertDialogContent>
           <AlertDialogHeader>
             <AlertDialogTitle>Publicar este gabarito?</AlertDialogTitle>
             <AlertDialogDescription>
-              {versionToPublish?.booklet_code} · versão {versionToPublish?.version_number}. Confirme somente depois de comparar todos os itens com o documento oficial e as retificações aplicáveis. A publicação torna esta versão vigente para novas correções.
+              {versionToPublish?.booklet_code} · versão {versionToPublish?.version_number}. Confirme
+              somente depois de comparar todos os itens com o documento oficial e as retificações
+              aplicáveis. A publicação torna esta versão vigente para novas correções.
             </AlertDialogDescription>
           </AlertDialogHeader>
           <AlertDialogFooter>

@@ -13,13 +13,13 @@ describe("taf", () => {
   it("transcreve todas as faixas pontuadas do CSV (80 linhas, 5 testes × 2 sexos)", () => {
     const rows = parseCsv(tafCsv);
     expect(rows).toHaveLength(80);
-    const scored = rows.filter((row) => row['tipo'] === "pontua");
+    const scored = rows.filter((row) => row["tipo"] === "pontua");
     expect(scored).toHaveLength(70);
     for (const test of TAF_TESTS) {
       for (const sex of ["masculino", "feminino"] as TafSex[]) {
         const csvPoints = scored
-          .filter((row) => row['teste'] === test.label && row['sexo'] === sex)
-          .map((row) => Number(row['pontos']))
+          .filter((row) => row["teste"] === test.label && row["sexo"] === sex)
+          .map((row) => Number(row["pontos"]))
           .sort((a, b) => a - b);
         const codePoints = test.thresholds[sex].map(([, points]) => points).sort((a, b) => a - b);
         expect(codePoints).toEqual(csvPoints);

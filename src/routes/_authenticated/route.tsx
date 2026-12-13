@@ -127,7 +127,6 @@ function AuthenticatedLayout() {
               </Link>
             )}
           </nav>
-
         </div>
       </div>
 

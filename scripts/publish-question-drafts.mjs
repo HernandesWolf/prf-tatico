@@ -124,9 +124,7 @@ async function main() {
     );
     if (!usersRes.ok) throw new Error(`Busca de usuários falhou: ${usersRes.status}`);
     const { users } = await usersRes.json();
-    const reviewer = users.find(
-      (u) => u.email?.toLowerCase() === REVIEWED_BY_EMAIL.toLowerCase(),
-    );
+    const reviewer = users.find((u) => u.email?.toLowerCase() === REVIEWED_BY_EMAIL.toLowerCase());
     if (!reviewer) {
       throw new Error(
         `Revisor ${REVIEWED_BY_EMAIL} não encontrado no Supabase Auth — crie a conta em /auth primeiro`,

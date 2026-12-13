@@ -35,8 +35,7 @@ function ResetPasswordPage() {
   useEffect(() => {
     const hash = window.location.hash;
     const params = new URLSearchParams(window.location.search);
-    const hasRecoveryToken =
-      hash.includes("type=recovery") || params.get("type") === "recovery";
+    const hasRecoveryToken = hash.includes("type=recovery") || params.get("type") === "recovery";
 
     if (hasRecoveryToken) {
       setIsRecovery(true);

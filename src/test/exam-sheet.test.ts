@@ -55,7 +55,15 @@ describe("folha de respostas", () => {
       { discipline: "Física", itemNumbers: [99, 100] },
     ]);
     expect(rows).toEqual([
-      { discipline: "Língua Portuguesa", total: 4, correct: 1, wrong: 1, blank: 1, annulled: 1, net: 0 },
+      {
+        discipline: "Língua Portuguesa",
+        total: 4,
+        correct: 1,
+        wrong: 1,
+        blank: 1,
+        annulled: 1,
+        net: 0,
+      },
     ]);
   });
 
