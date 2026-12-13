@@ -1,0 +1,1322 @@
+[
+  {
+    "prompt": "Na imobilização temporária de veículo no leito viário em situação de emergência, deve ser providenciada a imediata sinalização de advertência.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 46 exige a imediata sinalização de advertência, na forma do CONTRAN.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Imobilização de emergência",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 46.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 46"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 46",
+      "quote": "deverá ser providenciada a imediata sinalização de advertência, na forma estabelecida pelo CONTRAN"
+    }
+  },
+  {
+    "prompt": "O condutor que circula pela faixa da esquerda e percebe que outro tem o propósito de ultrapassá-lo deve deslocar-se para a faixa da direita, sem acelerar a marcha.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o dever previsto no art. 30, I, do CTB.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Ultrapassagem",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 30.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 30"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 30",
+      "quote": "se estiver circulando pela faixa da esquerda, deslocar-se para a faixa da direita, sem acelerar a marcha"
+    }
+  },
+  {
+    "prompt": "Para cruzar a pista, o pedestre deve utilizar as faixas ou passagens a ele destinadas sempre que existirem numa distância de até cinquenta metros dele.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a regra do art. 69, caput, do CTB.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Pedestres",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 69.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 69"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 69",
+      "quote": "utilizando sempre as faixas ou passagens a ele destinadas sempre que estas existirem numa distância de até cinqüenta metros dele"
+    }
+  },
+  {
+    "prompt": "Nas vias urbanas, a operação de retorno pode ser feita em qualquer local, independentemente de sinalização ou de condições de segurança e fluidez.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 39 exige locais determinados por sinalização ou apropriados, ou que ofereçam condições de segurança e fluidez.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Conversão e retorno",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 39.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 39"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 39",
+      "quote": "a operação de retorno deverá ser feita nos locais para isto determinados"
+    }
+  },
+  {
+    "prompt": "A manutenção das faixas e passagens de pedestres em boas condições de visibilidade e segurança é facultativa para o órgão com circunscrição sobre a via.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 71 impõe essa manutenção obrigatoriamente.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Pedestres",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 71.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 71"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 71",
+      "quote": "manterá, obrigatoriamente, as faixas e passagens de pedestres em boas condições de visibilidade, higiene, segurança e sinalização"
+    }
+  },
+  {
+    "prompt": "O estacionamento de veículos motorizados de duas rodas deve ser feito em posição perpendicular à guia da calçada e junto a ela, salvo sinalização em contrário.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a regra do art. 48, § 2º, do CTB.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Parada e estacionamento",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 48.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 48"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 48",
+      "quote": "O estacionamento dos veículos motorizados de duas rodas será feito em posição perpendicular à guia da calçada"
+    }
+  },
+  {
+    "prompt": "Todo cidadão tem o direito de solicitar, por escrito, aos órgãos do Sistema Nacional de Trânsito, sinalização, fiscalização e implantação de equipamentos de segurança.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o direito assegurado pelo art. 72 do CTB.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Cidadão",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 72.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 72"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 72",
+      "quote": "Todo cidadão ou entidade civil tem o direito de solicitar, por escrito, aos órgãos ou entidades do Sistema Nacional de Trânsito, sinalização, fiscalização e implantação de equipamentos de segurança"
+    }
+  },
+  {
+    "prompt": "Nenhum condutor deve frear bruscamente seu veículo, salvo por razões de segurança.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a vedação do art. 42 do CTB.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Velocidade",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 42.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 42"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 42",
+      "quote": "Nenhum condutor deverá frear bruscamente seu veículo, salvo por razões de segurança"
+    }
+  },
+  {
+    "prompt": "Em rotatória não sinalizada, a preferência de passagem é do veículo que está prestes a ingressar nela, e não do que já circula pela rotatória.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pelo art. 29, III, b, no caso de rotatória, a preferência é de quem já está circulando por ela.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Preferência de passagem",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 29.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 29"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 29",
+      "quote": "no caso de rotatória, aquele que estiver circulando por ela"
+    }
+  },
+  {
+    "prompt": "A autoridade de trânsito pode autorizar a circulação de bicicletas em sentido contrário ao fluxo mesmo em trecho sem ciclofaixa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pelo parágrafo único do art. 58, a autorização exige trecho dotado de ciclofaixa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Bicicletas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 58.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 58"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 58",
+      "quote": "poderá autorizar a circulação de bicicletas no sentido contrário ao fluxo dos veículos automotores, desde que dotado o trecho com ciclofaixa"
+    }
+  },
+  {
+    "prompt": "A educação para o trânsito deve ser promovida apenas nas escolas de 3º grau, ficando excluída a pré-escola.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 76 prevê a educação para o trânsito na pré-escola e nas escolas de 1º, 2º e 3º graus.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Educação para o trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 76.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 76"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 76",
+      "quote": "A educação para o trânsito será promovida na pré-escola e nas escolas de 1º, 2º e 3º graus"
+    }
+  },
+  {
+    "prompt": "A velocidade mínima não pode ser inferior à metade da velocidade máxima estabelecida para a via.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a regra do art. 62, respeitadas as condições operacionais de trânsito e da via.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Velocidade",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 62.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 62"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 62",
+      "quote": "A velocidade mínima não poderá ser inferior à metade da velocidade máxima estabelecida"
+    }
+  },
+  {
+    "prompt": "Os usuários das vias terrestres devem abster-se de obstruir o trânsito ou torná-lo perigoso, depositando ou abandonando objetos ou substâncias na via.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 26, II, impõe abster-se de obstruir o trânsito ou torná-lo perigoso, depositando ou abandonando na via objetos ou substâncias.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Normas gerais de circulação",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 26.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 26"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 26",
+      "quote": "abster-se de obstruir o trânsito ou torná-lo perigoso, atirando, depositando ou abandonando na via objetos ou substâncias"
+    }
+  },
+  {
+    "prompt": "É permitido ultrapassar em trechos em curvas sem visibilidade suficiente, desde que o condutor buzine antes da manobra.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 32 proíbe a ultrapassagem em curvas e aclives sem visibilidade suficiente, salvo sinalização permitindo.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Ultrapassagem",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 32.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 32"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 32",
+      "quote": "não poderá ultrapassar veículos em vias com duplo sentido de direção e pista única, nos trechos em curvas e em aclives sem visibilidade suficiente"
+    }
+  },
+  {
+    "prompt": "O condutor que queira executar uma manobra deve certificar-se de que pode executá-la sem perigo para os demais usuários da via.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 34 exige essa certificação prévia, considerando posição, direção e velocidade.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Manobras",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 34.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 34"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 34",
+      "quote": "deverá certificar-se de que pode executá-la sem perigo para os demais usuários da via"
+    }
+  },
+  {
+    "prompt": "Provas ou competições desportivas em via aberta à circulação só podem ser realizadas mediante prévia permissão da autoridade de trânsito com circunscrição sobre a via.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 67 exige prévia permissão e, entre outros, seguro contra riscos em favor de terceiros.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Competições desportivas",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 67.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 67"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 67",
+      "quote": "só poderão ser realizadas mediante prévia permissão da autoridade de trânsito com circunscrição sobre a via"
+    }
+  },
+  {
+    "prompt": "O condutor que ingressa numa via procedente de lote lindeiro deve dar preferência aos veículos e pedestres que por ela transitam.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a regra de preferência do art. 36 do CTB.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Preferência de passagem",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 36.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 36"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 36",
+      "quote": "deverá dar preferência aos veículos e pedestres que por ela estejam transitando"
+    }
+  },
+  {
+    "prompt": "O uso do cinto de segurança é obrigatório apenas nas rodovias federais.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 65 impõe o cinto para condutor e passageiros em todas as vias do território nacional.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Cinto de segurança",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 65.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 65"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 65",
+      "quote": "É obrigatório o uso do cinto de segurança para condutor e passageiros em todas as vias do território nacional"
+    }
+  },
+  {
+    "prompt": "Nas vias providas de acostamento, sem local apropriado para conversão à esquerda, o condutor deve aguardar no acostamento, à esquerda, para cruzar a pista.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pelo art. 37, o condutor deve aguardar no acostamento, à direita, para cruzar a pista com segurança.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Conversão e retorno",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 37.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 37"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 37",
+      "quote": "o condutor deverá aguardar no acostamento, à direita, para cruzar a pista com segurança"
+    }
+  },
+  {
+    "prompt": "O embarque e o desembarque de passageiros devem ocorrer sempre do lado da pista de rolamento.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pelo parágrafo único do art. 49, embarque e desembarque ocorrem do lado da calçada, exceto para o condutor.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Embarque e desembarque",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 49.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 49"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 49",
+      "quote": "O embarque e o desembarque devem ocorrer sempre do lado da calçada, exceto para o condutor"
+    }
+  },
+  {
+    "prompt": "É proibida a circulação de ciclomotores nas vias de trânsito rápido e sobre as calçadas das vias urbanas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a proibição expressa do art. 57 do CTB.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Ciclomotores",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 57.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 57"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 57",
+      "quote": "proibida a sua circulação nas vias de trânsito rápido e sobre as calçadas das vias urbanas"
+    }
+  },
+  {
+    "prompt": "Desde que autorizado e devidamente sinalizado pelo órgão com circunscrição sobre a via, é permitida a circulação de bicicletas nos passeios.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a permissão condicionada do art. 59 do CTB.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Bicicletas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 59.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 59"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 59",
+      "quote": "Desde que autorizado e devidamente sinalizado pelo órgão ou entidade com circunscrição sobre a via, será permitida a circulação de bicicletas nos passeios"
+    }
+  },
+  {
+    "prompt": "O condutor de motocicleta pode circular usando capacete de segurança sem viseira e sem óculos protetores.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 54, I, exige capacete de segurança com viseira ou óculos protetores.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Motocicletas",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 54.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 54"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 54",
+      "quote": "utilizando capacete de segurança, com viseira ou óculos protetores"
+    }
+  },
+  {
+    "prompt": "Ao aproximar-se de cruzamento, o condutor deve demonstrar prudência especial, transitando em velocidade moderada.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 44 impõe prudência especial e velocidade moderada em qualquer cruzamento.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Cruzamentos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 44.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 44"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 44",
+      "quote": "deve demonstrar prudência especial, transitando em velocidade moderada"
+    }
+  },
+  {
+    "prompt": "Ao diminuir a velocidade, o condutor está dispensado de indicar a manobra de redução aos demais condutores.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 43, III, exige indicar, de forma clara e com antecedência, a manobra de redução de velocidade.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Velocidade",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 43.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 43"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 43",
+      "quote": "indicar, de forma clara, com a antecedência necessária e a sinalização devida, a manobra de redução de velocidade"
+    }
+  },
+  {
+    "prompt": "Durante a manobra de mudança de direção, o condutor deve ceder passagem aos pedestres e ciclistas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o parágrafo único do art. 38 impõe ceder passagem a pedestres e ciclistas na mudança de direção.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Conversão e retorno",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 38.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 38"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 38",
+      "quote": "o condutor deverá ceder passagem aos pedestres e ciclistas"
+    }
+  },
+  {
+    "prompt": "A educação para o trânsito constitui dever secundário e facultativo dos componentes do Sistema Nacional de Trânsito.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pelo art. 74, a educação para o trânsito é direito de todos e dever prioritário dos componentes do Sistema.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Educação para o trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 74.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 74"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 74",
+      "quote": "A educação para o trânsito é direito de todos e constitui dever prioritário para os componentes do Sistema Nacional de Trânsito"
+    }
+  },
+  {
+    "prompt": "O uso das faixas laterais de domínio das rodovias obedece às condições de segurança estabelecidas pelo órgão com circunscrição sobre a via.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o que dispõe o art. 50 do CTB.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Faixas de domínio",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 50.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 50"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 50",
+      "quote": "obedecerá às condições de segurança do trânsito estabelecidas pelo órgão ou entidade com circunscrição sobre a via"
+    }
+  },
+  {
+    "prompt": "Os veículos de tração animal devem ser conduzidos pela esquerda da pista, junto ao eixo da via.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 52 determina condução pela direita da pista, junto à guia da calçada ou acostamento.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Tração animal",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 52.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 52"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 52",
+      "quote": "Os veículos de tração animal serão conduzidos pela direita da pista, junto à guia da calçada"
+    }
+  },
+  {
+    "prompt": "Veículo sem luzes de rodagem diurna deve manter os faróis acesos nas rodovias de pista simples fora dos perímetros urbanos, mesmo durante o dia.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a regra do art. 40, § 2º, incluído pela Lei nº 14.071/2020.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Uso de luzes",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 40.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 40"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 40",
+      "quote": "deverão manter acesos os faróis nas rodovias de pista simples situadas fora dos perímetros urbanos, mesmo durante o dia"
+    }
+  },
+  {
+    "prompt": "É permitido o uso de buzina em toque longo, em área urbana, para cumprimentar outro condutor conhecido.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 41 só admite buzina em toque breve, para advertências necessárias a fim de evitar sinistros ou, fora das áreas urbanas, advertir propósito de ultrapassagem.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Uso de buzina",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 41.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 41"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 41",
+      "quote": "só poderá fazer uso de buzina, desde que em toque breve"
+    }
+  },
+  {
+    "prompt": "No deslocamento lateral, o condutor está dispensado de sinalizar seu propósito quando a manobra for executada rapidamente.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 35 exige indicar o propósito de forma clara e com a devida antecedência, por luz indicadora ou gesto de braço.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Manobras",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 35.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 35"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 35",
+      "quote": "deverá indicar seu propósito de forma clara e com a devida antecedência, por meio da luz indicadora de direção"
+    }
+  },
+  {
+    "prompt": "As vias rurais classificam-se em rodovias, estradas e vias locais.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pelo art. 60, II, as vias rurais são apenas rodovias e estradas; via local é via urbana.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Classificação das vias",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 60.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 60"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 60",
+      "quote": "As vias abertas à circulação, de acordo com sua utilização, classificam-se em"
+    }
+  },
+  {
+    "prompt": "Antes de colocar o veículo em circulação, o condutor deve verificar os equipamentos obrigatórios, mas está dispensado de assegurar-se de combustível suficiente para chegar ao destino.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 27 exige também assegurar-se da existência de combustível suficiente para chegar ao local de destino.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Normas gerais de circulação",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 27.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 27"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 27",
+      "quote": "assegurar-se da existência de combustível suficiente para chegar ao local de destino"
+    }
+  },
+  {
+    "prompt": "O condutor deve, a todo momento, ter domínio de seu veículo, dirigindo com atenção e cuidados indispensáveis à segurança do trânsito.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a regra do art. 28 do CTB.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Normas gerais de circulação",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 28.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 28"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 28",
+      "quote": "ter domínio de seu veículo, dirigindo-o com atenção e cuidados indispensáveis à segurança do trânsito"
+    }
+  },
+  {
+    "prompt": "O CONTRAN estabelece anualmente os temas e os cronogramas das campanhas nacionais de trânsito.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a competência anual prevista no art. 75 do CTB.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Educação para o trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 75.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 75"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 75",
+      "quote": "O CONTRAN estabelecerá, anualmente, os temas e os cronogramas das campanhas de âmbito nacional"
+    }
+  },
+  {
+    "prompt": "A operação de carga ou descarga em via com estacionamento proibido não é considerada estacionamento para fins do CTB.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o parágrafo único do art. 47 dispõe que a operação de carga ou descarga é considerada estacionamento.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Parada e estacionamento",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 47.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 47"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 47",
+      "quote": "A operação de carga ou descarga será regulamentada pelo órgão ou entidade com circunscrição sobre a via e é considerada estacionamento"
+    }
+  },
+  {
+    "prompt": "A conversão à direita diante de sinal vermelho do semáforo é livre em qualquer cruzamento, mesmo sem sinalização indicativa que a permita.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pelo art. 44-A, a conversão só é livre onde houver sinalização indicativa que permita essa conversão.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Cruzamentos",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 44-A.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 44-A"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 44-A",
+      "quote": "É livre o movimento de conversão à direita diante de sinal vermelho do semáforo onde houver sinalização indicativa que permita essa conversão"
+    }
+  },
+  {
+    "prompt": "O ciclista desmontado empurrando a bicicleta equipara-se a veículo automotor em direitos e deveres.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pelo art. 68, § 1º, o ciclista desmontado equipara-se ao pedestre em direitos e deveres.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Pedestres",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 68.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 68"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 68",
+      "quote": "O ciclista desmontado empurrando a bicicleta equipara-se ao pedestre em direitos e deveres"
+    }
+  },
+  {
+    "prompt": "Os animais que circularem pela pista de rolamento devem ser mantidos junto ao bordo da pista, conduzidos por um guia.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 53 exige guia e, no inciso II, animais junto ao bordo da pista.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Animais na via",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 53.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação automática: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 53"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 53",
+      "quote": "os animais que circularem pela pista de rolamento deverão ser mantidos junto ao bordo da pista"
+    }
+  }
+]
