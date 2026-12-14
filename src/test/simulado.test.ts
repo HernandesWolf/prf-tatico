@@ -36,3 +36,64 @@ describe("simulado", () => {
     expect(classifySimuladoFinish(20, 20)).toBe("completo");
   });
 });
+
+import {
+  buildFullExam,
+  PRF_EXAM_BLUEPRINT,
+  PRF_EXAM_TOTAL_ITEMS,
+  scoreByBlock,
+} from "@/lib/simulado";
+
+describe("prova completa", () => {
+  const bank = (subject: string, n: number) =>
+    Array.from({ length: n }, (_, i) => ({ id: `${subject}-${i}`, subject }));
+
+  it("blueprint soma 120 itens em 14 disciplinas", () => {
+    expect(PRF_EXAM_TOTAL_ITEMS).toBe(120);
+    expect(PRF_EXAM_BLUEPRINT).toHaveLength(14);
+  });
+
+  it("monta 120 sem repetição quando há acervo completo, na ordem da prova", () => {
+    const available = PRF_EXAM_BLUEPRINT.flatMap((e) => bank(e.subject, e.items + 5));
+    const { slots, missingSubjects } = buildFullExam(available, () => 0.5);
+    expect(slots).toHaveLength(120);
+    expect(new Set(slots.map((s) => s.question.id)).size).toBe(120);
+    expect(missingSubjects).toEqual([]);
+    expect(slots[0]!.subject).toBe("Língua Estrangeira");
+    expect(slots[55]!.subject).toBe("Legislação de Trânsito");
+    expect(slots[119]!.subject).toBe("Direitos Humanos");
+  });
+
+  it("é honesto quando falta acervo: inclui o que existe e reporta a falta", () => {
+    const available = [
+      ...bank("Legislação de Trânsito", 80),
+      ...bank("Língua Portuguesa", 40),
+      ...bank("Direito Penal", 3),
+    ];
+    const { slots, coverage, missingSubjects } = buildFullExam(available, () => 0.5);
+    expect(slots).toHaveLength(30 + 18 + 3);
+    expect(new Set(slots.map((s) => s.question.id)).size).toBe(slots.length);
+    expect(coverage.find((c) => c.subject === "Direito Penal")).toEqual({
+      subject: "Direito Penal",
+      block: "III",
+      target: 5,
+      included: 3,
+    });
+    expect(missingSubjects).toContain("Informática");
+    expect(missingSubjects).not.toContain("Legislação de Trânsito");
+  });
+
+  it("calcula nota líquida por bloco", () => {
+    const result = scoreByBlock([
+      { subject: "Língua Portuguesa", isCorrect: true },
+      { subject: "Legislação de Trânsito", isCorrect: false },
+      { subject: "Legislação de Trânsito", isCorrect: true },
+      { subject: "Direito Penal", isCorrect: null },
+    ]);
+    expect(result).toEqual([
+      { block: "I", total: 1, correct: 1, wrong: 0, blank: 0, net: 1 },
+      { block: "II", total: 2, correct: 1, wrong: 1, blank: 0, net: 0 },
+      { block: "III", total: 1, correct: 0, wrong: 0, blank: 1, net: 0 },
+    ]);
+  });
+});

@@ -60,6 +60,7 @@ describe("SimuladoPage", () => {
       </QueryClientProvider>,
     );
 
+    fireEvent.click(screen.getByRole("tab", { name: /treino focado/i }));
     await screen.findByText("Este simulado terá 2 itens.");
     fireEvent.click(screen.getByRole("button", { name: /iniciar simulado/i }));
     fireEvent.click(screen.getByRole("button", { name: "Certo" }));
@@ -68,7 +69,7 @@ describe("SimuladoPage", () => {
 
     await screen.findByText("Nota líquida");
     expect(mocks.submitAnswer).toHaveBeenCalledTimes(1);
-    expect(screen.getByText(/Porque sim\./)).toBeTruthy();
+    expect(screen.getAllByText(/Porque sim\./).length).toBeGreaterThan(0);
     expect(screen.getByText(/1 C · 0 E · 1 em branco · líquida 1/)).toBeTruthy();
     expect(
       screen.getByRole("link", { name: /praticar questões de informática/i }).getAttribute("href"),
@@ -81,11 +82,14 @@ describe("SimuladoPage", () => {
       </QueryClientProvider>,
     );
 
+    fireEvent.click(screen.getByRole("tab", { name: /treino focado/i }));
     await screen.findByText("Este simulado terá 2 itens.");
     fireEvent.click(screen.getByRole("button", { name: /iniciar simulado/i }));
     fireEvent.click(screen.getByRole("button", { name: /finalizar simulado/i }));
 
     // Volta para a tela inicial, sem correção e sem nenhum envio.
+    fireEvent.click(screen.getByRole("tab", { name: /treino focado/i }));
+    fireEvent.click(screen.getByRole("tab", { name: /treino focado/i }));
     await screen.findByText("Este simulado terá 2 itens.");
     expect(screen.queryByText("Nota líquida")).toBeNull();
     expect(mocks.submitAnswer).not.toHaveBeenCalled();
@@ -99,12 +103,16 @@ describe("SimuladoPage", () => {
       </QueryClientProvider>,
     );
 
+    fireEvent.click(screen.getByRole("tab", { name: /treino focado/i }));
+    fireEvent.click(screen.getByRole("tab", { name: /treino focado/i }));
     await screen.findByText("Este simulado terá 2 itens.");
     fireEvent.click(screen.getByRole("button", { name: /iniciar simulado/i }));
     fireEvent.click(screen.getByRole("button", { name: "Certo" }));
     fireEvent.click(screen.getByRole("button", { name: /sair sem registrar/i }));
     fireEvent.click(screen.getByRole("button", { name: /^sair sem registrar$/i }));
 
+    fireEvent.click(screen.getByRole("tab", { name: /treino focado/i }));
+    fireEvent.click(screen.getByRole("tab", { name: /treino focado/i }));
     await screen.findByText("Este simulado terá 2 itens.");
     expect(mocks.submitAnswer).not.toHaveBeenCalled();
   });
@@ -116,6 +124,8 @@ describe("SimuladoPage", () => {
       </QueryClientProvider>,
     );
 
+    fireEvent.click(screen.getByRole("tab", { name: /treino focado/i }));
+    fireEvent.click(screen.getByRole("tab", { name: /treino focado/i }));
     await screen.findByText("Este simulado terá 2 itens.");
     fireEvent.click(screen.getByRole("button", { name: /iniciar simulado/i }));
     fireEvent.click(screen.getByRole("button", { name: "Certo" }));
@@ -123,7 +133,23 @@ describe("SimuladoPage", () => {
     expect(screen.getByText(/simulado incompleto/i)).toBeTruthy();
     fireEvent.click(screen.getByRole("button", { name: /descartar sem registrar/i }));
 
+    fireEvent.click(screen.getByRole("tab", { name: /treino focado/i }));
+    fireEvent.click(screen.getByRole("tab", { name: /treino focado/i }));
     await screen.findByText("Este simulado terá 2 itens.");
     expect(mocks.submitAnswer).not.toHaveBeenCalled();
+  });
+
+  it("prova completa é o modo em destaque e monta com o acervo disponível", async () => {
+    render(
+      <QueryClientProvider client={new QueryClient()}>
+        <SimuladoPage userId="u1" />
+      </QueryClientProvider>,
+    );
+
+    expect(screen.getByRole("tab", { name: /prova completa/i })).toBeTruthy();
+    await screen.findByText(/esta prova terá 2 de 120 itens/i);
+    fireEvent.click(screen.getByRole("button", { name: /iniciar prova completa/i }));
+    expect(await screen.findByText(/item 1 · informática/i)).toBeTruthy();
+    expect(screen.getByRole("button", { name: /bloco i · item 1/i })).toBeTruthy();
   });
 });
