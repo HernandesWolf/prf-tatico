@@ -13,6 +13,7 @@ import {
   PenLine,
   RefreshCw,
   Settings,
+  Target,
   Timer,
 } from "lucide-react";
 
@@ -54,6 +55,7 @@ export const NAV_GROUPS = [
     label: "Planejar",
     items: [
       { to: "/banca", label: "Inteligência de Banca", icon: BarChart3 },
+      { to: "/incidencia", label: "Mapa de Incidência", icon: Target },
       { to: "/onboarding", label: "Estratégia & Ciclo", icon: Compass },
       { to: "/perfil", label: "Perfil & Metas", icon: Settings },
     ],
