@@ -52,7 +52,11 @@ type Exam = {
   viewMode?: "caderno-aberto" | "item-a-item";
 };
 
-type Correction = { isCorrect: boolean; correctIndex: number; explanation: string };
+type Correction = {
+  isCorrect: boolean;
+  correctIndex: number;
+  explanation: string;
+};
 
 // O rascunho fica só nesta aba, para um F5 não derrubar a prova.
 function loadDraft(key: string): Exam | null {
@@ -81,7 +85,9 @@ function stopClock(exam: Exam): Exam {
     ...exam,
     shownAt: now,
     entries: exam.entries.map((entry, i) =>
-      i === exam.current ? { ...entry, seconds: Math.min(86400, entry.seconds + spent) } : entry,
+      i === exam.current
+        ? { ...entry, seconds: Math.min(86400, entry.seconds + spent) }
+        : entry,
     ),
   };
 }
@@ -92,8 +98,12 @@ export function SimuladoPage({ userId }: { userId: string }) {
 
   useEffect(() => {
     const draft = loadDraft(draftKey);
-    const answered = draft?.entries.filter((e) => e.selected !== null).length ?? 0;
-    if (draft?.finished && classifySimuladoFinish(answered, draft.entries.length) === "vazio") {
+    const answered =
+      draft?.entries.filter((e) => e.selected !== null).length ?? 0;
+    if (
+      draft?.finished &&
+      classifySimuladoFinish(answered, draft.entries.length) === "vazio"
+    ) {
       saveDraft(draftKey, null);
       setExam(null);
     } else {
@@ -112,12 +122,14 @@ export function SimuladoPage({ userId }: { userId: string }) {
   return (
     <div className="space-y-5">
       <header>
-        <p className="font-tabular text-xs text-primary">TREINO DE PROVA · CERTO OU ERRADO</p>
+        <p className="font-tabular text-xs text-primary">
+          TREINO DE PROVA · CERTO OU ERRADO
+        </p>
         <h1 className="mt-2 text-3xl font-bold">Simulado</h1>
         <p className="mt-2 text-sm text-muted-foreground">
-          Nota líquida: acerto vale +1, erro vale −1 e item em branco vale 0. Só entra na sua
-          evolução o que você responder e confirmar ao finalizar — abrir para conferir ou sair sem
-          registrar não gera nota nem registro.
+          Nota líquida: acerto vale +1, erro vale −1 e item em branco vale 0. Só
+          entra na sua evolução o que você responder e confirmar ao finalizar —
+          abrir para conferir ou sair sem registrar não gera nota nem registro.
         </p>
         <div className="mt-3">
           <PrintButton label="Imprimir simulado / PDF" />
@@ -134,11 +146,23 @@ export function SimuladoPage({ userId }: { userId: string }) {
   );
 }
 
-function Setup({ userId, onStart }: { userId: string; onStart: (exam: Exam) => void }) {
-  const [mode, setMode] = useState<"prova-completa" | "treino-focado">("prova-completa");
+function Setup({
+  userId,
+  onStart,
+}: {
+  userId: string;
+  onStart: (exam: Exam) => void;
+}) {
+  const [mode, setMode] = useState<"prova-completa" | "treino-focado">(
+    "prova-completa",
+  );
   return (
     <div className="space-y-4">
-      <div className="grid gap-3 sm:grid-cols-2" role="tablist" aria-label="Modo do simulado">
+      <div
+        className="grid gap-3 sm:grid-cols-2"
+        role="tablist"
+        aria-label="Modo do simulado"
+      >
         <button
           type="button"
           role="tab"
@@ -151,10 +175,12 @@ function Setup({ userId, onStart }: { userId: string; onStart: (exam: Exam) => v
               : "border-border bg-card hover:border-primary/50",
           )}
         >
-          <span className="text-lg font-bold">Prova completa — {PRF_EXAM_TOTAL_ITEMS} itens</span>
+          <span className="text-lg font-bold">
+            Prova completa — {PRF_EXAM_TOTAL_ITEMS} itens
+          </span>
           <span className="mt-1 block text-sm text-muted-foreground">
-            A prova inteira, na distribuição do edital: Bloco I, Trânsito no Bloco II e Direito no
-            Bloco III, com nota líquida CEBRASPE.
+            A prova inteira, na distribuição do edital: Bloco I, Trânsito no
+            Bloco II e Direito no Bloco III, com nota líquida CEBRASPE.
           </span>
         </button>
         <button
@@ -184,7 +210,13 @@ function Setup({ userId, onStart }: { userId: string; onStart: (exam: Exam) => v
   );
 }
 
-function FullExamSetup({ userId, onStart }: { userId: string; onStart: (exam: Exam) => void }) {
+function FullExamSetup({
+  userId,
+  onStart,
+}: {
+  userId: string;
+  onStart: (exam: Exam) => void;
+}) {
   const [minutes, setMinutes] = useState("240");
   // Como na inscrição real: a língua é escolhida antes de começar.
   // A preferência fica neste aparelho (sem schema novo) para a próxima prova.
@@ -211,7 +243,10 @@ function FullExamSetup({ userId, onStart }: { userId: string; onStart: (exam: Ex
       questionCatalogPageQueryOptions({
         page: 0,
         // Língua Estrangeira busca as duas línguas para filtrar a escolhida.
-        pageSize: entry.subject === "Língua Estrangeira" ? 50 : Math.min(50, entry.items * 2),
+        pageSize:
+          entry.subject === "Língua Estrangeira"
+            ? 50
+            : Math.min(50, entry.items * 2),
         questionType: "certo_errado",
         subject: entry.subject,
       }),
@@ -256,7 +291,9 @@ function FullExamSetup({ userId, onStart }: { userId: string; onStart: (exam: Ex
         title="Não foi possível carregar as questões"
         detail="Verifique sua conexão e tente novamente."
       >
-        <Button onClick={() => queries.forEach((q) => void q.refetch())}>Tentar novamente</Button>
+        <Button onClick={() => queries.forEach((q) => void q.refetch())}>
+          Tentar novamente
+        </Button>
       </EmptyStudy>
     );
 
@@ -264,19 +301,26 @@ function FullExamSetup({ userId, onStart }: { userId: string; onStart: (exam: Ex
     <section className="space-y-4 rounded-lg border border-border bg-card p-5">
       <div className="space-y-1 text-sm text-muted-foreground">
         <div className="flex items-center gap-3">
-          <img src={medalhaoLobo} alt="" className="h-12 w-12 rounded-full object-cover" />
+          <img
+            src={medalhaoLobo}
+            alt=""
+            className="h-12 w-12 object-contain drop-shadow-[0_2px_10px_rgba(0,0,0,0.35)]"
+          />
           <BrandMark />
         </div>
-        <p className="font-semibold text-foreground">Como funciona a prova completa</p>
-        <p>
-          Caderno com capa e instruções, blocos e disciplinas na ordem do edital, itens numerados em
-          sequência e folha de respostas separada — estrutura inspirada na experiência de prova, com
-          questões inéditas verificadas da plataforma (IA verificada), nunca prova oficial.
+        <p className="font-semibold text-foreground">
+          Como funciona a prova completa
         </p>
         <p>
-          Marque Certo ou Errado em cada item. Acerto +1, erro −1, em branco 0. Você pode imprimir o
-          caderno e a folha de respostas em PDF durante a prova; ao finalizar, o gabarito comentado
-          também imprime.
+          Caderno com capa e instruções, blocos e disciplinas na ordem do
+          edital, itens numerados em sequência e folha de respostas separada —
+          estrutura inspirada na experiência de prova, com questões inéditas
+          verificadas da plataforma (IA verificada), nunca prova oficial.
+        </p>
+        <p>
+          Marque Certo ou Errado em cada item. Acerto +1, erro −1, em branco 0.
+          Você pode imprimir o caderno e a folha de respostas em PDF durante a
+          prova; ao finalizar, o gabarito comentado também imprime.
         </p>
       </div>
       <fieldset className="space-y-2">
@@ -284,29 +328,35 @@ function FullExamSetup({ userId, onStart }: { userId: string; onStart: (exam: Ex
           Língua estrangeira — escolha antes de começar, como na inscrição
         </legend>
         <div className="grid gap-3 sm:grid-cols-2 sm:max-w-md">
-          {(Object.keys(FOREIGN_LANGUAGE_LABELS) as ForeignLanguage[]).map((option) => (
-            <button
-              key={option}
-              type="button"
-              aria-pressed={language === option}
-              onClick={() => chooseLanguage(option)}
-              className={cn(
-                "rounded-lg border p-4 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary",
-                language === option
-                  ? "border-primary bg-primary/10"
-                  : "border-border bg-background hover:border-primary/50",
-              )}
-            >
-              <span className="font-semibold">{FOREIGN_LANGUAGE_LABELS[option]}</span>
-              <span className="mt-1 block text-xs text-muted-foreground">
-                8 itens do Bloco I só em {FOREIGN_LANGUAGE_LABELS[option].toLowerCase()}
-              </span>
-            </button>
-          ))}
+          {(Object.keys(FOREIGN_LANGUAGE_LABELS) as ForeignLanguage[]).map(
+            (option) => (
+              <button
+                key={option}
+                type="button"
+                aria-pressed={language === option}
+                onClick={() => chooseLanguage(option)}
+                className={cn(
+                  "rounded-lg border p-4 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary",
+                  language === option
+                    ? "border-primary bg-primary/10"
+                    : "border-border bg-background hover:border-primary/50",
+                )}
+              >
+                <span className="font-semibold">
+                  {FOREIGN_LANGUAGE_LABELS[option]}
+                </span>
+                <span className="mt-1 block text-xs text-muted-foreground">
+                  8 itens do Bloco I só em{" "}
+                  {FOREIGN_LANGUAGE_LABELS[option].toLowerCase()}
+                </span>
+              </button>
+            ),
+          )}
         </div>
         {!language && (
           <p className="text-xs text-muted-foreground">
-            Escolha Inglês ou Espanhol para montar a prova — a outra língua não entra.
+            Escolha Inglês ou Espanhol para montar a prova — a outra língua não
+            entra.
           </p>
         )}
       </fieldset>
@@ -406,20 +456,29 @@ function FocusedSetup({ onStart }: { onStart: (exam: Exam) => void }) {
           onChange={setSubject}
           options={[
             { value: "all", label: "Todas" },
-            ...(catalog.data?.facets.subjects ?? []).map((v) => ({ value: v, label: v })),
+            ...(catalog.data?.facets.subjects ?? []).map((v) => ({
+              value: v,
+              label: v,
+            })),
           ]}
         />
         <StudySelect
           label="Quantidade máxima de itens"
           value={size}
           onChange={setSize}
-          options={["10", "20", "30", "50"].map((v) => ({ value: v, label: v }))}
+          options={["10", "20", "30", "50"].map((v) => ({
+            value: v,
+            label: v,
+          }))}
         />
         <StudySelect
           label="Tempo"
           value={minutes}
           onChange={setMinutes}
-          options={["15", "30", "60", "120"].map((v) => ({ value: v, label: `${v} minutos` }))}
+          options={["15", "30", "60", "120"].map((v) => ({
+            value: v,
+            label: `${v} minutos`,
+          }))}
         />
       </div>
       <p className="text-sm text-muted-foreground" role="status">
@@ -446,12 +505,21 @@ function FocusedSetup({ onStart }: { onStart: (exam: Exam) => void }) {
   );
 }
 
-function Running({ exam, onChange }: { exam: Exam; onChange: (exam: Exam | null) => void }) {
+function Running({
+  exam,
+  onChange,
+}: {
+  exam: Exam;
+  onChange: (exam: Exam | null) => void;
+}) {
   const [now, setNow] = useState(() => Date.now());
   const [confirming, setConfirming] = useState(false);
   const [leaving, setLeaving] = useState(false);
+  // Prova completa sempre abre no caderno vertical; item a item é alternativa.
   const [viewMode, setViewMode] = useState<"caderno-aberto" | "item-a-item">(
-    exam.viewMode ?? (exam.mode === "prova-completa" ? "caderno-aberto" : "item-a-item"),
+    exam.mode === "prova-completa"
+      ? "caderno-aberto"
+      : (exam.viewMode ?? "item-a-item"),
   );
   const entry = exam.entries[exam.current]!;
   const answered = exam.entries.filter((e) => e.selected !== null).length;
@@ -469,7 +537,9 @@ function Running({ exam, onChange }: { exam: Exam; onChange: (exam: Exam | null)
   useEffect(() => {
     if (now < exam.endsAt) return;
     if (finishKind === "vazio") {
-      toast.info("Simulado encerrado sem respostas. Nada foi registrado na sua evolução.");
+      toast.info(
+        "Simulado encerrado sem respostas. Nada foi registrado na sua evolução.",
+      );
       onChange(null);
     } else {
       onChange({ ...stopClock(exam), finished: true });
@@ -500,7 +570,9 @@ function Running({ exam, onChange }: { exam: Exam; onChange: (exam: Exam | null)
       ...exam,
       current: index,
       entries: exam.entries.map((e, i) =>
-        i === index ? { ...e, selected: e.selected === value ? null : value } : e,
+        i === index
+          ? { ...e, selected: e.selected === value ? null : value }
+          : e,
       ),
     });
   }
@@ -519,114 +591,134 @@ function Running({ exam, onChange }: { exam: Exam; onChange: (exam: Exam | null)
   const blockStarts = (["I", "II", "III"] as const)
     .map((block) => ({
       block,
-      index: exam.entries.findIndex((e) => blockOfSubject(e.question.subject) === block),
+      index: exam.entries.findIndex(
+        (e) => blockOfSubject(e.question.subject) === block,
+      ),
     }))
     .filter((b) => b.index >= 0);
 
   return (
-    <section className="space-y-4">
+    <section className="mx-auto w-full max-w-[1080px] space-y-4">
       <PrintBooklet exam={exam} />
       <div className="screen-only space-y-4">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <span className="font-tabular inline-flex items-center gap-2 text-xl font-semibold">
-            <Clock className="h-5 w-5 text-primary" />
-            {formatClock(remaining)}
-          </span>
-          <span className="text-sm text-muted-foreground">
-            {answered} de {exam.entries.length} respondidos
-          </span>
-        </div>
-
-        {exam.mode === "prova-completa" && (
-          <div className="flex flex-wrap items-center gap-2">
-            {blockStarts.map(({ block, index }) => (
+        <div className="sticky top-2 z-20 space-y-2 rounded-xl border border-border bg-card/95 px-3 py-2 shadow-sm backdrop-blur">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="font-tabular inline-flex items-center gap-2 text-lg font-semibold">
+              <Clock className="h-5 w-5 text-primary" />
+              {formatClock(remaining)}
+            </span>
+            <span className="text-sm text-muted-foreground">
+              {answered} de {exam.entries.length} respondidos
+            </span>
+            <div
+              className="flex items-center gap-1"
+              role="group"
+              aria-label="Modo de visualização"
+            >
               <Button
-                key={block}
                 size="sm"
-                variant="outline"
-                onClick={() => (viewMode === "caderno-aberto" ? scrollToItem(index) : goTo(index))}
+                variant={viewMode === "caderno-aberto" ? "default" : "outline"}
+                aria-pressed={viewMode === "caderno-aberto"}
+                onClick={() => changeViewMode("caderno-aberto")}
               >
-                Bloco {block} · item {index + 1}
+                Caderno vertical
               </Button>
-            ))}
-            <PrintButton label="Imprimir caderno e folha de respostas (PDF)" />
+              <Button
+                size="sm"
+                variant={viewMode === "item-a-item" ? "default" : "outline"}
+                aria-pressed={viewMode === "item-a-item"}
+                onClick={() => changeViewMode("item-a-item")}
+              >
+                Item a item
+              </Button>
+            </div>
           </div>
-        )}
-
-        <div
-          className="flex flex-wrap items-center gap-2"
-          role="group"
-          aria-label="Modo de visualização"
-        >
-          <Button
-            size="sm"
-            variant={viewMode === "caderno-aberto" ? "default" : "outline"}
-            aria-pressed={viewMode === "caderno-aberto"}
-            onClick={() => changeViewMode("caderno-aberto")}
-          >
-            Caderno aberto
-          </Button>
-          <Button
-            size="sm"
-            variant={viewMode === "item-a-item" ? "default" : "outline"}
-            aria-pressed={viewMode === "item-a-item"}
-            onClick={() => changeViewMode("item-a-item")}
-          >
-            Item a item
-          </Button>
-          <span className="text-xs text-muted-foreground">
-            {viewMode === "caderno-aberto"
-              ? "Prova aberta na tela, como o caderno impresso: marque Certo ou Errado em cada item sem sair da página."
-              : "Um item por vez, com navegação pelos números."}
-          </span>
-        </div>
-
-        {viewMode === "caderno-aberto" ? (
-          <OpenBooklet exam={exam} onSelect={selectAt} onJump={scrollToItem} />
-        ) : (
-          <>
-            <nav className="flex flex-wrap gap-1" aria-label="Itens do simulado">
-              {exam.entries.map((e, i) => (
+          {exam.mode === "prova-completa" && (
+            <div className="flex flex-wrap items-center gap-2">
+              {blockStarts.map(({ block, index }) => (
                 <Button
-                  key={e.question.id}
+                  key={block}
                   size="sm"
-                  variant={e.selected !== null ? "secondary" : "ghost"}
-                  className={cn("font-tabular w-10", i === exam.current && "border border-primary")}
-                  aria-current={i === exam.current ? "step" : undefined}
-                  aria-label={`Ir para o item ${i + 1}, ${e.selected !== null ? "respondido" : "em branco"}`}
-                  onClick={() => goTo(i)}
+                  variant="outline"
+                  onClick={() =>
+                    viewMode === "caderno-aberto"
+                      ? scrollToItem(index)
+                      : goTo(index)
+                  }
                 >
-                  {i + 1}
+                  Bloco {block} · item {index + 1}
                 </Button>
               ))}
-            </nav>
-
-            <div className="rounded-lg border border-border bg-card p-5 sm:p-7">
-              <p className="text-xs text-primary">
-                Item {exam.current + 1} · {entry.label ?? entry.question.subject}
-              </p>
-              <p className="mt-3 whitespace-pre-wrap break-words text-lg leading-relaxed">
-                {entry.question.prompt}
-              </p>
-              <div className="mt-6 grid gap-3 sm:grid-cols-2">
-                {entry.question.options.map((option, i) => (
-                  <Button
-                    key={option}
-                    variant={entry.selected === i ? "default" : "secondary"}
-                    aria-pressed={entry.selected === i}
-                    className="h-12"
-                    onClick={() => select(i)}
-                  >
-                    {option}
-                  </Button>
-                ))}
-              </div>
-              <p className="mt-3 text-xs text-muted-foreground">
-                Toque de novo na resposta marcada para deixar em branco.
-              </p>
+              <PrintButton label="Imprimir caderno e folha de respostas (PDF)" />
             </div>
-          </>
-        )}
+          )}
+        </div>
+
+        <details className="rounded-xl border border-border bg-card p-3 lg:hidden">
+          <summary className="cursor-pointer text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            Folha de respostas · {answered} de {exam.entries.length} marcados
+          </summary>
+          <AnswerSheetGrid
+            exam={exam}
+            onJump={(i) =>
+              viewMode === "caderno-aberto" ? scrollToItem(i) : goTo(i)
+            }
+          />
+        </details>
+
+        <div className="grid items-start gap-4 lg:grid-cols-[minmax(0,760px)_220px] lg:justify-center">
+          <div className="min-w-0">
+            {viewMode === "caderno-aberto" ? (
+              <OpenBooklet exam={exam} onSelect={selectAt} />
+            ) : (
+              <>
+                <div className="mx-auto w-full max-w-[760px] rounded-xl border border-border bg-card px-5 py-6 sm:px-8">
+                  <p className="text-xs text-primary">
+                    Item {exam.current + 1} ·{" "}
+                    {entry.label ?? entry.question.subject}
+                  </p>
+                  <p className="mt-3 whitespace-pre-wrap break-words text-lg leading-relaxed">
+                    {entry.question.prompt}
+                  </p>
+                  <div className="mt-6 grid gap-3 sm:grid-cols-2">
+                    {entry.question.options.map((option, i) => (
+                      <Button
+                        key={option}
+                        variant={entry.selected === i ? "default" : "secondary"}
+                        aria-pressed={entry.selected === i}
+                        className="h-12"
+                        onClick={() => select(i)}
+                      >
+                        {option}
+                      </Button>
+                    ))}
+                  </div>
+                  <p className="mt-3 text-xs text-muted-foreground">
+                    Toque de novo na resposta marcada para deixar em branco.
+                  </p>
+                </div>
+              </>
+            )}
+          </div>
+          <aside
+            className="sticky top-32 hidden max-h-[calc(100vh-10rem)] overflow-y-auto rounded-xl border border-border bg-card p-3 lg:block"
+            aria-label="Folha de respostas"
+          >
+            <p className="text-sm font-semibold">Folha de respostas</p>
+            <p className="mt-0.5 text-xs text-muted-foreground">
+              {answered} de {exam.entries.length} marcados
+            </p>
+            <AnswerSheetGrid
+              exam={exam}
+              onJump={(i) =>
+                viewMode === "caderno-aberto" ? scrollToItem(i) : goTo(i)
+              }
+            />
+            <p className="mt-2 text-xs text-muted-foreground">
+              Toque num número para ir direto ao item.
+            </p>
+          </aside>
+        </div>
 
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex gap-2">
@@ -678,13 +770,20 @@ function Running({ exam, onChange }: { exam: Exam; onChange: (exam: Exam | null)
                   Descartar sem registrar
                 </Button>
               )}
-              <Button onClick={() => onChange({ ...stopClock(exam), finished: true })}>
-                {finishKind === "parcial" ? "Finalizar e registrar respondidas" : "Sim, finalizar"}
+              <Button
+                onClick={() => onChange({ ...stopClock(exam), finished: true })}
+              >
+                {finishKind === "parcial"
+                  ? "Finalizar e registrar respondidas"
+                  : "Sim, finalizar"}
               </Button>
             </div>
           ) : (
             <div className="flex flex-wrap gap-2">
-              <Button variant="ghost" onClick={() => (answered ? setLeaving(true) : discard())}>
+              <Button
+                variant="ghost"
+                onClick={() => (answered ? setLeaving(true) : discard())}
+              >
                 Sair sem registrar
               </Button>
               <Button onClick={requestFinish}>
@@ -700,19 +799,53 @@ function Running({ exam, onChange }: { exam: Exam; onChange: (exam: Exam | null)
 }
 
 /**
+ * Folha de respostas em grade compacta vertical: painel lateral no
+ * desktop, recolhível no celular — nunca ocupando a largura da tela.
+ */
+function AnswerSheetGrid({
+  exam,
+  onJump,
+}: {
+  exam: Exam;
+  onJump: (index: number) => void;
+}) {
+  return (
+    <nav
+      className="mt-3 grid grid-cols-5 gap-1"
+      aria-label="Itens da folha de respostas"
+    >
+      {exam.entries.map((e, i) => (
+        <Button
+          key={e.question.id}
+          size="sm"
+          variant={e.selected !== null ? "secondary" : "ghost"}
+          className={cn(
+            "font-tabular h-8 w-full px-0 text-xs",
+            i === exam.current && "border border-primary",
+          )}
+          aria-current={i === exam.current ? "step" : undefined}
+          aria-label={`Ir para o item ${i + 1}, ${e.selected !== null ? "respondido" : "em branco"}`}
+          onClick={() => onJump(i)}
+        >
+          {i + 1}
+        </Button>
+      ))}
+    </nav>
+  );
+}
+
+/**
  * Caderno aberto na tela: a prova inteira em sequência contínua, como o
  * caderno impresso aberto — blocos e disciplinas na ordem, numeração
  * contínua, marcação Certo/Errado em cada item sem sair da página e
- * folha de respostas acessível no topo. Identidade discreta, foco no item.
+ * folha de respostas em painel lateral vertical. Identidade discreta, foco no item.
  */
 function OpenBooklet({
   exam,
   onSelect,
-  onJump,
 }: {
   exam: Exam;
   onSelect: (index: number, value: number) => void;
-  onJump: (index: number) => void;
 }) {
   const groups: {
     block: string;
@@ -723,40 +856,18 @@ function OpenBooklet({
     const block = blockOfSubject(entry.question.subject) ?? "—";
     const subject = entry.label ?? entry.question.subject;
     const last = groups[groups.length - 1];
-    if (last && last.block === block && last.subject === subject) last.items.push({ entry, index });
+    if (last && last.block === block && last.subject === subject)
+      last.items.push({ entry, index });
     else groups.push({ block, subject, items: [{ entry, index }] });
   });
-  const answered = exam.entries.filter((e) => e.selected !== null).length;
   return (
-    <div className="space-y-4">
-      <details className="rounded-lg border border-border bg-card p-4">
-        <summary className="cursor-pointer text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
-          Folha de respostas · {answered} de {exam.entries.length} marcados
-        </summary>
-        <nav className="mt-3 flex flex-wrap gap-1" aria-label="Folha de respostas">
-          {exam.entries.map((e, i) => (
-            <Button
-              key={e.question.id}
-              size="sm"
-              variant={e.selected !== null ? "secondary" : "ghost"}
-              className="font-tabular w-10"
-              aria-label={`Ir para o item ${i + 1}, ${e.selected !== null ? "respondido" : "em branco"}`}
-              onClick={() => onJump(i)}
-            >
-              {i + 1}
-            </Button>
-          ))}
-        </nav>
-        <p className="mt-2 text-xs text-muted-foreground">
-          Toque num número para ir direto ao item no caderno.
-        </p>
-      </details>
-      <div className="rounded-lg border border-border bg-card px-5 py-6 sm:px-8">
+    <div className="mx-auto w-full max-w-[760px]">
+      <div className="rounded-xl border border-border bg-card px-5 py-6 shadow-sm sm:px-10 sm:py-8">
         <header className="border-b border-border pb-4 text-center">
           <img
             src={medalhaoLobo}
             alt=""
-            className="mx-auto h-14 w-14 rounded-full object-cover opacity-90"
+            className="mx-auto h-16 w-16 object-contain drop-shadow-[0_4px_16px_rgba(0,0,0,0.35)]"
           />
           <p className="mt-2 text-xs tracking-[0.18em] text-muted-foreground">
             PRF TÁTICO · CADERNO DE PROVA
@@ -785,7 +896,8 @@ function OpenBooklet({
                   className="scroll-mt-24 py-5"
                 >
                   <p className="whitespace-pre-wrap break-words leading-relaxed">
-                    <strong className="font-tabular">{index + 1}.</strong> {entry.question.prompt}
+                    <strong className="font-tabular">{index + 1}.</strong>{" "}
+                    {entry.question.prompt}
                   </p>
                   <div className="mt-3 flex flex-wrap gap-2">
                     {entry.question.options.map((option, i) => (
@@ -823,7 +935,10 @@ function Result({ exam, onClose }: { exam: Exam; onClose: () => void }) {
   const run = useServerFn(submitAnswer);
   const reveal = useServerFn(revealQuestionAnswer);
   const client = useQueryClient();
-  const [corrections, setCorrections] = useState<Record<string, Correction> | null>(null);
+  const [corrections, setCorrections] = useState<Record<
+    string,
+    Correction
+  > | null>(null);
   const [failed, setFailed] = useState(false);
   const started = useRef(false);
 
@@ -843,7 +958,9 @@ function Result({ exam, onClose }: { exam: Exam; onClose: () => void }) {
             attempt_id: entry.attemptId,
           },
         });
-        const { is_correct } = z.object({ is_correct: z.boolean() }).parse(response);
+        const { is_correct } = z
+          .object({ is_correct: z.boolean() })
+          .parse(response);
         const key = await reveal({
           data: { question_id: entry.question.id, attempt_id: entry.attemptId },
         });
@@ -859,7 +976,9 @@ function Result({ exam, onClose }: { exam: Exam; onClose: () => void }) {
       void client.invalidateQueries({ queryKey: ["study-sessions"] });
     } catch (error) {
       setFailed(true);
-      toast.error(error instanceof Error ? error.message : "Não foi possível corrigir.");
+      toast.error(
+        error instanceof Error ? error.message : "Não foi possível corrigir.",
+      );
     }
   }, [exam, run, reveal, client]);
 
@@ -886,7 +1005,10 @@ function Result({ exam, onClose }: { exam: Exam; onClose: () => void }) {
 
   if (!corrections)
     return (
-      <p className="py-10 text-center text-sm text-muted-foreground" role="status">
+      <p
+        className="py-10 text-center text-sm text-muted-foreground"
+        role="status"
+      >
         Corrigindo o simulado…
       </p>
     );
@@ -902,10 +1024,15 @@ function Result({ exam, onClose }: { exam: Exam; onClose: () => void }) {
     <section className="space-y-6" aria-live="polite">
       <PrintBooklet exam={exam} corrections={corrections} />
       <div className="no-print flex flex-wrap items-center gap-3">
-        <img src={medalhaoLobo} alt="" className="h-12 w-12 rounded-full object-cover" />
+        <img
+          src={medalhaoLobo}
+          alt=""
+          className="h-12 w-12 object-contain drop-shadow-[0_2px_10px_rgba(0,0,0,0.35)]"
+        />
         <PrintButton label="Imprimir gabarito comentado (PDF)" />
         <p className="text-sm text-muted-foreground">
-          Prova concluída. Cada erro revisado vira acerto na próxima — a matilha segue contigo.
+          Prova concluída. Cada erro revisado vira acerto na próxima — a matilha
+          segue contigo.
         </p>
       </div>
       <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
@@ -955,29 +1082,32 @@ function Result({ exam, onClose }: { exam: Exam; onClose: () => void }) {
               >
                 <span className="font-medium">Bloco {b.block}</span>
                 <span className="font-tabular text-muted-foreground">
-                  {b.correct} C · {b.wrong} E · {b.blank} em branco · líquida {b.net} de {b.total}{" "}
-                  itens
+                  {b.correct} C · {b.wrong} E · {b.blank} em branco · líquida{" "}
+                  {b.net} de {b.total} itens
                 </span>
               </div>
             ))}
           </div>
-          {exam.coverage && exam.coverage.some((c) => c.included < c.target) && (
-            <p className="mt-2 text-xs text-muted-foreground">
-              Prova montada com o acervo atual:{" "}
-              {exam.coverage
-                .filter((c) => c.included < c.target)
-                .map((c) => `${c.subject} ${c.included}/${c.target}`)
-                .join(" · ")}
-              . Conforme novas questões forem publicadas, a prova se completa sozinha.
-            </p>
-          )}
+          {exam.coverage &&
+            exam.coverage.some((c) => c.included < c.target) && (
+              <p className="mt-2 text-xs text-muted-foreground">
+                Prova montada com o acervo atual:{" "}
+                {exam.coverage
+                  .filter((c) => c.included < c.target)
+                  .map((c) => `${c.subject} ${c.included}/${c.target}`)
+                  .join(" · ")}
+                . Conforme novas questões forem publicadas, a prova se completa
+                sozinha.
+              </p>
+            )}
         </div>
       )}
 
       <div>
         <h2 className="text-lg font-semibold">Por disciplina</h2>
         <p className="mt-1 text-xs text-muted-foreground">
-          Toque numa disciplina para continuar praticando nela — cada clique vira treino.
+          Toque numa disciplina para continuar praticando nela — cada clique
+          vira treino.
         </p>
         <div className="mt-2 divide-y divide-border">
           {bySubject.map((s) => (
@@ -990,7 +1120,8 @@ function Result({ exam, onClose }: { exam: Exam; onClose: () => void }) {
             >
               <span className="font-medium">{s.subject}</span>
               <span className="flex items-center gap-1 font-tabular text-muted-foreground">
-                {s.correct} C · {s.wrong} E · {s.blank} em branco · líquida {s.net}
+                {s.correct} C · {s.wrong} E · {s.blank} em branco · líquida{" "}
+                {s.net}
                 <ChevronRight className="h-4 w-4 transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
               </span>
             </Link>
@@ -1003,26 +1134,39 @@ function Result({ exam, onClose }: { exam: Exam; onClose: () => void }) {
         {exam.entries.map((e, i) => {
           const c = corrections[e.question.id];
           return (
-            <div key={e.question.id} className="rounded-lg border border-border bg-card p-4">
+            <div
+              key={e.question.id}
+              className="rounded-lg border border-border bg-card p-4"
+            >
               <p
                 className={cn(
                   "text-xs font-semibold",
-                  !c ? "text-muted-foreground" : c.isCorrect ? "text-success" : "text-destructive",
+                  !c
+                    ? "text-muted-foreground"
+                    : c.isCorrect
+                      ? "text-success"
+                      : "text-destructive",
                 )}
               >
-                Item {i + 1} · {!c ? "Em branco" : c.isCorrect ? "Acerto" : "Erro"}
+                Item {i + 1} ·{" "}
+                {!c ? "Em branco" : c.isCorrect ? "Acerto" : "Erro"}
               </p>
               <p className="mt-2 break-words text-sm">{e.question.prompt}</p>
               {c ? (
                 <p className="mt-2 break-words text-sm text-muted-foreground">
-                  <strong>Gabarito: {e.question.options[c.correctIndex]}.</strong> {c.explanation}
+                  <strong>
+                    Gabarito: {e.question.options[c.correctIndex]}.
+                  </strong>{" "}
+                  {c.explanation}
                 </p>
               ) : (
                 <p className="mt-2 text-xs text-muted-foreground">
                   O gabarito só é liberado para itens respondidos.
                 </p>
               )}
-              <p className="mt-2 text-xs text-muted-foreground">Fonte: {e.question.source}</p>
+              <p className="mt-2 text-xs text-muted-foreground">
+                Fonte: {e.question.source}
+              </p>
               <Link
                 to="/questoes"
                 search={{ disciplina: e.question.subject }}
@@ -1059,8 +1203,11 @@ function PrintBooklet({
   exam: Exam;
   corrections?: Record<string, Correction>;
 }) {
-  const groups: { block: string; subject: string; items: { entry: Entry; number: number }[] }[] =
-    [];
+  const groups: {
+    block: string;
+    subject: string;
+    items: { entry: Entry; number: number }[];
+  }[] = [];
   exam.entries.forEach((entry, i) => {
     const block = blockOfSubject(entry.question.subject) ?? "—";
     const subject = entry.label ?? entry.question.subject;
@@ -1075,25 +1222,40 @@ function PrintBooklet({
         <img src={medalhaoLobo} alt="" width={120} height={120} />
         <BrandMark />
         <p>PRF TÁTICO — PLATAFORMA DE PREPARAÇÃO</p>
-        <h1>{exam.mode === "prova-completa" ? "Prova completa" : "Simulado"} — Certo ou Errado</h1>
+        <h1>
+          {exam.mode === "prova-completa" ? "Prova completa" : "Simulado"} —
+          Certo ou Errado
+        </h1>
         <p>
           {exam.entries.length} itens
           {exam.foreignLanguage
             ? ` · Língua Estrangeira: ${FOREIGN_LANGUAGE_LABELS[exam.foreignLanguage]}`
             : ""}{" "}
-          · Nota líquida: acerto +1, erro −1, em branco 0 · Questões inéditas verificadas da
-          plataforma (IA verificada), não é prova oficial.
+          · Nota líquida: acerto +1, erro −1, em branco 0 · Questões inéditas
+          verificadas da plataforma (IA verificada), não é prova oficial.
         </p>
-        <p>Nome: ________________________________________ Data: ____/____/________</p>
+        <p>
+          Nome: ________________________________________ Data:
+          ____/____/________
+        </p>
         <h2>Instruções</h2>
         <ol>
-          <li>Leia cada item e marque Certo ou Errado na folha de respostas.</li>
-          <li>Item em branco vale 0; erro desconta 1 ponto. Marque com estratégia.</li>
-          <li>Confira a numeração: caderno e folha de respostas seguem a mesma ordem.</li>
+          <li>
+            Leia cada item e marque Certo ou Errado na folha de respostas.
+          </li>
+          <li>
+            Item em branco vale 0; erro desconta 1 ponto. Marque com estratégia.
+          </li>
+          <li>
+            Confira a numeração: caderno e folha de respostas seguem a mesma
+            ordem.
+          </li>
         </ol>
       </header>
       {groups.map((group) => (
-        <section key={`${group.block}-${group.subject}-${group.items[0]!.number}`}>
+        <section
+          key={`${group.block}-${group.subject}-${group.items[0]!.number}`}
+        >
           <h2>
             Bloco {group.block} — {group.subject}
           </h2>
@@ -1106,7 +1268,12 @@ function PrintBooklet({
               {corrections?.[entry.question.id] && (
                 <p>
                   <strong>
-                    Gabarito: {entry.question.options[corrections[entry.question.id]!.correctIndex]}
+                    Gabarito:{" "}
+                    {
+                      entry.question.options[
+                        corrections[entry.question.id]!.correctIndex
+                      ]
+                    }
                     .
                   </strong>{" "}
                   {corrections[entry.question.id]!.explanation}
@@ -1120,7 +1287,10 @@ function PrintBooklet({
         <img src={medalhaoLobo} alt="" width={64} height={64} />
         <BrandMark />
         <h2>Folha de respostas</h2>
-        <p>Nome: ________________________________________ Data: ____/____/________</p>
+        <p>
+          Nome: ________________________________________ Data:
+          ____/____/________
+        </p>
         <table>
           <tbody>
             {exam.entries.map((entry, i) => (
@@ -1134,8 +1304,8 @@ function PrintBooklet({
           </tbody>
         </table>
         <p>
-          <img src={medalhaoLobo} alt="" width={48} height={48} /> PRF TÁTICO — Estude com método.
-          Avance com precisão.
+          <img src={medalhaoLobo} alt="" width={48} height={48} /> PRF TÁTICO —
+          Estude com método. Avance com precisão.
         </p>
       </section>
     </div>
