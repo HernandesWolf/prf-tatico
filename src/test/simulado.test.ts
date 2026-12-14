@@ -39,6 +39,7 @@ describe("simulado", () => {
 
 import {
   buildFullExam,
+  foreignLanguageOf,
   PRF_EXAM_BLUEPRINT,
   PRF_EXAM_TOTAL_ITEMS,
   scoreByBlock,
@@ -54,12 +55,16 @@ describe("prova completa", () => {
   });
 
   it("monta 120 sem repetição quando há acervo completo, na ordem da prova", () => {
-    const available = PRF_EXAM_BLUEPRINT.flatMap((e) => bank(e.subject, e.items + 5));
+    const available = PRF_EXAM_BLUEPRINT.flatMap((e) =>
+      bank(e.subject, e.items + 5).map((q) =>
+        e.subject === "Língua Estrangeira" ? { ...q, topic: "Inglês", tags: ["Inglês"] } : q,
+      ),
+    );
     const { slots, missingSubjects } = buildFullExam(available, () => 0.5);
     expect(slots).toHaveLength(120);
     expect(new Set(slots.map((s) => s.question.id)).size).toBe(120);
     expect(missingSubjects).toEqual([]);
-    expect(slots[0]!.subject).toBe("Língua Estrangeira");
+    expect(slots[0]!.subject).toBe("Língua Estrangeira — Inglês");
     expect(slots[55]!.subject).toBe("Legislação de Trânsito");
     expect(slots[119]!.subject).toBe("Direitos Humanos");
   });
@@ -95,5 +100,53 @@ describe("prova completa", () => {
       { block: "II", total: 2, correct: 1, wrong: 1, blank: 0, net: 0 },
       { block: "III", total: 1, correct: 0, wrong: 0, blank: 1, net: 0 },
     ]);
+  });
+});
+
+describe("língua estrangeira da prova completa", () => {
+  const foreign = (lang: string, n: number) =>
+    Array.from({ length: n }, (_, i) => ({
+      id: `${lang}-${i}`,
+      subject: "Língua Estrangeira",
+      topic: lang,
+      tags: ["ia-verificada", lang],
+    }));
+
+  it("identifica a língua pelo tópico/tags e ignora item sem marcação", () => {
+    expect(foreignLanguageOf({ topic: "Inglês" })).toBe("ingles");
+    expect(foreignLanguageOf({ tags: ["Espanhol"] })).toBe("espanhol");
+    expect(foreignLanguageOf({ topic: "Gramática" })).toBeNull();
+    expect(foreignLanguageOf({})).toBeNull();
+  });
+
+  it("só entram os 8 itens da língua escolhida, sem misturar a outra", () => {
+    const available = [...foreign("Inglês", 10), ...foreign("Espanhol", 10)];
+    const ingles = buildFullExam(available, () => 0.5, "ingles");
+    expect(ingles.slots).toHaveLength(8);
+    expect(ingles.slots.every((s) => s.question.id.startsWith("Inglês-"))).toBe(true);
+    expect(ingles.coverage[0]).toEqual({
+      subject: "Língua Estrangeira — Inglês",
+      block: "I",
+      target: 8,
+      included: 8,
+    });
+    const espanhol = buildFullExam(available, () => 0.5, "espanhol");
+    expect(espanhol.slots.every((s) => s.question.id.startsWith("Espanhol-"))).toBe(true);
+  });
+
+  it("sem acervo da língua escolhida, reporta em construção sem completar com a outra", () => {
+    const { slots, coverage, missingSubjects } = buildFullExam(
+      foreign("Inglês", 10),
+      () => 0.5,
+      "espanhol",
+    );
+    expect(slots).toHaveLength(0);
+    expect(coverage[0]).toEqual({
+      subject: "Língua Estrangeira — Espanhol",
+      block: "I",
+      target: 8,
+      included: 0,
+    });
+    expect(missingSubjects).toContain("Língua Estrangeira — Espanhol");
   });
 });

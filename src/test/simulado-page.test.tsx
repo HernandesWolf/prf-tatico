@@ -50,6 +50,7 @@ beforeEach(() => {
 afterEach(() => {
   cleanup();
   window.sessionStorage.clear();
+  window.localStorage.clear();
 });
 
 describe("SimuladoPage", () => {
@@ -147,9 +148,24 @@ describe("SimuladoPage", () => {
     );
 
     expect(screen.getByRole("tab", { name: /prova completa/i })).toBeTruthy();
+    // Sem escolher a língua estrangeira, não começa — como na inscrição.
+    await screen.findByText(/escolha inglês ou espanhol/i);
+    expect(
+      (screen.getByRole("button", { name: /iniciar prova completa/i }) as HTMLButtonElement)
+        .disabled,
+    ).toBe(true);
+    fireEvent.click(screen.getByRole("button", { name: /^inglês/i }));
     await screen.findByText(/esta prova terá 2 de 120 itens/i);
+    expect(window.localStorage.getItem("prf-tatico:lingua-estrangeira:u1")).toBe("ingles");
     fireEvent.click(screen.getByRole("button", { name: /iniciar prova completa/i }));
-    expect(await screen.findByText(/item 1 · informática/i)).toBeTruthy();
+    // Abre como caderno aberto: itens em sequência e folha de respostas acessível.
+    expect(await screen.findByText(/caderno de prova/i)).toBeTruthy();
+    expect(screen.getAllByText(/folha de respostas/i).length).toBeGreaterThan(0);
     expect(screen.getByRole("button", { name: /bloco i · item 1/i })).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: /item 1: marcar certo/i }));
+    expect(screen.getByText(/marcado: certo/i)).toBeTruthy();
+    // E dá para voltar à resolução item a item.
+    fireEvent.click(screen.getByRole("button", { name: /^item a item$/i }));
+    expect(await screen.findByText(/item 1 · informática/i)).toBeTruthy();
   });
 });
