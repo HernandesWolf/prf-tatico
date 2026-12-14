@@ -1,0 +1,1322 @@
+[
+  {
+    "prompt": "É lícito o emprego do u final átono em palavras de origem latina, escrevendo-se mótu, na expressão de mótu próprio, e tríbu.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pela Base V, 2º, f, não é lícito esse u final átono: moto e tribo.",
+    "subject": "Língua Portuguesa",
+    "topic": "Vogais átonas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base V, 2º, f.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base V, 2º, f"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base V, 2º, f",
+      "quote": "Não é lícito o emprego do u final átono em palavras de origem latina"
+    }
+  },
+  {
+    "prompt": "Nas formações com os prefixos tônicos pós-, pré- e pró-, não se emprega hífen quando o segundo elemento tem vida à parte, escrevendo-se posgraduação e preescolar.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pela Base XVI, 1º, f, emprega-se hífen nesses casos: pós-graduação, pré-escolar, pró-europeu.",
+    "subject": "Língua Portuguesa",
+    "topic": "Hífen em prefixos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base XVI, 1º, f.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base XVI, 1º, f"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base XVI, 1º, f",
+      "quote": "Nas formações com os prefixos tónicos/tônicos acentuados graficamente pós-, pré- e pró- quando o segundo elemento tem vida à parte"
+    }
+  },
+  {
+    "prompt": "Emprega-se hífen em vocábulos terminados pelos sufixos de origem tupi-guarani açu, guaçu e mirim quando o primeiro elemento acaba em vogal acentuada ou a pronúncia exige a distinção gráfica, como capim-açu, andá-açu e Ceará-Mirim.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o caso de hífen na sufixação previsto na Base XVI, 3º.",
+    "subject": "Língua Portuguesa",
+    "topic": "Hífen em sufixação",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base XVI, 3º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base XVI, 3º"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base XVI, 3º",
+      "quote": "apenas se emprega o hífen nos vocábulos terminados por sufixos de origem tupi-guarani que representam formas adjetivas, como açu, guaçu e mirim"
+    }
+  },
+  {
+    "prompt": "É obrigatória a conservação das consoantes em súbdito, subtil e amnistia, sendo incorretas as grafias súdito, sutil e anistia.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pela Base IV, 2º, a conservação ou eliminação dessas consoantes é facultativa: súbdito/súdito, subtil/sutil, amnistia/anistia.",
+    "subject": "Língua Portuguesa",
+    "topic": "Sequências consonânticas",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base IV, 2º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base IV, 2º"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base IV, 2º",
+      "quote": "Conservam-se ou eliminam-se, facultativamente, quando se proferem numa pronúncia culta, quer geral, quer restritamente, ou então quando oscilam entre a prolação e o emudecimento"
+    }
+  },
+  {
+    "prompt": "Os vocábulos terminados em -ã perdem o til nos advérbios em -mente e nos derivados com sufixo iniciado por z, escrevendo-se cristamente e manhazinha.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pela Base VI, 2º, a representação do a nasal transmite-se a esses derivados: cristãmente, manhãzinha, romãzeira.",
+    "subject": "Língua Portuguesa",
+    "topic": "Vogais nasais",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base VI, 2º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base VI, 2º"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base VI, 2º",
+      "quote": "Os vocábulos terminados em –ã transmitem esta representação do a nasal aos advérbios em –mente"
+    }
+  },
+  {
+    "prompt": "Excepcionalmente, admitem-se os ditongos grafados ae e ao, representados em Caetano e Caetana e nas combinações da preposição a com o artigo masculino, ao e aos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a observação da Base VII, 1º, sobre os ditongos grafados ae e ao.",
+    "subject": "Língua Portuguesa",
+    "topic": "Ditongos orais",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base VII, 1º, Obs..",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base VII, 1º, Obs."
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base VII, 1º, Obs.",
+      "quote": "Admitem-se, todavia, excepcionalmente, à parte destes dois grupos, os ditongos grafados ae"
+    }
+  },
+  {
+    "prompt": "Os nomes dos pontos cardeais escrevem-se sempre com letra maiúscula inicial, inclusive em usos correntes como Norte e Sul, e também nas suas abreviaturas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pela Base XIX, 1º, e, os pontos cardeais escrevem-se com minúscula (norte, sul), mas não nas abreviaturas.",
+    "subject": "Língua Portuguesa",
+    "topic": "Maiúsculas e minúsculas",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base XIX, 1º, e.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base XIX, 1º, e"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base XIX, 1º, e",
+      "quote": "Nos pontos cardeais (mas não nas suas abreviaturas)"
+    }
+  },
+  {
+    "prompt": "Os verbos em -oar distinguem-se dos verbos em -uar pelas formas rizotônicas: abençoar e destoar têm o na sílaba acentuada (abençoo, destoo), ao passo que acentuar tem u (acentuo).",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o critério da Base V, 2º, g, para distinguir verbos em -oar e em -uar.",
+    "subject": "Língua Portuguesa",
+    "topic": "Vogais átonas",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base V, 2º, g.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base V, 2º, g"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base V, 2º, g",
+      "quote": "Os verbos em –oar distinguem-se praticamente dos verbos em –uar pela sua conjugação nas formas rizotónicas/rizotônicas"
+    }
+  },
+  {
+    "prompt": "Usa-se letra maiúscula inicial nos nomes de festas e festividades, como Natal, Páscoa e Todos os Santos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o uso da maiúscula previsto na Base XIX, 2º, e.",
+    "subject": "Língua Portuguesa",
+    "topic": "Maiúsculas e minúsculas",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base XIX, 2º, e.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base XIX, 2º, e"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base XIX, 2º, e",
+      "quote": "Nos nomes de festas e festividades"
+    }
+  },
+  {
+    "prompt": "O ditongo nasal grafado am, sempre tônico, emprega-se em substantivos, ao passo que o ditongo em só se emprega em flexões verbais.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pela Base VII, 3º, b, am é sempre átono e só se emprega em flexões verbais (amam, escreveram); em ocorre em categorias diversas (bem, quem, também).",
+    "subject": "Língua Portuguesa",
+    "topic": "Ditongos nasais",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base VII, 3º, b.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base VII, 3º, b"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base VII, 3º, b",
+      "quote": "am (sempre átono) só se emprega em flexões verbais"
+    }
+  },
+  {
+    "prompt": "Os dígrafos finais de origem hebraica ch, ph e th nunca se eliminam nas formas onomásticas da tradição bíblica, devendo escrever-se sempre Joseph e Nazareth, e não José e Nazaré.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pela Base I, 4º, se o dígrafo é invariavelmente mudo, elimina-se: José e Nazaré, em vez de Joseph e Nazareth.",
+    "subject": "Língua Portuguesa",
+    "topic": "Nomes próprios estrangeiros",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base I, 4º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base I, 4º"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base I, 4º",
+      "quote": "Se qualquer um destes dígrafos, em formas do mesmo tipo, é invariavelmente mudo, elimina-se"
+    }
+  },
+  {
+    "prompt": "Emprega-se hífen nas formações com hiper-, inter- e super- combinados com elementos iniciados por r, como hiper-requintado, inter-resistente e super-revista.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o caso de hífen previsto na Base XVI, 1º, d.",
+    "subject": "Língua Portuguesa",
+    "topic": "Hífen em prefixos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base XVI, 1º, d.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base XVI, 1º, d"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base XVI, 1º, d",
+      "quote": "Nas formações com os prefixos hiper-, inter- e super-, quando combinados com elementos iniciados por r"
+    }
+  },
+  {
+    "prompt": "Escrevem-se com i, e não com e, antes da sílaba tônica, derivados com os sufixos -iano e -iense, como açoriano, camoniano e torriense.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a regra da Base V, 2º, c, para os sufixos mistos -iano e -iense.",
+    "subject": "Língua Portuguesa",
+    "topic": "Vogais átonas",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base V, 2º, c.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base V, 2º, c"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base V, 2º, c",
+      "quote": "os adjetivos e substantivos derivados em que entram os sufixos mistos de formação vernácula"
+    }
+  },
+  {
+    "prompt": "As palavras paroxítonas orfa, orgao, juri, album e virus escrevem-se sem acento gráfico, apesar de terminarem em -ã, -ão, -i, -um e -us.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pela Base IX, 2º, b, essas paroxítonas recebem acento agudo: órfã, órgão, júri, álbum, vírus.",
+    "subject": "Língua Portuguesa",
+    "topic": "Acentuação das paroxítonas",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base IX, 2º, b.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base IX, 2º, b"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base IX, 2º, b",
+      "quote": "que terminam em –ã(s), –ão(s), –ei(s), –i(s), –um, –uns ou –us"
+    }
+  },
+  {
+    "prompt": "Levam acento agudo as proparoxítonas aparentes com vogal tônica aberta terminadas por sequências vocálicas pós-tônicas, como glória, série, mágoa e língua.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a regra da Base XI, 1º, b, para as proparoxítonas aparentes.",
+    "subject": "Língua Portuguesa",
+    "topic": "Acentuação das proparoxítonas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base XI, 1º, b.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base XI, 1º, b"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base XI, 1º, b",
+      "quote": "As chamadas proparoxítonas aparentes, isto é, que apresentam na sílaba tónica/tônica as vogais abertas grafadas a, e, o e ainda i, u ou ditongo oral começado por vogal aberta"
+    }
+  },
+  {
+    "prompt": "Não é admissível o uso do apóstrofo nas combinações das preposições de e em com o artigo definido e formas pronominais, escrevendo-se do, dele e neste, sem apóstrofo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a regra da Base XVIII, 2º, para essas combinações.",
+    "subject": "Língua Portuguesa",
+    "topic": "Apóstrofo",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base XVIII, 2º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base XVIII, 2º"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base XVIII, 2º",
+      "quote": "Não é admissível o uso do apóstrofo nas combinações das preposições de e em com as formas do artigo definido"
+    }
+  },
+  {
+    "prompt": "Não se emprega hífen nas ligações da preposição de às formas monossilábicas do presente do indicativo do verbo haver, escrevendo-se hei de, hás de e hão de.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a regra da Base XVII, 2º.",
+    "subject": "Língua Portuguesa",
+    "topic": "Hífen com o verbo haver",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base XVII, 2º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base XVII, 2º"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base XVII, 2º",
+      "quote": "Não se emprega o hífen nas ligações da preposição de às formas monossilábicas do presente do indicativo do verbo haver"
+    }
+  },
+  {
+    "prompt": "Escrevem-se com i, e não com e, antes da sílaba tônica, os derivados de substantivos terminados em -eio e -eia, como cadiado, de cadeia, e arial, de areia.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pela Base V, 2º, a, escrevem-se com e: cadeado, areal, baleal, colmeal.",
+    "subject": "Língua Portuguesa",
+    "topic": "Vogais átonas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base V, 2º, a.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base V, 2º, a"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base V, 2º, a",
+      "quote": "os substantivos e adjetivos que procedem de substantivos terminados em"
+    }
+  },
+  {
+    "prompt": "Escrevem-se com x palavras como xave e xorar, e com ch palavras como chícara e baicho.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pela Base III, 1º, a distinção gráfica é chave e chorar, com ch, e xícara e baixo, com x.",
+    "subject": "Língua Portuguesa",
+    "topic": "Grafia de ch e x",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base III, 1º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base III, 1º"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base III, 1º",
+      "quote": "Distinção gráfica entre ch e x"
+    }
+  },
+  {
+    "prompt": "Por força da etimologia, a grafia oficial conserva o h inicial em herva, ervaçal e ervanário.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pela Base II, 2º, a, o h suprime-se quando a supressão está consagrada pelo uso: erva, ervaçal, ervanário.",
+    "subject": "Língua Portuguesa",
+    "topic": "Emprego do h",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base II, 2º, a.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base II, 2º, a"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base II, 2º, a",
+      "quote": "a sua supressão está inteiramente consagrada pelo uso"
+    }
+  },
+  {
+    "prompt": "Levam acento agudo no i as formas atraí-lo e possuí-la, resultantes da combinação de verbos em -air e -uir com os clíticos -lo e -la.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a Base X, 3º, prescreve o acento agudo nessas formas oxítonas terminadas em r combinadas com clíticos.",
+    "subject": "Língua Portuguesa",
+    "topic": "Hiato",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base X, 3º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base X, 3º"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base X, 3º",
+      "quote": "leva acento agudo a vogal tónica/tônica grafada i das formas oxítonas terminadas em r dos verbos em –air e –uir"
+    }
+  },
+  {
+    "prompt": "Recebem acento agudo as palavras paroxítonas com vogal tônica fechada terminadas em l ou r, escrevendo-se cónsul e ámbar.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pela Base IX, 5º, a, essas paroxítonas recebem acento circunflexo: cônsul, âmbar, têxtil.",
+    "subject": "Língua Portuguesa",
+    "topic": "Acentuação das paroxítonas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base IX, 5º, a.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base IX, 5º, a"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base IX, 5º, a",
+      "quote": "As palavras paroxítonas que contêm, na sílaba tónica/tônica, as vogais fechadas com a grafia a, e, o e que terminam em –l, –n, –r ou –x"
+    }
+  },
+  {
+    "prompt": "Nas sequências interiores, o c e o p de aspecto e facto devem ser sempre conservados, sendo incorretas as grafias aspeto e fato.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pela Base IV, 1º, c, a conservação ou eliminação é facultativa nesses casos: aspecto/aspeto, facto/fato, recepção/receção.",
+    "subject": "Língua Portuguesa",
+    "topic": "Sequências consonânticas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base IV, 1º, c.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base IV, 1º, c"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base IV, 1º, c",
+      "quote": "Conservam-se ou eliminam-se, facultativamente, quando se proferem numa pronúncia culta"
+    }
+  },
+  {
+    "prompt": "Conservam-se o c e o p das sequências interiores quando invariavelmente proferidos nas pronúncias cultas, como em pacto, convicção, apto e erupção.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a regra da Base IV, 1º, a, para c e p invariavelmente proferidos.",
+    "subject": "Língua Portuguesa",
+    "topic": "Sequências consonânticas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base IV, 1º, a.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base IV, 1º, a"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base IV, 1º, a",
+      "quote": "Conservam-se nos casos em que são invariavelmente proferidos nas pronúncias cultas da língua"
+    }
+  },
+  {
+    "prompt": "As formas verbais oxítonas combinadas com os clíticos lo e la escrevem-se sem acento gráfico, como adora-lo e da-la.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pela Base VIII, 1º, b, essas formas acentuam-se com acento agudo: adorá-lo, dá-la, fá-lo.",
+    "subject": "Língua Portuguesa",
+    "topic": "Acentuação das oxítonas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base VIII, 1º, b.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base VIII, 1º, b"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base VIII, 1º, b",
+      "quote": "As formas verbais oxítonas, quando, conjugadas com os pronomes clíticos lo(s) ou la(s), ficam a terminar na vogal tónica/tônica aberta grafada –a"
+    }
+  },
+  {
+    "prompt": "Os verbos arguir e redarguir prescindem do acento agudo no u tônico das formas rizotônicas, escrevendo-se arguo, arguis, argui e arguem, sem acento.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a regra da Base X, 7º, para arguir e redarguir.",
+    "subject": "Língua Portuguesa",
+    "topic": "Hiato",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base X, 7º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base X, 7º"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base X, 7º",
+      "quote": "Os verbos arguir e redarguir prescindem do acento agudo na vogal tónica/tônica grafada u nas formas rizotónicas/rizotônicas"
+    }
+  },
+  {
+    "prompt": "Escrevem-se com g palavras como relógio, herege e ferrugem, e com j palavras como hoje, jeito e majestade.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a distinção gráfica entre g, com valor de fricativa palatal, e j, da Base III, 2º.",
+    "subject": "Língua Portuguesa",
+    "topic": "Grafia de g e j",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base III, 2º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base III, 2º"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base III, 2º",
+      "quote": "ferrugem, frigir, gelosia, gengiva"
+    }
+  },
+  {
+    "prompt": "Nas interjeições, o h final foi suprimido, devendo escrever-se a! e ó!, sem h.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pela Base II, 4º, o h final emprega-se em interjeições: ah!, oh!.",
+    "subject": "Língua Portuguesa",
+    "topic": "Emprego do h",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base II, 4º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base II, 4º"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base II, 4º",
+      "quote": "O h final emprega-se em interjeições"
+    }
+  },
+  {
+    "prompt": "Nos vocábulos derivados eruditamente de nomes próprios estrangeiros, mantêm-se combinações gráficas ou sinais diacríticos não peculiares à escrita portuguesa que figurem nesses nomes, como em comtista, garrettiano e shakespeariano.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a Base I, 3º, mantém essas combinações e sinais nos derivados eruditos de nomes próprios estrangeiros.",
+    "subject": "Língua Portuguesa",
+    "topic": "Nomes próprios estrangeiros",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base I, 3º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base I, 3º"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base I, 3º",
+      "quote": "mantêm-se nos vocábulos derivados eruditamente de nomes próprios estrangeiros quaisquer combinações gráficas ou sinais diacríticos não peculiares à nossa escrita que figurem nesses nomes"
+    }
+  },
+  {
+    "prompt": "Mantêm-se as consoantes finais b, c, d, g e t nas formas onomásticas consagradas pelo uso, como Jacob, Isaac e David, sem prejuízo das formas sem consoante final Jó, Jacó e Davi.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o disposto na Base I, 5º, que também admite Jó, Davi e Jacó.",
+    "subject": "Língua Portuguesa",
+    "topic": "Nomes próprios estrangeiros",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base I, 5º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base I, 5º"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base I, 5º",
+      "quote": "As consoantes finais grafadas b, c, d, g e t mantêm-se, quer sejam mudas, quer proferidas"
+    }
+  },
+  {
+    "prompt": "O h inicial emprega-se por força da etimologia em palavras como haver, hélice, hoje, hora, homem e humor.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o emprego do h inicial previsto na Base II, 1º, a.",
+    "subject": "Língua Portuguesa",
+    "topic": "Emprego do h",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base II, 1º, a.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base II, 1º, a"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base II, 1º, a",
+      "quote": "Por força da etimologia: haver, hélice, hera, hoje, hora, homem, humor"
+    }
+  },
+  {
+    "prompt": "É obrigatório assinalar com acento agudo as formas verbais de pretérito perfeito do indicativo do tipo amámos e louvámos, para distingui-las das formas do presente amamos e louvamos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pela Base IX, 4º, esse acento agudo é facultativo, não obrigatório.",
+    "subject": "Língua Portuguesa",
+    "topic": "Acentuação das paroxítonas",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base IX, 4º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base IX, 4º"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base IX, 4º",
+      "quote": "É facultativo assinalar com acento agudo as formas verbais de pretérito perfeito do indicativo"
+    }
+  },
+  {
+    "prompt": "Em final de sílaba que não seja final de palavra, o x com valor de s muda para s quando precedido de i ou u, escrevendo-se misto, Sisto e justapor, e não mixto, Sixto e juxtapor.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a regra da Base III, 4º, a.",
+    "subject": "Língua Portuguesa",
+    "topic": "Grafia das sibilantes",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base III, 4º, a.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base III, 4º, a"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base III, 4º, a",
+      "quote": "o x = s muda para s sempre que está precedido de i ou u"
+    }
+  },
+  {
+    "prompt": "Nos compostos com além, aquém, recém e sem, não se emprega hífen, escrevendo-se recém casado, recém nascido e sem vergonha.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pela Base XV, 5º, emprega-se hífen nesses compostos: recém-casado, recém-nascido, sem-vergonha.",
+    "subject": "Língua Portuguesa",
+    "topic": "Hífen em compostos",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base XV, 5º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base XV, 5º"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base XV, 5º",
+      "quote": "Emprega-se o hífen nos compostos com os elementos além, aquém, recém e sem"
+    }
+  },
+  {
+    "prompt": "Emprega-se hífen em bem-estar e mal-humorado; já bem-criado, com hífen, contrasta com malcriado, grafado aglutinadamente.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a Base XV, 4º, prescreve hífen com bem e mal antes de vogal ou h e admite bem-criado em contraste com malcriado.",
+    "subject": "Língua Portuguesa",
+    "topic": "Hífen com bem e mal",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base XV, 4º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base XV, 4º"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base XV, 4º",
+      "quote": "Emprega-se o hífen nos compostos com os advérbios bem e mal"
+    }
+  },
+  {
+    "prompt": "Acentuam-se com acento agudo oxítonas com mais de uma sílaba terminadas em -em ou -ens, como acém, harém e também, excetuadas as formas do plural dos compostos de ter e vir, como retêm e advêm.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a regra da Base VIII, 1º, c, com a exceção das formas plurais dos compostos de ter e vir.",
+    "subject": "Língua Portuguesa",
+    "topic": "Acentuação das oxítonas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base VIII, 1º, c.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base VIII, 1º, c"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base VIII, 1º, c",
+      "quote": "As palavras oxítonas com mais de uma sílaba terminadas no ditongo nasal grafado –em"
+    }
+  },
+  {
+    "prompt": "Todos os topônimos compostos se escrevem com hífen entre os elementos, como Belo-Horizonte, América-do-Sul e Cabo-Verde.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pela observação da Base XV, 2º, os demais topônimos compostos escrevem-se separados, sem hífen: Belo Horizonte, América do Sul, Cabo Verde.",
+    "subject": "Língua Portuguesa",
+    "topic": "Hífen em topônimos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base XV, 2º, Obs..",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base XV, 2º, Obs."
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base XV, 2º, Obs.",
+      "quote": "Os outros topónimos/topônimos compostos escrevem-se com os elementos separados, sem hífen"
+    }
+  },
+  {
+    "prompt": "É admissível o z final equivalente a s em palavra não oxítona, razão pela qual se escreve Cádiz, e não Cádis.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pela Base III, 5º, é inadmissível z final equivalente a s em palavra não oxítona: Cádis, e não Cádiz.",
+    "subject": "Língua Portuguesa",
+    "topic": "Grafia das sibilantes",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base III, 5º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base III, 5º"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base III, 5º",
+      "quote": "é inadmissível z final equivalente a s em palavra não oxítona"
+    }
+  },
+  {
+    "prompt": "Nas proparoxítonas com e ou o tônico em fim de sílaba seguido de m ou n, o acento é agudo ou circunflexo conforme o timbre aberto ou fechado na pronúncia culta, como em fenômeno e acadêmico, de timbre fechado.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a regra da Base XI, 3º, que admite agudo ou circunflexo conforme o timbre.",
+    "subject": "Língua Portuguesa",
+    "topic": "Acentuação das proparoxítonas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base XI, 3º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base XI, 3º"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base XI, 3º",
+      "quote": "Levam acento agudo ou acento circunflexo as palavras proparoxítonas, reais ou aparentes"
+    }
+  },
+  {
+    "prompt": "Preserva-se o acento gráfico diferencial nas paroxítonas homógrafas heterofônicas, escrevendo-se acêrto e acôrdo para os substantivos, em distinção das flexões verbais acerto e acordo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pela Base IX, 10º, prescinde-se de acento gráfico para distinguir essas paroxítonas: acerto e acordo, sem acento em ambos os usos.",
+    "subject": "Língua Portuguesa",
+    "topic": "Acento diferencial",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento oficial: Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008), Base IX, 10º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento no Acordo Ortográfico da Língua Portuguesa (Decreto nº 6.583/2008, texto oficial). Método de verificação de disciplina não-jurídica: regra ortográfica conferida literalmente no texto oficial do Acordo (quote literal da Base indicada); segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Acordo Ortográfico",
+      "Base IX, 10º"
+    ],
+    "law_ref": {
+      "law": "acordo-ortografico",
+      "article": "Base IX, 10º",
+      "quote": "Prescinde-se igualmente de acento gráfico para distinguir paroxítonas homógrafas heterofónicas/heterofônicas"
+    }
+  }
+]
