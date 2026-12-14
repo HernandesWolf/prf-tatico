@@ -17,4 +17,4 @@ Não substitui revisão humana nem cobre as outras 210 questões.
 | 007 (Penal) | 3, 5, 18, 33, 40 | ok |
 | 008 (Administrativo) | 1, 9, 27, 36, 38 | ok |
 
-**Pendente:** a linha já publicada no banco ainda tem a redação antiga. Atualizar a linha antes de republicar o lote 003, porque o script de publicação compara pelo enunciado e criaria uma duplicata.
+**Resolvido em 13/12/2026:** a linha publicada no banco (projeto `zysemzbkyxvyyeieemig`, id `ce584dd3-ad34-49f8-ace3-f694946deead`) recebeu a nova redação; gabarito inalterado. O banco tem 320 questões publicadas.
