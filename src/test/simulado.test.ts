@@ -150,3 +150,60 @@ describe("língua estrangeira da prova completa", () => {
     expect(missingSubjects).toContain("Língua Estrangeira — Espanhol");
   });
 });
+
+import { swapForeignLanguage } from "@/lib/simulado";
+
+describe("troca de língua dentro da prova", () => {
+  const entry = (id: string, subject: string, selected: number | null = null) => ({
+    question: { id, subject, topic: subject === "Língua Estrangeira" ? "Espanhol" : "" },
+    label: subject,
+    selected,
+  });
+  const pool = [
+    ...Array.from({ length: 10 }, (_, i) => ({
+      id: `en-${i}`,
+      subject: "Língua Estrangeira",
+      topic: "Inglês",
+    })),
+    ...Array.from({ length: 10 }, (_, i) => ({
+      id: `es-${i}`,
+      subject: "Língua Estrangeira",
+      topic: "Espanhol",
+    })),
+  ];
+
+  it("remonta só os itens de língua e preserva respostas dos demais", () => {
+    const entries = [
+      entry("es-0", "Língua Estrangeira", 0),
+      entry("pt-1", "Língua Portuguesa", 1),
+      entry("es-1", "Língua Estrangeira"),
+      entry("tr-1", "Legislação de Trânsito", 0),
+    ];
+    const next = swapForeignLanguage(
+      entries,
+      pool,
+      "ingles",
+      (question, label) => ({ question, label, selected: null }),
+      () => 0.5,
+    );
+    expect(next).not.toBeNull();
+    expect(next![0]!.question.id.startsWith("en-")).toBe(true);
+    expect(next![0]!.selected).toBeNull();
+    expect(next![0]!.label).toBe("Língua Estrangeira — Inglês");
+    expect(next![1]).toBe(entries[1]);
+    expect(next![1]!.selected).toBe(1);
+    expect(next![2]!.question.id.startsWith("en-")).toBe(true);
+    expect(next![3]).toBe(entries[3]);
+  });
+
+  it("sem acervo suficiente da nova língua, não troca nem mistura", () => {
+    const entries = [entry("es-0", "Língua Estrangeira"), entry("es-1", "Língua Estrangeira")];
+    const next = swapForeignLanguage(
+      entries,
+      pool.filter((q) => q.id === "en-0"),
+      "ingles",
+      (question, label) => ({ question, label, selected: null }),
+    );
+    expect(next).toBeNull();
+  });
+});
