@@ -22,6 +22,8 @@ import {
   scoreByBlock,
   scoreSimulado,
   shuffle,
+  FOREIGN_LANGUAGE_LABELS,
+  type ForeignLanguage,
   type FullExamCoverage,
 } from "@/lib/simulado";
 import { cn } from "@/lib/utils";
@@ -29,6 +31,8 @@ import { EmptyStudy, StudySelect } from "./StudyShared";
 
 type Entry = {
   question: PracticeQuestionCatalogItem;
+  /** rótulo de exibição (ex.: "Língua Estrangeira — Inglês") */
+  label?: string;
   attemptId: string;
   selected: number | null;
   seconds: number;
@@ -44,6 +48,8 @@ type Exam = {
   finished: boolean;
   mode?: "prova-completa" | "treino-focado";
   coverage?: FullExamCoverage[];
+  foreignLanguage?: ForeignLanguage;
+  viewMode?: "caderno-aberto" | "item-a-item";
 };
 
 type Correction = { isCorrect: boolean; correctIndex: number; explanation: string };
@@ -118,7 +124,7 @@ export function SimuladoPage({ userId }: { userId: string }) {
         </div>
       </header>
       {!exam ? (
-        <Setup onStart={update} />
+        <Setup userId={userId} onStart={update} />
       ) : exam.finished ? (
         <Result exam={exam} onClose={() => update(null)} />
       ) : (
@@ -128,7 +134,7 @@ export function SimuladoPage({ userId }: { userId: string }) {
   );
 }
 
-function Setup({ onStart }: { onStart: (exam: Exam) => void }) {
+function Setup({ userId, onStart }: { userId: string; onStart: (exam: Exam) => void }) {
   const [mode, setMode] = useState<"prova-completa" | "treino-focado">("prova-completa");
   return (
     <div className="space-y-4">
@@ -170,7 +176,7 @@ function Setup({ onStart }: { onStart: (exam: Exam) => void }) {
         </button>
       </div>
       {mode === "prova-completa" ? (
-        <FullExamSetup onStart={onStart} />
+        <FullExamSetup userId={userId} onStart={onStart} />
       ) : (
         <FocusedSetup onStart={onStart} />
       )}
@@ -178,13 +184,34 @@ function Setup({ onStart }: { onStart: (exam: Exam) => void }) {
   );
 }
 
-function FullExamSetup({ onStart }: { onStart: (exam: Exam) => void }) {
+function FullExamSetup({ userId, onStart }: { userId: string; onStart: (exam: Exam) => void }) {
   const [minutes, setMinutes] = useState("240");
+  // Como na inscrição real: a língua é escolhida antes de começar.
+  // A preferência fica neste aparelho (sem schema novo) para a próxima prova.
+  const languageKey = `prf-tatico:lingua-estrangeira:${userId}`;
+  const [language, setLanguage] = useState<ForeignLanguage | null>(null);
+  useEffect(() => {
+    try {
+      const saved = window.localStorage.getItem(languageKey);
+      if (saved === "ingles" || saved === "espanhol") setLanguage(saved);
+    } catch {
+      // sem armazenamento: o aluno escolhe a cada prova
+    }
+  }, [languageKey]);
+  function chooseLanguage(next: ForeignLanguage) {
+    setLanguage(next);
+    try {
+      window.localStorage.setItem(languageKey, next);
+    } catch {
+      // preferência não persistiu; a escolha vale para esta prova
+    }
+  }
   const queries = useQueries({
     queries: PRF_EXAM_BLUEPRINT.map((entry) =>
       questionCatalogPageQueryOptions({
         page: 0,
-        pageSize: Math.min(50, entry.items * 2),
+        // Língua Estrangeira busca as duas línguas para filtrar a escolhida.
+        pageSize: entry.subject === "Língua Estrangeira" ? 50 : Math.min(50, entry.items * 2),
         questionType: "certo_errado",
         subject: entry.subject,
       }),
@@ -193,15 +220,21 @@ function FullExamSetup({ onStart }: { onStart: (exam: Exam) => void }) {
   const pending = queries.some((q) => q.isPending);
   const failed = queries.some((q) => q.isError);
   const available = queries.flatMap((q) => q.data?.items ?? []);
-  const { slots, coverage, missingSubjects } = buildFullExam(available, () => 0.5);
+  const { slots, coverage, missingSubjects } = buildFullExam(
+    available,
+    () => 0.5,
+    language ?? "ingles",
+  );
   const total = slots.length;
 
   function start() {
     const now = Date.now();
-    const built = buildFullExam(available);
+    if (!language) return;
+    const built = buildFullExam(available, Math.random, language);
     onStart({
       entries: built.slots.map((slot) => ({
         question: slot.question,
+        label: slot.subject,
         attemptId: crypto.randomUUID(),
         selected: null,
         seconds: 0,
@@ -212,6 +245,8 @@ function FullExamSetup({ onStart }: { onStart: (exam: Exam) => void }) {
       finished: false,
       mode: "prova-completa",
       coverage: built.coverage,
+      foreignLanguage: language,
+      viewMode: "caderno-aberto",
     });
   }
 
@@ -244,6 +279,37 @@ function FullExamSetup({ onStart }: { onStart: (exam: Exam) => void }) {
           também imprime.
         </p>
       </div>
+      <fieldset className="space-y-2">
+        <legend className="text-sm font-medium">
+          Língua estrangeira — escolha antes de começar, como na inscrição
+        </legend>
+        <div className="grid gap-3 sm:grid-cols-2 sm:max-w-md">
+          {(Object.keys(FOREIGN_LANGUAGE_LABELS) as ForeignLanguage[]).map((option) => (
+            <button
+              key={option}
+              type="button"
+              aria-pressed={language === option}
+              onClick={() => chooseLanguage(option)}
+              className={cn(
+                "rounded-lg border p-4 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary",
+                language === option
+                  ? "border-primary bg-primary/10"
+                  : "border-border bg-background hover:border-primary/50",
+              )}
+            >
+              <span className="font-semibold">{FOREIGN_LANGUAGE_LABELS[option]}</span>
+              <span className="mt-1 block text-xs text-muted-foreground">
+                8 itens do Bloco I só em {FOREIGN_LANGUAGE_LABELS[option].toLowerCase()}
+              </span>
+            </button>
+          ))}
+        </div>
+        {!language && (
+          <p className="text-xs text-muted-foreground">
+            Escolha Inglês ou Espanhol para montar a prova — a outra língua não entra.
+          </p>
+        )}
+      </fieldset>
       <div className="grid gap-3 sm:max-w-xs">
         <StudySelect
           label="Tempo de prova"
@@ -259,11 +325,13 @@ function FullExamSetup({ onStart }: { onStart: (exam: Exam) => void }) {
       <p className="text-sm text-muted-foreground" role="status">
         {pending
           ? "Montando a prova com o acervo atual…"
-          : total === PRF_EXAM_TOTAL_ITEMS
-            ? `Prova completa com ${total} itens, na distribuição do edital.`
-            : `Com o acervo atual, esta prova terá ${total} de ${PRF_EXAM_TOTAL_ITEMS} itens. Disciplinas em construção no banco: ${missingSubjects.join(", ")}. Conforme novas questões forem publicadas, a prova se completa sozinha — sem repetir questão.`}
+          : !language
+            ? "A cobertura da prova aparece depois da escolha da língua estrangeira."
+            : total === PRF_EXAM_TOTAL_ITEMS
+              ? `Prova completa com ${total} itens, na distribuição do edital, com Língua Estrangeira em ${FOREIGN_LANGUAGE_LABELS[language]}.`
+              : `Com o acervo atual, esta prova terá ${total} de ${PRF_EXAM_TOTAL_ITEMS} itens, com Língua Estrangeira em ${FOREIGN_LANGUAGE_LABELS[language]}. Disciplinas em construção no banco: ${missingSubjects.join(", ")}. Conforme novas questões forem publicadas, a prova se completa sozinha — sem repetir questão e sem misturar a outra língua.`}
       </p>
-      {!pending && (
+      {!pending && language && (
         <ul className="grid gap-1 text-xs text-muted-foreground sm:grid-cols-2">
           {coverage.map((c) => (
             <li key={c.subject} className="flex justify-between gap-2">
@@ -277,7 +345,7 @@ function FullExamSetup({ onStart }: { onStart: (exam: Exam) => void }) {
           ))}
         </ul>
       )}
-      <Button onClick={start} disabled={pending || !total}>
+      <Button onClick={start} disabled={pending || !total || !language}>
         <Play />
         Iniciar prova completa
       </Button>
@@ -382,6 +450,9 @@ function Running({ exam, onChange }: { exam: Exam; onChange: (exam: Exam | null)
   const [now, setNow] = useState(() => Date.now());
   const [confirming, setConfirming] = useState(false);
   const [leaving, setLeaving] = useState(false);
+  const [viewMode, setViewMode] = useState<"caderno-aberto" | "item-a-item">(
+    exam.viewMode ?? (exam.mode === "prova-completa" ? "caderno-aberto" : "item-a-item"),
+  );
   const entry = exam.entries[exam.current]!;
   const answered = exam.entries.filter((e) => e.selected !== null).length;
   const remaining = Math.ceil((exam.endsAt - now) / 1000);
@@ -421,12 +492,28 @@ function Running({ exam, onChange }: { exam: Exam; onChange: (exam: Exam | null)
   }
 
   function select(value: number) {
+    selectAt(exam.current, value);
+  }
+
+  function selectAt(index: number, value: number) {
     onChange({
       ...exam,
+      current: index,
       entries: exam.entries.map((e, i) =>
-        i === exam.current ? { ...e, selected: e.selected === value ? null : value } : e,
+        i === index ? { ...e, selected: e.selected === value ? null : value } : e,
       ),
     });
+  }
+
+  function changeViewMode(next: "caderno-aberto" | "item-a-item") {
+    setViewMode(next);
+    onChange({ ...exam, viewMode: next });
+  }
+
+  function scrollToItem(index: number) {
+    document
+      .getElementById(`simulado-item-${index + 1}`)
+      ?.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
   const blockStarts = (["I", "II", "III"] as const)
@@ -453,7 +540,12 @@ function Running({ exam, onChange }: { exam: Exam; onChange: (exam: Exam | null)
         {exam.mode === "prova-completa" && (
           <div className="flex flex-wrap items-center gap-2">
             {blockStarts.map(({ block, index }) => (
-              <Button key={block} size="sm" variant="outline" onClick={() => goTo(index)}>
+              <Button
+                key={block}
+                size="sm"
+                variant="outline"
+                onClick={() => (viewMode === "caderno-aberto" ? scrollToItem(index) : goTo(index))}
+              >
                 Bloco {block} · item {index + 1}
               </Button>
             ))}
@@ -461,65 +553,103 @@ function Running({ exam, onChange }: { exam: Exam; onChange: (exam: Exam | null)
           </div>
         )}
 
-        <nav className="flex flex-wrap gap-1" aria-label="Itens do simulado">
-          {exam.entries.map((e, i) => (
-            <Button
-              key={e.question.id}
-              size="sm"
-              variant={e.selected !== null ? "secondary" : "ghost"}
-              className={cn("font-tabular w-10", i === exam.current && "border border-primary")}
-              aria-current={i === exam.current ? "step" : undefined}
-              aria-label={`Ir para o item ${i + 1}, ${e.selected !== null ? "respondido" : "em branco"}`}
-              onClick={() => goTo(i)}
-            >
-              {i + 1}
-            </Button>
-          ))}
-        </nav>
-
-        <div className="rounded-lg border border-border bg-card p-5 sm:p-7">
-          <p className="text-xs text-primary">
-            Item {exam.current + 1} · {entry.question.subject}
-          </p>
-          <p className="mt-3 whitespace-pre-wrap break-words text-lg leading-relaxed">
-            {entry.question.prompt}
-          </p>
-          <div className="mt-6 grid gap-3 sm:grid-cols-2">
-            {entry.question.options.map((option, i) => (
-              <Button
-                key={option}
-                variant={entry.selected === i ? "default" : "secondary"}
-                aria-pressed={entry.selected === i}
-                className="h-12"
-                onClick={() => select(i)}
-              >
-                {option}
-              </Button>
-            ))}
-          </div>
-          <p className="mt-3 text-xs text-muted-foreground">
-            Toque de novo na resposta marcada para deixar em branco.
-          </p>
+        <div
+          className="flex flex-wrap items-center gap-2"
+          role="group"
+          aria-label="Modo de visualização"
+        >
+          <Button
+            size="sm"
+            variant={viewMode === "caderno-aberto" ? "default" : "outline"}
+            aria-pressed={viewMode === "caderno-aberto"}
+            onClick={() => changeViewMode("caderno-aberto")}
+          >
+            Caderno aberto
+          </Button>
+          <Button
+            size="sm"
+            variant={viewMode === "item-a-item" ? "default" : "outline"}
+            aria-pressed={viewMode === "item-a-item"}
+            onClick={() => changeViewMode("item-a-item")}
+          >
+            Item a item
+          </Button>
+          <span className="text-xs text-muted-foreground">
+            {viewMode === "caderno-aberto"
+              ? "Prova aberta na tela, como o caderno impresso: marque Certo ou Errado em cada item sem sair da página."
+              : "Um item por vez, com navegação pelos números."}
+          </span>
         </div>
+
+        {viewMode === "caderno-aberto" ? (
+          <OpenBooklet exam={exam} onSelect={selectAt} onJump={scrollToItem} />
+        ) : (
+          <>
+            <nav className="flex flex-wrap gap-1" aria-label="Itens do simulado">
+              {exam.entries.map((e, i) => (
+                <Button
+                  key={e.question.id}
+                  size="sm"
+                  variant={e.selected !== null ? "secondary" : "ghost"}
+                  className={cn("font-tabular w-10", i === exam.current && "border border-primary")}
+                  aria-current={i === exam.current ? "step" : undefined}
+                  aria-label={`Ir para o item ${i + 1}, ${e.selected !== null ? "respondido" : "em branco"}`}
+                  onClick={() => goTo(i)}
+                >
+                  {i + 1}
+                </Button>
+              ))}
+            </nav>
+
+            <div className="rounded-lg border border-border bg-card p-5 sm:p-7">
+              <p className="text-xs text-primary">
+                Item {exam.current + 1} · {entry.label ?? entry.question.subject}
+              </p>
+              <p className="mt-3 whitespace-pre-wrap break-words text-lg leading-relaxed">
+                {entry.question.prompt}
+              </p>
+              <div className="mt-6 grid gap-3 sm:grid-cols-2">
+                {entry.question.options.map((option, i) => (
+                  <Button
+                    key={option}
+                    variant={entry.selected === i ? "default" : "secondary"}
+                    aria-pressed={entry.selected === i}
+                    className="h-12"
+                    onClick={() => select(i)}
+                  >
+                    {option}
+                  </Button>
+                ))}
+              </div>
+              <p className="mt-3 text-xs text-muted-foreground">
+                Toque de novo na resposta marcada para deixar em branco.
+              </p>
+            </div>
+          </>
+        )}
 
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex gap-2">
-            <Button
-              variant="ghost"
-              disabled={exam.current === 0}
-              onClick={() => goTo(exam.current - 1)}
-            >
-              <ChevronLeft />
-              Anterior
-            </Button>
-            <Button
-              variant="ghost"
-              disabled={exam.current === exam.entries.length - 1}
-              onClick={() => goTo(exam.current + 1)}
-            >
-              Próximo
-              <ChevronRight />
-            </Button>
+            {viewMode === "item-a-item" && (
+              <>
+                <Button
+                  variant="ghost"
+                  disabled={exam.current === 0}
+                  onClick={() => goTo(exam.current - 1)}
+                >
+                  <ChevronLeft />
+                  Anterior
+                </Button>
+                <Button
+                  variant="ghost"
+                  disabled={exam.current === exam.entries.length - 1}
+                  onClick={() => goTo(exam.current + 1)}
+                >
+                  Próximo
+                  <ChevronRight />
+                </Button>
+              </>
+            )}
           </div>
           {leaving ? (
             <div className="flex flex-wrap items-center gap-2">
@@ -566,6 +696,126 @@ function Running({ exam, onChange }: { exam: Exam; onChange: (exam: Exam | null)
         </div>
       </div>
     </section>
+  );
+}
+
+/**
+ * Caderno aberto na tela: a prova inteira em sequência contínua, como o
+ * caderno impresso aberto — blocos e disciplinas na ordem, numeração
+ * contínua, marcação Certo/Errado em cada item sem sair da página e
+ * folha de respostas acessível no topo. Identidade discreta, foco no item.
+ */
+function OpenBooklet({
+  exam,
+  onSelect,
+  onJump,
+}: {
+  exam: Exam;
+  onSelect: (index: number, value: number) => void;
+  onJump: (index: number) => void;
+}) {
+  const groups: {
+    block: string;
+    subject: string;
+    items: { entry: Entry; index: number }[];
+  }[] = [];
+  exam.entries.forEach((entry, index) => {
+    const block = blockOfSubject(entry.question.subject) ?? "—";
+    const subject = entry.label ?? entry.question.subject;
+    const last = groups[groups.length - 1];
+    if (last && last.block === block && last.subject === subject) last.items.push({ entry, index });
+    else groups.push({ block, subject, items: [{ entry, index }] });
+  });
+  const answered = exam.entries.filter((e) => e.selected !== null).length;
+  return (
+    <div className="space-y-4">
+      <details className="rounded-lg border border-border bg-card p-4">
+        <summary className="cursor-pointer text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          Folha de respostas · {answered} de {exam.entries.length} marcados
+        </summary>
+        <nav className="mt-3 flex flex-wrap gap-1" aria-label="Folha de respostas">
+          {exam.entries.map((e, i) => (
+            <Button
+              key={e.question.id}
+              size="sm"
+              variant={e.selected !== null ? "secondary" : "ghost"}
+              className="font-tabular w-10"
+              aria-label={`Ir para o item ${i + 1}, ${e.selected !== null ? "respondido" : "em branco"}`}
+              onClick={() => onJump(i)}
+            >
+              {i + 1}
+            </Button>
+          ))}
+        </nav>
+        <p className="mt-2 text-xs text-muted-foreground">
+          Toque num número para ir direto ao item no caderno.
+        </p>
+      </details>
+      <div className="rounded-lg border border-border bg-card px-5 py-6 sm:px-8">
+        <header className="border-b border-border pb-4 text-center">
+          <img
+            src={medalhaoLobo}
+            alt=""
+            className="mx-auto h-14 w-14 rounded-full object-cover opacity-90"
+          />
+          <p className="mt-2 text-xs tracking-[0.18em] text-muted-foreground">
+            PRF TÁTICO · CADERNO DE PROVA
+          </p>
+          <p className="mt-1 text-sm text-muted-foreground">
+            {exam.entries.length} itens · acerto +1, erro −1, em branco 0
+            {exam.foreignLanguage
+              ? ` · Língua Estrangeira: ${FOREIGN_LANGUAGE_LABELS[exam.foreignLanguage]}`
+              : ""}
+          </p>
+        </header>
+        {groups.map((group) => (
+          <section
+            key={`${group.block}-${group.subject}-${group.items[0]!.index}`}
+            aria-label={`Bloco ${group.block}, ${group.subject}`}
+            className="mt-6"
+          >
+            <h2 className="border-b border-border pb-2 text-sm font-bold tracking-wide">
+              Bloco {group.block} — {group.subject}
+            </h2>
+            <div className="divide-y divide-border">
+              {group.items.map(({ entry, index }) => (
+                <article
+                  key={entry.question.id}
+                  id={`simulado-item-${index + 1}`}
+                  className="scroll-mt-24 py-5"
+                >
+                  <p className="whitespace-pre-wrap break-words leading-relaxed">
+                    <strong className="font-tabular">{index + 1}.</strong> {entry.question.prompt}
+                  </p>
+                  <div className="mt-3 flex flex-wrap gap-2">
+                    {entry.question.options.map((option, i) => (
+                      <Button
+                        key={option}
+                        size="sm"
+                        variant={entry.selected === i ? "default" : "outline"}
+                        aria-pressed={entry.selected === i}
+                        aria-label={`Item ${index + 1}: marcar ${option}`}
+                        onClick={() => onSelect(index, i)}
+                      >
+                        {option}
+                      </Button>
+                    ))}
+                    <span className="self-center text-xs text-muted-foreground">
+                      {entry.selected === null
+                        ? "Em branco"
+                        : `Marcado: ${entry.question.options[entry.selected]}`}
+                    </span>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
+        ))}
+        <footer className="mt-8 border-t border-border pt-4 text-center text-xs text-muted-foreground">
+          Fim do caderno · Confira a folha de respostas antes de finalizar.
+        </footer>
+      </div>
+    </div>
   );
 }
 
@@ -813,10 +1063,11 @@ function PrintBooklet({
     [];
   exam.entries.forEach((entry, i) => {
     const block = blockOfSubject(entry.question.subject) ?? "—";
+    const subject = entry.label ?? entry.question.subject;
     const last = groups[groups.length - 1];
-    if (last && last.block === block && last.subject === entry.question.subject)
+    if (last && last.block === block && last.subject === subject)
       last.items.push({ entry, number: i + 1 });
-    else groups.push({ block, subject: entry.question.subject, items: [{ entry, number: i + 1 }] });
+    else groups.push({ block, subject, items: [{ entry, number: i + 1 }] });
   });
   return (
     <div className="print-only" aria-hidden="true">
@@ -826,8 +1077,12 @@ function PrintBooklet({
         <p>PRF TÁTICO — PLATAFORMA DE PREPARAÇÃO</p>
         <h1>{exam.mode === "prova-completa" ? "Prova completa" : "Simulado"} — Certo ou Errado</h1>
         <p>
-          {exam.entries.length} itens · Nota líquida: acerto +1, erro −1, em branco 0 · Questões
-          inéditas verificadas da plataforma (IA verificada), não é prova oficial.
+          {exam.entries.length} itens
+          {exam.foreignLanguage
+            ? ` · Língua Estrangeira: ${FOREIGN_LANGUAGE_LABELS[exam.foreignLanguage]}`
+            : ""}{" "}
+          · Nota líquida: acerto +1, erro −1, em branco 0 · Questões inéditas verificadas da
+          plataforma (IA verificada), não é prova oficial.
         </p>
         <p>Nome: ________________________________________ Data: ____/____/________</p>
         <h2>Instruções</h2>

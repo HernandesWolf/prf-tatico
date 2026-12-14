@@ -99,6 +99,33 @@ export const PRF_EXAM_BLUEPRINT: readonly ExamBlueprintEntry[] = [
 
 export const PRF_EXAM_TOTAL_ITEMS = PRF_EXAM_BLUEPRINT.reduce((sum, e) => sum + e.items, 0);
 
+export type ForeignLanguage = "ingles" | "espanhol";
+
+export const FOREIGN_LANGUAGE_LABELS: Record<ForeignLanguage, string> = {
+  ingles: "Inglês",
+  espanhol: "Espanhol",
+};
+
+/**
+ * Identifica a língua de um item de Língua Estrangeira pelo tópico ou pelas
+ * tags do catálogo (lotes da fábrica usam topic/tags "Inglês"/"Espanhol").
+ * Item sem marcação não entra em nenhuma das duas opções: na prova real o
+ * candidato responde só a língua escolhida na inscrição, nunca as duas.
+ */
+export function foreignLanguageOf(question: {
+  topic?: string;
+  tags?: readonly string[];
+}): ForeignLanguage | null {
+  const marks = [question.topic ?? "", ...(question.tags ?? [])]
+    .join(" ")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
+  if (/\bingles\b|\benglish\b/.test(marks)) return "ingles";
+  if (/\bespanhol\b|\bspanish\b/.test(marks)) return "espanhol";
+  return null;
+}
+
 export type FullExamSlot<T> = { subject: string; block: "I" | "II" | "III"; question: T };
 export type FullExamCoverage = {
   subject: string;
@@ -113,9 +140,12 @@ export type FullExamCoverage = {
  * (podendo ser zero) e a cobertura reporta alvo vs. incluído — nunca
  * repete questão nem finge o total de 120.
  */
-export function buildFullExam<T extends { id: string; subject: string }>(
+export function buildFullExam<
+  T extends { id: string; subject: string; topic?: string; tags?: readonly string[] },
+>(
   available: readonly T[],
   random: () => number = Math.random,
+  foreignLanguage: ForeignLanguage = "ingles",
 ): { slots: FullExamSlot<T>[]; coverage: FullExamCoverage[]; missingSubjects: string[] } {
   const bySubject = new Map<string, T[]>();
   for (const q of available) {
@@ -126,12 +156,20 @@ export function buildFullExam<T extends { id: string; subject: string }>(
   const slots: FullExamSlot<T>[] = [];
   const coverage: FullExamCoverage[] = [];
   for (const entry of PRF_EXAM_BLUEPRINT) {
-    const pool = shuffle(bySubject.get(entry.subject) ?? [], random);
+    const isForeign = entry.subject === "Língua Estrangeira";
+    const subjectPool = bySubject.get(entry.subject) ?? [];
+    // Só a língua escolhida entra; a outra nunca completa a cota.
+    const eligible = isForeign
+      ? subjectPool.filter((q) => foreignLanguageOf(q) === foreignLanguage)
+      : subjectPool;
+    const pool = shuffle(eligible, random);
     const picked = pool.slice(0, entry.items);
-    for (const question of picked)
-      slots.push({ subject: entry.subject, block: entry.block, question });
+    const label = isForeign
+      ? `Língua Estrangeira — ${FOREIGN_LANGUAGE_LABELS[foreignLanguage]}`
+      : entry.subject;
+    for (const question of picked) slots.push({ subject: label, block: entry.block, question });
     coverage.push({
-      subject: entry.subject,
+      subject: label,
       block: entry.block,
       target: entry.items,
       included: picked.length,
@@ -145,6 +183,7 @@ export function buildFullExam<T extends { id: string; subject: string }>(
 }
 
 export function blockOfSubject(subject: string): "I" | "II" | "III" | null {
+  if (subject.startsWith("Língua Estrangeira")) return "I";
   return PRF_EXAM_BLUEPRINT.find((e) => e.subject === subject)?.block ?? null;
 }
 
