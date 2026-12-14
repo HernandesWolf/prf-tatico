@@ -94,7 +94,7 @@ describe("SimuladoPage", () => {
     await screen.findByText("Este simulado terá 2 itens.");
     expect(screen.queryByText("Nota líquida")).toBeNull();
     expect(mocks.submitAnswer).not.toHaveBeenCalled();
-    expect(window.sessionStorage.getItem("prf-tatico:simulado:u1")).toBeNull();
+    expect(window.sessionStorage.getItem("prf-tatico:simulado:v2:u1")).toBeNull();
   });
 
   it("sair sem registrar descarta mesmo com respostas parciais", async () => {
@@ -148,6 +148,15 @@ describe("SimuladoPage", () => {
     );
 
     expect(screen.getByRole("tab", { name: /prova completa/i })).toBeTruthy();
+    // Sem prova montada, nenhum botão de imprimir na tela de montagem.
+    expect(screen.queryByRole("button", { name: /imprimir/i })).toBeNull();
+    // Seletor de língua visível, grande e antes do tempo de prova.
+    const ingles = screen.getByRole("button", { name: /^inglês/i });
+    const espanhol = screen.getByRole("button", { name: /^espanhol/i });
+    expect(ingles).toBeTruthy();
+    expect(espanhol).toBeTruthy();
+    const tempo = screen.getByLabelText(/tempo de prova/i);
+    expect(ingles.compareDocumentPosition(tempo) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
     // Sem escolher a língua estrangeira, não começa — como na inscrição.
     await screen.findByText(/escolha inglês ou espanhol/i);
     expect(
@@ -167,5 +176,43 @@ describe("SimuladoPage", () => {
     // E dá para voltar à resolução item a item.
     fireEvent.click(screen.getByRole("button", { name: /^item a item$/i }));
     expect(await screen.findByText(/item 1 · informática/i)).toBeTruthy();
+  });
+});
+
+describe("rascunho antigo do simulado", () => {
+  it("descarta rascunho pré-escolha-de-língua em vez de retomar prova mista", async () => {
+    window.sessionStorage.setItem(
+      "prf-tatico:simulado:u1",
+      JSON.stringify({
+        entries: [
+          {
+            question: {
+              id: "q1",
+              prompt: "Item antigo",
+              options: ["Certo", "Errado"],
+              subject: "Língua Estrangeira",
+              source: "Teste",
+            },
+            attemptId: "a1",
+            selected: null,
+            seconds: 0,
+          },
+        ],
+        current: 0,
+        shownAt: Date.now(),
+        endsAt: Date.now() + 60_000,
+        finished: false,
+        mode: "prova-completa",
+      }),
+    );
+    render(
+      <QueryClientProvider client={new QueryClient()}>
+        <SimuladoPage userId="u1" />
+      </QueryClientProvider>,
+    );
+    // Cai na montagem (com seletor de língua), não na prova antiga.
+    expect(await screen.findByRole("button", { name: /^espanhol/i })).toBeTruthy();
+    expect(screen.queryByText(/item antigo/i)).toBeNull();
+    expect(window.sessionStorage.getItem("prf-tatico:simulado:u1")).toBeNull();
   });
 });
