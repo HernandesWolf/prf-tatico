@@ -7,7 +7,7 @@ import { toast } from "sonner";
 import { z } from "zod";
 import { Button } from "@/components/ui/button";
 import { BrandMark } from "@/components/BrandMark";
-import medalhaoLobo from "@/assets/medalhao-lobo.svg";
+import medalhaoLobo from "@/assets/medalhao-lobo-v2.svg";
 import { PrintButton } from "@/components/PrintButton";
 import { revealQuestionAnswer, submitAnswer } from "@/lib/pedagogy.functions";
 import type { PracticeQuestionCatalogItem } from "@/lib/pedagogy.functions";
@@ -93,10 +93,14 @@ function stopClock(exam: Exam): Exam {
 }
 
 export function SimuladoPage({ userId }: { userId: string }) {
-  const draftKey = `prf-tatico:simulado:${userId}`;
+  // v2: rascunhos antigos (antes da escolha de língua) são descartados —
+  // uma prova montada sem língua escolhida pode misturar Inglês e Espanhol.
+  const draftKey = `prf-tatico:simulado:v2:${userId}`;
+  const legacyDraftKey = `prf-tatico:simulado:${userId}`;
   const [exam, setExam] = useState<Exam | null>(null);
 
   useEffect(() => {
+    saveDraft(legacyDraftKey, null);
     const draft = loadDraft(draftKey);
     const answered =
       draft?.entries.filter((e) => e.selected !== null).length ?? 0;
@@ -109,7 +113,7 @@ export function SimuladoPage({ userId }: { userId: string }) {
     } else {
       setExam(draft);
     }
-  }, [draftKey]);
+  }, [draftKey, legacyDraftKey]);
 
   const update = useCallback(
     (next: Exam | null) => {
@@ -131,9 +135,6 @@ export function SimuladoPage({ userId }: { userId: string }) {
           entra na sua evolução o que você responder e confirmar ao finalizar —
           abrir para conferir ou sair sem registrar não gera nota nem registro.
         </p>
-        <div className="mt-3">
-          <PrintButton label="Imprimir simulado / PDF" />
-        </div>
       </header>
       {!exam ? (
         <Setup userId={userId} onStart={update} />
@@ -299,12 +300,50 @@ function FullExamSetup({
 
   return (
     <section className="space-y-4 rounded-lg border border-border bg-card p-5">
+      <fieldset className="space-y-3 rounded-xl border-2 border-primary/50 bg-primary/5 p-4">
+        <legend className="px-1 text-base font-bold">
+          Língua estrangeira — escolha antes de começar, como na inscrição
+        </legend>
+        <div className="grid gap-3 sm:grid-cols-2">
+          {(Object.keys(FOREIGN_LANGUAGE_LABELS) as ForeignLanguage[]).map(
+            (option) => (
+              <button
+                key={option}
+                type="button"
+                aria-pressed={language === option}
+                onClick={() => chooseLanguage(option)}
+                className={cn(
+                  "rounded-lg border-2 p-5 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary",
+                  language === option
+                    ? "border-primary bg-primary/10"
+                    : "border-border bg-background hover:border-primary/50",
+                )}
+              >
+                <span className="text-lg font-bold">
+                  {FOREIGN_LANGUAGE_LABELS[option]}
+                </span>
+                <span className="mt-1 block text-sm text-muted-foreground">
+                  8 itens do Bloco I só em{" "}
+                  {FOREIGN_LANGUAGE_LABELS[option].toLowerCase()}
+                  {language === option ? " · escolhido" : ""}
+                </span>
+              </button>
+            ),
+          )}
+        </div>
+        {!language && (
+          <p className="text-xs text-muted-foreground">
+            Escolha Inglês ou Espanhol para montar a prova — a outra língua não
+            entra.
+          </p>
+        )}
+      </fieldset>
       <div className="space-y-1 text-sm text-muted-foreground">
         <div className="flex items-center gap-3">
           <img
             src={medalhaoLobo}
             alt=""
-            className="h-12 w-12 object-contain drop-shadow-[0_2px_10px_rgba(0,0,0,0.35)]"
+            className="h-8 w-8 object-contain drop-shadow-[0_2px_10px_rgba(0,0,0,0.35)]"
           />
           <BrandMark />
         </div>
@@ -323,43 +362,6 @@ function FullExamSetup({
           prova; ao finalizar, o gabarito comentado também imprime.
         </p>
       </div>
-      <fieldset className="space-y-2">
-        <legend className="text-sm font-medium">
-          Língua estrangeira — escolha antes de começar, como na inscrição
-        </legend>
-        <div className="grid gap-3 sm:grid-cols-2 sm:max-w-md">
-          {(Object.keys(FOREIGN_LANGUAGE_LABELS) as ForeignLanguage[]).map(
-            (option) => (
-              <button
-                key={option}
-                type="button"
-                aria-pressed={language === option}
-                onClick={() => chooseLanguage(option)}
-                className={cn(
-                  "rounded-lg border p-4 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary",
-                  language === option
-                    ? "border-primary bg-primary/10"
-                    : "border-border bg-background hover:border-primary/50",
-                )}
-              >
-                <span className="font-semibold">
-                  {FOREIGN_LANGUAGE_LABELS[option]}
-                </span>
-                <span className="mt-1 block text-xs text-muted-foreground">
-                  8 itens do Bloco I só em{" "}
-                  {FOREIGN_LANGUAGE_LABELS[option].toLowerCase()}
-                </span>
-              </button>
-            ),
-          )}
-        </div>
-        {!language && (
-          <p className="text-xs text-muted-foreground">
-            Escolha Inglês ou Espanhol para montar a prova — a outra língua não
-            entra.
-          </p>
-        )}
-      </fieldset>
       <div className="grid gap-3 sm:max-w-xs">
         <StudySelect
           label="Tempo de prova"
@@ -382,13 +384,16 @@ function FullExamSetup({
               : `Com o acervo atual, esta prova terá ${total} de ${PRF_EXAM_TOTAL_ITEMS} itens, com Língua Estrangeira em ${FOREIGN_LANGUAGE_LABELS[language]}. Disciplinas em construção no banco: ${missingSubjects.join(", ")}. Conforme novas questões forem publicadas, a prova se completa sozinha — sem repetir questão e sem misturar a outra língua.`}
       </p>
       {!pending && language && (
-        <ul className="grid gap-1 text-xs text-muted-foreground sm:grid-cols-2">
+        <ul className="grid gap-x-10 gap-y-1.5 text-sm text-muted-foreground md:grid-cols-2">
           {coverage.map((c) => (
-            <li key={c.subject} className="flex justify-between gap-2">
+            <li
+              key={c.subject}
+              className="flex items-baseline justify-between gap-4 border-b border-border/60 pb-1.5"
+            >
               <span>
                 Bloco {c.block} · {c.subject}
               </span>
-              <span className="font-tabular">
+              <span className="font-tabular shrink-0 font-semibold text-foreground">
                 {c.included}/{c.target}
               </span>
             </li>
@@ -867,7 +872,7 @@ function OpenBooklet({
           <img
             src={medalhaoLobo}
             alt=""
-            className="mx-auto h-16 w-16 object-contain drop-shadow-[0_4px_16px_rgba(0,0,0,0.35)]"
+            className="mx-auto h-10 w-10 object-contain drop-shadow-[0_4px_16px_rgba(0,0,0,0.35)]"
           />
           <p className="mt-2 text-xs tracking-[0.18em] text-muted-foreground">
             PRF TÁTICO · CADERNO DE PROVA
@@ -1027,7 +1032,7 @@ function Result({ exam, onClose }: { exam: Exam; onClose: () => void }) {
         <img
           src={medalhaoLobo}
           alt=""
-          className="h-12 w-12 object-contain drop-shadow-[0_2px_10px_rgba(0,0,0,0.35)]"
+          className="h-8 w-8 object-contain drop-shadow-[0_2px_10px_rgba(0,0,0,0.35)]"
         />
         <PrintButton label="Imprimir gabarito comentado (PDF)" />
         <p className="text-sm text-muted-foreground">
@@ -1219,7 +1224,7 @@ function PrintBooklet({
   return (
     <div className="print-only" aria-hidden="true">
       <header>
-        <img src={medalhaoLobo} alt="" width={120} height={120} />
+        <img src={medalhaoLobo} alt="" width={64} height={64} />
         <BrandMark />
         <p>PRF TÁTICO — PLATAFORMA DE PREPARAÇÃO</p>
         <h1>
@@ -1284,7 +1289,7 @@ function PrintBooklet({
         </section>
       ))}
       <section className="print-page-break">
-        <img src={medalhaoLobo} alt="" width={64} height={64} />
+        <img src={medalhaoLobo} alt="" width={40} height={40} />
         <BrandMark />
         <h2>Folha de respostas</h2>
         <p>
@@ -1304,7 +1309,7 @@ function PrintBooklet({
           </tbody>
         </table>
         <p>
-          <img src={medalhaoLobo} alt="" width={48} height={48} /> PRF TÁTICO —
+          <img src={medalhaoLobo} alt="" width={28} height={28} /> PRF TÁTICO —
           Estude com método. Avance com precisão.
         </p>
       </section>
