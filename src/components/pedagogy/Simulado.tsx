@@ -629,11 +629,18 @@ function Running({
       ...exam,
       entries,
       foreignLanguage: next,
-      coverage: exam.coverage?.map((c) =>
-        c.subject.startsWith("Língua Estrangeira")
-          ? { ...c, subject: `Língua Estrangeira — ${FOREIGN_LANGUAGE_LABELS[next]}` }
-          : c,
-      ),
+      ...(exam.coverage
+        ? {
+            coverage: exam.coverage.map((c) =>
+              c.subject.startsWith("Língua Estrangeira")
+                ? {
+                    ...c,
+                    subject: `Língua Estrangeira — ${FOREIGN_LANGUAGE_LABELS[next]}`,
+                  }
+                : c,
+            ),
+          }
+        : {}),
     });
     toast.success(
       `Língua estrangeira trocada para ${FOREIGN_LANGUAGE_LABELS[next]}. Só os itens de língua foram remontados — o resto da prova e o tempo ficaram.`,
