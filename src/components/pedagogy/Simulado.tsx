@@ -6,6 +6,7 @@ import { ChevronLeft, ChevronRight, Clock, Flag, Play } from "lucide-react";
 import { toast } from "sonner";
 import { z } from "zod";
 import { Button } from "@/components/ui/button";
+import { BrandMark } from "@/components/BrandMark";
 import { PrintButton } from "@/components/PrintButton";
 import { revealQuestionAnswer, submitAnswer } from "@/lib/pedagogy.functions";
 import type { PracticeQuestionCatalogItem } from "@/lib/pedagogy.functions";
@@ -226,6 +227,7 @@ function FullExamSetup({ onStart }: { onStart: (exam: Exam) => void }) {
   return (
     <section className="space-y-4 rounded-lg border border-border bg-card p-5">
       <div className="space-y-1 text-sm text-muted-foreground">
+        <BrandMark />
         <p className="font-semibold text-foreground">Como funciona a prova completa</p>
         <p>
           Caderno com capa e instruções, blocos e disciplinas na ordem do edital, itens numerados em
@@ -645,8 +647,11 @@ function Result({ exam, onClose }: { exam: Exam; onClose: () => void }) {
   return (
     <section className="space-y-6" aria-live="polite">
       <PrintBooklet exam={exam} corrections={corrections} />
-      <div className="no-print">
+      <div className="no-print flex flex-wrap items-center gap-3">
         <PrintButton label="Imprimir gabarito comentado (PDF)" />
+        <p className="text-sm text-muted-foreground">
+          Prova concluída. Cada erro revisado vira acerto na próxima — a matilha segue contigo.
+        </p>
       </div>
       <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
         {(
@@ -811,6 +816,7 @@ function PrintBooklet({
   return (
     <div className="print-only" aria-hidden="true">
       <header>
+        <BrandMark />
         <p>PRF TÁTICO — PLATAFORMA DE PREPARAÇÃO</p>
         <h1>{exam.mode === "prova-completa" ? "Prova completa" : "Simulado"} — Certo ou Errado</h1>
         <p>
@@ -850,6 +856,7 @@ function PrintBooklet({
         </section>
       ))}
       <section className="print-page-break">
+        <BrandMark />
         <h2>Folha de respostas</h2>
         <p>Nome: ________________________________________ Data: ____/____/________</p>
         <table>
