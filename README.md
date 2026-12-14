@@ -9,37 +9,70 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-em%20desenvolvimento-orange?style=for-the-badge" alt="Status: em desenvolvimento"/>
-  <a href="https://github.com/HernandesWolf/prf-tatico/actions/workflows/quality.yml"><img src="https://github.com/HernandesWolf/prf-tatico/actions/workflows/quality.yml/badge.svg" alt="CI"/></a>
+  <a href="https://github.com/HernandesWolf/prf-tatico/actions/workflows/quality.yml"><img src="https://github.com/HernandesWolf/prf-tatico/actions/workflows/quality.yml/badge.svg" alt="CI — Quality"/></a>
+  <a href="https://github.com/HernandesWolf/prf-tatico/actions/workflows/database-tests.yml"><img src="https://github.com/HernandesWolf/prf-tatico/actions/workflows/database-tests.yml/badge.svg" alt="CI — Database tests"/></a>
   <img src="https://img.shields.io/badge/primeiro%20foco-PRF%202027-173f35?style=for-the-badge" alt="Primeiro foco: PRF 2027"/>
   <img src="https://img.shields.io/badge/React-19-149eca?style=for-the-badge&logo=react&logoColor=white" alt="React 19"/>
   <img src="https://img.shields.io/badge/TypeScript-5-3178c6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Bun-1.4-f9f1e1?style=for-the-badge&logo=bun&logoColor=black" alt="Bun"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-4-38bdf8?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS 4"/>
 </p>
 
 <p align="center">
   <a href="#-visão">Visão</a> ·
+  <a href="#-estado-atual">Estado atual</a> ·
   <a href="#-experiência-do-candidato">Experiência</a> ·
   <a href="#-módulos-do-produto">Módulos</a> ·
   <a href="#-tecnologias">Tecnologias</a> ·
   <a href="#-execução-local">Executar</a> ·
-  <a href="#-roadmap">Roadmap</a>
+  <a href="#-roadmap-de-evolução">Roadmap</a>
 </p>
 
 <p align="center">
-  <strong>▶ Plataforma ao vivo:</strong> <a href="https://prf-tatico.vercel.app">prf-tatico.vercel.app</a> — crie sua conta e teste
+  <strong>▶ Plataforma ao vivo:</strong> <a href="https://prf-tatico.vercel.app">prf-tatico.vercel.app</a> — crie sua conta e teste. Nesta fase, sem cobrança visível ao usuário.
 </p>
 
 ---
 
 ## 🧭 Visão
 
-O **PRF TÁTICO** é um projeto independente que está sendo desenvolvido para transformar a preparação para concursos em um processo estruturado, mensurável e adaptativo.
+O **PRF TÁTICO** é um projeto independente em desenvolvimento para transformar a preparação para concursos em um processo estruturado, mensurável e adaptativo.
 
-O primeiro cenário de aplicação é a preparação para a **Polícia Rodoviária Federal — PRF 2027**. A visão de longo prazo, porém, é construir uma plataforma capaz de atender diferentes concursos, cargos, editais e bancas sem precisar recriar o produto a cada novo certame.
+O primeiro cenário de aplicação é a preparação para a **Polícia Rodoviária Federal — PRF 2027**. A visão de longo prazo é uma família de plataformas verticais — uma por concurso, sob a mesma marca e o mesmo núcleo — sem precisar recriar o produto a cada novo certame. O PRF TÁTICO é a primeira vertical e a referência de validação.
 
-Mais do que reunir materiais, a plataforma pretende conectar todas as etapas da preparação: entender o edital, diagnosticar o candidato, organizar o estudo, oferecer conteúdo confiável, treinar com questões e simulados, analisar resultados e orientar a próxima ação.
+Mais do que reunir materiais, a plataforma conecta as etapas da preparação: entender o edital, diagnosticar o candidato, organizar o estudo, treinar com questões e simulados, analisar resultados e orientar a próxima ação.
 
 > **Princípio central:** cada sessão de estudo deve ter propósito, cada resultado deve gerar evidência e cada recomendação deve ajudar o candidato a tomar uma decisão melhor.
+
+## 📍 Estado atual
+
+_Atualizado em 14/12/2026, a partir do código da branch `main` e da plataforma ao vivo._
+
+### Já implementado
+
+- **Conta e onboarding** — cadastro/login, recuperação de senha, perfil e fluxo inicial de configuração.
+- **Central de comando (dashboard)** — visão da preparação, indicadores e próxima ação.
+- **Edital verticalizado** — disciplinas e tópicos do edital com acompanhamento de cobertura.
+- **Banco de questões** — resolução com histórico, gabarito e explicações; em 14/12/2026 eram **532 questões compartilhadas publicadas**, crescendo lote a lote com revisão de qualidade. Esse número muda a cada novo lote.
+- **Simulado completo** — prova de **120 itens** no formato da banca, com **seleção e troca da língua estrangeira** (inglês/espanhol) sem perder o restante da prova.
+- **Caderno de erros e revisões** — registro de dificuldades, revisão espaçada (FSRS) e flashcards.
+- **Mapa de incidência** — peso por disciplina a partir da incidência real da PRF 2021; a ordem dos tópicos reflete a presença no banco de questões publicado, **não** frequência histórica em prova (isso está declarado na própria página).
+- **Inteligência de banca** — peso por disciplina/bloco, nota de corte, margem de erro e concorrência da PRF 2021, com fonte e amostra (uma prova) explícitas.
+- **Biblioteca e provas** — materiais e documentos de referência organizados por disciplina.
+- **Redação** — temas de treino autorais (não oficiais), editor com contagem de palavras/linhas, cronômetro, rubrica de autoavaliação e histórico.
+- **TAF** — calculadora de pontuação dos testes físicos a partir da tabela do acervo, por sexo.
+- **Mentor** — recomendações determinísticas e explicáveis a partir dos dados reais do aluno. Conversa com IA generativa só é ativada com provedor configurado no servidor; sem isso, nenhuma chamada externa é feita.
+- **Impressão/PDF** — imprimir/salvar como PDF pelo navegador em questões, simulado e folha de respostas, com CSS de impressão sem navegação.
+- **PWA** — manifest instalável, ícones e service worker de cache do app shell.
+- **Páginas institucionais** — termos, privacidade e uso de IA publicados na plataforma.
+
+### Ainda em construção (não é produto completo)
+
+- **Volume do banco de questões:** a meta de completude é de **500+ questões por disciplina** nas 14 disciplinas — hoje o banco está muito abaixo disso e cresce em lotes revisados. Não trate a plataforma como cursinho completo ainda.
+- Estudo offline com sincronização (o PWA atual cobre o app shell, não os dados de estudo).
+- PDF gerado no servidor (hoje a impressão é pelo navegador).
+- Mentor com IA generativa conversacional, dependente de provedor e guardrails.
+- Novas verticais de concurso (a arquitetura é pensada para isso, mas só a vertical PRF existe).
+- Comercialização: nenhuma cobrança ou paywall visível nesta fase; qualquer decisão futura será comunicada antes.
 
 ## 🎯 Experiência do candidato
 
@@ -49,16 +82,14 @@ A jornada que orienta o produto é:
 2. **Saber o que fazer agora** — receber prioridades e um plano de estudos compatível com objetivos, tempo e desempenho.
 3. **Estudar com contexto** — navegar por disciplinas, assuntos, materiais e referências relacionados ao edital.
 4. **Praticar com qualidade** — resolver questões, registrar respostas, tempo, confiança e dificuldades.
-5. **Aprender com os erros** — revisar conteúdos, acompanhar recorrências e fortalecer pontos frágeis.
+5. **Aprender com os erros** — revisar conteúdos, acompanhar recorrências e evoluir nas áreas em desenvolvimento.
 6. **Treinar para a prova** — realizar simulados configurados conforme as regras aplicáveis ao edital e à banca.
-7. **Medir a evolução** — acompanhar cobertura do edital, retenção, precisão, ritmo e desempenho.
+7. **Medir a evolução** — acompanhar cobertura do edital, retenção, precisão, ritmo e desempenho, com níveis motivadores (Iniciante / Intermediário / Avançado), nunca rótulos que desanimem quem está começando.
 8. **Receber orientação** — contar com um mentor contextual que explique prioridades e sugira ações justificadas.
 
 A tela inicial deve responder a quatro perguntas: **o que estudar, por que isso importa, quanto tempo reservar e como avaliar o resultado.**
 
 ## 🧩 Módulos do produto
-
-A arquitetura funcional está organizada em módulos integrados. A tabela descreve a direção do produto; não significa que todos os recursos estejam concluídos ou disponíveis em produção.
 
 | Módulo | Responsabilidade |
 |---|---|
@@ -68,22 +99,12 @@ A arquitetura funcional está organizada em módulos integrados. A tabela descre
 | **Biblioteca** | Editais, retificações, provas, gabaritos, legislação e materiais com origem identificada. |
 | **Banco de Questões** | Questões oficiais, licenciadas e autorais claramente identificadas, com histórico e explicações. |
 | **Simulados** | Provas completas ou personalizadas, com regras configuráveis e correção rastreável. |
+| **Mapa de Incidência** | Peso das disciplinas e presença de tópicos, com a base de cálculo declarada na página. |
 | **PDFs e Impressão** | Cadernos de questões, folhas de resposta, gabaritos e relatórios em formatos imprimíveis. |
 | **Revisão e Caderno de Erros** | Revisões espaçadas, registro de dificuldades e retomada direcionada. |
 | **Inteligência de Banca** | Análises de provas e padrões observados, sempre acompanhados de amostra e nível de confiança. |
 | **Mentor e Coach de Prova** | Explicações, recomendações e orientação contextual apoiadas nos dados permitidos do candidato. |
 | **Acompanhamento** | Histórico, métricas de evolução e recomendações explicáveis. |
-
-### Estado atual dos módulos (2026-12-11)
-
-Implementado e testado localmente (branch `feat/visao-total-hoje`, aguardando revisão e deploy):
-
-- **TAF** (`/taf`): calculadora de pontuação dos 5 testes a partir de `taf-prf.csv` do acervo, por sexo (a tabela não traz faixa etária).
-- **Inteligência de Banca** (`/banca`): peso por disciplina/bloco, nota de corte, margem de erro e concorrência da PRF 2021, com fonte e amostra (uma prova) explícitas.
-- **Mentor IA** (`/mentor`): recomendações determinísticas e explicáveis dos dados reais do aluno. A conversa com IA generativa fica desligada até um provedor ser registrado com `AI_PROVIDER_API_KEY` no servidor; nenhuma chamada externa é feita sem isso.
-- **Redação** (`/redacao`): temas de treino autorais (não oficiais), editor com contagem de palavras/linhas, cronômetro, rubrica de autoavaliação e histórico no banco (migration `0021_essay_attempts`, aplicar no deploy do banco).
-- **PWA**: manifest instalável, ícones e service worker de cache do app shell. Estudo offline com sincronização ainda não existe.
-- **Impressão/PDF**: botão imprimir (salvar como PDF pelo navegador) em questões, simulado e folha de respostas, com CSS de impressão sem navegação. PDF gerado no servidor ainda não existe.
 
 ### Princípios pedagógicos e de confiabilidade
 
@@ -93,6 +114,7 @@ Implementado e testado localmente (branch `feat/visao-total-hoje`, aguardando re
 - **Simulado reproduzível:** uma tentativa iniciada deve manter o conjunto de questões e as regras aplicadas.
 - **Recomendação explicável:** apresentar a evidência que motivou uma prioridade, sem prometer previsão de prova.
 - **IA sob controle:** a IA auxilia a aprendizagem; regras de pontuação, autorização e integridade permanecem determinísticas e auditáveis.
+- **Linguagem motivadora:** níveis de domínio (Iniciante / Intermediário / Avançado), nunca "ponto fraco" — a plataforma também é responsável pelo estado emocional de quem estuda.
 - **Direitos respeitados:** disponibilizar arquivos somente quando houver autorização de uso e redistribuição; nos demais casos, referenciar a fonte legítima.
 
 ## 🏗️ Arquitetura em alto nível
@@ -101,7 +123,7 @@ O projeto preserva a fundação atual e evolui incrementalmente. A arquitetura a
 
 ```mermaid
 flowchart TD
-    C[ Candidato ] --> UI[Interface React ]
+    C[Candidato] --> UI[Interface React]
     UI --> APP[TanStack Start / Router]
     APP --> AUTH[Autenticação e autorização]
     APP --> STUDY[Módulos de aprendizagem]
@@ -109,7 +131,7 @@ flowchart TD
     STUDY --> LIB[Biblioteca e documentos]
     STUDY --> Q[Questões e simulados]
     STUDY --> REVIEW[Revisões e desempenho]
-    APP --> MENTOR[Mentor IA com contexto controlado]
+    APP --> MENTOR[Mentor com contexto controlado]
     AUTH --> DB[(Supabase / PostgreSQL)]
     STUDY --> DB
     MENTOR --> DB
@@ -120,30 +142,29 @@ flowchart TD
 
 ## 🛠️ Tecnologias
 
-A stack abaixo foi conferida no `package.json` do repositório.
+Stack conferida no `package.json` da `main` em 14/12/2026:
 
 | Camada | Tecnologias |
 |---|---|
-| Interface | React 19, TypeScript 5, Tailwind CSS 4, Radix UI |
+| Interface | React 19.2, TypeScript 5.8, Tailwind CSS 4.3, Radix UI |
 | Aplicação e rotas | TanStack Start, TanStack Router |
 | Desenvolvimento e build | Vite 8, Bun |
 | Dados e autenticação | Supabase, PostgreSQL |
 | Consultas e formulários | TanStack Query, React Hook Form, Zod |
 | Persistência e migrations | Drizzle ORM, Drizzle Kit, Postgres |
 | Revisão espaçada | ts-fsrs |
-| Qualidade | ESLint, Prettier, Vitest, Testing Library |
+| Qualidade | ESLint, Prettier, Vitest, Testing Library, GitHub Actions |
 
-As versões efetivamente instaladas e o lockfile do projeto são a referência para a execução. A stack deve ser preservada enquanto atender aos requisitos do produto.
+As versões efetivamente instaladas e o lockfile (`bun.lock`) são a referência para a execução.
 
 ## 💻 Execução local
 
 ### Pré-requisitos
 
 - Git
-- [Bun](https://bun.sh/) 1.4.x
-- [Docker Desktop](https://www.docker.com/products/docker-desktop/) quando utilizar a infraestrutura local do Supabase
-- Supabase CLI quando necessário para operar o ambiente local
+- [Bun](https://bun.sh/) (versão atual)
 - Projeto Supabase configurado, local ou remoto
+- [Docker Desktop](https://www.docker.com/products/docker-desktop/) e Supabase CLI apenas se for usar a infraestrutura local do Supabase
 
 ### 1. Clonar o repositório
 
@@ -160,7 +181,7 @@ bun install
 
 ### 3. Configurar as variáveis de ambiente
 
-Crie o arquivo local a partir do modelo versionado:
+Crie o arquivo local a partir do modelo versionado [`.env.example`](.env.example):
 
 **Windows PowerShell**
 ```powershell
@@ -172,35 +193,15 @@ Copy-Item .env.example .env
 cp .env.example .env
 ```
 
-Preencha os valores de acordo com o mesmo projeto Supabase:
+Preencha os valores do seu projeto Supabase. As variáveis esperadas são `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY`, `SUPABASE_SERVICE_ROLE_KEY`, `VITE_SUPABASE_URL`, `VITE_SUPABASE_PUBLISHABLE_KEY` e `DATABASE_URL` — os nomes e o formato de exemplo estão no `.env.example`.
 
-```env
-SUPABASE_URL=https://SEU-PROJETO.supabase.co
-SUPABASE_PUBLISHABLE_KEY=sua-chave-publicavel
-SUPABASE_SERVICE_ROLE_KEY=CHAVE_PRIVILEGIADA_SO_NO_SERVIDOR
-VITE_SUPABASE_URL=https://SEU-PROJETO.supabase.co
-VITE_SUPABASE_PUBLISHABLE_KEY=sua-chave-publicavel
-DATABASE_URL=postgresql://usuario:senha@localhost:5432/postgres
-```
-
-| Variável | Uso |
-|---|---|
-| `SUPABASE_URL` | URL do projeto Supabase no ambiente do servidor. |
-| `SUPABASE_PUBLISHABLE_KEY` | Chave publicável utilizada pela aplicação. |
-| `SUPABASE_SERVICE_ROLE_KEY` | Chave privilegiada, exclusivamente no servidor. |
-| `VITE_SUPABASE_URL` | URL do projeto disponibilizada ao cliente. |
-| `VITE_SUPABASE_PUBLISHABLE_KEY` | Chave publicável disponibilizada ao cliente. |
-| `DATABASE_URL` | Conexão PostgreSQL utilizada pelo Drizzle para operações de banco e migrations. |
-
-- Os valores devem apontar para o projeto correto.
-- A chave privilegiada nunca pode ser exposta no navegador ou em variáveis `VITE_*`.
+- A chave privilegiada (`SUPABASE_SERVICE_ROLE_KEY`) é **exclusivamente do servidor**: nunca pode ser exposta no navegador nem em variáveis `VITE_*`.
 - Não versione o arquivo `.env`, tokens, senhas ou credenciais.
-- O arquivo `.env.example` deve conter somente nomes e exemplos sem segredos.
 - Antes de executar migrations, confirme cuidadosamente o banco de destino.
 
 ### 4. Aplicar migrations do banco
 
-As migrations SQL versionadas em `drizzle/migrations` são aplicadas pelo Drizzle Kit. Antes de executar, confirme que `DATABASE_URL` aponta para o banco Supabase correto (local ou remoto). O comando aplica somente as migrations ainda não registradas no histórico do Drizzle:
+As migrations SQL versionadas são aplicadas pelo Drizzle Kit, somente as ainda não registradas no histórico:
 
 ```bash
 bun run db:migrate
@@ -210,17 +211,11 @@ Não use a URL do Studio (`:54323`) como conexão PostgreSQL. Em uma instalaçã
 
 ### 5. Iniciar o ambiente
 
-Com as dependências e variáveis configuradas:
-
 ```bash
 bun run dev
 ```
 
-Abra o endereço local informado pelo Vite, normalmente:
-
-```text
-http://localhost:5173/
-```
+Abra o endereço local informado pelo Vite, normalmente `http://localhost:5173/`.
 
 ## ⚙️ Scripts disponíveis
 
@@ -229,14 +224,19 @@ Scripts conferidos no `package.json`:
 | Comando | Finalidade |
 |---|---|
 | `bun run dev` | Inicia o servidor de desenvolvimento. |
-| `bun run build` | Gera a build de produção. |
+| `bun run build` | Gera a build de produção (inclui a imagem OG). |
 | `bun run build:dev` | Gera a build no modo development. |
 | `bun run preview` | Executa uma prévia local da build. |
 | `bun run lint` | Executa o ESLint. |
 | `bun run test` | Executa os testes com Vitest. |
 | `bun run test:watch` | Executa os testes em modo de observação. |
 | `bun run format` | Formata os arquivos com Prettier. |
+| `bun run db:migrate` | Aplica as migrations do Drizzle Kit. |
+| `bun run content:check-drafts` | Valida o catálogo de rascunhos de questões. |
+| `bun run content:publish` | Publica lotes de questões aprovados. |
 | `bun run catalog:check-links` | Verifica links do catálogo por meio do script dedicado. |
+
+O CI ([Quality](.github/workflows/quality.yml)) roda em pull requests e pushes para `main`/`feat/**`/`fix/**`: validação do catálogo de questões, lint, type-check, testes unitários e build de produção. Há também o workflow [Database tests](.github/workflows/database-tests.yml).
 
 ### Verificações recomendadas
 
@@ -248,41 +248,39 @@ bun run test
 bun run build
 ```
 
-Execute também verificações específicas dos módulos alterados. Registre falhas e resultados reais: a existência de um script não significa que ele tenha sido executado ou aprovado.
+Registre falhas e resultados reais: a existência de um script não significa que ele tenha sido executado ou aprovado.
 
 ## 🗺️ Roadmap de evolução
 
-O MVP em andamento é a experiência completa da **PRF 2021**: edital verticalizado, banco de questões, resolução com caderno de erros, simulado sob regras CEBRASPE e painel diário. As fases abaixo são a direção de evolução depois do MVP.
-
-A implementação deve avançar em entregas pequenas, testáveis e compatíveis com a base existente.
+O foco em andamento é a experiência completa da **PRF 2021/2027**: edital verticalizado, banco de questões em volume, resolução com caderno de erros, simulado sob regras CEBRASPE e painel diário. As fases abaixo são a direção de evolução — roadmap é direção de trabalho, não relatório de funcionalidades concluídas. O detalhamento vivo está em [`roadmap.md`](roadmap.md).
 
 | Fase | Prioridade | Direção |
 |---|---|---|
 | **P0 — Fundação** | Integridade | Identidade do produto, autenticação, autorização, RLS, migrations, dependências, testes e ambientes. |
 | **P1 — Biblioteca** | Proveniência | Modelo multi-concurso, editais, documentos, armazenamento seguro e ingestão auditável. |
-| **P2 — Questões** | Confiabilidade | Taxonomia, questões versionadas, fontes, gabaritos, revisão editorial e resolução. |
+| **P2 — Questões** | Confiabilidade | Taxonomia, questões versionadas, fontes, gabaritos, revisão editorial e resolução em volume (meta: 500+ por disciplina). |
 | **P3 — Simulados** | Experiência de prova | Motor configurável, tentativas resilientes, correção, PDFs e folha de respostas. |
 | **P4 — Aprendizagem adaptativa** | Evolução | Revisão espaçada, domínio, métricas, planejamento e recomendações explicáveis. |
 | **P5 — Inteligência** | Diferenciação | Geração validada de questões, análise de banca, coach de prova e mentor contextual. |
-| **P6 — Expansão** | Escala | Novos concursos, cargos, bancas, modelos de prova e melhoria operacional. |
-
-O roadmap é uma direção de trabalho, não um relatório de funcionalidades concluídas. O estado de cada entrega deve ser atualizado somente com evidências de implementação e validação.
+| **P6 — Expansão** | Escala | Novas verticais de concurso, cargos, bancas, modelos de prova e melhoria operacional. |
 
 ## 🔐 Segurança, qualidade e transparência
 
-- Aplicar isolamento de dados por usuário e políticas RLS no Supabase.
-- Validar autorização no servidor; não confiar apenas em controles de interface.
-- Manter arquivos privados quando o conteúdo exigir controle de acesso.
-- Proteger credenciais e dados pessoais em logs, variáveis e respostas.
-- Registrar origem, versão e situação editorial de documentos e questões.
-- Não alterar gabaritos oficiais ou regras de pontuação por decisão livre da IA.
-- Tratar conteúdo extraído por OCR como passível de erro e manter referência ao documento original.
-- Testar fluxos críticos, persistência, permissões, responsividade e acessibilidade.
-- Não declarar build, teste, sincronização ou publicação sem execução e evidência correspondentes.
+- Isolamento de dados por usuário e políticas RLS no Supabase.
+- Autorização validada no servidor; não confiar apenas em controles de interface.
+- Arquivos privados quando o conteúdo exigir controle de acesso.
+- Credenciais e dados pessoais protegidos em logs, variáveis e respostas.
+- Origem, versão e situação editorial registradas para documentos e questões.
+- Gabaritos oficiais e regras de pontuação nunca alterados por decisão livre da IA.
+- Conteúdo extraído por OCR tratado como passível de erro, com referência ao documento original.
+- Fluxos críticos, persistência, permissões, responsividade e acessibilidade testados.
+- Build, teste, sincronização ou publicação nunca declarados sem execução e evidência correspondentes.
 
 ## 📚 Documentação do produto
 
-A visão funcional e técnica completa está no **[Master Plan do Produto](docs/MASTER-PLAN-PRODUTO.md)**. Esse documento detalha a experiência do candidato, biblioteca e ingestão documental, banco de questões, motor de simulados, geração de PDFs, inteligência de banca, aprendizagem adaptativa, mentor IA, arquitetura, roadmap e critérios de aceite.
+- **[Master Plan do Produto](docs/MASTER-PLAN-PRODUTO.md)** — visão funcional e técnica completa: experiência do candidato, biblioteca e ingestão documental, banco de questões, motor de simulados, PDFs, inteligência de banca, aprendizagem adaptativa, mentor, arquitetura, roadmap e critérios de aceite.
+- **[Roadmap](roadmap.md)** — direção e fases de evolução.
+- **[AGENTS.md](AGENTS.md)** — convenções de trabalho no repositório.
 
 ## ⚖️ Aviso institucional e direitos
 
@@ -290,12 +288,15 @@ O PRF TÁTICO é um projeto independente, sem vínculo institucional com a Polí
 
 Marcas, editais, provas, documentos e demais materiais de terceiros pertencem aos respectivos titulares. A utilização e eventual disponibilização desses materiais devem respeitar direitos autorais, licenças e condições de redistribuição. Informações oficiais sobre concursos devem ser conferidas nas publicações dos órgãos responsáveis.
 
+Este repositório ainda não possui licença de código definida; até que isso seja decidido, todos os direitos são reservados ao autor e o uso ou redistribuição do código requer autorização prévia.
+
 ## 👨‍💻 Projeto
 
 Idealizado e desenvolvido por **Hernandes**.
 
 - **GitHub:** [@HernandesWolf](https://github.com/HernandesWolf)
 - **Repositório:** [HernandesWolf/prf-tatico](https://github.com/HernandesWolf/prf-tatico)
+- **Plataforma:** [prf-tatico.vercel.app](https://prf-tatico.vercel.app)
 
 ---
 
