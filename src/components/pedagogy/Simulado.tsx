@@ -22,6 +22,7 @@ import {
   scoreByBlock,
   scoreSimulado,
   shuffle,
+  swapForeignLanguage,
   FOREIGN_LANGUAGE_LABELS,
   type ForeignLanguage,
   type FullExamCoverage,
@@ -141,7 +142,7 @@ export function SimuladoPage({ userId }: { userId: string }) {
       ) : exam.finished ? (
         <Result exam={exam} onClose={() => update(null)} />
       ) : (
-        <Running exam={exam} onChange={update} />
+        <Running exam={exam} userId={userId} onChange={update} />
       )}
     </div>
   );
@@ -512,14 +513,28 @@ function FocusedSetup({ onStart }: { onStart: (exam: Exam) => void }) {
 
 function Running({
   exam,
+  userId,
   onChange,
 }: {
   exam: Exam;
+  userId: string;
   onChange: (exam: Exam | null) => void;
 }) {
   const [now, setNow] = useState(() => Date.now());
   const [confirming, setConfirming] = useState(false);
   const [leaving, setLeaving] = useState(false);
+  const [pendingLanguage, setPendingLanguage] =
+    useState<ForeignLanguage | null>(null);
+  // Acervo de língua para trocar no meio da prova sem remontar o resto.
+  const foreignCatalog = useQuery({
+    ...questionCatalogPageQueryOptions({
+      page: 0,
+      pageSize: 50,
+      questionType: "certo_errado",
+      subject: "Língua Estrangeira",
+    }),
+    enabled: exam.mode === "prova-completa",
+  });
   // Prova completa sempre abre no caderno vertical; item a item é alternativa.
   const [viewMode, setViewMode] = useState<"caderno-aberto" | "item-a-item">(
     exam.mode === "prova-completa"
@@ -580,6 +595,56 @@ function Running({
           : e,
       ),
     });
+  }
+
+  function swapLanguage(next: ForeignLanguage) {
+    const entries = swapForeignLanguage(
+      exam.entries,
+      foreignCatalog.data?.items ?? [],
+      next,
+      (question, label) => ({
+        question,
+        label,
+        attemptId: crypto.randomUUID(),
+        selected: null,
+        seconds: 0,
+      }),
+    );
+    setPendingLanguage(null);
+    if (!entries) {
+      toast.info(
+        `Ainda não há itens suficientes de ${FOREIGN_LANGUAGE_LABELS[next]} no acervo para trocar agora. Sua prova segue como está.`,
+      );
+      return;
+    }
+    try {
+      window.localStorage.setItem(
+        `prf-tatico:lingua-estrangeira:${userId}`,
+        next,
+      );
+    } catch {
+      // preferência não persistiu; a troca vale para esta prova
+    }
+    onChange({
+      ...exam,
+      entries,
+      foreignLanguage: next,
+      ...(exam.coverage
+        ? {
+            coverage: exam.coverage.map((c) =>
+              c.subject.startsWith("Língua Estrangeira")
+                ? {
+                    ...c,
+                    subject: `Língua Estrangeira — ${FOREIGN_LANGUAGE_LABELS[next]}`,
+                  }
+                : c,
+            ),
+          }
+        : {}),
+    });
+    toast.success(
+      `Língua estrangeira trocada para ${FOREIGN_LANGUAGE_LABELS[next]}. Só os itens de língua foram remontados — o resto da prova e o tempo ficaram.`,
+    );
   }
 
   function changeViewMode(next: "caderno-aberto" | "item-a-item") {
@@ -655,6 +720,55 @@ function Running({
                 </Button>
               ))}
               <PrintButton label="Imprimir caderno e folha de respostas (PDF)" />
+            </div>
+          )}
+          {exam.mode === "prova-completa" && exam.foreignLanguage && (
+            <div
+              className="flex flex-wrap items-center gap-2"
+              role="group"
+              aria-label="Língua estrangeira da prova"
+            >
+              <span className="text-sm text-muted-foreground">
+                Língua Estrangeira:{" "}
+                <strong className="text-foreground">
+                  {FOREIGN_LANGUAGE_LABELS[exam.foreignLanguage]}
+                </strong>
+              </span>
+              {(Object.keys(FOREIGN_LANGUAGE_LABELS) as ForeignLanguage[]).map(
+                (option) => (
+                  <Button
+                    key={option}
+                    size="sm"
+                    variant={
+                      exam.foreignLanguage === option ? "default" : "outline"
+                    }
+                    aria-pressed={exam.foreignLanguage === option}
+                    onClick={() =>
+                      option !== exam.foreignLanguage &&
+                      setPendingLanguage(option)
+                    }
+                  >
+                    {FOREIGN_LANGUAGE_LABELS[option]}
+                  </Button>
+                ),
+              )}
+              {pendingLanguage && (
+                <span className="flex flex-wrap items-center gap-2 text-sm">
+                  Trocar para {FOREIGN_LANGUAGE_LABELS[pendingLanguage]}{" "}
+                  remonta só os itens de língua — respostas dos demais itens
+                  e o tempo ficam; respostas de língua são apagadas.
+                  <Button size="sm" onClick={() => swapLanguage(pendingLanguage)}>
+                    Trocar língua
+                  </Button>
+                  <Button
+                    size="sm"
+                    variant="ghost"
+                    onClick={() => setPendingLanguage(null)}
+                  >
+                    Cancelar
+                  </Button>
+                </span>
+              )}
             </div>
           )}
         </div>

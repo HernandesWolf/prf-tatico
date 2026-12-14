@@ -171,6 +171,11 @@ describe("SimuladoPage", () => {
     expect(await screen.findByText(/caderno de prova/i)).toBeTruthy();
     expect(screen.getAllByText(/folha de respostas/i).length).toBeGreaterThan(0);
     expect(screen.getByRole("button", { name: /bloco i · item 1/i })).toBeTruthy();
+    // Troca de língua visível dentro da prova, sem ficar preso à preferência.
+    expect(screen.getAllByText(/língua estrangeira:/i).length).toBeGreaterThan(0);
+    fireEvent.click(screen.getByRole("button", { name: /^espanhol$/i }));
+    expect(await screen.findByText(/remonta só os itens de língua/i)).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: /trocar língua/i }));
     fireEvent.click(screen.getByRole("button", { name: /item 1: marcar certo/i }));
     expect(screen.getByText(/marcado: certo/i)).toBeTruthy();
     // E dá para voltar à resolução item a item.

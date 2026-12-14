@@ -201,3 +201,40 @@ export function scoreByBlock(items: SimuladoItemResult[]) {
     .map(([block, tally]) => ({ block, ...tally }))
     .sort((a, b) => a.block.localeCompare(b.block));
 }
+
+/**
+ * Troca a língua estrangeira no meio da prova: substitui só os itens de
+ * Língua Estrangeira, nas mesmas posições, preservando respostas, tempo e
+ * ordem dos demais itens. Retorna null se o acervo da nova língua não
+ * cobre as posições — nunca completa com a outra língua.
+ */
+export function swapForeignLanguage<
+  E extends {
+    question: { id: string; subject: string; topic?: string; tags?: readonly string[] };
+    label?: string;
+    selected: number | null;
+  },
+  Q extends { id: string; subject: string; topic?: string; tags?: readonly string[] },
+>(
+  entries: readonly E[],
+  pool: readonly Q[],
+  language: ForeignLanguage,
+  makeEntry: (question: Q, label: string) => E,
+  random: () => number = Math.random,
+): E[] | null {
+  const positions = entries
+    .map((entry, index) => (entry.question.subject === "Língua Estrangeira" ? index : -1))
+    .filter((index) => index >= 0);
+  const eligible = pool.filter(
+    (q) => q.subject === "Língua Estrangeira" && foreignLanguageOf(q) === language,
+  );
+  const unique = [...new Map(eligible.map((q) => [q.id, q])).values()];
+  if (unique.length < positions.length) return null;
+  const picked = shuffle(unique, random).slice(0, positions.length);
+  const label = `Língua Estrangeira — ${FOREIGN_LANGUAGE_LABELS[language]}`;
+  const next = [...entries];
+  positions.forEach((position, i) => {
+    next[position] = makeEntry(picked[i]!, label);
+  });
+  return next;
+}
