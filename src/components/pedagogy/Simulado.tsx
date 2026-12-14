@@ -7,6 +7,7 @@ import { toast } from "sonner";
 import { z } from "zod";
 import { Button } from "@/components/ui/button";
 import { BrandMark } from "@/components/BrandMark";
+import medalhaoLobo from "@/assets/medalhao-lobo.svg";
 import { PrintButton } from "@/components/PrintButton";
 import { revealQuestionAnswer, submitAnswer } from "@/lib/pedagogy.functions";
 import type { PracticeQuestionCatalogItem } from "@/lib/pedagogy.functions";
@@ -227,7 +228,10 @@ function FullExamSetup({ onStart }: { onStart: (exam: Exam) => void }) {
   return (
     <section className="space-y-4 rounded-lg border border-border bg-card p-5">
       <div className="space-y-1 text-sm text-muted-foreground">
-        <BrandMark />
+        <div className="flex items-center gap-3">
+          <img src={medalhaoLobo} alt="" className="h-12 w-12 rounded-full object-cover" />
+          <BrandMark />
+        </div>
         <p className="font-semibold text-foreground">Como funciona a prova completa</p>
         <p>
           Caderno com capa e instruções, blocos e disciplinas na ordem do edital, itens numerados em
@@ -648,6 +652,7 @@ function Result({ exam, onClose }: { exam: Exam; onClose: () => void }) {
     <section className="space-y-6" aria-live="polite">
       <PrintBooklet exam={exam} corrections={corrections} />
       <div className="no-print flex flex-wrap items-center gap-3">
+        <img src={medalhaoLobo} alt="" className="h-12 w-12 rounded-full object-cover" />
         <PrintButton label="Imprimir gabarito comentado (PDF)" />
         <p className="text-sm text-muted-foreground">
           Prova concluída. Cada erro revisado vira acerto na próxima — a matilha segue contigo.
@@ -816,6 +821,7 @@ function PrintBooklet({
   return (
     <div className="print-only" aria-hidden="true">
       <header>
+        <img src={medalhaoLobo} alt="" width={120} height={120} />
         <BrandMark />
         <p>PRF TÁTICO — PLATAFORMA DE PREPARAÇÃO</p>
         <h1>{exam.mode === "prova-completa" ? "Prova completa" : "Simulado"} — Certo ou Errado</h1>
@@ -856,6 +862,7 @@ function PrintBooklet({
         </section>
       ))}
       <section className="print-page-break">
+        <img src={medalhaoLobo} alt="" width={64} height={64} />
         <BrandMark />
         <h2>Folha de respostas</h2>
         <p>Nome: ________________________________________ Data: ____/____/________</p>
@@ -871,6 +878,10 @@ function PrintBooklet({
             ))}
           </tbody>
         </table>
+        <p>
+          <img src={medalhaoLobo} alt="" width={48} height={48} /> PRF TÁTICO — Estude com método.
+          Avance com precisão.
+        </p>
       </section>
     </div>
   );
