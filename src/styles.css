@@ -271,6 +271,10 @@
   }
 }
 
+.print-only {
+  display: none;
+}
+
 /* Impressão / PDF pelo navegador: caderno de questões, simulado e folha de
    respostas saem limpos, sem navegação, em papel claro. */
 @media print {
@@ -289,8 +293,17 @@
   aside,
   footer,
   nav,
-  .no-print {
+  .no-print,
+  .screen-only {
     display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-page-break {
+    break-before: page;
   }
 
   main {

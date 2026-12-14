@@ -71,3 +71,94 @@ export function classifySimuladoFinish(answered: number, total: number): Simulad
   if (answered < total) return "parcial";
   return "completo";
 }
+
+/**
+ * Distribuição da prova objetiva PRF/CEBRASPE (120 itens), conforme o
+ * blueprint versionado em data/catalog/prf-2021-exam-blueprint.json
+ * (fonte: Escuta Policial, CC BY 4.0, conferência oficial pendente contra
+ * o caderno Cebraspe PRF 2021). Ordem = ordem dos itens na prova.
+ */
+export type ExamBlueprintEntry = { subject: string; block: "I" | "II" | "III"; items: number };
+
+export const PRF_EXAM_BLUEPRINT: readonly ExamBlueprintEntry[] = [
+  { subject: "Língua Estrangeira", block: "I", items: 8 },
+  { subject: "Língua Portuguesa", block: "I", items: 18 },
+  { subject: "Raciocínio Lógico-Matemático", block: "I", items: 6 },
+  { subject: "Informática", block: "I", items: 7 },
+  { subject: "Física", block: "I", items: 5 },
+  { subject: "Ética e Cidadania", block: "I", items: 6 },
+  { subject: "Geopolítica", block: "I", items: 5 },
+  { subject: "Legislação de Trânsito", block: "II", items: 30 },
+  { subject: "Direito Administrativo", block: "III", items: 7 },
+  { subject: "Direito Constitucional", block: "III", items: 7 },
+  { subject: "Direito Penal", block: "III", items: 5 },
+  { subject: "Direito Processual Penal", block: "III", items: 5 },
+  { subject: "Legislação Especial", block: "III", items: 6 },
+  { subject: "Direitos Humanos", block: "III", items: 5 },
+];
+
+export const PRF_EXAM_TOTAL_ITEMS = PRF_EXAM_BLUEPRINT.reduce((sum, e) => sum + e.items, 0);
+
+export type FullExamSlot<T> = { subject: string; block: "I" | "II" | "III"; question: T };
+export type FullExamCoverage = {
+  subject: string;
+  block: "I" | "II" | "III";
+  target: number;
+  included: number;
+};
+
+/**
+ * Monta a prova completa a partir do acervo disponível, na ordem da prova.
+ * Honestidade: disciplina sem acervo suficiente entra com o que existe
+ * (podendo ser zero) e a cobertura reporta alvo vs. incluído — nunca
+ * repete questão nem finge o total de 120.
+ */
+export function buildFullExam<T extends { id: string; subject: string }>(
+  available: readonly T[],
+  random: () => number = Math.random,
+): { slots: FullExamSlot<T>[]; coverage: FullExamCoverage[]; missingSubjects: string[] } {
+  const bySubject = new Map<string, T[]>();
+  for (const q of available) {
+    const list = bySubject.get(q.subject) ?? [];
+    if (!list.some((item) => item.id === q.id)) list.push(q);
+    bySubject.set(q.subject, list);
+  }
+  const slots: FullExamSlot<T>[] = [];
+  const coverage: FullExamCoverage[] = [];
+  for (const entry of PRF_EXAM_BLUEPRINT) {
+    const pool = shuffle(bySubject.get(entry.subject) ?? [], random);
+    const picked = pool.slice(0, entry.items);
+    for (const question of picked)
+      slots.push({ subject: entry.subject, block: entry.block, question });
+    coverage.push({
+      subject: entry.subject,
+      block: entry.block,
+      target: entry.items,
+      included: picked.length,
+    });
+  }
+  return {
+    slots,
+    coverage,
+    missingSubjects: coverage.filter((c) => c.included < c.target).map((c) => c.subject),
+  };
+}
+
+export function blockOfSubject(subject: string): "I" | "II" | "III" | null {
+  return PRF_EXAM_BLUEPRINT.find((e) => e.subject === subject)?.block ?? null;
+}
+
+/** Nota líquida por bloco do edital (I, II, III). */
+export function scoreByBlock(items: SimuladoItemResult[]) {
+  const blocks = new Map<string, SimuladoTally>();
+  for (const item of items) {
+    const block = blockOfSubject(item.subject);
+    if (!block) continue;
+    const tally = blocks.get(block) ?? emptyTally();
+    add(tally, item.isCorrect);
+    blocks.set(block, tally);
+  }
+  return [...blocks]
+    .map(([block, tally]) => ({ block, ...tally }))
+    .sort((a, b) => a.block.localeCompare(b.block));
+}
