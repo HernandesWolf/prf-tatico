@@ -5,9 +5,12 @@ import { QuestionsStudy } from "@/components/pedagogy/QuestionsStudy";
 export const Route = createFileRoute("/_authenticated/questoes")({
   validateSearch: (
     search: Record<string, unknown>,
-  ): { disciplina?: string; historico?: "new" | "wrong" | "favorite" } => ({
+  ): { disciplina?: string; topico?: string; historico?: "new" | "wrong" | "favorite" } => ({
     ...(typeof search["disciplina"] === "string" && search["disciplina"]
       ? { disciplina: search["disciplina"] }
+      : {}),
+    ...(typeof search["topico"] === "string" && search["topico"]
+      ? { topico: search["topico"] }
       : {}),
     ...(search["historico"] === "new" ||
     search["historico"] === "wrong" ||

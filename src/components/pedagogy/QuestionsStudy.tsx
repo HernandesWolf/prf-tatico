@@ -24,9 +24,9 @@ import { cn } from "@/lib/utils";
 export function QuestionsStudy() {
   const client = useQueryClient();
   const favoriteFn = useServerFn(toggleFavorite);
-  const [search, setSearch] = useState("");
+  const { disciplina, topico, historico } = useSearch({ from: "/_authenticated/questoes" });
+  const [search, setSearch] = useState(topico ?? "");
   const [debouncedSearch, setDebouncedSearch] = useState("");
-  const { disciplina, historico } = useSearch({ from: "/_authenticated/questoes" });
   const [subject, setSubject] = useState(disciplina ?? "all");
   const [cycle, setCycle] = useState("all");
   const [status, setStatus] = useState<"all" | "new" | "wrong" | "favorite">(historico ?? "all");
@@ -37,6 +37,9 @@ export function QuestionsStudy() {
   useEffect(() => {
     if (historico) setStatus(historico);
   }, [historico]);
+  useEffect(() => {
+    if (topico) setSearch(topico);
+  }, [topico]);
   const [difficulty, setDifficulty] = useState("all");
   const [board, setBoard] = useState("all");
   const [type, setType] = useState("all");
