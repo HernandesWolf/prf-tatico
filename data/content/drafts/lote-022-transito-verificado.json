@@ -1,0 +1,1322 @@
+[
+  {
+    "prompt": "Dirigir sob a influência de álcool ou de qualquer outra substância psicoativa que determine dependência é infração gravíssima, punida com multa multiplicada por dez e suspensão do direito de dirigir por doze meses.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 165 prevê multa (dez vezes) e suspensão por 12 meses.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Álcool e substâncias psicoativas",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 165.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 165"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 165",
+      "quote": "Dirigir sob a influência de álcool ou de qualquer outra substância psicoativa que determine dependência"
+    }
+  },
+  {
+    "prompt": "Deixar o condutor ou passageiro de usar o cinto de segurança é infração média, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 167 classifica a conduta como infração grave, com retenção até a colocação do cinto.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Cinto de segurança",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 167.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 167"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 167",
+      "quote": "Deixar o condutor ou passageiro de usar o cinto de segurança"
+    }
+  },
+  {
+    "prompt": "Dirigir veículo sem possuir Carteira Nacional de Habilitação, Permissão para Dirigir ou Autorização para Conduzir Ciclomotor é infração gravíssima, punida com multa multiplicada por três, com retenção do veículo até a apresentação de condutor habilitado.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 162, I, prevê infração gravíssima, multa (três vezes) e retenção até condutor habilitado.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Habilitação",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 162.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 162"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 162",
+      "quote": "sem possuir Carteira Nacional de Habilitação, Permissão para Dirigir ou Autorização para Conduzir Ciclomotor"
+    }
+  },
+  {
+    "prompt": "Ter seu veículo imobilizado na via por falta de combustível é infração grave, punida com multa e remoção do veículo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 180 classifica a conduta como infração média, com remoção do veículo.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Falta de combustível",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 180.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 180"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 180",
+      "quote": "Ter seu veículo imobilizado na via por falta de combustível"
+    }
+  },
+  {
+    "prompt": "Transitar na faixa ou via de trânsito exclusivo, regulamentada com circulação destinada aos veículos de transporte público coletivo de passageiros, fora das exceções legais, é infração gravíssima, com remoção do veículo como medida administrativa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 184, III, prevê infração gravíssima e remoção do veículo.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Faixa exclusiva",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 184.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 184"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 184",
+      "quote": "na faixa ou via de trânsito exclusivo, regulamentada com circulação destinada aos veículos de transporte público coletivo de passageiros"
+    }
+  },
+  {
+    "prompt": "Usar o veículo para arremessar, sobre os pedestres ou veículos, água ou detritos é infração grave, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 171 classifica a conduta como infração média.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Arremesso de água ou detritos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 171.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 171"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 171",
+      "quote": "Usar o veículo para arremessar, sobre os pedestres ou veículos, água ou detritos"
+    }
+  },
+  {
+    "prompt": "Ultrapassar pela direita, salvo quando o veículo da frente estiver colocado na faixa apropriada e der sinal de que vai entrar à esquerda, é infração média, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 199 prevê infração média e multa, com a exceção indicada.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Ultrapassagem pela direita",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 199.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 199"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 199",
+      "quote": "Ultrapassar pela direita, salvo quando o veículo da frente estiver colocado na faixa apropriada e der sinal de que vai entrar à esquerda"
+    }
+  },
+  {
+    "prompt": "Deixar o condutor envolvido em sinistro com vítima de prestar ou providenciar socorro à vítima, podendo fazê-lo, é infração gravíssima punida com multa multiplicada por dez e suspensão do direito de dirigir.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 176 prevê multa (cinco vezes), não dez, e suspensão do direito de dirigir.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Sinistro com vítima",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 176.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 176"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 176",
+      "quote": "de prestar ou providenciar socorro à vítima, podendo fazê-lo"
+    }
+  },
+  {
+    "prompt": "Deixar de parar o veículo antes de transpor linha férrea é infração gravíssima, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 212 prevê infração gravíssima e multa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Linha férrea",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 212.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 212"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 212",
+      "quote": "Deixar de parar o veículo antes de transpor linha férrea"
+    }
+  },
+  {
+    "prompt": "Confiar ou entregar a direção de veículo a pessoa que, mesmo habilitada, por seu estado físico ou psíquico não estiver em condições de dirigi-lo com segurança é infração gravíssima, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 166 prevê infração gravíssima e penalidade de multa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Entrega da direção",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 166.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 166"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 166",
+      "quote": "Confiar ou entregar a direção de veículo a pessoa que, mesmo habilitada, por seu estado físico ou psíquico, não estiver em condições de dirigi-lo com segurança"
+    }
+  },
+  {
+    "prompt": "Transitar com o veículo em calçadas, passeios, ciclovias, ciclofaixas ou acostamentos é infração gravíssima punida com multa multiplicada por cinco.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 193 prevê multa (três vezes), não cinco.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Trânsito em calçadas e acostamentos",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 193.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 193"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 193",
+      "quote": "Transitar com o veículo em calçadas, passeios, passarelas, ciclovias, ciclofaixas, ilhas, refúgios, ajardinamentos, canteiros centrais e divisores de pista de rolamento, acostamentos"
+    }
+  },
+  {
+    "prompt": "Estacionar o veículo na contramão de direção é infração grave, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 181, XV, classifica a conduta como infração média.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Estacionamento",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 181.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 181"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 181",
+      "quote": "na contramão de direção"
+    }
+  },
+  {
+    "prompt": "Dirigir ameaçando os pedestres que estejam atravessando a via pública, ou os demais veículos, é infração gravíssima, punida com multa e suspensão do direito de dirigir.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 170 prevê infração gravíssima, multa e suspensão do direito de dirigir.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Direção ameaçadora",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 170.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 170"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 170",
+      "quote": "Dirigir ameaçando os pedestres que estejam atravessando a via pública, ou os demais veículos"
+    }
+  },
+  {
+    "prompt": "Ultrapassar pela contramão outro veículo nas faixas de pedestre é infração gravíssima punida com multa simples, sem multiplicador.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 203 prevê multa (cinco vezes).",
+    "subject": "Legislação de Trânsito",
+    "topic": "Ultrapassagem pela contramão",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 203.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 203"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 203",
+      "quote": "Ultrapassar pela contramão outro veículo: II - nas faixas de pedestre"
+    }
+  },
+  {
+    "prompt": "Deixar o condutor envolvido em sinistro sem vítima de adotar providências para remover o veículo do local, quando necessária tal medida para assegurar a segurança e a fluidez do trânsito, é infração grave, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 178 classifica a conduta como infração média.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Sinistro sem vítima",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 178.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 178"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 178",
+      "quote": "Deixar o condutor envolvido em sinistro sem vítima de adotar providências para remover o veículo do local"
+    }
+  },
+  {
+    "prompt": "Dirigir veículo com Carteira Nacional de Habilitação de categoria diferente da do veículo conduzido é infração gravíssima punida com multa multiplicada por três.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 162, III, prevê multa (duas vezes), não três.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Habilitação",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 162.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 162"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 162",
+      "quote": "com Carteira Nacional de Habilitação ou Permissão para Dirigir de categoria diferente da do veículo que esteja conduzindo"
+    }
+  },
+  {
+    "prompt": "Deixar de dar passagem às ambulâncias, quando em serviço de urgência e devidamente identificadas por dispositivos regulamentados de alarme sonoro e iluminação intermitente, é infração gravíssima, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 189 prevê infração gravíssima e multa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Passagem de veículo de urgência",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 189.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 189"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 189",
+      "quote": "Deixar de dar passagem aos veículos precedidos de batedores, de socorro de incêndio e salvamento, de polícia, de operação e fiscalização de trânsito e às ambulâncias, quando em serviço de urgência"
+    }
+  },
+  {
+    "prompt": "Transitar em velocidade superior à máxima permitida para o local em mais de cinquenta por cento é infração gravíssima punida com multa multiplicada por cinco e suspensão do direito de dirigir.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 218, III, prevê multa (três vezes), não cinco, e suspensão do direito de dirigir.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Excesso de velocidade",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 218.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 218"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 218",
+      "quote": "quando a velocidade for superior à máxima em mais de 50% (cinqüenta por cento)"
+    }
+  },
+  {
+    "prompt": "Promover, na via, competição, eventos organizados, exibição e demonstração de perícia em manobra de veículo, sem permissão da autoridade de trânsito com circunscrição sobre a via, é infração gravíssima punida com multa multiplicada por cinco, suspensão do direito de dirigir e apreensão do veículo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 174 prevê multa (dez vezes), não cinco.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Competição e exibição de perícia",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 174.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 174"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 174",
+      "quote": "Promover, na via, competição, eventos organizados, exibição e demonstração de perícia em manobra de veículo, ou deles participar, como condutor, sem permissão da autoridade de trânsito com circunscrição sobre a via"
+    }
+  },
+  {
+    "prompt": "Transportar crianças em veículo automotor sem observância das normas de segurança especiais estabelecidas no CTB é infração gravíssima, com retenção do veículo até que a irregularidade seja sanada.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 168 prevê infração gravíssima, multa e retenção até sanar a irregularidade.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Transporte de crianças",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 168.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 168"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 168",
+      "quote": "Transportar crianças em veículo automotor sem observância das normas de segurança especiais estabelecidas neste Código"
+    }
+  },
+  {
+    "prompt": "Deixar de guardar a distância lateral de um metro ao passar ou ultrapassar bicicleta é infração média, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 201 exige distância lateral de um metro e cinqüenta centímetros.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Distância lateral de bicicleta",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 201.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 201"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 201",
+      "quote": "Deixar de guardar a distância lateral de um metro e cinqüenta centímetros ao passar ou ultrapassar bicicleta"
+    }
+  },
+  {
+    "prompt": "Parar o veículo sobre ciclovia ou ciclofaixa é infração grave, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 182, XI, prevê infração grave e multa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Parada",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 182.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 182"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 182",
+      "quote": "sobre ciclovia ou ciclofaixa"
+    }
+  },
+  {
+    "prompt": "Recusar-se a ser submetido a teste que permita certificar influência de álcool ou outra substância psicoativa é infração gravíssima punida com multa multiplicada por cinco e suspensão do direito de dirigir por doze meses.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 165-A prevê multa (dez vezes), não cinco, e suspensão por 12 meses.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Recusa ao teste",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 165-A.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 165-A"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 165-A",
+      "quote": "Recusar-se a ser submetido a teste, exame clínico, perícia ou outro procedimento que permita certificar influência de álcool ou outra substância psicoativa"
+    }
+  },
+  {
+    "prompt": "Desobedecer às ordens emanadas da autoridade competente de trânsito ou de seus agentes é infração grave, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 195 prevê infração grave e multa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Desobediência a ordens",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 195.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 195"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 195",
+      "quote": "Desobedecer às ordens emanadas da autoridade competente de trânsito ou de seus agentes"
+    }
+  },
+  {
+    "prompt": "Deixar de dar preferência de passagem a pedestre que se encontre na faixa a ele destinada é infração grave, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 214, I, está no grupo de infração gravíssima.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Preferência a pedestre",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 214.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 214"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 214",
+      "quote": "Deixar de dar preferência de passagem a pedestre e a veículo não motorizado"
+    }
+  },
+  {
+    "prompt": "Deixar o condutor de prestar socorro à vítima de sinistro de trânsito, quando solicitado pela autoridade e seus agentes, é infração grave, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 177 prevê infração grave e multa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Socorro solicitado pela autoridade",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 177.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 177"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 177",
+      "quote": "Deixar o condutor de prestar socorro à vítima de sinistro de trânsito quando solicitado pela autoridade e seus agentes"
+    }
+  },
+  {
+    "prompt": "Transitar pela contramão de direção em vias com sinalização de regulamentação de sentido único de circulação é infração grave, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 186, II, classifica a conduta como infração gravíssima.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Contramão de direção",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 186.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 186"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 186",
+      "quote": "vias com sinalização de regulamentação de sentido único de circulação"
+    }
+  },
+  {
+    "prompt": "Dirigir sem atenção ou sem os cuidados indispensáveis à segurança é infração grave, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 169 classifica a conduta como infração leve.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Atenção na condução",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 169.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 169"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 169",
+      "quote": "Dirigir sem atenção ou sem os cuidados indispensáveis à segurança"
+    }
+  },
+  {
+    "prompt": "Ultrapassar veículo em movimento que integre cortejo, préstito, desfile e formações militares, salvo com autorização da autoridade de trânsito ou de seus agentes, é infração leve, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 205 prevê infração leve e multa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Cortejos e formações militares",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 205.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 205"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 205",
+      "quote": "Ultrapassar veículo em movimento que integre cortejo, préstito, desfile e formações militares, salvo com autorização da autoridade de trânsito ou de seus agentes"
+    }
+  },
+  {
+    "prompt": "Estacionar o veículo nas vagas reservadas às pessoas com deficiência ou idosos, sem credencial que comprove tal condição, é infração gravíssima, com remoção do veículo como medida administrativa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 181, XX, prevê infração gravíssima, multa e remoção do veículo.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Estacionamento",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 181.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 181"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 181",
+      "quote": "nas vagas reservadas às pessoas com deficiência ou idosos, sem credencial que comprove tal condição"
+    }
+  },
+  {
+    "prompt": "Atirar do veículo ou abandonar na via objetos ou substâncias é infração média, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 172 prevê infração média e multa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Objetos na via",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 172.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 172"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 172",
+      "quote": "Atirar do veículo ou abandonar na via objetos ou substâncias"
+    }
+  },
+  {
+    "prompt": "Transitar em velocidade superior à máxima permitida para o local, medida por instrumento ou equipamento hábil, em até vinte por cento acima do limite, é infração média, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 218, I, prevê infração média para excesso de até 20%.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Excesso de velocidade",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 218.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 218"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 218",
+      "quote": "quando a velocidade for superior à máxima em até 20% (vinte por cento)"
+    }
+  },
+  {
+    "prompt": "Seguir veículo em serviço de urgência, estando este com prioridade de passagem devidamente identificada por dispositivos regulamentares de alarme sonoro e iluminação intermitente, é infração média, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 190 classifica a conduta como infração grave.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Veículo em serviço de urgência",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 190.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 190"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 190",
+      "quote": "Seguir veículo em serviço de urgência, estando este com prioridade de passagem devidamente identificada por dispositivos regulamentares de alarme sonoro e iluminação intermitente"
+    }
+  },
+  {
+    "prompt": "Utilizar-se de veículo para demonstrar ou exibir manobra perigosa, mediante arrancada brusca, derrapagem ou frenagem com deslizamento ou arrastamento de pneus, é infração gravíssima punida com multa multiplicada por dez, suspensão do direito de dirigir e apreensão do veículo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 175 prevê multa (dez vezes), suspensão e apreensão do veículo.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Manobra perigosa",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 175.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 175"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 175",
+      "quote": "Utilizar-se de veículo para demonstrar ou exibir manobra perigosa, mediante arrancada brusca, derrapagem ou frenagem com deslizamento ou arrastamento de pneus"
+    }
+  },
+  {
+    "prompt": "Deixar de indicar com antecedência, mediante gesto regulamentar de braço ou luz indicadora de direção do veículo, a mudança de direção ou de faixa de circulação é infração média, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 196 classifica a conduta como infração grave.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Sinalização de manobra",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 196.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 196"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 196",
+      "quote": "Deixar de indicar com antecedência, mediante gesto regulamentar de braço ou luz indicadora de direção do veículo"
+    }
+  },
+  {
+    "prompt": "Parar o veículo sobre a faixa de pedestres na mudança de sinal luminoso é infração grave, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 183 classifica a conduta como infração média.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Parada sobre faixa de pedestres",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 183.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 183"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 183",
+      "quote": "Parar o veículo sobre a faixa de pedestres na mudança de sinal luminoso"
+    }
+  },
+  {
+    "prompt": "Fazer ou deixar que se faça reparo em veículo em pista de rolamento de rodovias e vias de trânsito rápido, fora das hipóteses excepcionadas pelo CTB, é infração grave, com remoção do veículo como medida administrativa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 179, I, prevê infração grave, multa e remoção do veículo.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Reparo na via",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 179.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 179"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 179",
+      "quote": "em pista de rolamento de rodovias e vias de trânsito rápido"
+    }
+  },
+  {
+    "prompt": "Avançar o sinal vermelho do semáforo ou o de parada obrigatória, fora da exceção de livre conversão à direita sinalizada, é infração grave, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 208 classifica a conduta como infração gravíssima.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Sinal vermelho e parada obrigatória",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 208.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 208"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 208",
+      "quote": "Avançar o sinal vermelho do semáforo ou o de parada obrigatória, exceto onde houver sinalização que permita a livre conversão à direita"
+    }
+  },
+  {
+    "prompt": "Forçar passagem entre veículos que, transitando em sentidos opostos, estejam na iminência de passar um pelo outro ao realizar operação de ultrapassagem é infração gravíssima punida com multa multiplicada por dez e suspensão do direito de dirigir.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 191 prevê multa (dez vezes) e suspensão do direito de dirigir.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Forçar passagem",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 191.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 191"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 191",
+      "quote": "Forçar passagem entre veículos que, transitando em sentidos opostos, estejam na iminência de passar um pelo outro ao realizar operação de ultrapassagem"
+    }
+  },
+  {
+    "prompt": "Ultrapassar outro veículo pelo acostamento é infração gravíssima punida com multa multiplicada por cinco.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 202 prevê infração gravíssima e multa (cinco vezes).",
+    "subject": "Legislação de Trânsito",
+    "topic": "Ultrapassagem pelo acostamento",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 202.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-15: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 202"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 202",
+      "quote": "Ultrapassar outro veículo: I - pelo acostamento"
+    }
+  }
+]

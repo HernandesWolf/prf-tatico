@@ -1,0 +1,1082 @@
+[
+  {
+    "prompt": "O TCP é um protocolo orientado à conexão que confirma o recebimento dos dados e retransmite segmentos perdidos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o TCP estabelece conexão, numera os segmentos, aguarda confirmações (ACK) e retransmite o que se perde, entregando os dados em ordem à aplicação. Método de verificação: conceito canônico do TCP (RFC 9293) — confiabilidade e ordenação são suas propriedades definidoras.",
+    "subject": "Informática",
+    "topic": "Redes",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Redes"
+    ]
+  },
+  {
+    "prompt": "Na assinatura digital, o signatário gera a assinatura usando sua chave pública, e qualquer pessoa a verifica com a chave privada dele.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: é o inverso — assina-se com a chave privada do signatário e verifica-se com a chave pública correspondente. Método de verificação: conceito canônico de assinatura digital assimétrica, em que só o detentor da chave privada pode assinar.",
+    "subject": "Informática",
+    "topic": "Segurança",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Segurança"
+    ]
+  },
+  {
+    "prompt": "A máscara de sub-rede correspondente ao prefixo /24 é 255.255.0.0.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: /24 significa 24 bits de rede em 1, ou seja, três octetos cheios: 255.255.255.0; 255.255.0.0 corresponde a /16. Método de verificação: resolução independente — converter 24 bits '1' seguidos de 8 bits '0' em octetos decimais.",
+    "subject": "Informática",
+    "topic": "Redes",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Redes"
+    ]
+  },
+  {
+    "prompt": "Na virtualização, um hypervisor permite executar várias máquinas virtuais isoladas sobre o mesmo hardware físico.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o hypervisor gerencia e isola as máquinas virtuais, repartindo CPU, memória e dispositivos do hospedeiro. Método de verificação: conceito canônico de virtualização e do papel do hypervisor.",
+    "subject": "Informática",
+    "topic": "Nuvem",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Nuvem"
+    ]
+  },
+  {
+    "prompt": "No Excel em português, a fórmula =SE(A1>=7;\"Aprovado\";\"Reprovado\") exibe 'Aprovado' quando o valor de A1 é maior ou igual a 7.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a função SE testa a condição e retorna o segundo argumento se verdadeira e o terceiro se falsa. Método de verificação: resolução independente da sintaxe SE(condição; valor_se_verdadeiro; valor_se_falso) documentada.",
+    "subject": "Informática",
+    "topic": "Planilhas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Planilhas"
+    ]
+  },
+  {
+    "prompt": "O POP3 sincroniza pastas e o estado de leitura das mensagens entre dispositivos da mesma forma que o IMAP.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o POP3 foi concebido para baixar as mensagens para o cliente local, sem sincronização de pastas nem de estado de leitura entre dispositivos; essa é a função do IMAP. Método de verificação: comparação dos conceitos canônicos POP3 (RFC 1939) e IMAP (RFC 9051).",
+    "subject": "Informática",
+    "topic": "Redes",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Redes"
+    ]
+  },
+  {
+    "prompt": "Uma senha longa, única para cada serviço e combinando diferentes tipos de caracteres é mais resistente a ataques de força bruta do que uma senha curta e reutilizada.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: comprimento e variedade aumentam o espaço de busca, e a unicidade impede que o vazamento de um serviço comprometa os demais. Método de verificação: cálculo conceitual do espaço de combinações — cada caractere adicional multiplica as tentativas necessárias.",
+    "subject": "Informática",
+    "topic": "Segurança",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Segurança"
+    ]
+  },
+  {
+    "prompt": "No Windows e em editores de texto usuais, o atalho Ctrl+Z refaz a última ação desfeita.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Ctrl+Z desfaz a última ação; refazer é função de Ctrl+Y nos aplicativos usuais. Método de verificação: função documentada dos atalhos de desfazer/refazer.",
+    "subject": "Informática",
+    "topic": "Sistemas operacionais",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Sistemas operacionais"
+    ]
+  },
+  {
+    "prompt": "O UDP garante a entrega de todos os datagramas na mesma ordem em que foram enviados.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o UDP é não orientado à conexão e não garante entrega nem ordem; quem precisar dessas garantias deve implementá-las na aplicação. Método de verificação: conceito canônico do UDP (RFC 768) — serviço de datagramas sem confirmação, em contraste direto com o TCP.",
+    "subject": "Informática",
+    "topic": "Redes",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Redes"
+    ]
+  },
+  {
+    "prompt": "Um trojan (cavalo de Troia) apresenta-se disfarçado de programa legítimo ou útil para induzir o usuário a executá-lo, carregando funções maliciosas ocultas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o disfarce de software legítimo é a característica definidora do trojan. Método de verificação: conceito canônico de cavalo de Troia em segurança da informação.",
+    "subject": "Informática",
+    "topic": "Segurança",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Segurança"
+    ]
+  },
+  {
+    "prompt": "O cache do navegador armazena cópias de recursos de páginas já visitadas para acelerar carregamentos posteriores.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: imagens, scripts e outros recursos em cache podem ser reutilizados sem novo download completo. Método de verificação: conceito canônico de cache HTTP/navegador — reuso local de respostas armazenadas.",
+    "subject": "Informática",
+    "topic": "Navegadores",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Navegadores"
+    ]
+  },
+  {
+    "prompt": "O FTP transfere arquivos usando exclusivamente o protocolo UDP, sem qualquer conexão TCP.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o FTP opera sobre TCP, com conexão de controle (porta 21) e conexão de dados (porta 20 no modo ativo). Método de verificação: portas padrão registradas na IANA e conceito canônico do FTP (RFC 959).",
+    "subject": "Informática",
+    "topic": "Redes",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Redes"
+    ]
+  },
+  {
+    "prompt": "A memória cache é um armazenamento permanente, de maior capacidade que a memória RAM, onde ficam os arquivos do usuário.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o cache é uma memória pequena, muito rápida e volátil, entre a CPU e a RAM; não é permanente nem guarda arquivos do usuário. Método de verificação: hierarquia canônica de memória — cache menor e mais rápido que a RAM, ambos voláteis.",
+    "subject": "Informática",
+    "topic": "Hardware",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Hardware"
+    ]
+  },
+  {
+    "prompt": "A Internet das Coisas (IoT) refere-se exclusivamente a computadores pessoais conectados à Internet.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a IoT abrange objetos e dispositivos com sensores e conectividade — eletrodomésticos, veículos, equipamentos industriais — e não apenas computadores pessoais. Método de verificação: conceito canônico de IoT — rede de objetos físicos conectados que coletam e trocam dados.",
+    "subject": "Informática",
+    "topic": "Dados",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Dados"
+    ]
+  },
+  {
+    "prompt": "O padrão IEEE 802.11 define as redes Ethernet cabeadas, com cabos de par trançado.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o IEEE 802.11 define as redes locais sem fio (Wi-Fi); as redes Ethernet cabeadas são definidas pelo IEEE 802.3. Método de verificação: identificação canônica dos padrões IEEE — 802.11 sem fio, 802.3 Ethernet.",
+    "subject": "Informática",
+    "topic": "Redes",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Redes"
+    ]
+  },
+  {
+    "prompt": "Um processador com clock de 3 GHz executa 3 milhões de ciclos por segundo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: 3 GHz correspondem a 3 bilhões de ciclos por segundo, pois 1 GHz = 10⁹ Hz. Método de verificação: cálculo independente — giga equivale a 10⁹, logo 3 × 10⁹ ciclos por segundo.",
+    "subject": "Informática",
+    "topic": "Hardware",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Hardware"
+    ]
+  },
+  {
+    "prompt": "Um backup diferencial copia os dados alterados desde o último backup completo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o diferencial acumula tudo o que mudou desde o último backup completo, diferindo do incremental, que parte do último backup de qualquer tipo. Método de verificação: definições canônicas dos tipos de backup — completo, diferencial e incremental.",
+    "subject": "Informática",
+    "topic": "Backup",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Backup"
+    ]
+  },
+  {
+    "prompt": "No Excel em português, a função PROCV procura o valor na última coluna do intervalo e retorna um valor de uma coluna à esquerda dela.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o PROCV procura na primeira coluna do intervalo e retorna um valor de uma coluna à direita, indicada pelo número da coluna. Método de verificação: sintaxe documentada do PROCV — busca vertical na primeira coluna, retorno à direita.",
+    "subject": "Informática",
+    "topic": "Planilhas",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Planilhas"
+    ]
+  },
+  {
+    "prompt": "Um endereço IPv6 possui 128 bits e é usualmente representado em grupos de algarismos hexadecimais separados por dois-pontos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o IPv6 usa endereços de 128 bits, escritos como oito grupos de 16 bits em hexadecimal separados por ':'. Método de verificação: cálculo independente — 8 grupos × 16 bits = 128 bits, conforme a especificação do IPv6 (RFC 8200).",
+    "subject": "Informática",
+    "topic": "Redes",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Redes"
+    ]
+  },
+  {
+    "prompt": "Na CPU, a unidade lógica e aritmética (ULA) executa operações aritméticas e lógicas, enquanto a unidade de controle coordena a execução das instruções.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: ULA e unidade de controle são os componentes clássicos do processador, com essas funções respectivas. Método de verificação: arquitetura canônica de von Neumann — ULA calcula, unidade de controle sequencia e comanda.",
+    "subject": "Informática",
+    "topic": "Hardware",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Hardware"
+    ]
+  },
+  {
+    "prompt": "No Excel em português, a fórmula =MÉDIA(A1:A3) retorna a média aritmética dos valores das células A1, A2 e A3.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: MÉDIA soma os valores do intervalo e divide pela quantidade de valores numéricos. Método de verificação: resolução independente — (A1+A2+A3)/3 para valores numéricos, conforme a função documentada.",
+    "subject": "Informática",
+    "topic": "Planilhas",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Planilhas"
+    ]
+  },
+  {
+    "prompt": "Um certificado digital, emitido por uma autoridade certificadora, associa uma chave pública à identidade de seu titular; no Brasil, a ICP-Brasil é a infraestrutura oficial de certificação.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o certificado vincula chave pública e titular sob a assinatura da autoridade certificadora, e a ICP-Brasil é a cadeia oficial brasileira. Método de verificação: conceito canônico de PKI/certificação digital e identificação da ICP-Brasil como infraestrutura nacional.",
+    "subject": "Informática",
+    "topic": "Segurança",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Segurança"
+    ]
+  },
+  {
+    "prompt": "Em SQL, a consulta SELECT nome FROM alunos WHERE nota >= 7 retorna os nomes dos alunos cuja nota é maior ou igual a 7.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: SELECT escolhe a coluna, FROM indica a tabela e WHERE filtra as linhas pela condição. Método de verificação: resolução independente da sintaxe básica SELECT/FROM/WHERE do SQL.",
+    "subject": "Informática",
+    "topic": "Dados",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Dados"
+    ]
+  },
+  {
+    "prompt": "O IMAP permite acessar as mensagens mantidas no servidor de e-mail, sincronizando pastas e o estado de leitura entre diferentes dispositivos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: no IMAP as mensagens permanecem no servidor e pastas/flags são sincronizados entre os clientes. Método de verificação: conceito canônico do IMAP (RFC 9051), definido justamente para acesso e sincronização no servidor.",
+    "subject": "Informática",
+    "topic": "Redes",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Redes"
+    ]
+  },
+  {
+    "prompt": "No modelo IaaS de computação em nuvem, o usuário não administra sistema operacional nem middleware, pois recebe apenas a aplicação pronta para uso.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: no IaaS o provedor entrega a infraestrutura e o usuário administra sistema operacional e middleware; receber a aplicação pronta caracteriza o SaaS. Método de verificação: modelo canônico de responsabilidades IaaS/PaaS/SaaS (definições do NIST).",
+    "subject": "Informática",
+    "topic": "Nuvem",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Nuvem"
+    ]
+  },
+  {
+    "prompt": "Pela regra 3-2-1 de backup, devem existir 3 cópias dos dados, todas armazenadas no mesmo dispositivo, para facilitar a restauração.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a regra 3-2-1 prevê 3 cópias, em 2 mídias ou dispositivos distintos, com 1 cópia fora do local principal; concentrar tudo no mesmo dispositivo viola a regra. Método de verificação: enunciado canônico da regra 3-2-1 de backup.",
+    "subject": "Informática",
+    "topic": "Backup",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Backup"
+    ]
+  },
+  {
+    "prompt": "No Excel, a referência $A$1 é absoluta: ao copiar a fórmula para outra célula, tanto a coluna quanto a linha permanecem fixas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o cifrão antes da coluna e da linha fixa ambas as coordenadas na cópia da fórmula. Método de verificação: regra documentada de referências relativas, mistas e absolutas em planilhas.",
+    "subject": "Informática",
+    "topic": "Planilhas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Planilhas"
+    ]
+  },
+  {
+    "prompt": "No HTTP, o método GET é usado para solicitar um recurso ao servidor, enquanto o método POST é usado para submeter dados para processamento.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: GET recupera a representação de um recurso e POST envia dados no corpo da requisição para serem processados pelo servidor. Método de verificação: semântica documentada dos métodos HTTP (RFC 9110).",
+    "subject": "Informática",
+    "topic": "Redes",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Redes"
+    ]
+  },
+  {
+    "prompt": "O UEFI é um firmware de inicialização que sucedeu o BIOS e pode oferecer o recurso Secure Boot, que verifica a assinatura do carregador do sistema operacional.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o UEFI inicializa o hardware e carrega o sistema, e o Secure Boot valida assinaturas digitais antes da execução do boot. Método de verificação: conceito canônico da especificação UEFI e de seu mecanismo Secure Boot.",
+    "subject": "Informática",
+    "topic": "Hardware",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Hardware"
+    ]
+  },
+  {
+    "prompt": "Uma função hash criptográfica é unidirecional: a partir do resumo gerado, não se recupera o dado original, e o resumo serve para verificar a integridade do dado.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o hash produz um resumo de tamanho fixo de forma irreversível; recalcular e comparar o resumo detecta alterações no dado. Método de verificação: conceito canônico de função hash criptográfica — unidirecionalidade e resistência a colisões, sem chave de decifração.",
+    "subject": "Informática",
+    "topic": "Segurança",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Segurança"
+    ]
+  },
+  {
+    "prompt": "No Excel em português, a fórmula =CONT.SE(A1:A10;\">5\") soma os valores do intervalo que são maiores que 5.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: CONT.SE conta quantas células atendem ao critério, sem somar valores; somar com critério é função de SOMASE. Método de verificação: função documentada do CONT.SE — contagem condicional, não soma.",
+    "subject": "Informática",
+    "topic": "Planilhas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Planilhas"
+    ]
+  },
+  {
+    "prompt": "A engenharia social é um ataque exclusivamente técnico, que explora falhas de software sem qualquer manipulação de pessoas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: engenharia social explora justamente o fator humano, manipulando pessoas para obter informações ou acessos. Método de verificação: conceito canônico — manipulação psicológica é o elemento central, não a falha técnica.",
+    "subject": "Informática",
+    "topic": "Segurança",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Segurança"
+    ]
+  },
+  {
+    "prompt": "O histórico do navegador é a lista de páginas que o usuário salva manualmente para revisitar, enquanto os favoritos registram automaticamente todos os sites acessados.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: está invertido — o histórico registra automaticamente as páginas visitadas e os favoritos são salvos manualmente pelo usuário. Método de verificação: funções documentadas de histórico e favoritos nos navegadores.",
+    "subject": "Informática",
+    "topic": "Navegadores",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Navegadores"
+    ]
+  },
+  {
+    "prompt": "Uma VPN pode criar um túnel criptografado sobre uma rede pública, como a Internet, para tráfego privado entre o usuário e uma rede remota.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a rede privada virtual encapsula e, nas implementações usuais, criptografa o tráfego que atravessa a rede pública. Método de verificação: conceito canônico de VPN — tunelamento com criptografia sobre infraestrutura pública.",
+    "subject": "Informática",
+    "topic": "Redes",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Redes"
+    ]
+  },
+  {
+    "prompt": "No modelo PaaS, o provedor oferece uma plataforma para desenvolver e implantar aplicações sem que o usuário precise gerenciar os servidores e a infraestrutura subjacentes.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o PaaS abstrai servidores, sistema operacional e runtime, deixando ao usuário o código e os dados da aplicação. Método de verificação: modelo canônico de responsabilidades IaaS/PaaS/SaaS (definições do NIST).",
+    "subject": "Informática",
+    "topic": "Nuvem",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Nuvem"
+    ]
+  },
+  {
+    "prompt": "Na autenticação, a impressão digital é um fator do tipo 'algo que o usuário sabe', como a senha.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a biometria é fator do tipo 'algo que o usuário é' (característica física); 'algo que sabe' corresponde a senhas e PINs. Método de verificação: classificação canônica dos fatores de autenticação — saber, ter e ser.",
+    "subject": "Informática",
+    "topic": "Segurança",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Segurança"
+    ]
+  },
+  {
+    "prompt": "Cookies são programas executáveis que os sites instalam no computador para rodar em segundo plano sem o conhecimento do usuário.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: cookies são pequenos arquivos de dados que o navegador armazena a pedido do site, por exemplo para manter sessões e preferências; não são programas executáveis. Método de verificação: conceito canônico de cookie HTTP — dado armazenado pelo navegador e reenviado ao site.",
+    "subject": "Informática",
+    "topic": "Navegadores",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Navegadores"
+    ]
+  },
+  {
+    "prompt": "Um keylogger é um código malicioso que criptografa os arquivos da vítima e exige pagamento para liberá-los.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: keylogger registra as teclas digitadas pela vítima (categoria de spyware); criptografar arquivos e exigir resgate é o comportamento do ransomware. Método de verificação: definições canônicas das categorias de malware — registro de teclas versus sequestro de dados.",
+    "subject": "Informática",
+    "topic": "Segurança",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Segurança"
+    ]
+  },
+  {
+    "prompt": "No Windows, os atalhos Ctrl+C e Ctrl+V servem, respectivamente, para copiar e colar o item selecionado.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Ctrl+C copia e Ctrl+V cola, atalhos estáveis do Windows e de seus aplicativos. Método de verificação: função documentada dos atalhos de teclado do Windows.",
+    "subject": "Informática",
+    "topic": "Sistemas operacionais",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Sistemas operacionais"
+    ]
+  },
+  {
+    "prompt": "O NTFS é o sistema de arquivos padrão das distribuições Linux, enquanto o ext4 é o sistema de arquivos padrão do Windows.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: está invertido — NTFS é o sistema de arquivos padrão do Windows e ext4 é amplamente usado como padrão em distribuições Linux. Método de verificação: identificação canônica dos sistemas de arquivos de cada sistema operacional.",
+    "subject": "Informática",
+    "topic": "Sistemas operacionais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Verificação conceitual pelo método registrado na explicação e segunda correção cega independente em 2026-12-15. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Sistemas operacionais"
+    ]
+  }
+]
