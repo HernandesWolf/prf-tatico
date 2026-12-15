@@ -1,0 +1,2312 @@
+[
+  {
+    "prompt": "Segundo a Lei de Drogas, em caso de reincidência, a prestação de serviços à comunidade imposta a quem porta droga para consumo pessoal pode ser aplicada pelo prazo máximo de 10 meses.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 11.343/2006, art. 28, § 4º. O enunciado reproduz o limite ampliado para o reincidente. Sem reincidência, o teto é de 5 meses.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 28, § 4º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Porte para consumo, prazo"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 28, § 4º",
+      "quote": "Em caso de reincidência, as penas previstas nos incisos II e III do caput deste artigo serão aplicadas pelo prazo máximo de 10 (dez) meses."
+    }
+  },
+  {
+    "prompt": "A imposição e a execução das penas previstas para o porte de drogas para consumo pessoal prescrevem em três anos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 11.343/2006, art. 30. O erro está no prazo. A lei fixa dois anos, e não três.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 30.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Prescrição"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 30",
+      "quote": "Prescrevem em 2 (dois) anos a imposição e a execução das penas, observado, no tocante à interrupção do prazo, o disposto nos arts. 107 e seguintes do Código Penal."
+    }
+  },
+  {
+    "prompt": "As plantações ilícitas serão imediatamente destruídas pelo delegado de polícia, desde que haja prévia autorização judicial.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 11.343/2006, art. 32, caput. O dispositivo determina a destruição imediata e não exige autorização judicial, exigência acrescentada pelo enunciado.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 32, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Destruição de plantações"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 32, caput",
+      "quote": "As plantações ilícitas serão imediatamente destruídas pelo delegado de polícia na forma do art. 50-A, que recolherá quantidade suficiente para exame pericial"
+    }
+  },
+  {
+    "prompt": "Responde pelas mesmas penas do tráfico quem consente que outrem utilize, ainda que gratuitamente, local que está sob sua vigilância para o tráfico ilícito de drogas, sem autorização legal.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 11.343/2006, art. 33, § 1º, III. A cessão consentida do local é figura equiparada ao tráfico. A vigilância basta, e a gratuidade não afasta o crime.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 33, § 1º, III.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Tráfico equiparado"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 33, § 1º, III",
+      "quote": "utiliza local ou bem de qualquer natureza de que tem a propriedade, posse, administração, guarda ou vigilância, ou consente que outrem dele se utilize, ainda que gratuitamente"
+    }
+  },
+  {
+    "prompt": "Oferecer droga a pessoa de seu relacionamento, para juntos a consumirem, configura a figura privilegiada do uso compartilhado ainda que a oferta seja habitual, desde que não haja objetivo de lucro.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 11.343/2006, art. 33, § 3º. A eventualidade é elemento do tipo. A oferta habitual não se enquadra no § 3º, ainda que sem lucro.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 33, § 3º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Uso compartilhado"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 33, § 3º",
+      "quote": "Oferecer droga, eventualmente e sem objetivo de lucro, a pessoa de seu relacionamento, para juntos a consumirem"
+    }
+  },
+  {
+    "prompt": "A redução de pena do chamado tráfico privilegiado exige que o agente seja primário, tenha bons antecedentes e não se dedique a atividades criminosas nem integre organização criminosa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 11.343/2006, art. 33, § 4º. O enunciado traz os quatro requisitos previstos, que são cumulativos.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 33, § 4º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Tráfico privilegiado"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 33, § 4º",
+      "quote": "desde que o agente seja primário, de bons antecedentes, não se dedique às atividades criminosas nem integre organização criminosa."
+    }
+  },
+  {
+    "prompt": "A posse de instrumento destinado à fabricação de drogas, sem autorização legal, somente é criminosa quando o agente o detém a título oneroso.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 11.343/2006, art. 34. A lei alcança a conduta ainda que gratuita. A onerosidade não é elemento do tipo.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 34.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Maquinário"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 34",
+      "quote": "possuir, guardar ou fornecer, ainda que gratuitamente, maquinário, aparelho, instrumento ou qualquer objeto destinado à fabricação"
+    }
+  },
+  {
+    "prompt": "A associação para o tráfico exige a união de três ou mais pessoas para a prática, reiterada ou não, dos crimes indicados no tipo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 11.343/2006, art. 35, caput. Bastam duas pessoas. O restante do enunciado está de acordo com o tipo.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 35, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Associação para o tráfico"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 35, caput",
+      "quote": "Associarem-se duas ou mais pessoas para o fim de praticar, reiteradamente ou não, qualquer dos crimes previstos nos arts. 33, caput e § 1º , e 34 desta Lei"
+    }
+  },
+  {
+    "prompt": "A pena mínima cominada ao financiamento ou custeio do tráfico de drogas é de oito anos de reclusão.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 11.343/2006, art. 36. A pena varia de 8 a 20 anos, superior à do tráfico do art. 33.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 36.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Financiamento"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 36",
+      "quote": "Pena - reclusão, de 8 (oito) a 20 (vinte) anos, e pagamento de 1.500 (mil e quinhentos) a 4.000 (quatro mil) dias-multa."
+    }
+  },
+  {
+    "prompt": "Quem colabora, como informante, com associação destinada ao tráfico de drogas responde pelo mesmo intervalo de pena de reclusão previsto para o crime de tráfico.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 11.343/2006, art. 37. O informante tem tipo próprio, punido com 2 a 6 anos.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 37.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Informante"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 37",
+      "quote": "Pena - reclusão, de 2 (dois) a 6 (seis) anos, e pagamento de 300 (trezentos) a 700 (setecentos) dias-multa."
+    }
+  },
+  {
+    "prompt": "O crime de prescrever drogas sem que delas necessite o paciente, previsto no art. 38 da Lei de Drogas, admite a modalidade culposa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 11.343/2006, art. 38, caput. O tipo é expressamente culposo.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 38, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Prescrição culposa"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 38, caput",
+      "quote": "Prescrever ou ministrar, culposamente, drogas, sem que delas necessite o paciente"
+    }
+  },
+  {
+    "prompt": "O crime de conduzir aeronave após o consumo de drogas consuma-se independentemente de a conduta expor alguém a dano potencial.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 11.343/2006, art. 39, caput. A exposição a dano potencial é elemento do tipo.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 39, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Condução sob efeito de drogas"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 39, caput",
+      "quote": "Conduzir embarcação ou aeronave após o consumo de drogas, expondo a dano potencial a incolumidade de outrem"
+    }
+  },
+  {
+    "prompt": "A prática do tráfico nas imediações de estabelecimento de ensino é causa de aumento de pena de um sexto a dois terços.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 11.343/2006, art. 40, III. O inciso III abrange imediações de estabelecimentos de ensino, e o caput prevê aumento de um sexto a dois terços.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 40, III.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Causas de aumento"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 40, III",
+      "quote": "III - a infração tiver sido cometida nas dependências ou imediações de estabelecimentos prisionais, de ensino ou hospitalares"
+    }
+  },
+  {
+    "prompt": "As penas do tráfico serão aumentadas até a metade quando o crime for praticado por integrante de milícia privada, no contexto previsto em lei.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 11.343/2006, art. 40-A, caput. A lei determina a aplicação em dobro (dispositivo incluído pela Lei nº 15.358/2026).",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 40-A, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Organização ultraviolenta e milícia"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 40-A, caput",
+      "quote": "As penas previstas nos arts. 33 a 37 desta Lei serão aplicadas em dobro se o crime tiver sido praticado por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada"
+    }
+  },
+  {
+    "prompt": "A colaboração voluntária que identifique os demais coautores e permita a recuperação total ou parcial do produto do crime autoriza, em caso de condenação, redução de pena de um terço a dois terços.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 11.343/2006, art. 41. A fração está correta. A lei prevê redução de pena, e não perdão judicial.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 41.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Colaboração"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 41",
+      "quote": "no caso de condenação, terá pena reduzida de um terço a dois terços."
+    }
+  },
+  {
+    "prompt": "Na fixação das penas, o juiz considerará a natureza e a quantidade da droga com preponderância sobre as circunstâncias do art. 59 do Código Penal.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 11.343/2006, art. 42. O enunciado reflete a preponderância legal.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 42.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Dosimetria"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 42",
+      "quote": "O juiz, na fixação das penas, considerará, com preponderância sobre o previsto no art. 59 do Código Penal, a natureza e a quantidade da substância ou do produto"
+    }
+  },
+  {
+    "prompt": "A isenção de pena em razão de dependência de drogas alcança apenas os crimes previstos na própria Lei de Drogas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 11.343/2006, art. 45, caput. A isenção vale para qualquer infração penal.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 45, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Inimputabilidade"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 45, caput",
+      "quote": "era, ao tempo da ação ou da omissão, qualquer que tenha sido a infração penal praticada, inteiramente incapaz"
+    }
+  },
+  {
+    "prompt": "Se, pelas circunstâncias legais relacionadas à dependência, o agente não possuía a plena capacidade de entendimento ou de autodeterminação, a pena pode ser reduzida de um terço a dois terços.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 11.343/2006, art. 46. A capacidade apenas reduzida gera causa de diminuição; a isenção exige incapacidade inteira.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 46.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Semi-imputabilidade"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 46",
+      "quote": "As penas podem ser reduzidas de um terço a dois terços"
+    }
+  },
+  {
+    "prompt": "Ausente a autoridade judicial, o autor da conduta de porte para consumo pessoal deverá ser detido pela autoridade policial até a apresentação ao juiz.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 11.343/2006, art. 48, § 3º. A detenção é expressamente vedada.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 48, § 3º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Procedimento do usuário"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 48, § 3º",
+      "quote": "as providências previstas no § 2º deste artigo serão tomadas de imediato pela autoridade policial, no local em que se encontrar, vedada a detenção do agente."
+    }
+  },
+  {
+    "prompt": "Para a lavratura do auto de prisão em flagrante, é indispensável que o laudo de constatação da droga seja firmado por perito oficial, não se admitindo substituto.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 11.343/2006, art. 50, § 1º. Na falta de perito oficial, pessoa idônea pode firmar o laudo.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 50, § 1º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Laudo de constatação"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 50, § 1º",
+      "quote": "firmado por perito oficial ou, na falta deste, por pessoa idônea."
+    }
+  },
+  {
+    "prompt": "Na prisão em flagrante, a destruição das drogas será executada pelo delegado de polícia competente no prazo de 15 dias, na presença do Ministério Público e da autoridade sanitária.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 11.343/2006, art. 50, § 4º. Prazo, executor e presenças conferem com o texto.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 50, § 4º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Destruição com flagrante"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 50, § 4º",
+      "quote": "A destruição das drogas será executada pelo delegado de polícia competente no prazo de 15 (quinze) dias na presença do Ministério Público e da autoridade sanitária."
+    }
+  },
+  {
+    "prompt": "A destruição das drogas apreendidas sem prisão em flagrante deve ocorrer por incineração no prazo máximo de 15 dias da apreensão.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 11.343/2006, art. 50-A. O prazo sem flagrante é de 30 dias.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 50-A.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Destruição sem flagrante"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 50-A",
+      "quote": "será feita por incineração, no prazo máximo de 30 (trinta) dias contado da data da apreensão"
+    }
+  },
+  {
+    "prompt": "O inquérito por crime da Lei de Drogas deve ser concluído em 30 dias se o indiciado estiver preso e em 90 dias se estiver solto.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 11.343/2006, art. 51, caput. Os dois prazos estão corretos; o parágrafo único permite duplicá-los.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 51, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Prazo do inquérito"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 51, caput",
+      "quote": "O inquérito policial será concluído no prazo de 30 (trinta) dias, se o indiciado estiver preso, e de 90 (noventa) dias, quando solto."
+    }
+  },
+  {
+    "prompt": "A não atuação policial sobre portadores de drogas, com a finalidade de identificar maior número de integrantes do tráfico, independe de autorização judicial, bastando a comunicação ao Ministério Público.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 11.343/2006, art. 53, caput. A medida exige autorização judicial.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 53, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Ação controlada"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 53, caput",
+      "quote": "mediante autorização judicial e ouvido o Ministério Público, os seguintes procedimentos investigatórios"
+    }
+  },
+  {
+    "prompt": "No procedimento da Lei de Drogas, o Ministério Público, ao oferecer denúncia, poderá arrolar até oito testemunhas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 11.343/2006, art. 54, III. O limite é de cinco testemunhas.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 54, III.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Número de testemunhas"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 54, III",
+      "quote": "oferecer denúncia, arrolar até 5 (cinco) testemunhas e requerer as demais provas que entender pertinentes."
+    }
+  },
+  {
+    "prompt": "Oferecida a denúncia por crime de tráfico, o juiz ordenará a notificação do acusado para oferecer defesa prévia, por escrito, em 10 dias.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 11.343/2006, art. 55, caput. O enunciado confere com o texto.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 55, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Defesa prévia"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 55, caput",
+      "quote": "o juiz ordenará a notificação do acusado para oferecer defesa prévia, por escrito, no prazo de 10 (dez) dias."
+    }
+  },
+  {
+    "prompt": "Na audiência de instrução e julgamento, a sustentação oral de cada parte terá 20 minutos, prorrogáveis por mais 10, a critério do juiz.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 11.343/2006, art. 57, caput. Os tempos e o responsável pela prorrogação estão corretos.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 57, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Debates orais"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 57, caput",
+      "quote": "pelo prazo de 20 (vinte) minutos para cada um, prorrogável por mais 10 (dez), a critério do juiz."
+    }
+  },
+  {
+    "prompt": "O juiz pode decretar de ofício, no curso do inquérito, a apreensão de bens suspeitos de serem produto de crime previsto na Lei de Drogas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 11.343/2006, art. 60, caput. O dispositivo exige requerimento ou representação.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 60, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Medidas assecuratórias"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 60, caput",
+      "quote": "O juiz, a requerimento do Ministério Público ou do assistente de acusação, ou mediante representação da autoridade de polícia judiciária, poderá decretar"
+    }
+  },
+  {
+    "prompt": "Comprovado o interesse público, a polícia rodoviária poderá usar veículo apreendido por tráfico, mediante autorização judicial, ouvido o Ministério Público e garantida a prévia avaliação do bem.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 11.343/2006, art. 62, caput. A polícia rodoviária está expressamente incluída.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 62, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Uso de bens apreendidos"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 62, caput",
+      "quote": "os órgãos de polícia judiciária, militar e rodoviária poderão deles fazer uso, sob sua responsabilidade e com o objetivo de sua conservação, mediante autorização judicial"
+    }
+  },
+  {
+    "prompt": "A internação involuntária de dependente de drogas pode ser requerida, na absoluta falta de familiar ou responsável legal, por servidor da área de segurança pública.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 11.343/2006, art. 23-A, § 3º, II. Servidores da segurança pública são expressamente excluídos.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 23-A, § 3º, II.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Internação involuntária"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 23-A, § 3º, II",
+      "quote": "com exceção de servidores da área de segurança pública, que constate a existência de motivos que justifiquem a medida."
+    }
+  },
+  {
+    "prompt": "O Plano Individual de Atendimento do usuário de drogas será elaborado em até 30 dias da data de ingresso no atendimento.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 11.343/2006, art. 23-B, § 6º. Prazo e termo inicial estão corretos.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 23-B, § 6º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Plano de atendimento"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 23-B, § 6º",
+      "quote": "O PIA será elaborado no prazo de até 30 (trinta) dias da data do ingresso no atendimento."
+    }
+  },
+  {
+    "prompt": "O acolhimento em comunidade terapêutica acolhedora admite o isolamento físico do dependente, desde que prescrito em avaliação médica.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 11.343/2006, art. 26-A, VI. O isolamento físico é vedado, sem exceção no dispositivo.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Drogas",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 11.343/2006, art. 26-A, VI.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Drogas",
+      "Comunidade terapêutica"
+    ],
+    "law_ref": {
+      "law": "lei11343",
+      "article": "art. 26-A, VI",
+      "quote": "vedação de isolamento físico do usuário ou dependente de drogas."
+    }
+  },
+  {
+    "prompt": "O Sinarm, instituído no âmbito da Polícia Federal, tem circunscrição em todo o território nacional.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 10.826/2003, art. 1º. O enunciado confere com o texto.",
+    "subject": "Legislação Especial",
+    "topic": "Estatuto do Desarmamento",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 10.826/2003, art. 1º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatuto do Desarmamento",
+      "Sinarm"
+    ],
+    "law_ref": {
+      "law": "lei10826",
+      "article": "art. 1º",
+      "quote": "O Sistema Nacional de Armas – Sinarm, instituído no Ministério da Justiça, no âmbito da Polícia Federal, tem circunscrição em todo o território nacional."
+    }
+  },
+  {
+    "prompt": "As armas de fogo de uso restrito devem ser registradas na Polícia Federal.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 10.826/2003, art. 3º, parágrafo único. A competência é do Comando do Exército.",
+    "subject": "Legislação Especial",
+    "topic": "Estatuto do Desarmamento",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 10.826/2003, art. 3º, parágrafo único.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatuto do Desarmamento",
+      "Registro de uso restrito"
+    ],
+    "law_ref": {
+      "law": "lei10826",
+      "article": "art. 3º, parágrafo único",
+      "quote": "As armas de fogo de uso restrito serão registradas no Comando do Exército, na forma do regulamento desta Lei."
+    }
+  },
+  {
+    "prompt": "A autorização de compra de arma de fogo de uso permitido deve ser concedida, ou recusada com fundamentação, no prazo de 30 dias corridos contados do requerimento.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 10.826/2003, art. 4º, § 6º. O prazo é contado em dias úteis.",
+    "subject": "Legislação Especial",
+    "topic": "Estatuto do Desarmamento",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 10.826/2003, art. 4º, § 6º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatuto do Desarmamento",
+      "Autorização de compra, prazo"
+    ],
+    "law_ref": {
+      "law": "lei10826",
+      "article": "art. 4º, § 6º",
+      "quote": "no prazo de 30 (trinta) dias úteis, a contar da data do requerimento do interessado."
+    }
+  },
+  {
+    "prompt": "A autorização de compra de arma de fogo, expedida em nome do requerente e para a arma indicada, é intransferível.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 10.826/2003, art. 4º, § 1º. A autorização é expedida pelo Sinarm e não pode ser transferida.",
+    "subject": "Legislação Especial",
+    "topic": "Estatuto do Desarmamento",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 10.826/2003, art. 4º, § 1º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatuto do Desarmamento",
+      "Autorização de compra"
+    ],
+    "law_ref": {
+      "law": "lei10826",
+      "article": "art. 4º, § 1º",
+      "quote": "em nome do requerente e para a arma indicada, sendo intransferível esta autorização."
+    }
+  },
+  {
+    "prompt": "Para o residente em área rural, considera-se residência, para fins de posse de arma registrada, toda a extensão do respectivo imóvel rural.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 10.826/2003, art. 5º, § 5º. O conceito não se limita à casa-sede.",
+    "subject": "Legislação Especial",
+    "topic": "Estatuto do Desarmamento",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 10.826/2003, art. 5º, § 5º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatuto do Desarmamento",
+      "Posse rural"
+    ],
+    "law_ref": {
+      "law": "lei10826",
+      "article": "art. 5º, § 5º",
+      "quote": "considera-se residência ou domicílio toda a extensão do respectivo imóvel rural."
+    }
+  },
+  {
+    "prompt": "Os requisitos para a renovação do Certificado de Registro de Arma de Fogo devem ser comprovados em período não inferior a cinco anos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 10.826/2003, art. 5º, § 2º. O período mínimo previsto na lei é de três anos.",
+    "subject": "Legislação Especial",
+    "topic": "Estatuto do Desarmamento",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 10.826/2003, art. 5º, § 2º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatuto do Desarmamento",
+      "Renovação do registro"
+    ],
+    "law_ref": {
+      "law": "lei10826",
+      "article": "art. 5º, § 2º",
+      "quote": "deverão ser comprovados periodicamente, em período não inferior a 3 (três) anos"
+    }
+  },
+  {
+    "prompt": "A autorização para o porte de arma das guardas municipais está condicionada, entre outros requisitos, à existência de mecanismos de fiscalização e de controle interno.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 10.826/2003, art. 6º, § 3º. A exigência é expressa.",
+    "subject": "Legislação Especial",
+    "topic": "Estatuto do Desarmamento",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 10.826/2003, art. 6º, § 3º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatuto do Desarmamento",
+      "Porte de guardas municipais"
+    ],
+    "law_ref": {
+      "law": "lei10826",
+      "article": "art. 6º, § 3º",
+      "quote": "à existência de mecanismos de fiscalização e de controle interno, nas condições estabelecidas no regulamento desta Lei"
+    }
+  },
+  {
+    "prompt": "O porte de arma na categoria caçador para subsistência pode ser concedido a residente em área rural com 22 anos de idade que comprove os demais requisitos legais.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 10.826/2003, art. 6º, § 5º. A lei exige mais de 25 anos.",
+    "subject": "Legislação Especial",
+    "topic": "Estatuto do Desarmamento",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 10.826/2003, art. 6º, § 5º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatuto do Desarmamento",
+      "Caçador para subsistência"
+    ],
+    "law_ref": {
+      "law": "lei10826",
+      "article": "art. 6º, § 5º",
+      "quote": "Aos residentes em áreas rurais, maiores de 25 (vinte e cinco) anos que comprovem depender do emprego de arma de fogo"
+    }
+  },
+  {
+    "prompt": "A empresa de segurança privada deve comunicar à Polícia Federal o extravio de arma sob sua guarda nas primeiras 48 horas depois de ocorrido o fato.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 10.826/2003, art. 7º, § 1º. O prazo é de 24 horas.",
+    "subject": "Legislação Especial",
+    "topic": "Estatuto do Desarmamento",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 10.826/2003, art. 7º, § 1º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatuto do Desarmamento",
+      "Comunicação de extravio"
+    ],
+    "law_ref": {
+      "law": "lei10826",
+      "article": "art. 7º, § 1º",
+      "quote": "nas primeiras 24 (vinte e quatro) horas depois de ocorrido o fato."
+    }
+  },
+  {
+    "prompt": "Compete ao Ministério da Justiça autorizar o porte de arma para os responsáveis pela segurança de cidadãos estrangeiros em visita ao Brasil.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 10.826/2003, art. 9º. A competência indicada está correta.",
+    "subject": "Legislação Especial",
+    "topic": "Estatuto do Desarmamento",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 10.826/2003, art. 9º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatuto do Desarmamento",
+      "Competência"
+    ],
+    "law_ref": {
+      "law": "lei10826",
+      "article": "art. 9º",
+      "quote": "Compete ao Ministério da Justiça a autorização do porte de arma para os responsáveis pela segurança de cidadãos estrangeiros em visita ou sediados no Brasil"
+    }
+  },
+  {
+    "prompt": "A autorização de porte de arma de uso permitido perde automaticamente a eficácia se o portador for abordado em estado de embriaguez.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 10.826/2003, art. 10, § 2º. A abordagem já basta, e a perda é automática.",
+    "subject": "Legislação Especial",
+    "topic": "Estatuto do Desarmamento",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 10.826/2003, art. 10, § 2º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatuto do Desarmamento",
+      "Perda do porte"
+    ],
+    "law_ref": {
+      "law": "lei10826",
+      "article": "art. 10, § 2º",
+      "quote": "perderá automaticamente sua eficácia caso o portador dela seja detido ou abordado em estado de embriaguez"
+    }
+  },
+  {
+    "prompt": "Configura o crime de posse irregular de arma de fogo de uso permitido, previsto no art. 12 do Estatuto do Desarmamento, mantê-la, em desacordo com a lei, no local de trabalho, ainda que o agente seja mero empregado do estabelecimento.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 10.826/2003, art. 12. No local de trabalho, o art. 12 exige que o agente seja titular ou responsável legal.",
+    "subject": "Legislação Especial",
+    "topic": "Estatuto do Desarmamento",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 10.826/2003, art. 12.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatuto do Desarmamento",
+      "Posse irregular"
+    ],
+    "law_ref": {
+      "law": "lei10826",
+      "article": "art. 12",
+      "quote": "no seu local de trabalho, desde que seja o titular ou o responsável legal do estabelecimento ou empresa"
+    }
+  },
+  {
+    "prompt": "O crime de omissão de cautela abrange deixar de impedir, pela falta das cautelas necessárias, que menor de 18 anos se apodere de arma de fogo que esteja sob a posse do agente.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 10.826/2003, art. 13, caput. A idade e a conduta omissiva conferem com o tipo.",
+    "subject": "Legislação Especial",
+    "topic": "Estatuto do Desarmamento",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 10.826/2003, art. 13, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatuto do Desarmamento",
+      "Omissão de cautela"
+    ],
+    "law_ref": {
+      "law": "lei10826",
+      "article": "art. 13, caput",
+      "quote": "Deixar de observar as cautelas necessárias para impedir que menor de 18 (dezoito) anos ou pessoa portadora de deficiência mental se apodere de arma de fogo"
+    }
+  },
+  {
+    "prompt": "Emprestar gratuitamente munição de uso permitido, sem autorização e em desacordo com determinação legal, é conduta atípica por ausência de finalidade lucrativa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 10.826/2003, art. 14, caput. Emprestar é núcleo do tipo e abrange munição; o lucro não é exigido.",
+    "subject": "Legislação Especial",
+    "topic": "Estatuto do Desarmamento",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 10.826/2003, art. 14, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatuto do Desarmamento",
+      "Porte ilegal"
+    ],
+    "law_ref": {
+      "law": "lei10826",
+      "article": "art. 14, caput",
+      "quote": "transportar, ceder, ainda que gratuitamente, emprestar, remeter, empregar, manter sob guarda ou ocultar arma de fogo, acessório ou munição, de uso permitido"
+    }
+  },
+  {
+    "prompt": "O crime de disparo de arma de fogo é subsidiário, pois não se configura pelo art. 15 quando a conduta tem como finalidade a prática de outro crime.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 10.826/2003, art. 15, caput. A ressalva expressa confere natureza subsidiária ao tipo.",
+    "subject": "Legislação Especial",
+    "topic": "Estatuto do Desarmamento",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 10.826/2003, art. 15, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatuto do Desarmamento",
+      "Disparo de arma"
+    ],
+    "law_ref": {
+      "law": "lei10826",
+      "article": "art. 15, caput",
+      "quote": "desde que essa conduta não tenha como finalidade a prática de outro crime"
+    }
+  },
+  {
+    "prompt": "Portar arma de fogo com numeração raspada configura figura equiparada à do art. 16 do Estatuto do Desarmamento.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 10.826/2003, art. 16, § 1º, IV. O porte nessas condições incorre nas penas do art. 16.",
+    "subject": "Legislação Especial",
+    "topic": "Estatuto do Desarmamento",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 10.826/2003, art. 16, § 1º, IV.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatuto do Desarmamento",
+      "Numeração raspada"
+    ],
+    "law_ref": {
+      "law": "lei10826",
+      "article": "art. 16, § 1º, IV",
+      "quote": "portar, possuir, adquirir, transportar ou fornecer arma de fogo com numeração, marca ou qualquer outro sinal de identificação raspado, suprimido ou adulterado"
+    }
+  },
+  {
+    "prompt": "Quando as condutas do art. 16 envolverem arma de fogo de uso proibido, a pena será de reclusão de 3 a 6 anos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 10.826/2003, art. 16, § 2º. A faixa de 3 a 6 anos é a do uso restrito.",
+    "subject": "Legislação Especial",
+    "topic": "Estatuto do Desarmamento",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 10.826/2003, art. 16, § 2º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatuto do Desarmamento",
+      "Uso proibido"
+    ],
+    "law_ref": {
+      "law": "lei10826",
+      "article": "art. 16, § 2º",
+      "quote": "envolverem arma de fogo de uso proibido, a pena é de reclusão, de 4 (quatro) a 12 (doze) anos."
+    }
+  },
+  {
+    "prompt": "Para o crime de comércio ilegal de arma de fogo, a fabricação clandestina exercida em residência não se equipara a atividade comercial ou industrial.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 10.826/2003, art. 17, § 1º. A lei equipara expressamente a atividade exercida em residência.",
+    "subject": "Legislação Especial",
+    "topic": "Estatuto do Desarmamento",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 10.826/2003, art. 17, § 1º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatuto do Desarmamento",
+      "Comércio ilegal"
+    ],
+    "law_ref": {
+      "law": "lei10826",
+      "article": "art. 17, § 1º",
+      "quote": "qualquer forma de prestação de serviços, fabricação ou comércio irregular ou clandestino, inclusive o exercido em residência."
+    }
+  },
+  {
+    "prompt": "A pena do tráfico internacional de arma de fogo é de reclusão de 8 a 16 anos, e multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 10.826/2003, art. 18, caput. A faixa corresponde à redação dada pela Lei nº 13.964/2019.",
+    "subject": "Legislação Especial",
+    "topic": "Estatuto do Desarmamento",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 10.826/2003, art. 18, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatuto do Desarmamento",
+      "Tráfico internacional"
+    ],
+    "law_ref": {
+      "law": "lei10826",
+      "article": "art. 18, caput",
+      "quote": "Pena - reclusão, de 8 (oito) a 16 (dezesseis) anos, e multa."
+    }
+  },
+  {
+    "prompt": "No comércio ilegal e no tráfico internacional, a pena é aumentada de dois terços se a arma for de uso proibido ou restrito.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 10.826/2003, art. 19. O aumento é de metade.",
+    "subject": "Legislação Especial",
+    "topic": "Estatuto do Desarmamento",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 10.826/2003, art. 19.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatuto do Desarmamento",
+      "Aumento por tipo de arma"
+    ],
+    "law_ref": {
+      "law": "lei10826",
+      "article": "art. 19",
+      "quote": "a pena é aumentada da metade se a arma de fogo, acessório ou munição forem de uso proibido ou restrito."
+    }
+  },
+  {
+    "prompt": "A reincidência específica em crimes dessa natureza aumenta da metade a pena do porte ilegal de arma de fogo de uso permitido.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 10.826/2003, art. 20, II. O art. 14 está no rol do caput do art. 20, e a fração é de metade.",
+    "subject": "Legislação Especial",
+    "topic": "Estatuto do Desarmamento",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 10.826/2003, art. 20, II.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatuto do Desarmamento",
+      "Reincidência específica"
+    ],
+    "law_ref": {
+      "law": "lei10826",
+      "article": "art. 20, II",
+      "quote": "II - o agente for reincidente específico em crimes dessa natureza."
+    }
+  },
+  {
+    "prompt": "A pena da posse irregular de arma de uso permitido é aumentada de metade quando o artefato é utilizado para assegurar o sucesso do comércio de drogas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 10.826/2003, art. 21-A. O art. 21-A prevê aumento de dois terços nos arts. 12, 14 e 16.",
+    "subject": "Legislação Especial",
+    "topic": "Estatuto do Desarmamento",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 10.826/2003, art. 21-A.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatuto do Desarmamento",
+      "Arma e tráfico"
+    ],
+    "law_ref": {
+      "law": "lei10826",
+      "article": "art. 21-A",
+      "quote": "a pena é aumentada de 2/3 (dois terços) se o crime for praticado em concurso com crime previsto na Lei nº 11.343, de 23 de agosto de 2006"
+    }
+  },
+  {
+    "prompt": "As armas apreendidas que não mais interessem à persecução penal serão encaminhadas pelo juiz ao Comando do Exército em até 48 horas, para destruição ou doação.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 10.826/2003, art. 25, caput. Autoridade, destino e prazo estão corretos.",
+    "subject": "Legislação Especial",
+    "topic": "Estatuto do Desarmamento",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 10.826/2003, art. 25, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatuto do Desarmamento",
+      "Armas apreendidas"
+    ],
+    "law_ref": {
+      "law": "lei10826",
+      "article": "art. 25, caput",
+      "quote": "serão encaminhadas pelo juiz competente ao Comando do Exército, no prazo de até 48 (quarenta e oito) horas, para destruição ou doação aos órgãos de segurança pública ou às Forças Armadas"
+    }
+  },
+  {
+    "prompt": "A vedação de fabricação de simulacros de armas de fogo que com estas se possam confundir é absoluta, não admitindo exceção para instrução ou coleção.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 10.826/2003, art. 26, parágrafo único. Há exceção expressa, nas condições fixadas pelo Comando do Exército.",
+    "subject": "Legislação Especial",
+    "topic": "Estatuto do Desarmamento",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 10.826/2003, art. 26, parágrafo único.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatuto do Desarmamento",
+      "Simulacros"
+    ],
+    "law_ref": {
+      "law": "lei10826",
+      "article": "art. 26, parágrafo único",
+      "quote": "Excetuam-se da proibição as réplicas e os simulacros destinados à instrução, ao adestramento, ou à coleção de usuário autorizado"
+    }
+  },
+  {
+    "prompt": "A entrega espontânea de arma de fogo, mediante recibo e presumida a boa-fé, extingue a punibilidade de eventual posse irregular da referida arma.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 10.826/2003, art. 32. O efeito extintivo é expresso e se refere à posse.",
+    "subject": "Legislação Especial",
+    "topic": "Estatuto do Desarmamento",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 10.826/2003, art. 32.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatuto do Desarmamento",
+      "Entrega espontânea"
+    ],
+    "law_ref": {
+      "law": "lei10826",
+      "article": "art. 32",
+      "quote": "ficando extinta a punibilidade de eventual posse irregular da referida arma."
+    }
+  },
+  {
+    "prompt": "O Banco Nacional de Perfis Balísticos será gerido pela Polícia Federal, por meio do Sinarm.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 10.826/2003, art. 34-A, § 3º. A gestão cabe à unidade oficial de perícia criminal.",
+    "subject": "Legislação Especial",
+    "topic": "Estatuto do Desarmamento",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 10.826/2003, art. 34-A, § 3º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatuto do Desarmamento",
+      "Perfis balísticos"
+    ],
+    "law_ref": {
+      "law": "lei10826",
+      "article": "art. 34-A, § 3º",
+      "quote": "O Banco Nacional de Perfis Balísticos será gerido pela unidade oficial de perícia criminal."
+    }
+  },
+  {
+    "prompt": "Pela redação literal da Lei de Tortura, constitui tortura constranger alguém com violência ou grave ameaça, causando-lhe sofrimento físico ou mental, em razão de discriminação de orientação sexual.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 9.455/1997, art. 1º, I, c. Pela redação literal, a alínea menciona apenas discriminação racial ou religiosa; a questão pede expressamente a redação literal, sem prejuízo da equiparação da homotransfobia ao racismo reconhecida pelo STF na ADO 26 para outros fins.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Tortura",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 9.455/1997, art. 1º, I, c.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9455.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Tortura",
+      "Tortura discriminatória"
+    ],
+    "law_ref": {
+      "law": "lei9455",
+      "article": "art. 1º, I, c",
+      "quote": "em razão de discriminação racial ou religiosa;"
+    }
+  },
+  {
+    "prompt": "Quem se omite diante da tortura, tendo o dever de evitá-la ou apurá-la, incorre na mesma pena de reclusão prevista para o torturador.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 9.455/1997, art. 1º, § 2º. A omissão é punida com detenção de um a quatro anos.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Tortura",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 9.455/1997, art. 1º, § 2º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9455.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Tortura",
+      "Tortura por omissão"
+    ],
+    "law_ref": {
+      "law": "lei9455",
+      "article": "art. 1º, § 2º",
+      "quote": "incorre na pena de detenção de um a quatro anos."
+    }
+  },
+  {
+    "prompt": "A condenação por crime de tortura acarreta a perda do cargo público e a interdição para seu exercício pelo dobro do prazo da pena aplicada.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 9.455/1997, art. 1º, § 5º. O enunciado confere com o texto.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Tortura",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 9.455/1997, art. 1º, § 5º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9455.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Tortura",
+      "Efeitos da condenação"
+    ],
+    "law_ref": {
+      "law": "lei9455",
+      "article": "art. 1º, § 5º",
+      "quote": "A condenação acarretará a perda do cargo, função ou emprego público e a interdição para seu exercício pelo dobro do prazo da pena aplicada."
+    }
+  },
+  {
+    "prompt": "A Lei de Tortura aplica-se a crime cometido fora do território nacional quando a vítima for brasileira.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 9.455/1997, art. 2º. A nacionalidade brasileira da vítima autoriza a aplicação extraterritorial.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Tortura",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 9.455/1997, art. 2º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9455.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Tortura",
+      "Extraterritorialidade"
+    ],
+    "law_ref": {
+      "law": "lei9455",
+      "article": "art. 2º",
+      "quote": "O disposto nesta Lei aplica-se ainda quando o crime não tenha sido cometido em território nacional, sendo a vítima brasileira"
+    }
+  },
+  {
+    "prompt": "A tortura praticada no exterior contra estrangeiro não se submete à lei brasileira, mesmo que o agente se encontre em local sob jurisdição brasileira.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 9.455/1997, art. 2º. A presença do agente sob jurisdição brasileira é hipótese autônoma de aplicação.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Tortura",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 9.455/1997, art. 2º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9455.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Tortura",
+      "Jurisdição sobre o agente"
+    ],
+    "law_ref": {
+      "law": "lei9455",
+      "article": "art. 2º",
+      "quote": "ou encontrando-se o agente em local sob jurisdição brasileira."
+    }
+  },
+  {
+    "prompt": "O vicaricídio integra o rol dos crimes hediondos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 8.072/1990, art. 1º, I-C. O inciso foi incluído pela Lei nº 15.384/2026.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Crimes Hediondos",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 8.072/1990, art. 1º, I-C.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Crimes Hediondos",
+      "Rol de hediondos"
+    ],
+    "law_ref": {
+      "law": "lei8072",
+      "article": "art. 1º, I-C",
+      "quote": "I-C – vicaricídio (art. 121-B);"
+    }
+  },
+  {
+    "prompt": "A posse ilegal de arma de fogo de uso restrito é considerada crime hediondo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 8.072/1990, art. 1º, parágrafo único, II. A hediondez alcança a arma de uso proibido.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Crimes Hediondos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 8.072/1990, art. 1º, parágrafo único, II.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Crimes Hediondos",
+      "Arma e hediondez"
+    ],
+    "law_ref": {
+      "law": "lei8072",
+      "article": "art. 1º, parágrafo único, II",
+      "quote": "o crime de posse ou porte ilegal de arma de fogo de uso proibido, previsto no art. 16 da Lei nº 10.826, de 22 de dezembro de 2003;"
+    }
+  },
+  {
+    "prompt": "O crime de organização criminosa é hediondo quando direcionado à prática de crime hediondo ou equiparado.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 8.072/1990, art. 1º, parágrafo único, V. A condição está corretamente indicada.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Crimes Hediondos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 8.072/1990, art. 1º, parágrafo único, V.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Crimes Hediondos",
+      "Organização criminosa"
+    ],
+    "law_ref": {
+      "law": "lei8072",
+      "article": "art. 1º, parágrafo único, V",
+      "quote": "o crime de organização criminosa, quando direcionado à prática de crime hediondo ou equiparado."
+    }
+  },
+  {
+    "prompt": "Os crimes hediondos e o tráfico ilícito de drogas são insuscetíveis de anistia e graça, mas admitem indulto.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 8.072/1990, art. 2º, I. O indulto também é vedado.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Crimes Hediondos",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 8.072/1990, art. 2º, I.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Crimes Hediondos",
+      "Vedações"
+    ],
+    "law_ref": {
+      "law": "lei8072",
+      "article": "art. 2º, I",
+      "quote": "anistia, graça e indulto;"
+    }
+  },
+  {
+    "prompt": "Em caso de sentença condenatória por crime hediondo, o juiz decidirá fundamentadamente se o réu poderá apelar em liberdade.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 8.072/1990, art. 2º, § 3º. O enunciado confere com o dispositivo.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Crimes Hediondos",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 8.072/1990, art. 2º, § 3º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Crimes Hediondos",
+      "Recurso em liberdade"
+    ],
+    "law_ref": {
+      "law": "lei8072",
+      "article": "art. 2º, § 3º",
+      "quote": "Em caso de sentença condenatória, o juiz decidirá fundamentadamente se o réu poderá apelar em liberdade."
+    }
+  },
+  {
+    "prompt": "Nos crimes hediondos, a prisão temporária tem prazo de 30 dias, improrrogável.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Lei nº 8.072/1990, art. 2º, § 4º. O prazo é prorrogável por igual período.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Crimes Hediondos",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 8.072/1990, art. 2º, § 4º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Crimes Hediondos",
+      "Prisão temporária"
+    ],
+    "law_ref": {
+      "law": "lei8072",
+      "article": "art. 2º, § 4º",
+      "quote": "terá o prazo de 30 (trinta) dias, prorrogável por igual período em caso de extrema e comprovada necessidade."
+    }
+  },
+  {
+    "prompt": "A União manterá estabelecimentos penais de segurança máxima para condenados de alta periculosidade cuja permanência em presídios estaduais ponha em risco a ordem ou a incolumidade pública.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Lei nº 8.072/1990, art. 3º. O ente responsável e o público destinatário conferem com o artigo.",
+    "subject": "Legislação Especial",
+    "topic": "Lei de Crimes Hediondos",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 8.072/1990, art. 3º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA (Claude, via ponte). Citação conferida contra texto oficial do Planalto e segunda correção cega independente concordante em 2026-12-14 (auditoria Lykos, PR #80).",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei de Crimes Hediondos",
+      "Presídios federais"
+    ],
+    "law_ref": {
+      "law": "lei8072",
+      "article": "art. 3º",
+      "quote": "A União manterá estabelecimentos penais, de segurança máxima, destinados ao cumprimento de penas impostas a condenados de alta periculosidade"
+    }
+  }
+]
