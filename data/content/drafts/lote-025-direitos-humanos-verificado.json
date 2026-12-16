@@ -1,0 +1,1282 @@
+[
+  {
+    "prompt": "Segundo o Pacto de San José, os Estados-Partes devem garantir o livre e pleno exercício dos direitos reconhecidos na Convenção sem discriminação alguma por motivo de raça, cor, sexo, idioma ou religião.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 1, item 1, impõe respeitar e garantir os direitos sem discriminação alguma, inclusive por raça, cor, sexo, idioma ou religião.",
+    "subject": "Direitos Humanos",
+    "topic": "Obrigação de respeitar direitos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 1, item 1.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Obrigação de respeitar direitos"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 1, item 1",
+      "quote": "sem discriminação alguma por motivo de raça, cor, sexo, idioma, religião"
+    }
+  },
+  {
+    "prompt": "Para os efeitos do Pacto de San José, pessoa é apenas o nacional de um Estado-Parte.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 1, item 2, define pessoa como todo ser humano, sem limitação de nacionalidade.",
+    "subject": "Direitos Humanos",
+    "topic": "Obrigação de respeitar direitos",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 1, item 2.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Obrigação de respeitar direitos"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 1, item 2",
+      "quote": "Para os efeitos desta Convenção, pessoa é todo ser humano."
+    }
+  },
+  {
+    "prompt": "Se o exercício dos direitos reconhecidos no Pacto de San José ainda não estiver garantido por disposições legislativas, os Estados-Partes comprometem-se a adotar as medidas necessárias para torná-los efetivos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o dever de adotar disposições de direito interno previsto no art. 2.",
+    "subject": "Direitos Humanos",
+    "topic": "Dever de adotar disposições internas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 2.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Dever de adotar disposições internas"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 2",
+      "quote": "os Estados-Partes comprometem-se a adotar, de acordo com as suas normas constitucionais e com as disposições desta Convenção, as medidas legislativas ou de outra natureza que forem necessárias"
+    }
+  },
+  {
+    "prompt": "No Pacto de San José, o reconhecimento da personalidade jurídica depende de registro prévio da pessoa perante o Estado.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 3 reconhece a toda pessoa o direito ao reconhecimento de sua personalidade jurídica, sem essa condição.",
+    "subject": "Direitos Humanos",
+    "topic": "Personalidade jurídica",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 3.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Personalidade jurídica"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 3",
+      "quote": "Toda pessoa tem direito ao reconhecimento de sua personalidade jurídica."
+    }
+  },
+  {
+    "prompt": "Conforme o Pacto de San José, os menores, quando puderem ser processados, devem ser separados dos adultos e conduzidos a tribunal especializado com a maior rapidez possível.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a regra do art. 5, item 5, sobre integridade pessoal dos menores processados.",
+    "subject": "Direitos Humanos",
+    "topic": "Integridade pessoal",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 5, item 5.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Integridade pessoal"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 5, item 5",
+      "quote": "Os menores, quando puderem ser processados, devem ser separados dos adultos e conduzidos a tribunal especializado"
+    }
+  },
+  {
+    "prompt": "O Pacto de San José admite a escravidão e a servidão em situações excepcionais previstas em lei interna.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 6, item 1, proíbe escravidão, servidão e o tráfico de escravos e de mulheres em todas as formas.",
+    "subject": "Direitos Humanos",
+    "topic": "Escravidão e servidão",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 6, item 1.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Escravidão e servidão"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 6, item 1",
+      "quote": "Ninguém pode ser submetido a escravidão ou a servidão, e tanto estas como o tráfico de escravos e o tráfico de mulheres são proibidos em todas as formas."
+    }
+  },
+  {
+    "prompt": "Segundo o Pacto de San José, como regra, qualquer pessoa pode ser constrangida a executar trabalho forçado ou obrigatório.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 6, item 2, estabelece que ninguém deve ser constrangido a executar trabalho forçado ou obrigatório.",
+    "subject": "Direitos Humanos",
+    "topic": "Escravidão e servidão",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 6, item 2.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Escravidão e servidão"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 6, item 2",
+      "quote": "Ninguém deve ser constrangido a executar trabalho forçado ou obrigatório."
+    }
+  },
+  {
+    "prompt": "Para o Pacto de San José, o serviço militar não constitui trabalho forçado ou obrigatório.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 6, item 3, alínea b, exclui o serviço militar do conceito de trabalho forçado ou obrigatório.",
+    "subject": "Direitos Humanos",
+    "topic": "Escravidão e servidão",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 6, item 3, alínea b.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Escravidão e servidão"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 6, item 3, alínea b",
+      "quote": "o serviço militar e, nos países onde se admite a isenção por motivos de consciência, o serviço nacional que a lei estabelecer em lugar daquele"
+    }
+  },
+  {
+    "prompt": "Toda pessoa tem direito à liberdade e à segurança pessoais, conforme o Pacto de San José.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o enunciado do art. 7, item 1.",
+    "subject": "Direitos Humanos",
+    "topic": "Liberdade pessoal",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 7, item 1.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Liberdade pessoal"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 7, item 1",
+      "quote": "Toda pessoa tem direito à liberdade e à segurança pessoais."
+    }
+  },
+  {
+    "prompt": "No Pacto de San José, a privação da liberdade física pode ocorrer por causas não previstas previamente na Constituição ou em lei do Estado-Parte.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 7, item 2, só admite privação de liberdade pelas causas e condições previamente fixadas na Constituição ou nas leis promulgadas de acordo com ela.",
+    "subject": "Direitos Humanos",
+    "topic": "Liberdade pessoal",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 7, item 2.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Liberdade pessoal"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 7, item 2",
+      "quote": "Ninguém pode ser privado de sua liberdade física, salvo pelas causas e nas condições previamente fixadas pelas constituições políticas dos Estados-Partes"
+    }
+  },
+  {
+    "prompt": "Toda pessoa detida deve ser informada das razões de sua detenção e notificada, sem demora, da acusação formulada contra ela, segundo o Pacto de San José.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a garantia do art. 7, item 4.",
+    "subject": "Direitos Humanos",
+    "topic": "Liberdade pessoal",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 7, item 4.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Liberdade pessoal"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 7, item 4",
+      "quote": "Toda pessoa detida ou retida deve ser informada das razões da sua detenção e notificada, sem demora, da acusação ou acusações formuladas contra ela."
+    }
+  },
+  {
+    "prompt": "No Pacto de San José, o recurso para que um juiz decida sobre a legalidade da prisão só pode ser interposto pela própria pessoa privada de liberdade.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 7, item 6, prevê que o recurso pode ser interposto pela própria pessoa ou por outra pessoa.",
+    "subject": "Direitos Humanos",
+    "topic": "Liberdade pessoal",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 7, item 6.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Liberdade pessoal"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 7, item 6",
+      "quote": "O recurso pode ser interposto pela própria pessoa ou por outra pessoa."
+    }
+  },
+  {
+    "prompt": "Segundo o Pacto de San José, toda pessoa tem direito a ser ouvida, dentro de um prazo razoável, por juiz ou tribunal competente, independente e imparcial, estabelecido anteriormente por lei.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: são as garantias judiciais do art. 8, item 1.",
+    "subject": "Direitos Humanos",
+    "topic": "Garantias judiciais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 8, item 1.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Garantias judiciais"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 8, item 1",
+      "quote": "Toda pessoa tem direito a ser ouvida, com as devidas garantias e dentro de um prazo razoável, por um juiz ou tribunal competente, independente e imparcial, estabelecido anteriormente por lei"
+    }
+  },
+  {
+    "prompt": "Conforme o Pacto de San José, a confissão do acusado obtida mediante coação é válida se confirmada em juízo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 8, item 3, dispõe que a confissão só é válida se feita sem coação de nenhuma natureza.",
+    "subject": "Direitos Humanos",
+    "topic": "Garantias judiciais",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 8, item 3.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Garantias judiciais"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 8, item 3",
+      "quote": "A confissão do acusado só é válida se feita sem coação de nenhuma natureza."
+    }
+  },
+  {
+    "prompt": "O acusado absolvido por sentença passada em julgado não poderá ser submetido a novo processo pelos mesmos fatos, conforme o Pacto de San José.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a vedação ao bis in idem do art. 8, item 4.",
+    "subject": "Direitos Humanos",
+    "topic": "Garantias judiciais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 8, item 4.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Garantias judiciais"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 8, item 4",
+      "quote": "O acusado absolvido por sentença passada em julgado não poderá se submetido a novo processo pelos mesmos fatos."
+    }
+  },
+  {
+    "prompt": "Para o Pacto de San José, o processo penal deve ser sempre secreto, sem qualquer exceção.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 8, item 5, estabelece que o processo penal deve ser público, salvo o necessário para preservar os interesses da justiça.",
+    "subject": "Direitos Humanos",
+    "topic": "Garantias judiciais",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 8, item 5.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Garantias judiciais"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 8, item 5",
+      "quote": "O processo penal deve ser público, salvo no que for necessário para preservar os interesses da justiça."
+    }
+  },
+  {
+    "prompt": "Se, depois da perpetração do delito, a lei dispuser a imposição de pena mais leve, o delinquente será beneficiado, segundo o Pacto de San José.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a retroatividade da lei penal mais benéfica prevista no art. 9.",
+    "subject": "Direitos Humanos",
+    "topic": "Legalidade e retroatividade",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 9.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Legalidade e retroatividade"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 9",
+      "quote": "Se depois da perpetração do delito a lei dispuser a imposição de pena mais leve, o delinqüente será por isso beneficiado."
+    }
+  },
+  {
+    "prompt": "O Pacto de San José veda qualquer indenização à pessoa condenada em sentença passada em julgado por erro judiciário.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 10 reconhece o direito de ser indenizado conforme a lei em caso de condenação por erro judiciário.",
+    "subject": "Direitos Humanos",
+    "topic": "Indenização por erro judiciário",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 10.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Indenização por erro judiciário"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 10",
+      "quote": "Toda pessoa tem direito de ser indenizada conforme a lei, no caso de haver sido condenada em sentença passada em julgado, por erro judiciário."
+    }
+  },
+  {
+    "prompt": "Ninguém pode ser objeto de ingerências arbitrárias ou abusivas em sua vida privada, na de sua família, em seu domicílio ou em sua correspondência, conforme o Pacto de San José.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a proteção da honra e da dignidade do art. 11, item 2.",
+    "subject": "Direitos Humanos",
+    "topic": "Honra e dignidade",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 11, item 2.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Honra e dignidade"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 11, item 2",
+      "quote": "Ninguém pode ser objeto de ingerências arbitrárias ou abusivas em sua vida privada, na de sua família, em seu domicílio ou em sua correspondência"
+    }
+  },
+  {
+    "prompt": "Segundo o Pacto de San José, é vedado à pessoa mudar de religião ou de crenças depois de professá-las publicamente.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 12, item 1, garante a liberdade de conservar ou mudar de religião ou de crenças.",
+    "subject": "Direitos Humanos",
+    "topic": "Liberdade de consciência e religião",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 12, item 1.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Liberdade de consciência e religião"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 12, item 1",
+      "quote": "Esse direito implica a liberdade de conservar sua religião ou suas crenças, ou de mudar de religião ou de crenças"
+    }
+  },
+  {
+    "prompt": "Os pais têm direito a que seus filhos recebam a educação religiosa e moral que esteja de acordo com suas próprias convicções, conforme o Pacto de San José.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o direito reconhecido no art. 12, item 4, aos pais e, quando for o caso, aos tutores.",
+    "subject": "Direitos Humanos",
+    "topic": "Liberdade de consciência e religião",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 12, item 4.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Liberdade de consciência e religião"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 12, item 4",
+      "quote": "Os pais, e quando for o caso os tutores, têm direito a que seus filhos ou pupilos recebam a educação religiosa e moral que esteja acorde com suas próprias convicções."
+    }
+  },
+  {
+    "prompt": "No Pacto de San José, a liberdade de pensamento e de expressão não compreende a difusão de informações e ideias para além das fronteiras do Estado.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 13, item 1, compreende buscar, receber e difundir informações e ideias de toda natureza, sem consideração de fronteiras.",
+    "subject": "Direitos Humanos",
+    "topic": "Liberdade de expressão",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 13, item 1.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Liberdade de expressão"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 13, item 1",
+      "quote": "Esse direito compreende a liberdade de buscar, receber e difundir informações e idéias de toda natureza, sem consideração de fronteiras"
+    }
+  },
+  {
+    "prompt": "O Pacto de San José permite restringir o direito de expressão por vias indiretas, como o abuso de controles oficiais de papel de imprensa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 13, item 3, proíbe restringir a expressão por vias ou meios indiretos, inclusive abuso de controles de papel de imprensa.",
+    "subject": "Direitos Humanos",
+    "topic": "Liberdade de expressão",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 13, item 3.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Liberdade de expressão"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 13, item 3",
+      "quote": "Não se pode restringir o direito de expressão por vias ou meios indiretos, tais como o abuso de controles oficiais ou particulares de papel de imprensa"
+    }
+  },
+  {
+    "prompt": "A lei pode submeter os espetáculos públicos a censura prévia com o objetivo exclusivo de regular o acesso a eles, para proteção moral da infância e da adolescência, segundo o Pacto de San José.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a exceção expressa do art. 13, item 4.",
+    "subject": "Direitos Humanos",
+    "topic": "Liberdade de expressão",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 13, item 4.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Liberdade de expressão"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 13, item 4",
+      "quote": "A lei pode submeter os espetáculos públicos a censura prévia, com o objetivo exclusivo de regular o acesso a eles, para proteção moral da infância e da adolescência"
+    }
+  },
+  {
+    "prompt": "Segundo o Pacto de San José, a lei pode permitir propaganda a favor da guerra desde que não constitua incitação à violência.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 13, item 5, determina que a lei deve proibir toda propaganda a favor da guerra.",
+    "subject": "Direitos Humanos",
+    "topic": "Liberdade de expressão",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 13, item 5.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Liberdade de expressão"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 13, item 5",
+      "quote": "A lei deve proibir toda propaganda a favor da guerra"
+    }
+  },
+  {
+    "prompt": "Toda pessoa atingida por informações inexatas ou ofensivas emitidas em seu prejuízo por meios de difusão legalmente regulamentados tem direito a fazer sua retificação ou resposta pelo mesmo órgão de difusão, conforme o Pacto de San José.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o direito de retificação ou resposta do art. 14, item 1.",
+    "subject": "Direitos Humanos",
+    "topic": "Retificação ou resposta",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 14, item 1.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Retificação ou resposta"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 14, item 1",
+      "quote": "Toda pessoa atingida por informações inexatas ou ofensivas emitidas em seu prejuízo por meios de difusão legalmente regulamentados e que se dirijam ao público em geral, tem direito a fazer, pelo mesmo órgão de difusão, sua retificação ou resposta"
+    }
+  },
+  {
+    "prompt": "No Pacto de San José, a retificação ou a resposta exime o responsável das outras responsabilidades legais em que houver incorrido.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 14, item 2, dispõe que em nenhum caso a retificação ou a resposta eximirão das outras responsabilidades legais.",
+    "subject": "Direitos Humanos",
+    "topic": "Retificação ou resposta",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 14, item 2.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Retificação ou resposta"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 14, item 2",
+      "quote": "Em nenhum caso a retificação ou a resposta eximirão das outras responsabilidades legais em que se houver incorrido."
+    }
+  },
+  {
+    "prompt": "O Pacto de San José reconhece o direito de reunião pacífica e sem armas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o direito de reunião previsto no art. 15, sujeito apenas às restrições legais necessárias numa sociedade democrática.",
+    "subject": "Direitos Humanos",
+    "topic": "Direito de reunião",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 15.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Direito de reunião"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 15",
+      "quote": "É reconhecido o direito de reunião pacífica e sem armas."
+    }
+  },
+  {
+    "prompt": "Segundo o Pacto de San José, são proibidas restrições legais ao exercício do direito de associação dos membros das forças armadas e da polícia.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 16, item 3, não impede restrições legais, e mesmo a privação do exercício do direito de associação, aos membros das forças armadas e da polícia.",
+    "subject": "Direitos Humanos",
+    "topic": "Liberdade de associação",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 16, item 3.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Liberdade de associação"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 16, item 3",
+      "quote": "O disposto neste artigo não impede a imposição de restrições legais, e mesmo a privação do exercício do direito de associação, aos membros das forças armadas e da polícia."
+    }
+  },
+  {
+    "prompt": "O casamento não pode ser celebrado sem o livre e pleno consentimento dos contraentes, conforme o Pacto de San José.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a regra de proteção da família do art. 17, item 3.",
+    "subject": "Direitos Humanos",
+    "topic": "Proteção da família",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 17, item 3.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Proteção da família"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 17, item 3",
+      "quote": "O casamento não pode ser celebrado sem o livre e pleno consentimento dos contraentes."
+    }
+  },
+  {
+    "prompt": "Para o Pacto de San José, a lei pode reconhecer direitos menores aos filhos nascidos fora do casamento em comparação aos nascidos dentro do casamento.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 17, item 5, exige que a lei reconheça iguais direitos a ambos.",
+    "subject": "Direitos Humanos",
+    "topic": "Proteção da família",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 17, item 5.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Proteção da família"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 17, item 5",
+      "quote": "A lei deve reconhecer iguais direitos tanto aos filhos nascidos fora do casamento como aos nascidos dentro do casamento."
+    }
+  },
+  {
+    "prompt": "Toda pessoa com deficiência tem direito à igualdade de oportunidades com as demais pessoas e não sofrerá nenhuma espécie de discriminação, conforme a Lei Brasileira de Inclusão.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o art. 4º, caput, da Lei nº 13.146/2015.",
+    "subject": "Direitos Humanos",
+    "topic": "Pessoa com deficiência",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 13.146/2015 (Estatuto da Pessoa com Deficiência), art. 4º, caput.",
+    "source_url": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Pessoa com deficiência"
+    ],
+    "law_ref": {
+      "law": "lei13146",
+      "article": "art. 4º, caput",
+      "quote": "Toda pessoa com deficiência tem direito à igualdade de oportunidades com as demais pessoas e não sofrerá nenhuma espécie de discriminação."
+    }
+  },
+  {
+    "prompt": "Segundo o Pacto de San José, a proteção devida à criança é responsabilidade exclusiva de sua família, sem participação da sociedade ou do Estado.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 19 atribui as medidas de proteção à família, à sociedade e ao Estado.",
+    "subject": "Direitos Humanos",
+    "topic": "Direitos da criança",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 19.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Direitos da criança"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 19",
+      "quote": "Toda criança tem direito às medidas de proteção que a sua condição de menor requer por parte da sua família, da sociedade e do Estado."
+    }
+  },
+  {
+    "prompt": "A ninguém se deve privar arbitrariamente de sua nacionalidade nem do direito de mudá-la, conforme o Pacto de San José.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o direito à nacionalidade do art. 20, item 3.",
+    "subject": "Direitos Humanos",
+    "topic": "Nacionalidade",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 20, item 3.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Nacionalidade"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 20, item 3",
+      "quote": "A ninguém se deve privar arbitrariamente de sua nacionalidade nem do direito de mudá-la."
+    }
+  },
+  {
+    "prompt": "Conforme o Estatuto da Pessoa com Deficiência, a deficiência afeta a plena capacidade civil da pessoa, inclusive para casar-se e constituir união estável.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 6º da Lei nº 13.146/2015 dispõe que a deficiência não afeta a plena capacidade civil, inclusive para casar-se e constituir união estável.",
+    "subject": "Direitos Humanos",
+    "topic": "Pessoa com deficiência",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 13.146/2015 (Estatuto da Pessoa com Deficiência), art. 6º, caput e inciso I.",
+    "source_url": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Pessoa com deficiência"
+    ],
+    "law_ref": {
+      "law": "lei13146",
+      "article": "art. 6º, caput e inciso I",
+      "quote": "A deficiência não afeta a plena capacidade civil da pessoa, inclusive para: I - casar-se e constituir união estável;"
+    }
+  },
+  {
+    "prompt": "Constitui crime de tortura constranger alguém com emprego de violência ou grave ameaça, causando-lhe sofrimento físico ou mental, com o fim de obter informação, declaração ou confissão da vítima ou de terceira pessoa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a conduta do art. 1º, inciso I, alínea a, da Lei nº 9.455/1997.",
+    "subject": "Direitos Humanos",
+    "topic": "Tortura",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 9.455/1997, art. 1º, inciso I, alínea a.",
+    "source_url": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/leis/l9455.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Tortura"
+    ],
+    "law_ref": {
+      "law": "lei9455",
+      "article": "art. 1º, inciso I, alínea a",
+      "quote": "constranger alguém com emprego de violência ou grave ameaça, causando-lhe sofrimento físico ou mental: a) com o fim de obter informação, declaração ou confissão da vítima ou de terceira pessoa;"
+    }
+  },
+  {
+    "prompt": "O Pacto de San José permite a expulsão coletiva de estrangeiros em caso de interesse público devidamente fundamentado.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 22, item 9, proíbe a expulsão coletiva de estrangeiros, sem essa exceção.",
+    "subject": "Direitos Humanos",
+    "topic": "Circulação e residência",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 22, item 9.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Circulação e residência"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 22, item 9",
+      "quote": "É proibida a expulsão coletiva de estrangeiros."
+    }
+  },
+  {
+    "prompt": "Todos os cidadãos devem gozar do direito de votar e ser eleitos em eleições periódicas autênticas, por sufrágio universal e igual e por voto secreto, conforme o Pacto de San José.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: são os direitos políticos do art. 23, item 1, alínea b.",
+    "subject": "Direitos Humanos",
+    "topic": "Direitos políticos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 23, item 1, alínea b.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Direitos políticos"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 23, item 1, alínea b",
+      "quote": "de votar e ser eleitos em eleições periódicas autênticas, realizadas por sufrágio universal e igual e por voto secreto que garanta a livre expressão da vontade dos eleitores"
+    }
+  },
+  {
+    "prompt": "Segundo a Lei nº 9.455/1997, o crime de tortura é afiançável e suscetível de graça ou anistia.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 1º, § 6º, da Lei nº 9.455/1997 dispõe que o crime de tortura é inafiançável e insuscetível de graça ou anistia.",
+    "subject": "Direitos Humanos",
+    "topic": "Tortura",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Lei nº 9.455/1997, art. 1º, § 6º.",
+    "source_url": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/leis/l9455.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Tortura"
+    ],
+    "law_ref": {
+      "law": "lei9455",
+      "article": "art. 1º, § 6º",
+      "quote": "O crime de tortura é inafiançável e insuscetível de graça ou anistia."
+    }
+  },
+  {
+    "prompt": "Toda pessoa tem direito a um recurso simples e rápido, ou a qualquer outro recurso efetivo, perante juízes ou tribunais competentes, que a proteja contra atos que violem seus direitos fundamentais, conforme o Pacto de San José.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a proteção judicial do art. 25, item 1, inclusive contra atos de pessoas no exercício de funções oficiais.",
+    "subject": "Direitos Humanos",
+    "topic": "Proteção judicial",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; fundamento: Pacto de San José (Decreto nº 678/1992), art. 25, item 1.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Citação conferida na fonte oficial vigente e segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Proteção judicial"
+    ],
+    "law_ref": {
+      "law": "decreto678",
+      "article": "art. 25, item 1",
+      "quote": "Toda pessoa tem direito a um recurso simples e rápido ou a qualquer outro recurso efetivo, perante os juízes ou tribunais competentes, que a proteja contra atos que violem seus direitos fundamentais"
+    }
+  }
+]
