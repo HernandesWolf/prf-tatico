@@ -1,0 +1,1082 @@
+[
+  {
+    "prompt": "A negação da proposição “O veículo foi parado ou o condutor foi autuado” é “O veículo não foi parado e o condutor não foi autuado”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Pela lei de De Morgan, ~(p ∨ q) equivale a ~p ∧ ~q. Método de verificação: tabela-verdade em código, concordante nas 4 linhas.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Negação",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Negação"
+    ]
+  },
+  {
+    "prompt": "A quantidade de anagramas da palavra POLÍCIA, desconsiderando o acento, é igual a 2.520.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: São 7 letras com a letra I repetida 2 vezes: 7!/2! = 2.520. Método de verificação: cálculo em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Contagem",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Contagem"
+    ]
+  },
+  {
+    "prompt": "Em uma urna com 3 bolas vermelhas e 7 azuis, retirando-se duas bolas ao acaso, com reposição da primeira antes da segunda retirada, a probabilidade de ambas serem vermelhas é igual a 9/100.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Com reposição, os eventos são independentes: 3/10 × 3/10 = 9/100. Método de verificação: cálculo com frações em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Probabilidade",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Probabilidade"
+    ]
+  },
+  {
+    "prompt": "Em uma turma de 80 alunos, 45 estudam inglês, 35 estudam espanhol e 15 estudam os dois idiomas. Nessa situação, exatamente 30 alunos estudam somente inglês.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Somente inglês = 45 − 15 = 30 alunos. Método de verificação: cálculo de conjuntos em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Conjuntos",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Conjuntos"
+    ]
+  },
+  {
+    "prompt": "Um capital de R$ 2.000,00 aplicado a juros simples de 2% ao mês, durante 5 meses, rende juros de R$ 200,00.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: J = 2.000 × 0,02 × 5 = R$ 200,00. Método de verificação: cálculo em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Juros simples",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Juros simples"
+    ]
+  },
+  {
+    "prompt": "A soma dos dez primeiros termos da progressão aritmética 3, 8, 13, 18, ... é igual a 255.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: O décimo termo é 3 + 9 × 5 = 48, e a soma é (3 + 48) × 10/2 = 255. Método de verificação: cálculo em código, somando termo a termo.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Sequências",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Sequências"
+    ]
+  },
+  {
+    "prompt": "A média aritmética dos valores 4, 6, 8, 10 e 12 é igual a 9.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: A soma é 40, e 40/5 = 8. Método de verificação: cálculo em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Estatística",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatística"
+    ]
+  },
+  {
+    "prompt": "O mínimo múltiplo comum de 12 e 18 é igual a 36.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Os múltiplos comuns de 12 e 18 começam em 36, que é o menor deles. Método de verificação: cálculo em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Divisibilidade",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Divisibilidade"
+    ]
+  },
+  {
+    "prompt": "A proposição “P se e somente se Q” é verdadeira quando P e Q têm valores lógicos diferentes.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: A bicondicional P ↔ Q é verdadeira quando P e Q têm o mesmo valor lógico, e falsa quando diferem. Método de verificação: tabela-verdade em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Bicondicional",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Bicondicional"
+    ]
+  },
+  {
+    "prompt": "De um grupo com 5 homens e 4 mulheres, o número de equipes de 3 pessoas com exatamente 2 mulheres é igual a 36.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: C(4,2) × C(5,1) = 6 × 5 = 30 equipes. Método de verificação: cálculo combinatório em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Contagem",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Contagem"
+    ]
+  },
+  {
+    "prompt": "No lançamento de um dado honesto de seis faces, a probabilidade de não sair o número 6 é igual a 2/3.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Há 5 faces favoráveis em 6: a probabilidade é 5/6. Método de verificação: enumeração do espaço amostral em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Probabilidade",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Probabilidade"
+    ]
+  },
+  {
+    "prompt": "Sejam A o conjunto dos números pares de 1 a 10 e B o conjunto dos múltiplos de 3 de 1 a 10. A interseção de A com B possui exatamente dois elementos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: A ∩ B = {6}, com um único elemento. Método de verificação: enumeração dos conjuntos em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Conjuntos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Conjuntos"
+    ]
+  },
+  {
+    "prompt": "Um produto de R$ 400,00 com desconto de 15% passa a custar R$ 360,00.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: 400 × 0,85 = R$ 340,00. Método de verificação: cálculo em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Porcentagem",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Porcentagem"
+    ]
+  },
+  {
+    "prompt": "Na progressão geométrica 5, 10, 20, 40, ..., o oitavo termo é igual a 1.280.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: O oitavo termo é 5 × 2⁷ = 640; 1.280 é o nono termo. Método de verificação: cálculo em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Sequências",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Sequências"
+    ]
+  },
+  {
+    "prompt": "A mediana dos valores 2, 4, 4, 6, 8 e 10 é igual a 5.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Com quantidade par de valores ordenados, a mediana é a média dos dois centrais: (4 + 6)/2 = 5. Método de verificação: cálculo em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Estatística",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatística"
+    ]
+  },
+  {
+    "prompt": "O máximo divisor comum de 48 e 60 é igual a 24.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: 24 não divide 60; o MDC de 48 e 60 é 12. Método de verificação: cálculo em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Divisibilidade",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Divisibilidade"
+    ]
+  },
+  {
+    "prompt": "A negação da proposição “Todos os agentes da equipe são concursados” é “Algum agente da equipe não é concursado”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: A negação de “todo” é “algum não”: ~(∀x, P(x)) equivale a ∃x, ~P(x). Método de verificação: modelo finito exaustivo em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Quantificadores",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Quantificadores"
+    ]
+  },
+  {
+    "prompt": "Uma pessoa dispõe de 4 camisas, 3 calças e 2 pares de sapatos, todos distintos. Ela pode se vestir de 24 maneiras diferentes, usando uma peça de cada tipo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Pelo princípio multiplicativo, 4 × 3 × 2 = 24 combinações. Método de verificação: cálculo em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Contagem",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Contagem"
+    ]
+  },
+  {
+    "prompt": "No lançamento simultâneo de três moedas honestas, a probabilidade de saírem exatamente duas caras é igual a 3/8.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Há 3 resultados favoráveis em 8 possíveis: 3/8. Método de verificação: enumeração exaustiva em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Probabilidade",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Probabilidade"
+    ]
+  },
+  {
+    "prompt": "Em um universo com 50 elementos, um conjunto A possui 18 elementos. O complementar de A possui 32 elementos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: 50 − 18 = 32 elementos. Método de verificação: cálculo em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Conjuntos",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Conjuntos"
+    ]
+  },
+  {
+    "prompt": "Dois aumentos sucessivos de 10% cada equivalem a um único aumento de 21%.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: 1,10 × 1,10 = 1,21, ou seja, aumento total de 21%. Método de verificação: cálculo em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Porcentagem",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Porcentagem"
+    ]
+  },
+  {
+    "prompt": "Se 4 trabalhadores, com o mesmo ritmo, concluem uma obra em 12 dias, então 6 trabalhadores, nas mesmas condições, concluem a mesma obra em 8 dias.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: A relação é inversamente proporcional: 4 × 12 = 6 × 8 = 48 trabalhador-dias. Método de verificação: cálculo em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Proporcionalidade",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Proporcionalidade"
+    ]
+  },
+  {
+    "prompt": "Em uma sequência definida por aₙ = n × (n + 1), para n inteiro positivo, o sétimo termo é igual a 56.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a₇ = 7 × 8 = 56. Método de verificação: cálculo em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Sequências",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Sequências"
+    ]
+  },
+  {
+    "prompt": "O resultado de 3/4 de 2/3 é igual a 2/3.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: 3/4 × 2/3 = 6/12 = 1/2. Método de verificação: cálculo com frações em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Frações e razão",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Frações e razão"
+    ]
+  },
+  {
+    "prompt": "A negação da proposição “Algum condutor apresentou documento falso” é “Algum condutor não apresentou documento falso”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: A negação de “algum” é “nenhum”: nenhum condutor apresentou documento falso. Método de verificação: modelo finito exaustivo em código, com contraexemplo.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Quantificadores",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Quantificadores"
+    ]
+  },
+  {
+    "prompt": "Cinco pessoas podem se sentar ao redor de uma mesa redonda, considerando equivalentes as disposições que diferem apenas por rotação, de 120 maneiras distintas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Na permutação circular são (5 − 1)! = 24 maneiras; 120 seria 5!, sem descontar as rotações. Método de verificação: cálculo em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Contagem",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Contagem"
+    ]
+  },
+  {
+    "prompt": "No lançamento de um dado honesto de seis faces, a probabilidade de sair um número par ou maior que 4 é igual a 1/2.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: As faces favoráveis são 2, 4, 5 e 6: 4/6 = 2/3. Método de verificação: enumeração do espaço amostral em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Probabilidade",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Probabilidade"
+    ]
+  },
+  {
+    "prompt": "Se dois conjuntos disjuntos possuem, respectivamente, 12 e 9 elementos, então a união deles possui 19 elementos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Sendo disjuntos, a união tem 12 + 9 = 21 elementos. Método de verificação: cálculo em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Conjuntos",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Conjuntos"
+    ]
+  },
+  {
+    "prompt": "Um capital de R$ 1.500,00 aplicado a juros simples de 3% ao mês atinge, após 6 meses, o montante de R$ 1.800,00.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Os juros são 1.500 × 0,03 × 6 = R$ 270,00, e o montante é R$ 1.770,00. Método de verificação: cálculo em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Juros simples",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Juros simples"
+    ]
+  },
+  {
+    "prompt": "Em um mapa com escala 1:50.000, uma distância de 4 cm no papel corresponde a 20 km na realidade.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: 4 × 50.000 = 200.000 cm = 2 km. Método de verificação: cálculo de conversão de unidades em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Proporcionalidade",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Proporcionalidade"
+    ]
+  },
+  {
+    "prompt": "Em uma progressão aritmética cujo primeiro termo é 7 e cujo décimo quinto termo é 63, a razão é igual a 5.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: A razão é (63 − 7)/14 = 56/14 = 4. Método de verificação: cálculo em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Sequências",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Sequências"
+    ]
+  },
+  {
+    "prompt": "Se todos os valores de um conjunto de dados forem multiplicados por 2, a variância desse conjunto também será multiplicada por 2.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Multiplicar os dados por 2 multiplica a variância por 2² = 4. Método de verificação: cálculo em código sobre conjunto de teste.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Estatística",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Estatística"
+    ]
+  },
+  {
+    "prompt": "Considere as premissas “Se chove, então a pista fica molhada” e “A pista não está molhada”. Dessas premissas, conclui-se validamente que não chove.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: É o modus tollens: de p → q e ~q segue ~p. Método de verificação: tabela-verdade em código; premissas verdadeiras forçam a conclusão.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Argumentação",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Argumentação"
+    ]
+  },
+  {
+    "prompt": "Com os algarismos 1, 2, 3, 4 e 5, sem repetição, é possível formar exatamente 24 números pares de três algarismos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: O algarismo das unidades tem 2 escolhas (2 ou 4), o das centenas 4 e o das dezenas 3: 2 × 4 × 3 = 24. Método de verificação: enumeração exaustiva em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Contagem",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Contagem"
+    ]
+  },
+  {
+    "prompt": "No lançamento simultâneo de duas moedas honestas, a probabilidade de sair pelo menos uma cara é igual a 3/4.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Pelo complementar, 1 − 1/4 = 3/4, pois só o resultado coroa-coroa é desfavorável. Método de verificação: enumeração exaustiva em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Probabilidade",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Probabilidade"
+    ]
+  },
+  {
+    "prompt": "Uma mistura é feita na razão de 2 partes de água para 3 partes de suco. Para preparar 50 litros dessa mistura, são necessários 30 litros de suco.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: O suco é 3/5 do total: 50 × 3/5 = 30 litros. Método de verificação: cálculo em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Proporcionalidade",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Proporcionalidade"
+    ]
+  },
+  {
+    "prompt": "A soma dos infinitos termos da progressão geométrica de primeiro termo 12 e razão 1/3 é igual a 16.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: S = 12/(1 − 1/3) = 12/(2/3) = 18. Método de verificação: cálculo com frações em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Sequências",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Sequências"
+    ]
+  },
+  {
+    "prompt": "Considere as premissas “Se o agente estuda, então ele é aprovado” e “O agente não estuda”. Dessas premissas, conclui-se validamente que o agente não é aprovado.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: É a negação do antecedente, argumento inválido: ele pode ser aprovado por outro caminho (p falsa e q verdadeira satisfaz as premissas e nega a conclusão). Método de verificação: tabela-verdade em código, com contraexemplo.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Argumentação",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Argumentação"
+    ]
+  },
+  {
+    "prompt": "A proposição P ↔ Q é logicamente equivalente a (P → Q) ∧ (Q → P).",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: A bicondicional reúne as duas condicionais recíprocas. Método de verificação: tabela-verdade em código, concordante nas 4 linhas.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Bicondicional",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Bicondicional"
+    ]
+  },
+  {
+    "prompt": "A proposição P ∧ ~P é uma tautologia.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: P ∧ ~P é uma contradição, falsa em todas as linhas da tabela-verdade. Método de verificação: tabela-verdade em código.",
+    "subject": "Raciocínio Lógico-Matemático",
+    "topic": "Tautologia e contradição",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Gabarito conferido por cálculo ou tabela-verdade em código e por segunda correção cega independente concordante 40/40 em 2026-12-16. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Tautologia e contradição"
+    ]
+  }
+]
