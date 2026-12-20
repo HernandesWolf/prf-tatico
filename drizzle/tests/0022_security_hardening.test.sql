@@ -20,8 +20,8 @@ BEGIN
     SELECT 1 FROM pg_policies
     WHERE schemaname = 'public'
       AND (
-        replace(coalesce(qual, ''), '(select auth.uid())', '') LIKE '%auth.uid()%'
-        OR replace(coalesce(with_check, ''), '(select auth.uid())', '') LIKE '%auth.uid()%'
+        replace(coalesce(qual, ''), '( SELECT auth.uid() AS uid)', '') LIKE '%auth.uid()%'
+        OR replace(coalesce(with_check, ''), '( SELECT auth.uid() AS uid)', '') LIKE '%auth.uid()%'
       )
   ) THEN
     RAISE EXCEPTION 'ainda há política RLS com auth.uid() sem subselect';
