@@ -1,0 +1,1082 @@
+[
+  {
+    "prompt": "Text: “When an ambulance approaches with its lights flashing and siren sounding, other drivers must move aside and stop if necessary to let it pass. Blocking its path, even for a few seconds, can delay help for someone whose life may depend on a quick arrival.”\n\nAccording to the text, other drivers must move aside and stop if necessary to let an approaching ambulance pass.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o texto afirma que os demais condutores “must move aside and stop if necessary to let it pass”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “When an ambulance approaches with its lights flashing and siren sounding, other drivers must move aside and stop if necessary to let it pass. Blocking its path, even for a few seconds, can delay help for someone whose life may depend on a quick arrival.”\n\nAccording to the text, blocking an ambulance for a few seconds cannot delay help.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o texto diz que bloquear o caminho, “even for a few seconds, can delay help”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “When an ambulance approaches with its lights flashing and siren sounding, other drivers must move aside and stop if necessary to let it pass. Blocking its path, even for a few seconds, can delay help for someone whose life may depend on a quick arrival.”\n\nThe ambulance described in the text approaches with its lights flashing and its siren sounding.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a ambulância se aproxima “with its lights flashing and siren sounding”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “When an ambulance approaches with its lights flashing and siren sounding, other drivers must move aside and stop if necessary to let it pass. Blocking its path, even for a few seconds, can delay help for someone whose life may depend on a quick arrival.”\n\nIn the expression “let it pass”, the pronoun “it” refers to the help mentioned later in the text.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: em “let it pass”, o pronome retoma a ambulância que se aproxima, pois os condutores devem “move aside and stop if necessary to let it pass”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “When an ambulance approaches with its lights flashing and siren sounding, other drivers must move aside and stop if necessary to let it pass. Blocking its path, even for a few seconds, can delay help for someone whose life may depend on a quick arrival.”\n\nAccording to the text, a quick arrival may be important for someone whose life depends on it.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o atraso pode prejudicar “someone whose life may depend on a quick arrival”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “Cyclists have the right to share the road, but they are harder to see than cars, especially at intersections. Drivers should leave enough space when overtaking them and check their mirrors before turning, since a bicycle may be approaching from behind.”\n\nAccording to the text, cyclists are easier to see than cars, especially at intersections.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o texto afirma que os ciclistas “are harder to see than cars, especially at intersections”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “Cyclists have the right to share the road, but they are harder to see than cars, especially at intersections. Drivers should leave enough space when overtaking them and check their mirrors before turning, since a bicycle may be approaching from behind.”\n\nAccording to the text, drivers should check their mirrors before turning.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: os condutores devem “check their mirrors before turning”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “Cyclists have the right to share the road, but they are harder to see than cars, especially at intersections. Drivers should leave enough space when overtaking them and check their mirrors before turning, since a bicycle may be approaching from behind.”\n\nAccording to the text, cyclists do not have the right to share the road.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o texto começa afirmando que “Cyclists have the right to share the road”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “Cyclists have the right to share the road, but they are harder to see than cars, especially at intersections. Drivers should leave enough space when overtaking them and check their mirrors before turning, since a bicycle may be approaching from behind.”\n\nAccording to the text, drivers should leave enough space when overtaking cyclists.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o texto recomenda “leave enough space when overtaking them”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “Cyclists have the right to share the road, but they are harder to see than cars, especially at intersections. Drivers should leave enough space when overtaking them and check their mirrors before turning, since a bicycle may be approaching from behind.”\n\nAccording to the text, a bicycle cannot be approaching from behind when a driver is about to turn.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o texto alerta que “a bicycle may be approaching from behind”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “Children should travel in a seat designed for their age and size, firmly fixed to the car. A child held in an adult's arms is not protected in a sudden stop, because the force of the impact can throw the child forward.”\n\nAccording to the text, children should travel in a seat designed for their age and size.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: as crianças devem viajar “in a seat designed for their age and size”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “Children should travel in a seat designed for their age and size, firmly fixed to the car. A child held in an adult's arms is not protected in a sudden stop, because the force of the impact can throw the child forward.”\n\nAccording to the text, a child held in an adult's arms is protected in a sudden stop.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o texto afirma que essa criança “is not protected in a sudden stop”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “Children should travel in a seat designed for their age and size, firmly fixed to the car. A child held in an adult's arms is not protected in a sudden stop, because the force of the impact can throw the child forward.”\n\nAccording to the text, the child's seat should be firmly fixed to the car.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a cadeirinha deve estar “firmly fixed to the car”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “Children should travel in a seat designed for their age and size, firmly fixed to the car. A child held in an adult's arms is not protected in a sudden stop, because the force of the impact can throw the child forward.”\n\nAccording to the text, the force of an impact can throw the child backward.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o texto diz que a força do impacto “can throw the child forward”, ou seja, para a frente.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “Children should travel in a seat designed for their age and size, firmly fixed to the car. A child held in an adult's arms is not protected in a sudden stop, because the force of the impact can throw the child forward.”\n\nIn the expression “their age and size”, the word “their” refers to the children.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o assento é projetado para a idade e o tamanho das crianças, pois “Children should travel in a seat designed for their age and size”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “In thick fog, visibility may fall to only a few metres, so drivers should slow down and use fog lights if the car has them. Using high beams, however, makes matters worse, because the light reflects back and creates a white wall in front of the driver.”\n\nAccording to the text, using high beams in thick fog improves the driver's visibility.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o texto afirma que usar farol alto “makes matters worse” na neblina espessa.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “In thick fog, visibility may fall to only a few metres, so drivers should slow down and use fog lights if the car has them. Using high beams, however, makes matters worse, because the light reflects back and creates a white wall in front of the driver.”\n\nAccording to the text, drivers should slow down in thick fog.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: na neblina espessa, os condutores “should slow down”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “In thick fog, visibility may fall to only a few metres, so drivers should slow down and use fog lights if the car has them. Using high beams, however, makes matters worse, because the light reflects back and creates a white wall in front of the driver.”\n\nAccording to the text, visibility in thick fog remains good over long distances.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o texto diz que a visibilidade “may fall to only a few metres”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “In thick fog, visibility may fall to only a few metres, so drivers should slow down and use fog lights if the car has them. Using high beams, however, makes matters worse, because the light reflects back and creates a white wall in front of the driver.”\n\nAccording to the text, high-beam light in fog reflects back and creates a white wall in front of the driver.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a luz “reflects back and creates a white wall in front of the driver”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “In thick fog, visibility may fall to only a few metres, so drivers should slow down and use fog lights if the car has them. Using high beams, however, makes matters worse, because the light reflects back and creates a white wall in front of the driver.”\n\nAccording to the text, drivers should not use fog lights even if the car has them.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o texto recomenda “use fog lights if the car has them”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Texto: “Conducir de noche exige más atención, porque la oscuridad reduce el campo visual del conductor. Las luces bajas permiten ver la carretera sin deslumbrar a quienes vienen en sentido contrario, mientras que las luces altas deben apagarse al cruzarse con otro vehículo.”\n\nSegún el texto, la oscuridad reduce el campo visual del conductor.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o texto afirma que “la oscuridad reduce el campo visual del conductor”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “Conducir de noche exige más atención, porque la oscuridad reduce el campo visual del conductor. Las luces bajas permiten ver la carretera sin deslumbrar a quienes vienen en sentido contrario, mientras que las luces altas deben apagarse al cruzarse con otro vehículo.”\n\nSegún el texto, las luces altas deben mantenerse encendidas al cruzarse con otro vehículo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o texto diz que “las luces altas deben apagarse al cruzarse con otro vehículo”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “Conducir de noche exige más atención, porque la oscuridad reduce el campo visual del conductor. Las luces bajas permiten ver la carretera sin deslumbrar a quienes vienen en sentido contrario, mientras que las luces altas deben apagarse al cruzarse con otro vehículo.”\n\nSegún el texto, las luces bajas permiten ver la carretera sin deslumbrar a quienes vienen en sentido contrario.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: as luzes baixas permitem ver a estrada “sin deslumbrar a quienes vienen en sentido contrario”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “Conducir de noche exige más atención, porque la oscuridad reduce el campo visual del conductor. Las luces bajas permiten ver la carretera sin deslumbrar a quienes vienen en sentido contrario, mientras que las luces altas deben apagarse al cruzarse con otro vehículo.”\n\nSegún el texto, conducir de noche exige poca atención.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o texto afirma que “Conducir de noche exige más atención”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “Conducir de noche exige más atención, porque la oscuridad reduce el campo visual del conductor. Las luces bajas permiten ver la carretera sin deslumbrar a quienes vienen en sentido contrario, mientras que las luces altas deben apagarse al cruzarse con otro vehículo.”\n\nSegún el texto, las luces bajas permiten ver la carretera.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o texto afirma que “Las luces bajas permiten ver la carretera”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “Antes de adelantar a otro vehículo, el conductor debe comprobar que la vía está libre y que nadie viene en sentido contrario. Si la línea continua lo prohíbe o la visibilidad es escasa, lo prudente es esperar detrás del vehículo más lento.”\n\nSegún el texto, el conductor puede adelantar aunque la línea continua lo prohíba.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: se “la línea continua lo prohíbe”, o prudente é esperar, não ultrapassar.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “Antes de adelantar a otro vehículo, el conductor debe comprobar que la vía está libre y que nadie viene en sentido contrario. Si la línea continua lo prohíbe o la visibilidad es escasa, lo prudente es esperar detrás del vehículo más lento.”\n\nSegún el texto, antes de adelantar, el conductor debe comprobar que la vía está libre.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: antes de ultrapassar, o condutor “debe comprobar que la vía está libre”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “Antes de adelantar a otro vehículo, el conductor debe comprobar que la vía está libre y que nadie viene en sentido contrario. Si la línea continua lo prohíbe o la visibilidad es escasa, lo prudente es esperar detrás del vehículo más lento.”\n\nSegún el texto, no importa si alguien viene en sentido contrario al adelantar.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o condutor deve comprovar “que nadie viene en sentido contrario”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “Antes de adelantar a otro vehículo, el conductor debe comprobar que la vía está libre y que nadie viene en sentido contrario. Si la línea continua lo prohíbe o la visibilidad es escasa, lo prudente es esperar detrás del vehículo más lento.”\n\nSegún el texto, si la visibilidad es escasa, lo prudente es esperar detrás del vehículo más lento.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: com visibilidade escassa, “lo prudente es esperar detrás del vehículo más lento”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “Antes de adelantar a otro vehículo, el conductor debe comprobar que la vía está libre y que nadie viene en sentido contrario. Si la línea continua lo prohíbe o la visibilidad es escasa, lo prudente es esperar detrás del vehículo más lento.”\n\nSegún el texto, la visibilidad escasa es una razón para adelantar de inmediato.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: quando “la visibilidad es escasa”, o texto recomenda esperar atrás do veículo mais lento.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “La presión correcta de los neumáticos mejora la estabilidad del vehículo y reduce el consumo de combustible. Con poca presión, en cambio, el neumático se calienta más, se desgasta antes y aumenta el riesgo de reventón en viajes largos.”\n\nSegún el texto, la presión correcta de los neumáticos reduce el consumo de combustible.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a pressão correta “reduce el consumo de combustible”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “La presión correcta de los neumáticos mejora la estabilidad del vehículo y reduce el consumo de combustible. Con poca presión, en cambio, el neumático se calienta más, se desgasta antes y aumenta el riesgo de reventón en viajes largos.”\n\nSegún el texto, con poca presión disminuye el riesgo de reventón en viajes largos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: com pouca pressão, “aumenta el riesgo de reventón en viajes largos”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “La presión correcta de los neumáticos mejora la estabilidad del vehículo y reduce el consumo de combustible. Con poca presión, en cambio, el neumático se calienta más, se desgasta antes y aumenta el riesgo de reventón en viajes largos.”\n\nSegún el texto, con poca presión el neumático se calienta más.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: com pouca pressão, “el neumático se calienta más”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “La presión correcta de los neumáticos mejora la estabilidad del vehículo y reduce el consumo de combustible. Con poca presión, en cambio, el neumático se calienta más, se desgasta antes y aumenta el riesgo de reventón en viajes largos.”\n\nSegún el texto, la presión correcta de los neumáticos empeora la estabilidad del vehículo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a pressão correta “mejora la estabilidad del vehículo”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “La presión correcta de los neumáticos mejora la estabilidad del vehículo y reduce el consumo de combustible. Con poca presión, en cambio, el neumático se calienta más, se desgasta antes y aumenta el riesgo de reventón en viajes largos.”\n\nSegún el texto, con poca presión el neumático se desgasta antes.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: com pouca pressão, o pneu “se desgasta antes”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “Cerca de las escuelas, los conductores deben reducir la velocidad y estar atentos, porque los niños pueden cruzar la calle de forma inesperada. Las señales de la zona escolar no son un adorno: marcan un tramo donde la prudencia debe ser mayor.”\n\nSegún el texto, los niños nunca cruzan la calle de forma inesperada cerca de las escuelas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o texto alerta que “los niños pueden cruzar la calle de forma inesperada”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “Cerca de las escuelas, los conductores deben reducir la velocidad y estar atentos, porque los niños pueden cruzar la calle de forma inesperada. Las señales de la zona escolar no son un adorno: marcan un tramo donde la prudencia debe ser mayor.”\n\nSegún el texto, cerca de las escuelas los conductores deben reducir la velocidad.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: perto das escolas, os condutores “deben reducir la velocidad”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “Cerca de las escuelas, los conductores deben reducir la velocidad y estar atentos, porque los niños pueden cruzar la calle de forma inesperada. Las señales de la zona escolar no son un adorno: marcan un tramo donde la prudencia debe ser mayor.”\n\nSegún el texto, las señales de la zona escolar son solo un adorno.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o texto afirma que as sinalizações “no son un adorno”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “Cerca de las escuelas, los conductores deben reducir la velocidad y estar atentos, porque los niños pueden cruzar la calle de forma inesperada. Las señales de la zona escolar no son un adorno: marcan un tramo donde la prudencia debe ser mayor.”\n\nSegún el texto, las señales de la zona escolar marcan un tramo donde la prudencia debe ser mayor.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: as sinalizações “marcan un tramo donde la prudencia debe ser mayor”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “Cerca de las escuelas, los conductores deben reducir la velocidad y estar atentos, porque los niños pueden cruzar la calle de forma inesperada. Las señales de la zona escolar no son un adorno: marcan un tramo donde la prudencia debe ser mayor.”\n\nSegún el texto, los conductores pueden aumentar la velocidad cerca de las escuelas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: perto das escolas, os condutores “deben reducir la velocidad y estar atentos”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  }
+]
