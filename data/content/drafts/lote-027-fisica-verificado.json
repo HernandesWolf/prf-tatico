@@ -1,0 +1,1082 @@
+[
+  {
+    "prompt": "Um veículo em movimento uniforme a 36 km/h percorre 120 m em 12 s.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: 36 km/h ÷ 3,6 = 10 m/s; em 12 s, Δs = 10 × 12 = 120 m.",
+    "subject": "Física",
+    "topic": "Cinemática",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Cinemática"
+    ]
+  },
+  {
+    "prompt": "Um veículo percorre 120 km a 60 km/h e retorna os mesmos 120 km a 40 km/h. Sua velocidade média em todo o percurso é de 50 km/h.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: tempos de 120/60 = 2 h e 120/40 = 3 h; vm = 240 km ÷ 5 h = 48 km/h, e não a média aritmética das velocidades.",
+    "subject": "Física",
+    "topic": "Cinemática",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Cinemática"
+    ]
+  },
+  {
+    "prompt": "Um veículo com velocidade inicial de 10 m/s e aceleração constante de 2 m/s² atinge 15 m/s após 5 s.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: v = v0 + at = 10 + 2 × 5 = 20 m/s.",
+    "subject": "Física",
+    "topic": "Movimento uniformemente variado",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Movimento uniformemente variado"
+    ]
+  },
+  {
+    "prompt": "Um veículo desloca-se 300 m para leste e, em seguida, 400 m para norte. O módulo do deslocamento resultante é de 500 m.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: deslocamentos perpendiculares formam triângulo retângulo: √(300² + 400²) = √250.000 = 500 m.",
+    "subject": "Física",
+    "topic": "Vetores e deslocamento",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Vetores e deslocamento"
+    ]
+  },
+  {
+    "prompt": "Um veículo que parte do repouso com aceleração constante de 2 m/s² percorre 100 m nos primeiros 10 s.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Δs = at²/2 = 2 × 10²/2 = 100 m.",
+    "subject": "Física",
+    "topic": "Movimento uniformemente variado",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Movimento uniformemente variado"
+    ]
+  },
+  {
+    "prompt": "Um deslocamento de 50 m para leste seguido de outro de 30 m para oeste resulta em deslocamento de módulo 80 m.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: deslocamentos em sentidos opostos subtraem-se: 50 − 30 = 20 m para leste.",
+    "subject": "Física",
+    "topic": "Vetores e deslocamento",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Vetores e deslocamento"
+    ]
+  },
+  {
+    "prompt": "Desprezada a resistência do ar e adotado g = 10 m/s², um objeto lançado verticalmente para cima a 30 m/s atinge altura máxima de 45 m em relação ao ponto de lançamento.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: na altura máxima v = 0; 0 = 30² − 2 × 10 × h → h = 900/20 = 45 m.",
+    "subject": "Física",
+    "topic": "Lançamento vertical",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lançamento vertical"
+    ]
+  },
+  {
+    "prompt": "Desprezada a resistência do ar e adotado g = 10 m/s², um objeto abandonado do repouso atinge a velocidade de 30 m/s após 2 s de queda.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: v = gt = 10 × 2 = 20 m/s.",
+    "subject": "Física",
+    "topic": "Queda livre",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Queda livre"
+    ]
+  },
+  {
+    "prompt": "Desprezada a resistência do ar e adotado g = 10 m/s², um objeto lançado horizontalmente a 15 m/s de uma altura de 80 m atinge o solo a 120 m da vertical do ponto de lançamento.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: tempo de queda: 80 = 10t²/2 → t = 4 s; alcance horizontal = 15 × 4 = 60 m.",
+    "subject": "Física",
+    "topic": "Lançamento horizontal",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lançamento horizontal"
+    ]
+  },
+  {
+    "prompt": "Um veículo a 24 m/s que freia com desaceleração constante de 4 m/s² percorre 72 m até parar.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: por Torricelli, 0 = 24² − 2 × 4 × d → d = 576/8 = 72 m.",
+    "subject": "Física",
+    "topic": "Movimento uniformemente variado",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Movimento uniformemente variado"
+    ]
+  },
+  {
+    "prompt": "Uma caixa de 50 kg em repouso sobre superfície plana e horizontal, com g = 10 m/s², recebe da superfície uma força normal de 500 N.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: sem aceleração vertical, N = mg = 50 × 10 = 500 N.",
+    "subject": "Física",
+    "topic": "Leis de Newton",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Leis de Newton"
+    ]
+  },
+  {
+    "prompt": "Adotado g = 10 m/s², o peso de uma pessoa de massa 80 kg é de 80 N.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: P = mg = 80 × 10 = 800 N; 80 kg é a massa, não o peso.",
+    "subject": "Física",
+    "topic": "Leis de Newton",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Leis de Newton"
+    ]
+  },
+  {
+    "prompt": "Uma força resultante de 1.600 N aplicada a um veículo de 800 kg produz nele aceleração de 2 m/s².",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: pela segunda lei de Newton, a = F/m = 1.600/800 = 2 m/s².",
+    "subject": "Física",
+    "topic": "Leis de Newton",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Leis de Newton"
+    ]
+  },
+  {
+    "prompt": "As forças de ação e reação atuam sobre o mesmo corpo e, por isso, anulam-se mutuamente.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: ação e reação têm mesma intensidade e sentidos opostos, mas atuam em corpos diferentes; por isso não se anulam no mesmo corpo.",
+    "subject": "Física",
+    "topic": "Leis de Newton",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Leis de Newton"
+    ]
+  },
+  {
+    "prompt": "Desprezado o atrito, adotado g = 10 m/s² e dado sen 30° = 0,5, um bloco que desce um plano inclinado de 30° tem aceleração de 5 m/s² ao longo do plano.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a = g·sen 30° = 10 × 0,5 = 5 m/s².",
+    "subject": "Física",
+    "topic": "Plano inclinado",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Plano inclinado"
+    ]
+  },
+  {
+    "prompt": "Um bloco de 20 kg sobre superfície plana e horizontal, com coeficiente de atrito cinético 0,3 e g = 10 m/s², é puxado por força horizontal de 100 N. Sua aceleração é de 5 m/s².",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: atrito cinético = 0,3 × 20 × 10 = 60 N; força resultante = 100 − 60 = 40 N; a = 40/20 = 2 m/s².",
+    "subject": "Física",
+    "topic": "Atrito",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Atrito"
+    ]
+  },
+  {
+    "prompt": "Um bloco de 50 kg sobre superfície plana e horizontal, com coeficiente de atrito estático 0,4 e g = 10 m/s², tem força de atrito estático máxima de 200 N.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: fat,máx = μe·N = 0,4 × 50 × 10 = 200 N.",
+    "subject": "Física",
+    "topic": "Atrito",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Atrito"
+    ]
+  },
+  {
+    "prompt": "Adotados g = 10 m/s² e sen 30° = 0,5, a componente do peso paralela a um plano inclinado de 30°, para um bloco de 40 kg, é de 400 N.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: P∥ = mg·sen 30° = 40 × 10 × 0,5 = 200 N.",
+    "subject": "Física",
+    "topic": "Plano inclinado",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Plano inclinado"
+    ]
+  },
+  {
+    "prompt": "Um veículo de 1.000 kg que percorre uma curva circular de raio 50 m a 10 m/s requer força centrípeta resultante de 2.000 N.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Fc = mv²/R = 1.000 × 10²/50 = 2.000 N.",
+    "subject": "Física",
+    "topic": "Movimento circular",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Movimento circular"
+    ]
+  },
+  {
+    "prompt": "Um ponto em movimento circular de raio 2 m, com velocidade tangencial de 10 m/s, tem velocidade angular de 20 rad/s.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: ω = v/R = 10/2 = 5 rad/s.",
+    "subject": "Física",
+    "topic": "Movimento circular",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Movimento circular"
+    ]
+  },
+  {
+    "prompt": "Um ponto que completa 10 voltas em 5 s, em movimento circular uniforme, tem frequência de 2 Hz e período de 0,5 s.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: f = 10/5 = 2 Hz; T = 1/f = 0,5 s.",
+    "subject": "Física",
+    "topic": "Movimento circular",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Movimento circular"
+    ]
+  },
+  {
+    "prompt": "Uma força constante de 500 N, aplicada no mesmo sentido do deslocamento retilíneo de 20 m, realiza trabalho de 1.000 J.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: τ = F·d = 500 × 20 = 10.000 J.",
+    "subject": "Física",
+    "topic": "Trabalho e potência",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Trabalho e potência"
+    ]
+  },
+  {
+    "prompt": "Adotado g = 10 m/s², a energia potencial gravitacional de uma carga de 200 kg a 15 m de altura, em relação ao solo, é de 30 kJ.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Ep = mgh = 200 × 10 × 15 = 30.000 J = 30 kJ.",
+    "subject": "Física",
+    "topic": "Energia",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Energia"
+    ]
+  },
+  {
+    "prompt": "Adotado g = 10 m/s², quando uma pessoa de 60 kg sobe 5 m, o trabalho realizado pela força peso é de +3.000 J.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o peso aponta para baixo e o deslocamento vertical é para cima: τ = −mgh = −60 × 10 × 5 = −3.000 J.",
+    "subject": "Física",
+    "topic": "Trabalho e potência",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Trabalho e potência"
+    ]
+  },
+  {
+    "prompt": "Em um deslocamento horizontal sobre superfície plana, o trabalho realizado pela força normal é nulo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a força normal é vertical, perpendicular ao deslocamento horizontal; τ = F·d·cos 90° = 0.",
+    "subject": "Física",
+    "topic": "Trabalho e potência",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Trabalho e potência"
+    ]
+  },
+  {
+    "prompt": "A energia cinética de um veículo de 800 kg a 10 m/s é igual a 80 kJ.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Ec = mv²/2 = 800 × 10²/2 = 40.000 J = 40 kJ.",
+    "subject": "Física",
+    "topic": "Energia",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Energia"
+    ]
+  },
+  {
+    "prompt": "Um motor que exerce força de tração de 2.000 N mantendo um veículo a 15 m/s desenvolve potência mecânica de 30 kW.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: P = F·v = 2.000 × 15 = 30.000 W = 30 kW.",
+    "subject": "Física",
+    "topic": "Trabalho e potência",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Trabalho e potência"
+    ]
+  },
+  {
+    "prompt": "Desprezados o atrito e a resistência do ar e adotado g = 10 m/s², um bloco que parte a 20 m/s ao pé de uma rampa atinge altura máxima de 40 m em relação ao ponto de partida.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: por conservação da energia mecânica, mv²/2 = mgh → h = 20²/(2 × 10) = 20 m.",
+    "subject": "Física",
+    "topic": "Conservação de energia",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Conservação de energia"
+    ]
+  },
+  {
+    "prompt": "Desprezados o atrito e a resistência do ar e adotado g = 10 m/s², um objeto abandonado do repouso de 20 m de altura atinge o solo a 20 m/s.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: mgh = mv²/2 → v = √(2gh) = √(2 × 10 × 20) = 20 m/s.",
+    "subject": "Física",
+    "topic": "Conservação de energia",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Conservação de energia"
+    ]
+  },
+  {
+    "prompt": "Um motor que recebe potência total de 10 kW e entrega potência útil de 8 kW tem rendimento de 125%.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: rendimento = potência útil ÷ potência total = 8/10 = 0,80 = 80%.",
+    "subject": "Física",
+    "topic": "Trabalho e potência",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Trabalho e potência"
+    ]
+  },
+  {
+    "prompt": "Um veículo de 1.000 kg cuja velocidade passa de 10 m/s para 25 m/s, no mesmo sentido, sofre variação de quantidade de movimento de 15.000 kg·m/s.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Δq = m(vf − vi) = 1.000 × (25 − 10) = 15.000 kg·m/s.",
+    "subject": "Física",
+    "topic": "Impulso e quantidade de movimento",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Impulso e quantidade de movimento"
+    ]
+  },
+  {
+    "prompt": "A quantidade de movimento de um caminhão de 5.000 kg a 12 m/s é de 6.000 kg·m/s.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: q = mv = 5.000 × 12 = 60.000 kg·m/s.",
+    "subject": "Física",
+    "topic": "Impulso e quantidade de movimento",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Impulso e quantidade de movimento"
+    ]
+  },
+  {
+    "prompt": "Uma força média de 3.000 N aplicada durante 2 s, sempre no mesmo sentido, produz impulso de 6.000 N·s.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: I = F·Δt = 3.000 × 2 = 6.000 N·s.",
+    "subject": "Física",
+    "topic": "Impulso e quantidade de movimento",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Impulso e quantidade de movimento"
+    ]
+  },
+  {
+    "prompt": "Em uma colisão frontal perfeitamente elástica entre dois veículos de massas iguais, um deles inicialmente parado, o veículo que se movia continua com a mesma velocidade após a colisão e o outro permanece parado.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: em colisão elástica frontal de massas iguais com um corpo parado, os corpos trocam de velocidade: o que se movia para e o que estava parado passa a se mover com a velocidade inicial do outro.",
+    "subject": "Física",
+    "topic": "Colisões",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Colisões"
+    ]
+  },
+  {
+    "prompt": "Duas massas iguais separadas por 4 m têm o centro de massa do sistema a 2 m de cada uma delas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: com massas iguais, o centro de massa fica no ponto médio entre elas: 4/2 = 2 m de cada uma.",
+    "subject": "Física",
+    "topic": "Centro de massa",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Centro de massa"
+    ]
+  },
+  {
+    "prompt": "Um veículo de 1.000 kg a 20 m/s para leste colide com outro de 1.000 kg a 20 m/s para oeste e ambos seguem unidos. Desprezadas forças externas, o conjunto segue a 20 m/s para leste após a colisão.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: as quantidades de movimento opostas cancelam-se (20.000 − 20.000 = 0); o conjunto fica em repouso imediatamente após a colisão.",
+    "subject": "Física",
+    "topic": "Colisões",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Colisões"
+    ]
+  },
+  {
+    "prompt": "Um veículo de 1.500 kg a 20 m/s colide com outro de 500 kg parado e ambos seguem unidos. Desprezadas forças externas, a velocidade do conjunto imediatamente após a colisão é de 15 m/s.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: conservação da quantidade de movimento: (1.500 × 20)/(1.500 + 500) = 30.000/2.000 = 15 m/s.",
+    "subject": "Física",
+    "topic": "Colisões",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Colisões"
+    ]
+  },
+  {
+    "prompt": "Uma massa de 2 kg está na posição x = 0 e outra de 6 kg está em x = 4 m, sobre o mesmo eixo. O centro de massa do sistema está em x = 2 m.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: xCM = (2 × 0 + 6 × 4)/(2 + 6) = 24/8 = 3 m.",
+    "subject": "Física",
+    "topic": "Centro de massa",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Centro de massa"
+    ]
+  },
+  {
+    "prompt": "Uma viatura a 25 m/s persegue, no mesmo sentido e em movimento uniforme, um veículo a 15 m/s inicialmente 100 m à frente. A viatura o alcança em 10 s.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: velocidade relativa de aproximação = 25 − 15 = 10 m/s; tempo = 100/10 = 10 s.",
+    "subject": "Física",
+    "topic": "Cinemática",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Cinemática"
+    ]
+  },
+  {
+    "prompt": "Um veículo em movimento uniformemente variado que passa de 10 m/s para 30 m/s em 4 s percorre 120 m nesse intervalo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: velocidade média no MUV = (10 + 30)/2 = 20 m/s; Δs = 20 × 4 = 80 m.",
+    "subject": "Física",
+    "topic": "Movimento uniformemente variado",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; gabarito conferido por cálculo/resolução independente registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Movimento uniformemente variado"
+    ]
+  }
+]
