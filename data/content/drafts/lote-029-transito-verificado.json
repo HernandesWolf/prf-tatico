@@ -1,0 +1,1322 @@
+[
+  {
+    "prompt": "Quando o veículo estiver em movimento, deixar de conservar os veículos lentos e de maior porte nas faixas da direita é infração média, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 185, II, prevê infração média e multa para quem não conserva veículos lentos e de maior porte nas faixas da direita.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Faixas de circulação",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 185.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 185"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 185",
+      "quote": "nas faixas da direita, os veículos lentos e de maior porte"
+    }
+  },
+  {
+    "prompt": "Transitar em locais e horários não permitidos pela regulamentação estabelecida pela autoridade competente, para todos os tipos de veículos, é infração grave, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 187, I, classifica a conduta, para todos os tipos de veículos, como infração média, punida com multa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Locais e horários proibidos",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 187.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 187"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 187",
+      "quote": "Transitar em locais e horários não permitidos pela regulamentação estabelecida pela autoridade competente"
+    }
+  },
+  {
+    "prompt": "Transitar ao lado de outro veículo, interrompendo ou perturbando o trânsito, é infração média, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 188 prevê infração média e multa para transitar ao lado de outro veículo interrompendo ou perturbando o trânsito.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Trânsito ao lado de outro veículo",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 188.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 188"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 188",
+      "quote": "Transitar ao lado de outro veículo, interrompendo ou perturbando o trânsito"
+    }
+  },
+  {
+    "prompt": "Deixar de guardar distância de segurança lateral e frontal entre o seu veículo e os demais, bem como em relação ao bordo da pista, é infração média, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 192 classifica deixar de guardar distância de segurança lateral e frontal como infração grave, punida com multa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Distância de segurança",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 192.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 192"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 192",
+      "quote": "Deixar de guardar distância de segurança lateral e frontal entre o seu veículo e os demais, bem como em relação ao bordo da pista"
+    }
+  },
+  {
+    "prompt": "Transitar em marcha à ré, salvo na distância necessária a pequenas manobras e de forma a não causar riscos à segurança, é infração grave, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 194 prevê infração grave e multa para transitar em marcha à ré fora da exceção das pequenas manobras seguras.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Marcha à ré",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 194.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 194"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 194",
+      "quote": "Transitar em marcha à ré, salvo na distância necessária a pequenas manobras e de forma a não causar riscos à segurança"
+    }
+  },
+  {
+    "prompt": "Deixar de deslocar, com antecedência, o veículo para a faixa mais à esquerda ou mais à direita, dentro da respectiva mão de direção, quando for manobrar para um desses lados, é infração grave, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 197 classifica essa omissão como infração média, punida com multa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Deslocamento prévio para manobra",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 197.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 197"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 197",
+      "quote": "Deixar de deslocar, com antecedência, o veículo para a faixa mais à esquerda ou mais à direita, dentro da respectiva mão de direção, quando for manobrar para um desses lados"
+    }
+  },
+  {
+    "prompt": "Deixar de dar passagem pela esquerda, quando solicitado, é infração média, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 198 prevê infração média e multa para deixar de dar passagem pela esquerda quando solicitado.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Passagem pela esquerda",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 198.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 198"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 198",
+      "quote": "Deixar de dar passagem pela esquerda, quando solicitado"
+    }
+  },
+  {
+    "prompt": "Ultrapassar pela direita veículo de transporte coletivo ou de escolares, parado para embarque ou desembarque de passageiros, sem que haja refúgio de segurança para o pedestre, é infração grave, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 200 classifica essa ultrapassagem pela direita como infração gravíssima, punida com multa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Ultrapassagem de transporte coletivo",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 200.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 200"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 200",
+      "quote": "Ultrapassar pela direita veículo de transporte coletivo ou de escolares, parado para embarque ou desembarque de passageiros, salvo quando houver refúgio de segurança para o pedestre"
+    }
+  },
+  {
+    "prompt": "Deixar de parar o veículo no acostamento à direita, para aguardar a oportunidade de cruzar a pista ou entrar à esquerda, onde não houver local apropriado para operação de retorno, é infração grave, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 204 prevê infração grave e multa para essa omissão de aguardar no acostamento à direita.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Aguardar no acostamento",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 204.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 204"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 204",
+      "quote": "Deixar de parar o veículo no acostamento à direita, para aguardar a oportunidade de cruzar a pista ou entrar à esquerda, onde não houver local apropriado para operação de retorno"
+    }
+  },
+  {
+    "prompt": "Executar operação de retorno em locais proibidos pela sinalização é infração média, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 206, I, classifica executar retorno em locais proibidos pela sinalização como infração gravíssima, punida com multa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Operação de retorno",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 206.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 206"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 206",
+      "quote": "Executar operação de retorno"
+    }
+  },
+  {
+    "prompt": "Executar operação de conversão à direita ou à esquerda em locais proibidos pela sinalização é infração grave, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 207 prevê infração grave e multa para conversão à direita ou à esquerda em locais proibidos pela sinalização.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Conversão em local proibido",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 207.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 207"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 207",
+      "quote": "Executar operação de conversão à direita ou à esquerda em locais proibidos pela sinalização"
+    }
+  },
+  {
+    "prompt": "Transpor, sem autorização, bloqueio viário com ou sem sinalização ou dispositivos auxiliares, ou deixar de adentrar as áreas destinadas à pesagem de veículos, é infração gravíssima, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 209, na redação vigente, classifica transpor bloqueio viário sem autorização ou deixar de adentrar área de pesagem como infração grave, punida com multa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Bloqueio viário e pesagem",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 209.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 209"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 209",
+      "quote": "Transpor, sem autorização, bloqueio viário com ou sem sinalização ou dispositivos auxiliares, ou deixar de adentrar as áreas destinadas à pesagem de veículos"
+    }
+  },
+  {
+    "prompt": "Ultrapassar veículos em fila, parados em razão de sinal luminoso, cancela, bloqueio viário parcial ou qualquer outro obstáculo, com exceção dos veículos não motorizados, é infração grave, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 211 prevê infração grave e multa para ultrapassar veículos em fila parados, excetuados os não motorizados.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Ultrapassagem de fila parada",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 211.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 211"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 211",
+      "quote": "Ultrapassar veículos em fila, parados em razão de sinal luminoso, cancela, bloqueio viário parcial ou qualquer outro obstáculo, com exceção dos veículos não motorizados"
+    }
+  },
+  {
+    "prompt": "Deixar de parar o veículo sempre que a respectiva marcha for interceptada por agrupamento de pessoas, como préstitos, passeatas e desfiles, é infração grave, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 213, I, classifica deixar de parar diante de agrupamento de pessoas como infração gravíssima; a natureza grave é a do inciso II, agrupamento de veículos.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Marcha interceptada por agrupamento",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 213.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 213"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 213",
+      "quote": "Deixar de parar o veículo sempre que a respectiva marcha for interceptada"
+    }
+  },
+  {
+    "prompt": "Deixar de dar preferência de passagem, em interseção não sinalizada, a veículo que vier da direita é infração grave, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 215, I, b, prevê infração grave e multa para deixar de dar preferência, em interseção não sinalizada, a veículo que vier da direita.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Preferência de passagem",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 215.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 215"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 215",
+      "quote": "Deixar de dar preferência de passagem"
+    }
+  },
+  {
+    "prompt": "Entrar ou sair de áreas lindeiras sem estar adequadamente posicionado para ingresso na via e sem as precauções com a segurança de pedestres e de outros veículos é infração grave, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 216 classifica entrar ou sair de áreas lindeiras sem posicionamento e precauções adequados como infração média, punida com multa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Áreas lindeiras",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 216.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 216"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 216",
+      "quote": "Entrar ou sair de áreas lindeiras sem estar adequadamente posicionado para ingresso na via e sem as precauções com a segurança de pedestres e de outros veículos"
+    }
+  },
+  {
+    "prompt": "Entrar ou sair de fila de veículos estacionados sem dar preferência de passagem a pedestres e a outros veículos é infração média, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 217 prevê infração média e multa para entrar ou sair de fila de veículos estacionados sem dar preferência a pedestres e outros veículos.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Fila de veículos estacionados",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 217.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 217"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 217",
+      "quote": "Entrar ou sair de fila de veículos estacionados sem dar preferência de passagem a pedestres e a outros veículos"
+    }
+  },
+  {
+    "prompt": "Transitar com o veículo em velocidade inferior à metade da velocidade máxima estabelecida para a via, retardando ou obstruindo o trânsito, fora da faixa da direita e sem que as condições de tráfego e meteorológicas o justifiquem, é infração grave, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 219 classifica transitar abaixo da metade da velocidade máxima, retardando ou obstruindo o trânsito, como infração média, punida com multa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Velocidade inferior à metade",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 219.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 219"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 219",
+      "quote": "velocidade inferior à metade da velocidade máxima estabelecida para a via, retardando ou obstruindo o trânsito"
+    }
+  },
+  {
+    "prompt": "Deixar de reduzir a velocidade do veículo de forma compatível com a segurança do trânsito ao ultrapassar ciclista é infração gravíssima, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 220, XIII, na redação vigente, prevê infração gravíssima e multa para deixar de reduzir a velocidade ao ultrapassar ciclista.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Redução de velocidade",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 220.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 220"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 220",
+      "quote": "Deixar de reduzir a velocidade do veículo de forma compatível com a segurança do trânsito"
+    }
+  },
+  {
+    "prompt": "Portar no veículo placas de identificação em desacordo com as especificações e modelos estabelecidos pelo CONTRAN é infração grave, punida com multa e remoção do veículo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 221 prevê infração média, multa e, como medida administrativa, retenção do veículo para regularização e apreensão das placas irregulares.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Placas de identificação",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 221.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 221"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 221",
+      "quote": "Portar no veículo placas de identificação em desacordo com as especificações e modelos estabelecidos pelo CONTRAN"
+    }
+  },
+  {
+    "prompt": "Deixar de manter ligado, nas situações de atendimento de emergência, o sistema de iluminação intermitente dos veículos de polícia, de socorro de incêndio e salvamento, de fiscalização de trânsito e das ambulâncias, ainda que parados, é infração média, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 222, na redação vigente, prevê infração média e multa para deixar de manter ligado o sistema de iluminação intermitente em atendimento de emergência, ainda que parado.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Iluminação intermitente de emergência",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 222.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 222"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 222",
+      "quote": "Deixar de manter ligado, nas situações de atendimento de emergência, o sistema de iluminação intermitente dos veículos de polícia, de socorro de incêndio e salvamento, de fiscalização de trânsito e das ambulâncias, ainda que parados"
+    }
+  },
+  {
+    "prompt": "Transitar com o farol desregulado ou com o facho de luz alta de forma a perturbar a visão de outro condutor é infração média, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 223 classifica transitar com farol desregulado ou luz alta perturbando outro condutor como infração grave, com multa e retenção do veículo para regularização.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Farol desregulado e luz alta",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 223.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 223"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 223",
+      "quote": "Transitar com o farol desregulado ou com o facho de luz alta de forma a perturbar a visão de outro condutor"
+    }
+  },
+  {
+    "prompt": "Fazer uso do facho de luz alta dos faróis em vias providas de iluminação pública é infração leve, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 224 prevê infração leve e multa para o uso do facho de luz alta em vias providas de iluminação pública.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Luz alta em via iluminada",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 224.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 224"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 224",
+      "quote": "Fazer uso do facho de luz alta dos faróis em vias providas de iluminação pública"
+    }
+  },
+  {
+    "prompt": "Deixar de sinalizar a via, de forma a prevenir os demais condutores, quando tiver de remover o veículo da pista de rolamento ou permanecer no acostamento, é infração média, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 225, I, classifica deixar de sinalizar a via ao remover o veículo da pista ou permanecer no acostamento como infração grave, punida com multa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Sinalização de veículo imobilizado",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 225.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 225"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 225",
+      "quote": "Deixar de sinalizar a via, de forma a prevenir os demais condutores"
+    }
+  },
+  {
+    "prompt": "Deixar de retirar todo e qualquer objeto que tenha sido utilizado para sinalização temporária da via é infração média, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 226 prevê infração média e multa para deixar de retirar objeto usado para sinalização temporária da via.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Retirada de sinalização temporária",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 226.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 226"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 226",
+      "quote": "Deixar de retirar todo e qualquer objeto que tenha sido utilizado para sinalização temporária da via"
+    }
+  },
+  {
+    "prompt": "Usar buzina entre as vinte e duas e as seis horas é infração média, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 227, III, classifica usar buzina entre as vinte e duas e as seis horas como infração leve, punida com multa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Uso de buzina",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 227.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 227"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 227",
+      "quote": "Usar buzina"
+    }
+  },
+  {
+    "prompt": "Usar no veículo equipamento com som em volume ou freqüência que não sejam autorizados pelo CONTRAN é infração grave, punida com multa, com retenção do veículo para regularização como medida administrativa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 228 prevê infração grave, multa e retenção do veículo para regularização para som em volume ou freqüência não autorizados pelo CONTRAN.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Som em volume não autorizado",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 228.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 228"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 228",
+      "quote": "Usar no veículo equipamento com som em volume ou freqüência que não sejam autorizados pelo CONTRAN"
+    }
+  },
+  {
+    "prompt": "Usar indevidamente no veículo aparelho de alarme ou que produza sons e ruído que perturbem o sossego público, em desacordo com normas fixadas pelo CONTRAN, é infração grave, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 229 classifica o uso indevido de alarme ou sons que perturbem o sossego público como infração média, com multa e apreensão do veículo e remoção como medida administrativa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Alarme e ruído",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 229.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 229"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 229",
+      "quote": "Usar indevidamente no veículo aparelho de alarme ou que produza sons e ruído que perturbem o sossego público, em desacordo com normas fixadas pelo CONTRAN"
+    }
+  },
+  {
+    "prompt": "Conduzir veículo que não esteja registrado e devidamente licenciado é infração gravíssima, punida com multa e apreensão do veículo, com remoção como medida administrativa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 230, V, incluído no rol dos incisos I a VI, prevê infração gravíssima, multa e apreensão do veículo, com remoção, para conduzir veículo não registrado e devidamente licenciado.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Veículo não registrado ou licenciado",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 230.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 230"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 230",
+      "quote": "que não esteja registrado e devidamente licenciado"
+    }
+  },
+  {
+    "prompt": "Transitar com o veículo efetuando transporte remunerado de pessoas ou bens, quando não for licenciado para esse fim, fora dos casos de força maior ou permissão da autoridade competente, é infração média, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 231, VIII, na redação vigente, classifica o transporte remunerado de pessoas ou bens sem licenciamento como infração gravíssima, com multa e remoção do veículo.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Transporte remunerado não licenciado",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 231.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 231"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 231",
+      "quote": "efetuando transporte remunerado de pessoas ou bens, quando não for licenciado para esse fim, salvo casos de força maior ou com permissão da autoridade competente"
+    }
+  },
+  {
+    "prompt": "Conduzir veículo sem os documentos de porte obrigatório referidos no CTB é infração leve, punida com multa, com retenção do veículo até a apresentação do documento como medida administrativa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 232 prevê infração leve, multa e retenção do veículo até a apresentação do documento.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Documentos de porte obrigatório",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 232.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 232"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 232",
+      "quote": "Conduzir veículo sem os documentos de porte obrigatório referidos neste Código"
+    }
+  },
+  {
+    "prompt": "Deixar de efetuar o registro de veículo no prazo de trinta dias, junto ao órgão executivo de trânsito, ocorridas as hipóteses previstas no art. 123, é infração grave, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 233, na redação vigente, classifica deixar de efetuar o registro no prazo de trinta dias como infração média, com multa e remoção do veículo como medida administrativa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Registro de veículo no prazo",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 233.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 233"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 233",
+      "quote": "Deixar de efetuar o registro de veículo no prazo de trinta dias, junto ao órgão executivo de trânsito, ocorridas as hipóteses previstas no art. 123"
+    }
+  },
+  {
+    "prompt": "Falsificar ou adulterar documento de habilitação e de identificação do veículo é infração gravíssima, punida com multa e apreensão do veículo, com remoção como medida administrativa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 234 prevê infração gravíssima, multa e apreensão do veículo, com remoção, para falsificar ou adulterar documento de habilitação e de identificação do veículo.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Falsificação de documento",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 234.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 234"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 234",
+      "quote": "Falsificar ou adulterar documento de habilitação e de identificação do veículo"
+    }
+  },
+  {
+    "prompt": "Conduzir pessoas, animais ou carga nas partes externas do veículo, fora dos casos devidamente autorizados, é infração média, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 235 classifica conduzir pessoas, animais ou carga nas partes externas do veículo, salvo casos autorizados, como infração grave, com multa e retenção para transbordo.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Transporte nas partes externas",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 235.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 235"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 235",
+      "quote": "Conduzir pessoas, animais ou carga nas partes externas do veículo, salvo nos casos devidamente autorizados"
+    }
+  },
+  {
+    "prompt": "Rebocar outro veículo com cabo flexível ou corda, salvo em casos de emergência, é infração média, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 236 prevê infração média e multa para rebocar outro veículo com cabo flexível ou corda, salvo em emergência.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Reboque com cabo flexível ou corda",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 236.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 236"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 236",
+      "quote": "Rebocar outro veículo com cabo flexível ou corda, salvo em casos de emergência"
+    }
+  },
+  {
+    "prompt": "Transitar com o veículo em desacordo com as especificações, e com falta de inscrição e simbologia necessárias à sua identificação, quando exigidas pela legislação, é infração leve, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 237 classifica transitar em desacordo com as especificações e sem inscrição e simbologia de identificação exigidas como infração grave, com multa e retenção para regularização.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Especificações e identificação do veículo",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 237.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 237"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 237",
+      "quote": "Transitar com o veículo em desacordo com as especificações, e com falta de inscrição e simbologia necessárias à sua identificação, quando exigidas pela legislação"
+    }
+  },
+  {
+    "prompt": "Recusar-se a entregar à autoridade de trânsito ou a seus agentes, mediante recibo, os documentos de habilitação, de registro e de licenciamento de veículo exigidos por lei, para averiguação de sua autenticidade, é infração gravíssima, punida com multa e apreensão do veículo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 238 prevê infração gravíssima, multa e apreensão do veículo, com remoção, para recusar-se a entregar os documentos mediante recibo para averiguação de autenticidade.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Recusa de entrega de documentos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 238.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 238"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 238",
+      "quote": "Recusar-se a entregar à autoridade de trânsito ou a seus agentes, mediante recibo, os documentos de habilitação, de registro, de licenciamento de veículo e outros exigidos por lei, para averiguação de sua autenticidade"
+    }
+  },
+  {
+    "prompt": "Retirar do local veículo legalmente retido para regularização, sem permissão da autoridade competente ou de seus agentes, é infração grave, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 239 classifica retirar veículo legalmente retido sem permissão como infração gravíssima, com multa e apreensão do veículo e remoção como medida administrativa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Retirada de veículo retido",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 239.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 239"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 239",
+      "quote": "Retirar do local veículo legalmente retido para regularização, sem permissão da autoridade competente ou de seus agentes"
+    }
+  },
+  {
+    "prompt": "Deixar o responsável de promover a baixa do registro de veículo irrecuperável ou definitivamente desmontado é infração grave, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 240 prevê infração grave e multa para deixar de promover a baixa do registro de veículo irrecuperável ou definitivamente desmontado.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Baixa de registro de veículo",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 240.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 240"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 240",
+      "quote": "Deixar o responsável de promover a baixa do registro de veículo irrecuperável ou definitivamente desmontado"
+    }
+  },
+  {
+    "prompt": "Deixar de atualizar o cadastro de registro do veículo ou de habilitação do condutor é infração média, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 241 classifica deixar de atualizar o cadastro de registro do veículo ou de habilitação do condutor como infração leve, punida com multa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Atualização de cadastro",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 241.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-21: trecho literal conferido no texto oficial e segunda correção cega concordante. Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 241"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 241",
+      "quote": "Deixar de atualizar o cadastro de registro do veículo ou de habilitação do condutor"
+    }
+  }
+]
