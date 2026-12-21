@@ -1,0 +1,1082 @@
+[
+  {
+    "prompt": "A Região Sudeste é a mais populosa do Brasil.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o Sudeste, formado por São Paulo, Rio de Janeiro, Minas Gerais e Espírito Santo, concentra a maior parcela da população brasileira.",
+    "subject": "Geopolítica",
+    "topic": "Demografia",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: IBGE.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Demografia"
+    ]
+  },
+  {
+    "prompt": "O rio Amazonas nasce em território brasileiro, no estado do Amazonas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: os formadores do Amazonas nascem nos Andes peruanos; o rio entra no Brasil já formado, na região da tríplice fronteira com Peru e Colômbia.",
+    "subject": "Geopolítica",
+    "topic": "Hidrografia",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: ANA — Agência Nacional de Águas e Saneamento Básico.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Hidrografia"
+    ]
+  },
+  {
+    "prompt": "O estreito de Malaca, entre a Península Malaia e a ilha de Sumatra, é uma das rotas marítimas mais estratégicas da Ásia.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o estreito conecta o oceano Índico ao mar da China Meridional e concentra grande parte do comércio marítimo entre Ásia, Oriente Médio e Europa.",
+    "subject": "Geopolítica",
+    "topic": "Geopolítica mundial",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: Organização Marítima Internacional (IMO).",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Geopolítica mundial"
+    ]
+  },
+  {
+    "prompt": "A geração eólica brasileira concentra-se na Região Sul, sem participação relevante do Nordeste.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o Nordeste lidera a geração eólica do país, com destaque para Rio Grande do Norte, Bahia, Ceará e Piauí, graças aos ventos constantes do litoral e do interior.",
+    "subject": "Geopolítica",
+    "topic": "Energia",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: EPE — Empresa de Pesquisa Energética.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Energia"
+    ]
+  },
+  {
+    "prompt": "O Acordo de Paris, firmado em 2015, tem como objetivo central limitar o aquecimento global.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: adotado na COP21, em Paris, o acordo busca manter o aumento da temperatura média global bem abaixo de 2 °C em relação aos níveis pré-industriais.",
+    "subject": "Geopolítica",
+    "topic": "Meio ambiente",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: UNFCCC — Convenção-Quadro das Nações Unidas sobre Mudança do Clima.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Meio ambiente"
+    ]
+  },
+  {
+    "prompt": "O Aquífero Guarani estende-se pelo Brasil, pela Argentina, pelo Paraguai e pelo Uruguai.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o Sistema Aquífero Guarani é transfronteiriço e abrange esses quatro países, com a maior parte de sua área em território brasileiro.",
+    "subject": "Geopolítica",
+    "topic": "Hidrografia",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: ANA — Agência Nacional de Águas e Saneamento Básico.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Hidrografia"
+    ]
+  },
+  {
+    "prompt": "Toda capital estadual brasileira é, necessariamente, a cidade mais populosa de seu estado.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: há exceções, como Santa Catarina, cuja cidade mais populosa é Joinville, e não a capital Florianópolis, e o Espírito Santo, onde a Serra supera Vitória.",
+    "subject": "Geopolítica",
+    "topic": "Urbanização e migrações",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: IBGE.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Urbanização e migrações"
+    ]
+  },
+  {
+    "prompt": "O trópico de Câncer atravessa o território brasileiro.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: quem atravessa o Brasil é o trópico de Capricórnio, no hemisfério sul; o trópico de Câncer fica no hemisfério norte.",
+    "subject": "Geopolítica",
+    "topic": "Geografia do Brasil",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: IBGE.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Geografia do Brasil"
+    ]
+  },
+  {
+    "prompt": "O Brasil é um dos membros fundadores da Comunidade dos Países de Língua Portuguesa (CPLP), criada em 1996.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a CPLP foi criada em Lisboa, em 1996, tendo o Brasil entre seus fundadores, ao lado de Portugal e dos países africanos de língua portuguesa.",
+    "subject": "Geopolítica",
+    "topic": "Integração regional",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: Ministério das Relações Exteriores (gov.br).",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Integração regional"
+    ]
+  },
+  {
+    "prompt": "O transporte ferroviário é o principal responsável pelo deslocamento de passageiros entre as capitais brasileiras.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: no Brasil, a ferrovia é voltada sobretudo ao transporte de cargas; entre capitais, os passageiros deslocam-se principalmente por rodovias e pelo transporte aéreo.",
+    "subject": "Geopolítica",
+    "topic": "Transportes",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: Ministério dos Transportes (gov.br).",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Transportes"
+    ]
+  },
+  {
+    "prompt": "O Brasil é o país de maior extensão territorial da América do Sul e o quinto maior do mundo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o Brasil ocupa cerca de metade da América do Sul e, em área, fica atrás apenas de Rússia, Canadá, China e Estados Unidos.",
+    "subject": "Geopolítica",
+    "topic": "Geografia do Brasil",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: IBGE.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Geografia do Brasil"
+    ]
+  },
+  {
+    "prompt": "O fenômeno El Niño corresponde ao aquecimento anormal das águas superficiais do oceano Pacífico equatorial.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o El Niño é esse aquecimento anômalo do Pacífico equatorial, capaz de alterar o regime de chuvas em várias regiões, inclusive no Brasil.",
+    "subject": "Geopolítica",
+    "topic": "Clima",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: INMET — Instituto Nacional de Meteorologia.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Clima"
+    ]
+  },
+  {
+    "prompt": "O euro é a moeda oficial adotada por todos os países-membros da União Europeia.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: nem todos os membros da União Europeia adotam o euro; países como Polônia, Suécia e Dinamarca mantêm suas próprias moedas.",
+    "subject": "Geopolítica",
+    "topic": "Geopolítica mundial",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: União Europeia (european-union.europa.eu).",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Geopolítica mundial"
+    ]
+  },
+  {
+    "prompt": "A Zona Franca de Manaus está localizada no estado do Amapá.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a Zona Franca de Manaus fica na capital do Amazonas; seu polo industrial é administrado pela Superintendência da Zona Franca de Manaus (Suframa).",
+    "subject": "Geopolítica",
+    "topic": "Indústria e território",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: SUFRAMA — Superintendência da Zona Franca de Manaus.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Indústria e território"
+    ]
+  },
+  {
+    "prompt": "A usina de Itaipu é um empreendimento binacional do Brasil com o Paraguai, instalado no rio Paraná.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Itaipu pertence ao Brasil e ao Paraguai e foi construída no rio Paraná, na fronteira entre os dois países.",
+    "subject": "Geopolítica",
+    "topic": "Energia",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: Itaipu Binacional.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Energia"
+    ]
+  },
+  {
+    "prompt": "A Guiana Francesa é um país independente que faz fronteira com o Amapá.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a Guiana Francesa não é um país independente, mas um departamento ultramarino da França; é com a França, portanto, que o Amapá faz fronteira ao norte.",
+    "subject": "Geopolítica",
+    "topic": "Fronteiras",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: Ministério das Relações Exteriores (gov.br).",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Fronteiras"
+    ]
+  },
+  {
+    "prompt": "A BR-116 é uma rodovia transversal, que corta o Brasil no sentido leste-oeste.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a BR-116 é uma rodovia longitudinal, no sentido norte-sul, ligando Fortaleza (CE) a Jaguarão (RS), na fronteira com o Uruguai.",
+    "subject": "Geopolítica",
+    "topic": "Transportes",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: DNIT — Departamento Nacional de Infraestrutura de Transportes.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Transportes"
+    ]
+  },
+  {
+    "prompt": "O Canadá é o país de maior extensão territorial do mundo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o maior país do mundo em área é a Rússia; o Canadá ocupa a segunda posição.",
+    "subject": "Geopolítica",
+    "topic": "Geopolítica mundial",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: ONU — Organização das Nações Unidas.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Geopolítica mundial"
+    ]
+  },
+  {
+    "prompt": "O Pantanal é o bioma brasileiro de menor extensão territorial.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: entre os seis biomas brasileiros, o Pantanal é o menor em área, concentrado no Mato Grosso e no Mato Grosso do Sul.",
+    "subject": "Geopolítica",
+    "topic": "Biomas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: Ministério do Meio Ambiente e Mudança do Clima (MMA).",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Biomas"
+    ]
+  },
+  {
+    "prompt": "A produção brasileira de soja concentra-se exclusivamente no litoral nordestino.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a soja brasileira concentra-se sobretudo no Centro-Oeste e no Sul, com o Mato Grosso como maior estado produtor.",
+    "subject": "Geopolítica",
+    "topic": "Agropecuária",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: CONAB — Companhia Nacional de Abastecimento.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Agropecuária"
+    ]
+  },
+  {
+    "prompt": "No pré-sal, as jazidas de petróleo e gás encontram-se sob uma espessa camada de sal, no fundo do mar.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o nome pré-sal indica justamente a posição dos reservatórios, abaixo da camada de sal depositada sob o leito marinho.",
+    "subject": "Geopolítica",
+    "topic": "Energia",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: ANP — Agência Nacional do Petróleo, Gás Natural e Biocombustíveis.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Energia"
+    ]
+  },
+  {
+    "prompt": "O clima equatorial, predominante na Amazônia, caracteriza-se por temperaturas elevadas e chuvas abundantes ao longo do ano.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a Amazônia tem clima quente e úmido, com elevada pluviosidade e pequena variação térmica anual.",
+    "subject": "Geopolítica",
+    "topic": "Clima",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: INMET — Instituto Nacional de Meteorologia.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Clima"
+    ]
+  },
+  {
+    "prompt": "A Região Norte é a de maior densidade demográfica do Brasil.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o Norte tem a menor densidade demográfica do país, pois sua população se distribui por uma área muito extensa.",
+    "subject": "Geopolítica",
+    "topic": "Demografia",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: IBGE.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Demografia"
+    ]
+  },
+  {
+    "prompt": "O Brasil é membro pleno da Aliança do Pacífico.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: os membros plenos da Aliança do Pacífico são Chile, Colômbia, México e Peru; o Brasil participa apenas como país observador.",
+    "subject": "Geopolítica",
+    "topic": "Integração regional",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: Ministério das Relações Exteriores (gov.br).",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Integração regional"
+    ]
+  },
+  {
+    "prompt": "O Canal do Panamá liga o oceano Atlântico ao oceano Pacífico.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o canal atravessa o istmo do Panamá e conecta os dois oceanos, encurtando rotas marítimas entre as costas leste e oeste das Américas.",
+    "subject": "Geopolítica",
+    "topic": "Geopolítica mundial",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: Autoridade do Canal do Panamá.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Geopolítica mundial"
+    ]
+  },
+  {
+    "prompt": "O litoral brasileiro é banhado pelo oceano Pacífico.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: todo o litoral brasileiro é banhado pelo oceano Atlântico; o Pacífico banha a costa oeste da América do Sul.",
+    "subject": "Geopolítica",
+    "topic": "Geografia do Brasil",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: IBGE.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Geografia do Brasil"
+    ]
+  },
+  {
+    "prompt": "A Região Sudeste concentra historicamente a maior parte da indústria brasileira, com destaque para São Paulo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a industrialização brasileira concentrou-se no Sudeste, e São Paulo abriga o maior parque industrial do país.",
+    "subject": "Geopolítica",
+    "topic": "Indústria e território",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: IBGE.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Indústria e território"
+    ]
+  },
+  {
+    "prompt": "A rodovia Transamazônica (BR-230) corta o país no sentido leste-oeste, ligando o litoral nordestino à Amazônia ocidental.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a BR-230 parte de Cabedelo (PB) e avança pelo interior nordestino e pela Amazônia em direção ao oeste, até o Amazonas.",
+    "subject": "Geopolítica",
+    "topic": "Transportes",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: DNIT — Departamento Nacional de Infraestrutura de Transportes.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Transportes"
+    ]
+  },
+  {
+    "prompt": "O efeito estufa é um fenômeno exclusivamente causado pela atividade humana, sem ocorrência natural.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o efeito estufa é um fenômeno natural, essencial para manter a temperatura do planeta; a atividade humana o intensifica ao aumentar a concentração de gases de efeito estufa.",
+    "subject": "Geopolítica",
+    "topic": "Meio ambiente",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: MCTI — Ministério da Ciência, Tecnologia e Inovação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Meio ambiente"
+    ]
+  },
+  {
+    "prompt": "Originalmente, a Mata Atlântica restringia-se à Região Sul do Brasil.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a Mata Atlântica original estendia-se ao longo do litoral, do Rio Grande do Norte ao Rio Grande do Sul, avançando também pelo interior do Sudeste e do Sul.",
+    "subject": "Geopolítica",
+    "topic": "Biomas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: Ministério do Meio Ambiente e Mudança do Clima (MMA).",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Biomas"
+    ]
+  },
+  {
+    "prompt": "A linha do Equador atravessa o norte do território brasileiro.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a linha do Equador passa por estados do Norte, como Amapá, Pará, Amazonas e Roraima, dividindo o país entre os hemisférios norte e sul.",
+    "subject": "Geopolítica",
+    "topic": "Geografia do Brasil",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: IBGE.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Geografia do Brasil"
+    ]
+  },
+  {
+    "prompt": "O monte Caburaí, em Roraima, é o ponto mais setentrional do território brasileiro.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o Caburaí, na fronteira com a Guiana, é o extremo norte do Brasil, acima da linha do Equador.",
+    "subject": "Geopolítica",
+    "topic": "Fronteiras",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: IBGE.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Fronteiras"
+    ]
+  },
+  {
+    "prompt": "O Porto de Santos é o maior porto brasileiro em movimentação de cargas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Santos, no litoral paulista, lidera historicamente a movimentação portuária brasileira de cargas.",
+    "subject": "Geopolítica",
+    "topic": "Transportes",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: ANTAQ — Agência Nacional de Transportes Aquaviários.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Transportes"
+    ]
+  },
+  {
+    "prompt": "A Organização dos Estados Americanos (OEA) tem sede em Washington, nos Estados Unidos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a sede da OEA, organismo regional que reúne países das Américas, fica em Washington, capital dos Estados Unidos.",
+    "subject": "Geopolítica",
+    "topic": "Integração regional",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: OEA — Organização dos Estados Americanos.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Integração regional"
+    ]
+  },
+  {
+    "prompt": "O clima subtropical predomina na Região Nordeste do Brasil.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o clima subtropical predomina na Região Sul e em áreas do Sudeste; no Nordeste predominam climas tropicais, incluindo o semiárido do interior.",
+    "subject": "Geopolítica",
+    "topic": "Clima",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: INMET — Instituto Nacional de Meteorologia.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Clima"
+    ]
+  },
+  {
+    "prompt": "A usina hidrelétrica de Belo Monte, no Pará, foi construída no rio Tocantins.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Belo Monte fica no rio Xingu, na região de Altamira (PA); o Tocantins abriga outras usinas, como Tucuruí.",
+    "subject": "Geopolítica",
+    "topic": "Energia",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: EPE — Empresa de Pesquisa Energética.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Energia"
+    ]
+  },
+  {
+    "prompt": "O Brasil é país-membro da Organização dos Países Exportadores de Petróleo (OPEP).",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o Brasil, embora grande produtor de petróleo, não integra a OPEP.",
+    "subject": "Geopolítica",
+    "topic": "Energia",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: ANP — Agência Nacional do Petróleo, Gás Natural e Biocombustíveis.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Energia"
+    ]
+  },
+  {
+    "prompt": "O êxodo rural corresponde ao deslocamento da população do campo para as cidades.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: êxodo rural é a migração campo-cidade, intensa no Brasil na segunda metade do século XX e decisiva para a urbanização do país.",
+    "subject": "Geopolítica",
+    "topic": "Urbanização e migrações",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: IBGE.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Urbanização e migrações"
+    ]
+  },
+  {
+    "prompt": "O Canal de Suez liga o mar Mediterrâneo ao oceano Atlântico.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o Canal de Suez, no Egito, liga o mar Mediterrâneo ao mar Vermelho, conectando a Europa à Ásia pelo oceano Índico.",
+    "subject": "Geopolítica",
+    "topic": "Geopolítica mundial",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: Autoridade do Canal de Suez.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Geopolítica mundial"
+    ]
+  },
+  {
+    "prompt": "A Região Centro-Oeste destaca-se nacionalmente na produção de soja e milho e na pecuária bovina.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Mato Grosso, Goiás e Mato Grosso do Sul estão entre os maiores produtores brasileiros de grãos e de gado de corte.",
+    "subject": "Geopolítica",
+    "topic": "Agropecuária",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial), sem reprodução de prova ou material de terceiros; fato conferido em fonte oficial: IBGE.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fato conferido em fonte oficial/conhecimento geográfico estável registrado na explanation e por segunda correção cega independente concordante 40/40 (verificador distinto, sem acesso ao gabarito), sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Agropecuária"
+    ]
+  }
+]
