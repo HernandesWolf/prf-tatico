@@ -127,11 +127,11 @@ export function SimuladoPage({ userId }: { userId: string }) {
   return (
     <div className="space-y-5">
       <header>
-        <p className="font-tabular text-xs text-primary">
+        <p className="font-tabular text-[13px] font-semibold tracking-wide text-primary">
           TREINO DE PROVA · CERTO OU ERRADO
         </p>
         <h1 className="mt-2 text-3xl font-bold">Simulado</h1>
-        <p className="mt-2 text-sm text-muted-foreground">
+        <p className="mt-2 max-w-prose text-base leading-relaxed text-muted-foreground">
           Nota líquida: acerto vale +1, erro vale −1 e item em branco vale 0. Só
           entra na sua evolução o que você responder e confirmar ao finalizar —
           abrir para conferir ou sair sem registrar não gera nota nem registro.
@@ -385,7 +385,7 @@ function FullExamSetup({
               : `Com o acervo atual, esta prova terá ${total} de ${PRF_EXAM_TOTAL_ITEMS} itens, com Língua Estrangeira em ${FOREIGN_LANGUAGE_LABELS[language]}. Disciplinas em construção no banco: ${missingSubjects.join(", ")}. Conforme novas questões forem publicadas, a prova se completa sozinha — sem repetir questão e sem misturar a outra língua.`}
       </p>
       {!pending && language && (
-        <ul className="grid gap-x-10 gap-y-1.5 text-sm text-muted-foreground md:grid-cols-2">
+        <ul className="grid gap-x-10 gap-y-1.5 text-[15px] text-muted-foreground md:grid-cols-2">
           {coverage.map((c) => (
             <li
               key={c.subject}
