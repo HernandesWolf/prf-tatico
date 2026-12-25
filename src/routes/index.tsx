@@ -162,7 +162,7 @@ function Index() {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <header className="sticky top-0 z-40 border-b border-border/70 bg-background/85 backdrop-blur-md">
-        <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto flex min-h-16 max-w-7xl flex-wrap items-center justify-between gap-x-3 gap-y-1 px-4 py-2 sm:px-6 lg:px-8">
           <Link to="/" className="focus:outline-none">
             <BrandMark />
           </Link>
@@ -221,7 +221,7 @@ function Index() {
         </div>
         <nav
           aria-label="Seções da página"
-          className="flex gap-6 overflow-x-auto px-4 pb-2 text-sm text-muted-foreground md:hidden"
+          className="flex gap-6 overflow-x-auto px-4 pb-2 text-[15px] text-muted-foreground md:hidden [&>a]:shrink-0 [&>a]:py-1 [&>a]:whitespace-nowrap"
         >
           <a href="#arquitetura">O que você encontra</a>
           <a href="#metodologia">Como funciona</a>
@@ -243,18 +243,18 @@ function Index() {
           <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-background/40" />
         </div>
 
-        <div className="relative mx-auto max-w-7xl px-4 py-24 sm:px-6 sm:py-32 lg:px-8 lg:py-40">
+        <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-32 lg:px-8 lg:py-40">
           <motion.div
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55, ease: "easeOut" }}
             className="max-w-3xl"
           >
-            <p className="font-tabular mb-5 inline-flex items-center gap-2 text-xs font-medium tracking-[0.2em] text-primary uppercase">
+            <p className="font-tabular mb-5 inline-flex items-center gap-2 text-[13px] leading-relaxed font-semibold tracking-wide text-primary uppercase">
               <span className="h-1.5 w-1.5 rounded-full bg-primary" />
               Para quem vai fazer o concurso da PRF
             </p>
-            <h1 className="font-display text-5xl font-bold tracking-tight text-foreground sm:text-6xl lg:text-7xl">
+            <h1 className="font-display text-4xl leading-[1.08] font-bold tracking-tight text-foreground text-balance sm:text-6xl lg:text-7xl">
               Estude para a <span className="text-primary">PRF</span> um pouco todo dia, direto do
               celular.
             </h1>
@@ -285,7 +285,7 @@ function Index() {
                 <a href="#metodologia">Ver como funciona</a>
               </Button>
             </div>
-            <p className="mt-8 text-xs text-muted-foreground">
+            <p className="mt-8 text-sm leading-relaxed text-muted-foreground">
               Plataforma independente de preparação. Não possui vínculo oficial com a Polícia
               Rodoviária Federal.
             </p>
@@ -324,7 +324,7 @@ function Index() {
                     <h3 className="font-display mt-4 text-lg font-semibold text-foreground">
                       {pillar.title}
                     </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                    <p className="mt-2 text-[15px] leading-relaxed text-muted-foreground">
                       {pillar.description}
                     </p>
                   </div>
@@ -390,7 +390,7 @@ function Index() {
                   <h3 className="font-display mt-2 text-lg font-semibold text-foreground">
                     {item.title}
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  <p className="mt-2 text-[15px] leading-relaxed text-muted-foreground">
                     {item.detail}
                   </p>
                   <span className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary group-hover:underline">
@@ -451,7 +451,7 @@ function Index() {
                 <h3 className="font-display mt-2 text-xl font-semibold">
                   Livros e leis da fonte oficial
                 </h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                <p className="mt-2 text-[15px] leading-relaxed text-muted-foreground">
                   Provas anteriores, gabaritos e as leis que caem na prova, sempre com link para a
                   fonte oficial.
                 </p>
@@ -472,7 +472,7 @@ function Index() {
                 <h3 className="font-display mt-2 text-xl font-semibold">
                   Seu próximo passo, sem inventar números
                 </h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                <p className="mt-2 text-[15px] leading-relaxed text-muted-foreground">
                   As contas são feitas com o seu estudo de verdade. A plataforma mostra seu próximo
                   passo e explica o porquê.
                 </p>
