@@ -1,0 +1,1322 @@
+[
+  {
+    "prompt": "Todas as terras devolutas são bens dos Estados, sem exceção prevista na Constituição.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pelo art. 20, II, são bens da União as terras devolutas indispensáveis à defesa das fronteiras, das fortificações e construções militares, das vias federais de comunicação e à preservação ambiental, definidas em lei.",
+    "subject": "Direito Constitucional",
+    "topic": "Organização do Estado",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 20, II.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 20, II"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 20, II",
+      "quote": "as terras devolutas indispensáveis à defesa das fronteiras, das fortificações e construções militares, das vias federais de comunicação e à preservação ambiental, definidas em lei"
+    }
+  },
+  {
+    "prompt": "Por ordem judicial, é permitido violar o sigilo da correspondência para fins de investigação criminal, nas hipóteses previstas em lei.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 5º, XII, só admite a quebra, por ordem judicial, do sigilo das comunicações telefônicas, não o da correspondência.",
+    "subject": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 5º, XII.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 5º, XII"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 5º, XII",
+      "quote": "é inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo, no último caso, por ordem judicial"
+    }
+  },
+  {
+    "prompt": "A lei não prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a garantia do art. 5º, XXXVI, da CF/88.",
+    "subject": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 5º, XXXVI.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 5º, XXXVI"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 5º, XXXVI",
+      "quote": "a lei não prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada"
+    }
+  },
+  {
+    "prompt": "O Presidente da República pode declarar guerra, em caso de agressão estrangeira, independentemente de autorização ou referendo do Congresso Nacional.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 84, XIX, exige autorização do Congresso Nacional ou referendo por ele.",
+    "subject": "Direito Constitucional",
+    "topic": "Poder Executivo",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 84, XIX.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 84, XIX"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 84, XIX",
+      "quote": "declarar guerra, no caso de agressão estrangeira, autorizado pelo Congresso Nacional ou referendado por ele"
+    }
+  },
+  {
+    "prompt": "Ninguém poderá ser compelido a associar-se ou a permanecer associado.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a garantia do art. 5º, XX, da CF/88.",
+    "subject": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 5º, XX.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 5º, XX"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 5º, XX",
+      "quote": "ninguém poderá ser compelido a associar-se ou a permanecer associado"
+    }
+  },
+  {
+    "prompt": "A lei ordinária pode estabelecer distinções entre brasileiros natos e naturalizados fora dos casos previstos na Constituição.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 12, § 2º, veda distinção entre natos e naturalizados salvo nos casos previstos na Constituição.",
+    "subject": "Direito Constitucional",
+    "topic": "Nacionalidade",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 12, § 2º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 12, § 2º"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 12, § 2º",
+      "quote": "A lei não poderá estabelecer distinção entre brasileiros natos e naturalizados, salvo nos casos previstos nesta Constituição."
+    }
+  },
+  {
+    "prompt": "Ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o princípio da legalidade do art. 5º, II, da CF/88.",
+    "subject": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 5º, II.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 5º, II"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 5º, II",
+      "quote": "ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei"
+    }
+  },
+  {
+    "prompt": "É permitida a criação de mais de uma organização sindical representativa da mesma categoria profissional na mesma base territorial.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 8º, II, veda mais de uma organização sindical da mesma categoria na mesma base territorial (unicidade sindical).",
+    "subject": "Direito Constitucional",
+    "topic": "Direitos sociais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 8º, II.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 8º, II"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 8º, II",
+      "quote": "é vedada a criação de mais de uma organização sindical, em qualquer grau, representativa de categoria profissional ou econômica, na mesma base territorial"
+    }
+  },
+  {
+    "prompt": "A lei penal não retroagirá, salvo para beneficiar o réu.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a regra do art. 5º, XL, da CF/88.",
+    "subject": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 5º, XL.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 5º, XL"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 5º, XL",
+      "quote": "a lei penal não retroagirá, salvo para beneficiar o réu"
+    }
+  },
+  {
+    "prompt": "Ao Distrito Federal são atribuídas as competências legislativas reservadas aos Estados e Municípios.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a regra do art. 32, § 1º, da CF/88.",
+    "subject": "Direito Constitucional",
+    "topic": "Organização do Estado",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 32, § 1º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 32, § 1º"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 32, § 1º",
+      "quote": "Ao Distrito Federal são atribuídas as competências legislativas reservadas aos Estados e Municípios."
+    }
+  },
+  {
+    "prompt": "A medida provisória não convertida em lei perde eficácia após cento e vinte dias de vigência, sem possibilidade de prorrogação.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pelo art. 62, § 3º, o prazo é de sessenta dias, prorrogável uma vez por igual período.",
+    "subject": "Direito Constitucional",
+    "topic": "Poder Legislativo",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 62, § 3º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 62, § 3º"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 62, § 3º",
+      "quote": "perderão eficácia, desde a edição, se não forem convertidas em lei no prazo de sessenta dias, prorrogável, nos termos do § 7º, uma vez por igual período"
+    }
+  },
+  {
+    "prompt": "Aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são assegurados o contraditório e a ampla defesa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a garantia do art. 5º, LV, da CF/88.",
+    "subject": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 5º, LV.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 5º, LV"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 5º, LV",
+      "quote": "aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são assegurados o contraditório e ampla defesa, com os meios e recursos a ela inerentes"
+    }
+  },
+  {
+    "prompt": "A Constituição admite pena de caráter perpétuo para crimes hediondos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 5º, XLVII, b, veda penas de caráter perpétuo, sem essa exceção.",
+    "subject": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 5º, XLVII, b.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 5º, XLVII, b"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 5º, XLVII, b",
+      "quote": "não haverá penas: b) de caráter perpétuo"
+    }
+  },
+  {
+    "prompt": "Decreto do Poder Executivo pode definir crime e cominar a respectiva pena, desde que publicado antes da conduta.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pelo art. 5º, XXXIX, não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.",
+    "subject": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 5º, XXXIX.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 5º, XXXIX"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 5º, XXXIX",
+      "quote": "não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal"
+    }
+  },
+  {
+    "prompt": "Os trabalhadores têm direito ao gozo de férias anuais remuneradas com, pelo menos, um terço a mais do que o salário normal.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o direito previsto no art. 7º, XVII, da CF/88.",
+    "subject": "Direito Constitucional",
+    "topic": "Direitos sociais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 7º, XVII.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 7º, XVII"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 7º, XVII",
+      "quote": "gozo de férias anuais remuneradas com, pelo menos, um terço a mais do que o salário normal"
+    }
+  },
+  {
+    "prompt": "O Poder Legislativo é exercido pelo Congresso Nacional, que se compõe da Câmara dos Deputados e do Senado Federal.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a composição bicameral do art. 44, caput, da CF/88.",
+    "subject": "Direito Constitucional",
+    "topic": "Poder Legislativo",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 44, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 44, caput"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 44, caput",
+      "quote": "O Poder Legislativo é exercido pelo Congresso Nacional, que se compõe da Câmara dos Deputados e do Senado Federal."
+    }
+  },
+  {
+    "prompt": "A idade mínima para Presidente e Vice-Presidente da República é de trinta anos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 14, § 3º, VI, a, exige trinta e cinco anos para Presidente, Vice-Presidente e Senador.",
+    "subject": "Direito Constitucional",
+    "topic": "Direitos políticos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 14, § 3º, VI, a.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 14, § 3º, VI, a"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 14, § 3º, VI, a",
+      "quote": "trinta e cinco anos para Presidente e Vice-Presidente da República e Senador"
+    }
+  },
+  {
+    "prompt": "À polícia federal cabe exercer, com exclusividade, as funções de polícia judiciária da União.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a atribuição do art. 144, § 1º, IV, da CF/88.",
+    "subject": "Direito Constitucional",
+    "topic": "Segurança pública",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 144, § 1º, IV.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 144, § 1º, IV"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 144, § 1º, IV",
+      "quote": "exercer, com exclusividade, as funções de polícia judiciária da União"
+    }
+  },
+  {
+    "prompt": "É plena a liberdade de associação para fins lícitos, inclusive a de caráter paramilitar.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 5º, XVII, veda a associação de caráter paramilitar.",
+    "subject": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 5º, XVII.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 5º, XVII"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 5º, XVII",
+      "quote": "é plena a liberdade de associação para fins lícitos, vedada a de caráter paramilitar"
+    }
+  },
+  {
+    "prompt": "O servidor público investido no mandato de Vereador será sempre afastado do cargo, ainda que haja compatibilidade de horários.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pelo art. 38, III, havendo compatibilidade de horários, o Vereador percebe as vantagens do cargo sem prejuízo da remuneração do cargo eletivo.",
+    "subject": "Direito Constitucional",
+    "topic": "Administração pública",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 38, III.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 38, III"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 38, III",
+      "quote": "investido no mandato de Vereador, havendo compatibilidade de horários, perceberá as vantagens de seu cargo, emprego ou função, sem prejuízo da remuneração do cargo eletivo"
+    }
+  },
+  {
+    "prompt": "Compete ao Supremo Tribunal Federal, precipuamente, a guarda da Constituição.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a competência precípua do art. 102, caput, da CF/88.",
+    "subject": "Direito Constitucional",
+    "topic": "Poder Judiciário",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 102, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 102, caput"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 102, caput",
+      "quote": "Compete ao Supremo Tribunal Federal, precipuamente, a guarda da Constituição"
+    }
+  },
+  {
+    "prompt": "A todos, no âmbito judicial e administrativo, são assegurados a razoável duração do processo e os meios que garantam a celeridade de sua tramitação.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a garantia do art. 5º, LXXVIII, da CF/88.",
+    "subject": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 5º, LXXVIII.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 5º, LXXVIII"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 5º, LXXVIII",
+      "quote": "a todos, no âmbito judicial e administrativo, são assegurados a razoável duração do processo e os meios que garantam a celeridade de sua tramitação"
+    }
+  },
+  {
+    "prompt": "O exercício do direito de greve depende de autorização prévia do empregador quanto à oportunidade de deflagrá-la.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pelo art. 9º, caput, compete aos trabalhadores decidir sobre a oportunidade de exercer o direito de greve.",
+    "subject": "Direito Constitucional",
+    "topic": "Direitos sociais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 9º, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 9º, caput"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 9º, caput",
+      "quote": "É assegurado o direito de greve, competindo aos trabalhadores decidir sobre a oportunidade de exercê-lo e sobre os interesses que devam por meio dele defender."
+    }
+  },
+  {
+    "prompt": "O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe a defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a definição do art. 127, caput, da CF/88.",
+    "subject": "Direito Constitucional",
+    "topic": "Funções essenciais à Justiça",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 127, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 127, caput"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 127, caput",
+      "quote": "O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe a defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis."
+    }
+  },
+  {
+    "prompt": "A proposta de emenda à Constituição será discutida e votada em cada Casa do Congresso Nacional, em dois turnos, e aprovada se obtiver, em ambos, três quintos dos votos dos respectivos membros.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o quórum e o rito do art. 60, § 2º, da CF/88.",
+    "subject": "Direito Constitucional",
+    "topic": "Poder Legislativo",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 60, § 2º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 60, § 2º"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 60, § 2º",
+      "quote": "A proposta será discutida e votada em cada Casa do Congresso Nacional, em dois turnos, considerando-se aprovada se obtiver, em ambos, três quintos dos votos dos respectivos membros."
+    }
+  },
+  {
+    "prompt": "Proposta de emenda tendente a abolir o voto direto, secreto, universal e periódico pode ser deliberada, desde que aprovada por três quintos dos membros de cada Casa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 60, § 4º, II, veda sequer a deliberação de proposta tendente a abolir o voto direto, secreto, universal e periódico.",
+    "subject": "Direito Constitucional",
+    "topic": "Poder Legislativo",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 60, § 4º, II.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 60, § 4º, II"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 60, § 4º, II",
+      "quote": "Não será objeto de deliberação a proposta de emenda tendente a abolir: II - o voto direto, secreto, universal e periódico"
+    }
+  },
+  {
+    "prompt": "Na desapropriação por necessidade ou utilidade pública, a indenização ao proprietário será posterior e paga em títulos da dívida pública.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 5º, XXIV, exige justa e prévia indenização em dinheiro, ressalvados os casos previstos na Constituição.",
+    "subject": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 5º, XXIV.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 5º, XXIV"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 5º, XXIV",
+      "quote": "mediante justa e prévia indenização em dinheiro, ressalvados os casos previstos nesta Constituição"
+    }
+  },
+  {
+    "prompt": "É livre a expressão da atividade intelectual, artística, científica e de comunicação, independentemente de censura ou licença.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a liberdade prevista no art. 5º, IX, da CF/88.",
+    "subject": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 5º, IX.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 5º, IX"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 5º, IX",
+      "quote": "é livre a expressão da atividade intelectual, artística, científica e de comunicação, independentemente de censura ou licença"
+    }
+  },
+  {
+    "prompt": "O mandado de injunção é o remédio destinado a proteger a liberdade de locomoção contra violência ou coação ilegal.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o mandado de injunção (art. 5º, LXXI) cabe quando a falta de norma regulamentadora inviabiliza direitos e liberdades constitucionais; a proteção da locomoção é do habeas corpus.",
+    "subject": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 5º, LXXI.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 5º, LXXI"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 5º, LXXI",
+      "quote": "conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania"
+    }
+  },
+  {
+    "prompt": "Nas empresas de mais de cem empregados, é assegurada a eleição de um representante destes para entendimento direto com os empregadores.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 11 exige empresas de mais de duzentos empregados.",
+    "subject": "Direito Constitucional",
+    "topic": "Direitos sociais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 11.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 11"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 11",
+      "quote": "Nas empresas de mais de duzentos empregados, é assegurada a eleição de um representante destes com a finalidade exclusiva de promover-lhes o entendimento direto com os empregadores."
+    }
+  },
+  {
+    "prompt": "O preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegurada a assistência da família e de advogado.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a garantia do art. 5º, LXIII, da CF/88.",
+    "subject": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 5º, LXIII.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 5º, LXIII"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 5º, LXIII",
+      "quote": "o preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegurada a assistência da família e de advogado"
+    }
+  },
+  {
+    "prompt": "É assegurado o direito de resposta, proporcional ao agravo, mas a Constituição não prevê indenização por dano material decorrente do agravo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 5º, V, assegura, além da resposta, indenização por dano material, moral ou à imagem.",
+    "subject": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 5º, V.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 5º, V"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 5º, V",
+      "quote": "é assegurado o direito de resposta, proporcional ao agravo, além da indenização por dano material, moral ou à imagem"
+    }
+  },
+  {
+    "prompt": "A licença à gestante, sem prejuízo do emprego e do salário, tem duração constitucional de cento e oitenta dias.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 7º, XVIII, fixa a licença à gestante em cento e vinte dias.",
+    "subject": "Direito Constitucional",
+    "topic": "Direitos sociais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 7º, XVIII.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 7º, XVIII"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 7º, XVIII",
+      "quote": "licença à gestante, sem prejuízo do emprego e do salário, com a duração de cento e vinte dias"
+    }
+  },
+  {
+    "prompt": "Ninguém será privado da liberdade ou de seus bens sem o devido processo legal.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a garantia do art. 5º, LIV, da CF/88.",
+    "subject": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 5º, LIV.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 5º, LIV"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 5º, LIV",
+      "quote": "ninguém será privado da liberdade ou de seus bens sem o devido processo legal"
+    }
+  },
+  {
+    "prompt": "Qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente ou ao patrimônio histórico e cultural, ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a ação popular do art. 5º, LXXIII, da CF/88.",
+    "subject": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 5º, LXXIII.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 5º, LXXIII"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 5º, LXXIII",
+      "quote": "qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência"
+    }
+  },
+  {
+    "prompt": "Compete aos Estados emitir moeda.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: pelo art. 21, VII, compete à União emitir moeda.",
+    "subject": "Direito Constitucional",
+    "topic": "Organização do Estado",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 21, VII.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 21, VII"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 21, VII",
+      "quote": "emitir moeda"
+    }
+  },
+  {
+    "prompt": "É função institucional do Ministério Público promover, privativamente, a ação penal pública, na forma da lei.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a função do art. 129, I, da CF/88.",
+    "subject": "Direito Constitucional",
+    "topic": "Funções essenciais à Justiça",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 129, I.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 129, I"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 129, I",
+      "quote": "promover, privativamente, a ação penal pública, na forma da lei"
+    }
+  },
+  {
+    "prompt": "Conceder-se-á mandado de segurança para proteger direito líquido e certo, não amparado por habeas corpus ou habeas data, quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a hipótese do art. 5º, LXIX, da CF/88.",
+    "subject": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 5º, LXIX.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 5º, LXIX"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 5º, LXIX",
+      "quote": "conceder-se-á mandado de segurança para proteger direito líquido e certo, não amparado por \"habeas-corpus\" ou \"habeas-data\", quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público"
+    }
+  },
+  {
+    "prompt": "Todos têm direito a receber dos órgãos públicos informações de interesse coletivo ou geral, sem qualquer ressalva de sigilo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 5º, XXXIII, ressalva as informações cujo sigilo seja imprescindível à segurança da sociedade e do Estado.",
+    "subject": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 5º, XXXIII.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 5º, XXXIII"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 5º, XXXIII",
+      "quote": "ressalvadas aquelas cujo sigilo seja imprescindível à segurança da sociedade e do Estado"
+    }
+  },
+  {
+    "prompt": "É assegurado, nos termos da lei, o direito à proteção dos dados pessoais, inclusive nos meios digitais.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o direito do art. 5º, LXXIX, da CF/88.",
+    "subject": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição Federal de 1988, art. 5º, LXXIX.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto constitucional (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/88",
+      "art. 5º, LXXIX"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 5º, LXXIX",
+      "quote": "é assegurado, nos termos da lei, o direito à proteção dos dados pessoais, inclusive nos meios digitais"
+    }
+  }
+]
