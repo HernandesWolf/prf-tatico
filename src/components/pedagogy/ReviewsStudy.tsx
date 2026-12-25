@@ -67,7 +67,7 @@ export function ReviewsStudy({ initialSubject = "all" }: { initialSubject?: stri
   }
   return (
     <div className="space-y-6">
-      <StudyHeader title="Revisão Espaçada" active="/revisoes">
+      <StudyHeader title="Revisar" active="/revisoes">
         <ReviewSettings open={settingsOpen} onOpenChange={setSettingsOpen} />
       </StudyHeader>
       <div className="grid grid-cols-2 gap-2 border-b border-border py-4 sm:grid-cols-4 sm:gap-4">
@@ -105,7 +105,7 @@ export function ReviewsStudy({ initialSubject = "all" }: { initialSubject?: stri
           <p className="font-tabular text-3xl text-primary">
             {m.recall === null ? "—" : `${m.recall}%`}
           </p>
-          <p className="mt-1 text-xs text-muted-foreground">Recordação declarada</p>
+          <p className="mt-1 text-xs text-muted-foreground">Como você se saiu</p>
         </div>
         <button
           type="button"
@@ -117,7 +117,7 @@ export function ReviewsStudy({ initialSubject = "all" }: { initialSubject?: stri
             {profile?.review_daily_limit ?? 20}
             <ChevronRight className="h-5 w-5 text-muted-foreground transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
           </span>
-          <span className="mt-1 block text-xs text-muted-foreground">Limite por sessão</span>
+          <span className="mt-1 block text-xs text-muted-foreground">Cartões de cada vez</span>
         </button>
       </div>
       {session === null ? (
@@ -369,9 +369,9 @@ function ReviewSettings({
         </DialogHeader>
         <form onSubmit={submit} className="space-y-4">
           <Label className="block space-y-2">
-            <span>Meta de retenção (%)</span>
+            <span>Quanto você quer lembrar</span>
             <Input
-              aria-label="Meta de retenção (%)"
+              aria-label="Quanto você quer lembrar"
               type="number"
               min={80}
               max={97}
@@ -381,9 +381,9 @@ function ReviewSettings({
             />
           </Label>
           <Label className="block space-y-2">
-            <span>Cartões por sessão</span>
+            <span>Cartões de cada vez</span>
             <Input
-              aria-label="Cartões por sessão"
+              aria-label="Cartões de cada vez"
               type="number"
               min={5}
               max={100}
@@ -393,9 +393,9 @@ function ReviewSettings({
             />
           </Label>
           <Label className="block space-y-2">
-            <span>Intervalo máximo (dias)</span>
+            <span>Maior pausa entre revisões (dias)</span>
             <Input
-              aria-label="Intervalo máximo (dias)"
+              aria-label="Maior pausa entre revisões (dias)"
               type="number"
               min={7}
               max={3650}

@@ -5,8 +5,8 @@ import { pedagogyHead } from "@/lib/pedagogy-queries";
 export const Route = createFileRoute("/_authenticated/taf")({
   head: () =>
     pedagogyHead(
-      "TAF",
-      "Calculadora de pontuação do Teste de Aptidão Física da PRF a partir da tabela de dados abertos do acervo.",
+      "Teste físico (TAF)",
+      "Calculadora de pontos do teste de aptidão física (TAF) da PRF.",
     ),
   component: TafPage,
 });

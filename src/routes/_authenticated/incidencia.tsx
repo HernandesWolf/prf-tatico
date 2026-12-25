@@ -5,8 +5,8 @@ import { pedagogyHead } from "@/lib/pedagogy-queries";
 export const Route = createFileRoute("/_authenticated/incidencia")({
   head: () =>
     pedagogyHead(
-      "Mapa de Incidência",
-      "Peso de cada disciplina na PRF 2021 e presença de cada tópico no banco publicado, com atalho direto para treinar o tópico.",
+      "O que mais cai",
+      "Quais matérias mais caíram na última prova da PRF, com atalho direto para treinar cada uma.",
     ),
   component: IncidenciaPage,
 });

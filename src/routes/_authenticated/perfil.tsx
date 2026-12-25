@@ -64,7 +64,7 @@ export const Route = createFileRoute("/_authenticated/perfil")({
       : {},
   head: () => ({
     meta: [
-      { title: "Perfil, Metas e Privacidade — PRF TÁTICO" },
+      { title: "Minha conta — PRF TÁTICO" },
       { name: "description", content: "Gerencie suas metas, segurança de acesso e dados LGPD." },
       { property: "og:title", content: "Perfil e Configurações — PRF TÁTICO" },
       { property: "og:description", content: "Configurações da conta PRF TÁTICO." },
@@ -264,10 +264,10 @@ function PerfilPage() {
     <div className="mx-auto max-w-3xl space-y-6">
       <div>
         <p className="font-tabular text-xs font-medium tracking-[0.18em] text-primary uppercase">
-          Perfil & Governança
+          Minha conta
         </p>
         <h1 className="font-display mt-1 text-2xl font-bold tracking-tight sm:text-3xl">
-          Configurações, Metas e Privacidade
+          Seus dados, suas metas e sua privacidade
         </h1>
       </div>
 
@@ -329,9 +329,9 @@ function PerfilPage() {
 
         <div className="grid gap-4 sm:grid-cols-2">
           <div className="space-y-1.5">
-            <Label htmlFor="pf-edital">Ciclo / Edital Ativo</Label>
+            <Label htmlFor="pf-edital">Concurso que estou preparando</Label>
             <Select value={activeEditalCode} onValueChange={setActiveEditalCode}>
-              <SelectTrigger id="pf-edital" aria-label="Ciclo / Edital Ativo">
+              <SelectTrigger id="pf-edital" aria-label="Concurso que estou preparando">
                 <SelectValue />
               </SelectTrigger>
               <SelectContent>
@@ -385,7 +385,7 @@ function PerfilPage() {
                 <SelectValue />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="dark">Escuro Tático</SelectItem>
+                <SelectItem value="dark">Tema escuro</SelectItem>
                 <SelectItem value="light">Claro (Leitura)</SelectItem>
               </SelectContent>
             </Select>
@@ -451,7 +451,7 @@ function PerfilPage() {
       <section className="space-y-4 rounded-xl border border-border bg-card p-6">
         <div className="flex items-center gap-2">
           <Eraser className="h-4 w-4 text-primary" />
-          <h2 className="font-display text-lg font-semibold">Resetar histórico</h2>
+          <h2 className="font-display text-lg font-semibold">Apagar meu histórico</h2>
         </div>
         <p className="text-sm text-muted-foreground">
           Apaga todo o seu histórico de desempenho: tentativas de questões e simulados, evolução,
@@ -469,12 +469,12 @@ function PerfilPage() {
           <AlertDialogTrigger asChild>
             <Button type="button" variant="outline">
               <Eraser className="mr-2 h-4 w-4" />
-              Resetar meu histórico
+              Apagar meu histórico
             </Button>
           </AlertDialogTrigger>
           <AlertDialogContent>
             <AlertDialogHeader>
-              <AlertDialogTitle>Resetar todo o histórico?</AlertDialogTitle>
+              <AlertDialogTitle>Apagar todo o meu histórico?</AlertDialogTitle>
               <AlertDialogDescription>
                 Esta ação apaga permanentemente seus dados de desempenho e não pode ser desfeita.
                 Para confirmar, digite {RESET_CONFIRMATION_WORD} abaixo.
@@ -499,7 +499,7 @@ function PerfilPage() {
                   void handleResetHistory();
                 }}
               >
-                {resetting ? "Resetando..." : "Sim, resetar meu histórico"}
+                {resetting ? "Apagando..." : "Sim, apagar meu histórico"}
               </AlertDialogAction>
             </AlertDialogFooter>
           </AlertDialogContent>
@@ -525,7 +525,7 @@ function PerfilPage() {
             <AlertDialogTrigger asChild>
               <Button type="button" variant="destructive">
                 <Trash2 className="mr-2 h-4 w-4" />
-                Excluir conta permanentemente
+                Excluir minha conta
               </Button>
             </AlertDialogTrigger>
             <AlertDialogContent>

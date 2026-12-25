@@ -113,7 +113,7 @@ export function buildMentorRecommendations(input: {
       action:
         "Revisite os itens em construção no edital verticalizado e suba o nível com prática medida — cada avanço conta.",
       route: "/edital",
-      ctaLabel: "Ver edital",
+      ctaLabel: "Ver o que cai na prova",
     });
   }
 
@@ -146,7 +146,7 @@ export function buildMentorRecommendations(input: {
       action:
         "Registre as sessões de estudo e ajuste a estratégia se a meta estiver fora da sua rotina real.",
       route: "/onboarding",
-      ctaLabel: "Ajustar estratégia",
+      ctaLabel: "Ajustar meu plano",
     });
   }
 

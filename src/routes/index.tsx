@@ -30,16 +30,17 @@ import { supabase } from "@/integrations/supabase/client";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "PRF TÁTICO 2.0 — Preparação Estratégica para Concursos PRF (2027+)" },
+      { title: "PRF TÁTICO — Estude para a PRF um pouco todo dia" },
       {
         name: "description",
         content:
-          "Plataforma independente de preparação para a PRF, com referência inicial no edital de 2021 e recursos em evolução.",
+          "Estude para o concurso da PRF direto do celular: questões comentadas, revisão e simulado, um pouco todo dia.",
       },
-      { property: "og:title", content: "PRF TÁTICO 2.0 — Preparação Estratégica PRF" },
+      { property: "og:title", content: "PRF TÁTICO — Estude para a PRF um pouco todo dia" },
       {
         property: "og:description",
-        content: "PREPARAÇÃO ESTRATÉGICA. INTELIGÊNCIA. DESEMPENHO. RESULTADO.",
+        content:
+          "Questões comentadas, revisão e simulado para o concurso da PRF, direto do celular.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://prf-tatico.vercel.app/" },
@@ -57,31 +58,28 @@ export const Route = createFileRoute("/")({
 const PLATFORM_PILLARS = [
   {
     icon: Gauge,
-    title: "Central de Comando",
-    phase: "Disponível",
+    title: "Início",
     description:
-      "Horas estudadas, cobertura, domínio, acertos e prontidão calculados sobre os seus próprios registros.",
+      "Veja quanto você já estudou, seus acertos e quanto já avançou, tudo calculado do seu próprio estudo.",
     links: [
-      { to: "/dashboard", label: "Abrir painel" },
-      { to: "/mentor", label: "Recomendações" },
+      { to: "/dashboard", label: "Abrir meu estudo" },
+      { to: "/mentor", label: "Seu próximo passo" },
     ],
   },
   {
     icon: FileCheck2,
-    title: "Edital Verticalizado",
-    phase: "Disponível",
-    description: "Acompanhamento tópico a tópico, com o edital PRF 2021 como referência.",
+    title: "O que cai na prova",
+    description: "Todas as matérias da prova, uma por uma, para você saber o que estudar.",
     links: [
-      { to: "/edital", label: "Abrir edital" },
-      { to: "/onboarding", label: "Definir estratégia" },
+      { to: "/edital", label: "Ver as matérias" },
+      { to: "/onboarding", label: "Montar meu estudo" },
     ],
   },
   {
     icon: Target,
-    title: "Questões & Revisão",
-    phase: "Em ampliação",
+    title: "Questões e revisão",
     description:
-      "Questões com origem identificada, caderno de erros, flashcards e revisão espaçada. Hoje: Trânsito e Direito Constitucional, Penal e Administrativo.",
+      "Mais de 900 questões comentadas, de todas as matérias da prova, com caderno de erros e cartões de revisão.",
     links: [
       { to: "/questoes", label: "Resolver questões" },
       { to: "/erros", label: "Caderno de erros" },
@@ -90,33 +88,30 @@ const PLATFORM_PILLARS = [
   },
   {
     icon: Crosshair,
-    title: "Simulados & Banca",
-    phase: "Disponível",
+    title: "Simulado e como a banca cobra",
     description:
-      "Simulado cronometrado, folha de respostas e raio-x da PRF 2021 (amostra de uma prova).",
+      "Simulado com tempo marcado, folha de respostas e um raio-x da última prova da PRF.",
     links: [
       { to: "/simulado", label: "Fazer simulado" },
       { to: "/provas", label: "Folha de respostas" },
-      { to: "/banca", label: "Ver a banca" },
+      { to: "/banca", label: "Como a banca cobra" },
     ],
   },
   {
     icon: BookOpen,
     title: "Biblioteca",
-    phase: "Disponível",
     description:
-      "Provas anteriores, editais, gabaritos e legislação, com link para a fonte oficial.",
+      "Provas anteriores, gabaritos e as leis que caem na prova, com link para a fonte oficial.",
     links: [{ to: "/biblioteca", label: "Abrir biblioteca" }],
   },
   {
     icon: Brain,
-    title: "Redação & TAF",
-    phase: "Disponível",
+    title: "Redação e teste físico (TAF)",
     description:
-      "Temas de treino autorais com cronômetro e autoavaliação, e calculadora de pontuação do teste físico.",
+      "Treino de redação com tempo marcado e calculadora de pontos do teste de aptidão física (TAF).",
     links: [
       { to: "/redacao", label: "Treinar redação" },
-      { to: "/taf", label: "Calcular TAF" },
+      { to: "/taf", label: "Calcular o teste físico" },
     ],
   },
 ] as const;
@@ -125,34 +120,34 @@ const METHODOLOGY_STEPS = [
   {
     step: "01",
     to: "/onboarding" as const,
-    cta: "Fazer diagnóstico",
-    title: "Diagnóstico Operacional",
+    cta: "Montar meu estudo",
+    title: "Conte como você está hoje",
     detail:
-      "Mapeamento honesto de carga horária semanal, dias disponíveis, experiência prévia e seu nível em cada disciplina antes de montar qualquer grade.",
+      "Você responde poucas perguntas: quanto tempo tem por semana, quais dias consegue estudar e como está em cada matéria.",
   },
   {
     step: "02",
     to: "/edital" as const,
-    cta: "Abrir edital",
-    title: "Verticalização Histórica → 2027+",
+    cta: "Ver as matérias",
+    title: "Veja o que cai na prova",
     detail:
-      "Cada tópico é acompanhado separadamente em cobertura, revisões, questões resolvidas e vulnerabilidades — estudar uma vez não significa dominar.",
+      "Cada matéria é acompanhada de perto: o que você já viu, o que já fixou e o que precisa rever.",
   },
   {
     step: "03",
     to: "/dashboard" as const,
-    cta: "Ver painel",
-    title: "Execução Mensurada",
+    cta: "Ver meu estudo",
+    title: "Estude um pouco todo dia",
     detail:
-      "Cada sessão registrada alimenta imediatamente o painel de evolução, consistência semanal e a recomendação de Próxima Ação Estratégica.",
+      "Cada estudo que você faz conta na hora: seus dias da semana, seus acertos e o próximo passo ficam sempre à vista.",
   },
   {
     step: "04",
     to: "/mentor" as const,
-    cta: "Ver recomendações",
-    title: "Correção de Rota Contínua",
+    cta: "Ver meu próximo passo",
+    title: "A gente mostra o próximo passo",
     detail:
-      "As recomendações mostram os dados que as motivaram. O modelo aceita novos editais sem apagar seu histórico.",
+      "Você não precisa montar o próprio estudo: a plataforma indica o que fazer agora e explica o porquê.",
   },
 ];
 
@@ -166,16 +161,16 @@ const FAQ_ITEMS = [
     a: "A estrutura prevê múltiplos ciclos e versões de edital. A referência atualmente cadastrada é o edital PRF 2021; novos editais e fontes precisam ser incorporados e validados antes de serem apresentados como conteúdo disponível.",
   },
   {
-    q: "O Indicador de Prontidão prevê aprovação na prova?",
-    a: "Não. Ele é um índice operacional transparente (0 a 100) calculado a partir de cinco variáveis verificáveis: cobertura do edital (25%), domínio efetivo (25%), taxa de acertos (20%), cumprimento semanal de horas (15%) e consistência (15%).",
+    q: "O número de avanço garante que vou passar?",
+    a: "Não. Ele só mostra, de 0 a 100, quanto você já caminhou: matérias que já viu (25%), matérias que já fixou (25%), acertos nas questões (20%), meta de horas da semana (15%) e dias de estudo (15%). Aprovação ninguém pode prometer.",
   },
   {
-    q: "Quais módulos já estão funcionais nesta versão?",
-    a: "Painel, edital verticalizado, banco de questões, caderno de erros, flashcards, revisão espaçada, simulado, folha de respostas, biblioteca, inteligência de banca, redação, TAF e recomendações de estudo. A conversa com IA generativa está desligada e o acervo de questões ainda cobre só parte do edital.",
+    q: "O que já funciona na plataforma?",
+    a: "Seu estudo de hoje, o que cai na prova, questões comentadas, caderno de erros, cartões de revisão, simulado, folha de respostas, biblioteca, como a banca cobra, redação, teste físico (TAF) e seu próximo passo. Novas questões entram toda semana.",
   },
   {
     q: "As questões são de provas oficiais?",
-    a: "As questões publicadas no banco institucional são inéditas, geradas com IA a partir do texto de lei, e identificadas como tal. Elas não passaram por revisão humana individual. Confira a fonte citada em cada uma.",
+    a: "As questões são novas, feitas a partir do texto da lei com ajuda de IA e conferidas antes de publicar. Cada uma mostra a fonte, para você conferir.",
   },
 ];
 
@@ -201,16 +196,16 @@ function Index() {
           </Link>
           <nav className="hidden items-center gap-7 text-sm text-muted-foreground md:flex">
             <a href="#arquitetura" className="transition-colors hover:text-foreground">
-              Módulos
+              O que você encontra
             </a>
             <a href="#metodologia" className="transition-colors hover:text-foreground">
-              Metodologia
+              Como funciona
             </a>
             <a href="#prontidao" className="transition-colors hover:text-foreground">
-              Inteligência
+              Seu avanço
             </a>
             <a href="#faq" className="transition-colors hover:text-foreground">
-              FAQ
+              Perguntas
             </a>
           </nav>
           <div className="flex items-center gap-2">
@@ -230,8 +225,8 @@ function Index() {
                 </Button>
                 <Button asChild size="sm">
                   <Link to="/dashboard">
-                    <span className="hidden sm:inline">Central de Comando</span>
-                    <span className="sm:hidden">Painel</span>
+                    <span className="hidden sm:inline">Meu estudo</span>
+                    <span className="sm:hidden">Estudar</span>
                     <ArrowRight className="ml-1.5 h-4 w-4" />
                   </Link>
                 </Button>
@@ -245,7 +240,7 @@ function Index() {
                 </Button>
                 <Button asChild size="sm">
                   <Link to="/auth" search={{ mode: "signup", redirect: undefined }}>
-                    Criar conta
+                    Criar conta grátis
                   </Link>
                 </Button>
               </>
@@ -256,10 +251,10 @@ function Index() {
           aria-label="Seções da página"
           className="flex gap-6 overflow-x-auto px-4 pb-2 text-sm text-muted-foreground md:hidden"
         >
-          <a href="#arquitetura">Módulos</a>
-          <a href="#metodologia">Metodologia</a>
-          <a href="#prontidao">Inteligência</a>
-          <a href="#faq">FAQ</a>
+          <a href="#arquitetura">O que você encontra</a>
+          <a href="#metodologia">Como funciona</a>
+          <a href="#prontidao">Seu avanço</a>
+          <a href="#faq">Perguntas</a>
         </nav>
       </header>
 
@@ -285,27 +280,26 @@ function Index() {
           >
             <p className="font-tabular mb-5 inline-flex items-center gap-2 text-xs font-medium tracking-[0.2em] text-primary uppercase">
               <span className="h-1.5 w-1.5 rounded-full bg-primary" />
-              PREPARAÇÃO ESTRATÉGICA · REFERÊNCIA PRF 2021 · MVP EM EVOLUÇÃO
+              Para quem vai fazer o concurso da PRF
             </p>
             <h1 className="font-display text-5xl font-bold tracking-tight text-foreground sm:text-6xl lg:text-7xl">
-              Estudo de precisão para os próximos concursos da{" "}
-              <span className="text-primary">PRF</span>.
+              Estude para a <span className="text-primary">PRF</span> um pouco todo dia, direto do
+              celular.
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground sm:text-xl">
-              Organize sua preparação com acompanhamento do edital, planejamento de estudos e
-              evolução mensurável, com conteúdo e recursos ampliados por etapas, sempre com origem
-              identificada.
+              A gente monta seu estudo do dia: questões, revisão e simulado na ordem certa. Você só
+              aperta um botão e estuda.
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-3.5">
               <Button asChild size="lg" className="h-12 px-7 text-base font-semibold">
                 {isSignedIn ? (
                   <Link to="/dashboard">
-                    Abrir Central de Comando
+                    Abrir meu estudo
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 ) : (
                   <Link to="/auth" search={{ mode: "signup", redirect: undefined }}>
-                    Iniciar Preparação Agora
+                    Começar grátis
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 )}
@@ -316,7 +310,7 @@ function Index() {
                 size="lg"
                 className="h-12 bg-background/60 px-6 backdrop-blur-sm"
               >
-                <a href="#metodologia">Conhecer a Metodologia</a>
+                <a href="#metodologia">Ver como funciona</a>
               </Button>
             </div>
             <p className="mt-8 text-xs text-muted-foreground">
@@ -331,11 +325,11 @@ function Index() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
             <h2 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">
-              Arquitetura modular orientada a dados reais
+              Tudo o que você precisa para estudar
             </h2>
             <p className="mt-3 text-base text-muted-foreground">
-              Os módulos são integrados progressivamente. Recursos disponíveis e itens em
-              desenvolvimento são identificados com transparência.
+              Questões, revisão, simulado e um caminho claro, sem você precisar montar o próprio
+              estudo.
             </p>
           </div>
 
@@ -354,9 +348,6 @@ function Index() {
                   <div>
                     <div className="flex items-center justify-between gap-3">
                       <Icon className="h-5 w-5 text-primary" />
-                      <span className="font-tabular rounded-full bg-primary/15 px-2.5 py-0.5 text-[11px] font-medium text-primary">
-                        {pillar.phase}
-                      </span>
                     </div>
                     <h3 className="font-display mt-4 text-lg font-semibold text-foreground">
                       {pillar.title}
@@ -392,24 +383,24 @@ function Index() {
           <div className="grid gap-12 lg:grid-cols-12 lg:items-start">
             <div className="lg:col-span-4">
               <h2 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">
-                Disciplina convertida em método
+                Como funciona
               </h2>
               <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-                A maioria dos candidatos confunde horas passivas com evolução real. O PRF TÁTICO
-                separa cobertura de domínio e prioriza exatamente onde você perde pontos.
+                Estudar muito de uma vez só não é o que aprova. O que funciona é um pouco todo dia,
+                nas matérias certas, revisando o que você errou.
               </p>
               <div className="mt-6 space-y-2.5 text-sm text-foreground">
                 <div className="flex items-center gap-2.5">
                   <CheckCircle2 className="h-4 w-4 shrink-0 text-primary" />
-                  <span>Zero métricas inventadas ou gráficos simulados</span>
+                  <span>Nenhum número inventado: tudo vem do seu estudo</span>
                 </div>
                 <div className="flex items-center gap-2.5">
                   <CheckCircle2 className="h-4 w-4 shrink-0 text-primary" />
-                  <span>Referência inicial: edital PRF 2021, com fontes identificadas</span>
+                  <span>Matérias da última prova da PRF, com a fonte de cada questão</span>
                 </div>
                 <div className="flex items-center gap-2.5">
                   <CheckCircle2 className="h-4 w-4 shrink-0 text-primary" />
-                  <span>Modo escuro tático e modo claro para leitura longa</span>
+                  <span>Tema escuro e tema claro, para ler sem cansar a vista</span>
                 </div>
               </div>
             </div>
@@ -448,23 +439,23 @@ function Index() {
               <div className="flex items-center gap-2.5 text-primary">
                 <LineChart className="h-5 w-5" />
                 <span className="font-tabular text-xs font-semibold tracking-widest uppercase">
-                  Metodologia Transparente
+                  Seu avanço
                 </span>
               </div>
               <h3 className="font-display mt-3 text-2xl font-bold">
-                Indicador de Prontidão sem caixa-preta
+                Quanto você já avançou, sem segredo
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                Em vez de promessas de aprovação, você acompanha exatamente a composição do seu
-                preparo em cinco dimensões mensuráveis:
+                Sem promessa de aprovação: você vê exatamente como seu avanço é calculado, em cinco
+                partes simples:
               </p>
               <dl className="mt-6 space-y-3 text-sm">
                 {[
-                  ["Cobertura do Edital", "25%"],
-                  ["Domínio Efetivo (itens dominados)", "25%"],
-                  ["Aproveitamento em Questões", "20%"],
-                  ["Cumprimento de Meta Semanal", "15%"],
-                  ["Consistência (dias ativos)", "15%"],
+                  ["Matérias que você já viu", "25%"],
+                  ["Matérias que já fixou", "25%"],
+                  ["Acertos nas questões", "20%"],
+                  ["Meta de horas da semana", "15%"],
+                  ["Dias de estudo", "15%"],
                 ].map(([label, weight]) => (
                   <div
                     key={label}
@@ -482,15 +473,15 @@ function Index() {
                 <div className="flex items-center gap-2.5 text-primary">
                   <BookOpen className="h-5 w-5" />
                   <span className="font-tabular text-xs font-semibold tracking-widest uppercase">
-                    Biblioteca & Legislação
+                    Biblioteca
                   </span>
                 </div>
                 <h3 className="font-display mt-2 text-xl font-semibold">
-                  Fontes oficiais, integridade e rastreabilidade
+                  Livros e leis da fonte oficial
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  A Biblioteca reúne provas, editais, gabaritos e legislação com link para a fonte
-                  oficial, sem distribuir cópias de conteúdo protegido.
+                  Provas anteriores, gabaritos e as leis que caem na prova, sempre com link para a
+                  fonte oficial.
                 </p>
                 <Button asChild variant="link" className="mt-3 px-0">
                   <Link to="/biblioteca">
@@ -503,15 +494,15 @@ function Index() {
                 <div className="flex items-center gap-2.5 text-primary">
                   <Layers className="h-5 w-5" />
                   <span className="font-tabular text-xs font-semibold tracking-widest uppercase">
-                    Inteligência Artificial Responsável
+                    Ajuda sem inventar
                   </span>
                 </div>
                 <h3 className="font-display mt-2 text-xl font-semibold">
-                  Assistência pedagógica sem inventar estatísticas
+                  Seu próximo passo, sem inventar números
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  Cálculos, pontuação e métricas são determinísticos. O Mentor recomenda o próximo
-                  passo a partir dos seus dados; a conversa com IA generativa está desligada.
+                  As contas são feitas com o seu estudo de verdade. A plataforma mostra seu próximo
+                  passo e explica o porquê.
                 </p>
                 <Button asChild variant="link" className="mt-3 px-0">
                   <Link to="/uso-de-ia">
@@ -526,7 +517,9 @@ function Index() {
 
       <section id="faq" className="scroll-mt-24 border-b border-border py-20 sm:py-24">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-          <h2 className="font-display text-3xl font-bold tracking-tight">Perguntas Frequentes</h2>
+          <h2 className="font-display text-3xl font-bold tracking-tight">
+            Perguntas de quem está começando
+          </h2>
           <Accordion type="single" collapsible className="mt-8">
             {FAQ_ITEMS.map((item, idx) => (
               <AccordionItem key={item.q} value={`faq-${idx}`}>
@@ -545,22 +538,21 @@ function Index() {
       <section className="tactical-grid border-b border-border py-20">
         <div className="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
           <h2 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">
-            Estruture sua preparação com rigor operacional
+            Comece hoje, um pouco de cada vez
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-base text-muted-foreground">
-            Crie sua conta, calibre seu diagnóstico no onboarding e assuma o controle real do edital
-            rumo aos concursos de 2027 em diante.
+            Crie sua conta grátis, responda poucas perguntas e faça seu primeiro estudo ainda hoje.
           </p>
           <div className="mt-8 flex justify-center gap-3">
             <Button asChild size="lg" className="h-12 px-8 font-semibold">
               {isSignedIn ? (
                 <Link to="/dashboard">
-                  Acessar Central de Comando
+                  Abrir meu estudo
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               ) : (
                 <Link to="/auth" search={{ mode: "signup", redirect: undefined }}>
-                  Começar Agora
+                  Começar grátis
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               )}

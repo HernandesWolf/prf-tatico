@@ -346,7 +346,7 @@ export function computeNextStrategicAction(params: {
       priority: "critica",
       justification:
         "Seu perfil operacional ainda não foi calibrado. Defina carga horária, dias disponíveis e seu nível em cada disciplina para gerar seu plano base.",
-      ctaLabel: "Iniciar Onboarding Estratégico",
+      ctaLabel: "Montar meu estudo",
       ctaRoute: "/onboarding",
     };
   }
@@ -366,7 +366,7 @@ export function computeNextStrategicAction(params: {
         subject: item.subject_name,
         topicCode: item.topic_code,
         justification: `Este item de ${item.subject_name} está em construção. Construir essa base agora transforma erro em aprendizado e acelera sua evolução.`,
-        ctaLabel: "Abrir no Edital Verticalizado",
+        ctaLabel: "Ver o que cai na prova",
         ctaRoute: "/edital",
       };
     }
@@ -386,7 +386,7 @@ export function computeNextStrategicAction(params: {
         subject: item.subject_name,
         topicCode: item.topic_code,
         justification: `A data de revisão deste tópico de ${item.subject_name} venceu. Revisar no prazo preserva a retenção de longo prazo.`,
-        ctaLabel: "Revisar no Edital",
+        ctaLabel: "Revisar esta matéria",
         ctaRoute: "/edital",
       };
     }
@@ -406,7 +406,7 @@ export function computeNextStrategicAction(params: {
       subject: unstartedWeak.subject_name,
       topicCode: unstartedWeak.topic_code,
       justification: `${unstartedWeak.subject_name} está em nível iniciante no seu diagnóstico e este tópico ainda não foi iniciado.`,
-      ctaLabel: "Estudar no Edital",
+      ctaLabel: "Estudar esta matéria",
       ctaRoute: "/edital",
     };
   }
@@ -429,7 +429,7 @@ export function computeNextStrategicAction(params: {
         params.sessionsCount === 0
           ? "Registre sua primeira sessão de estudo neste tópico de alta relevância histórica para ativar seus indicadores reais."
           : `Tópico de alta relevância (${highWeightUnstarted.block_name}) ainda sem cobertura inicial.`,
-      ctaLabel: "Abrir Edital Verticalizado",
+      ctaLabel: "Ver o que cai na prova",
       ctaRoute: "/edital",
     };
   }
@@ -440,7 +440,7 @@ export function computeNextStrategicAction(params: {
     priority: "media",
     justification:
       "Todos os itens do edital de referência já foram iniciados. Foque em elevar tópicos de 'Estudado' para 'Dominado' com prática mensurada.",
-    ctaLabel: "Revisar Edital",
+    ctaLabel: "Revisar o que cai na prova",
     ctaRoute: "/edital",
   };
 }

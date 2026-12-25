@@ -222,7 +222,7 @@ export function ErrorsStudy({ initialStatus = "open" }: { initialStatus?: ErrorS
                   <Link
                     to="/questoes"
                     search={{ disciplina: e.subject }}
-                    aria-label={`Praticar questões de ${e.subject} no Banco de Questões`}
+                    aria-label={`Praticar questões de ${e.subject} nas Questões`}
                     className="group -mx-1.5 inline-flex cursor-pointer items-center gap-0.5 rounded-md px-1.5 py-1 font-tabular text-xs text-primary transition-colors hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                   >
                     {e.subject} · {e.edital_code}

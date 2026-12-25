@@ -34,7 +34,7 @@ export function PedagogyDashboard() {
           detail: `${m.recurringErrors} erros repetidos em aberto — revisar aqui evita perder o mesmo ponto de novo`,
         },
         {
-          label: "Flashcards para revisar hoje",
+          label: "Cartões para revisar hoje",
           value: m.dueCards,
           to: "/revisoes" as const,
           detail: `${m.reviewed} revisões já concluídas`,

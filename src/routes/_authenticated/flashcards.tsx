@@ -15,7 +15,10 @@ export const Route = createFileRoute("/_authenticated/flashcards")({
       : {}),
   }),
   head: () =>
-    pedagogyHead("Flashcards", "Cartões pessoais de estudo e revisão ativa para concursos da PRF."),
+    pedagogyHead(
+      "Cartões de revisão",
+      "Cartões para revisar o que você estudou e guardar na memória.",
+    ),
   loader: ({ context }) => context.queryClient.ensureQueryData(pedagogyQueryOptions()),
   component: function FlashcardsRoute() {
     const { disciplina, situacao } = Route.useSearch();

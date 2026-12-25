@@ -121,7 +121,7 @@ export function QuestionsStudy() {
   ];
   return (
     <div className="space-y-5">
-      <StudyHeader title="Banco de Questões" active="/questoes">
+      <StudyHeader title="Questões" active="/questoes">
         <PrintButton label="Imprimir caderno / PDF" />
       </StudyHeader>
       <ClickableMetrics
@@ -131,7 +131,7 @@ export function QuestionsStudy() {
       <section className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
         <div className="space-y-1.5">
           <label className="text-xs text-muted-foreground" htmlFor="question-search">
-            Buscar enunciado, tema ou tag
+            Buscar uma questão ou matéria
           </label>
           <Input id="question-search" value={search} onChange={(e) => setSearch(e.target.value)} />
         </div>
@@ -230,7 +230,7 @@ export function QuestionsStudy() {
                   <Link
                     to="/edital"
                     search={{ disciplina: subject }}
-                    aria-label={`Ver ${subject} no Edital Verticalizado`}
+                    aria-label={`Ver ${subject} em O que cai na prova`}
                   >
                     Ver no edital <ArrowRight />
                   </Link>

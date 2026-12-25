@@ -107,27 +107,27 @@ export function checklistProgress(steps: GettingStartedStep[]): {
 /** Explicações em linguagem simples de cada indicador da evolução. */
 export const METRIC_EXPLANATIONS = {
   prontidao: {
-    title: "Indicador de Prontidão",
-    text: "Um resumo de 0 a 100 da sua preparação, juntando cobertura do edital, domínio, acertos, horas e constância. Começa em 0 para todo mundo e sobe conforme você estuda — não é nota de prova nem previsão de aprovação.",
+    title: "Quanto você já avançou",
+    text: "Um resumo de 0 a 100 do seu caminho: matérias que já viu, matérias que já fixou, acertos, horas e dias de estudo. Começa em 0 para todo mundo e sobe conforme você estuda — não é nota de prova nem promessa de aprovação.",
   },
   horas: {
     title: "Horas de estudo (7 dias)",
     text: "Quanto você estudou na última semana, comparado à sua meta semanal. Constância semanal vale mais que um único dia maratona.",
   },
   cobertura: {
-    title: "Cobertura do edital",
-    text: "Porcentagem dos tópicos do edital que você já estudou pelo menos uma vez. Cobrir tudo evita ser surpreendido por assunto nunca visto.",
+    title: "Matérias que você já viu",
+    text: "Quanto das matérias da prova você já estudou pelo menos uma vez. Ver tudo evita ser pego de surpresa por assunto nunca visto.",
   },
   dominio: {
-    title: "Domínio",
-    text: "Porcentagem dos tópicos que você já domina de verdade (revisou e acerta questões). É diferente de cobertura: ver o assunto uma vez não é dominar.",
+    title: "Matérias que já fixou",
+    text: "Quanto das matérias você já guardou de verdade, revisando e acertando questões. Ver o assunto uma vez não é o mesmo que fixar.",
   },
   acertos: {
-    title: "Taxa de acertos",
+    title: "Acertos nas questões",
     text: "Porcentagem de questões que você acertou. Na CEBRASPE, uma errada anula uma certa — por isso acertar com segurança vale mais que chutar muito.",
   },
   consistencia: {
-    title: "Constância",
+    title: "Seus dias de estudo",
     text: "Quantos dias da última semana você estudou. Estudar um pouco quase todo dia fixa muito mais que estudar muito de vez em quando.",
   },
   vulneraveis: {
@@ -135,8 +135,8 @@ export const METRIC_EXPLANATIONS = {
     text: "Tópicos em construção no seu caminho. São os primeiros candidatos a revisão — fortalecer cada um deles é onde seu desempenho mais evolui.",
   },
   revisoes: {
-    title: "Revisões vencidas",
-    text: "Revisões programadas cuja data já passou. Revisar no prazo é o que impede você de esquecer o que já estudou.",
+    title: "Revisões para fazer",
+    text: "Revisões que já passaram do dia marcado. Revisar no prazo é o que impede você de esquecer o que já estudou.",
   },
 } as const;
 

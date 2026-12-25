@@ -24,7 +24,7 @@ export function RouteError({ error, reset }: ErrorComponentProps) {
           Tentar novamente
         </Button>
         <Button asChild variant="outline">
-          <Link to="/dashboard">Central de Comando</Link>
+          <Link to="/dashboard">Voltar para o início</Link>
         </Button>
       </div>
     </div>

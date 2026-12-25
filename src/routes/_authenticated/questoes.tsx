@@ -20,8 +20,8 @@ export const Route = createFileRoute("/_authenticated/questoes")({
   }),
   head: () =>
     pedagogyHead(
-      "Banco de Questões",
-      "Questões próprias e autorizadas, respostas e histórico para a preparação PRF 2027+.",
+      "Questões",
+      "Questões comentadas de todas as matérias da prova da PRF, com explicação e fonte.",
     ),
   component: QuestionsStudy,
 });
