@@ -1,13 +1,11 @@
 import { useMemo } from "react";
 import { Link } from "@tanstack/react-router";
 import { useQuery } from "@tanstack/react-query";
-import { useServerFn } from "@tanstack/react-start";
-import { ArrowRight, Bot, Sparkles } from "lucide-react";
+import { ArrowRight, Bot } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { buildMentorRecommendations } from "@/lib/mentor";
-import { loadMentorAiStatus } from "@/lib/mentor.functions";
 import { pedagogyMetricsQueryOptions, pedagogyQueryOptions } from "@/lib/pedagogy-queries";
 import {
   editalItemsQueryOptions,
@@ -24,7 +22,6 @@ const PRIORITY_LABEL = {
 } as const;
 
 export function MentorPage() {
-  const loadAiStatus = useServerFn(loadMentorAiStatus);
   const { data: profile } = useQuery(profileQueryOptions());
   const activeEditalCode = profile?.active_edital_code || "PRF-2027-BASE";
   const { data: items = [] } = useQuery(editalItemsQueryOptions(activeEditalCode));
@@ -32,11 +29,6 @@ export function MentorPage() {
   const { data: sessions = [] } = useQuery(studySessionsQueryOptions());
   const { data: metrics, isPending: metricsPending } = useQuery(pedagogyMetricsQueryOptions());
   const { data: pedagogy } = useQuery(pedagogyQueryOptions());
-  const { data: aiStatus } = useQuery({
-    queryKey: ["mentor-ai-status"],
-    queryFn: () => loadAiStatus(),
-    staleTime: 60_000,
-  });
 
   const readiness = useMemo(
     () =>
@@ -76,14 +68,14 @@ export function MentorPage() {
   return (
     <div className="space-y-6">
       <header>
-        <p className="font-tabular text-xs text-primary">MENTOR · MOTOR DETERMINÍSTICO</p>
+        <p className="font-tabular text-xs text-primary">SEU PRÓXIMO PASSO</p>
         <h1 className="mt-2 flex items-center gap-3 text-3xl font-bold">
-          <Bot className="h-7 w-7 text-primary" /> Mentor IA
+          <Bot className="h-7 w-7 text-primary" /> Seu próximo passo
         </h1>
         <p className="mt-2 max-w-3xl text-sm text-muted-foreground">
-          Recomendações geradas dos seus dados reais — prontidão, erros, revisões e cobertura do
-          edital — sempre com a evidência ao lado. Nenhuma recomendação é inventada: se o número não
-          existe no seu histórico, ela não aparece.
+          A gente olha o que você já estudou e mostra o próximo passo, sempre explicando o porquê.
+          Nada aqui é inventado: se o número não existe no seu histórico, a recomendação não
+          aparece.
         </p>
       </header>
 
@@ -91,25 +83,25 @@ export function MentorPage() {
         {(
           [
             {
-              label: "Índice de prontidão",
+              label: "Quanto você já avançou",
               value: `${readiness.readinessScore}`,
               to: "/dashboard",
               action: "Ver sua evolução",
             },
             {
-              label: "Cobertura do edital",
+              label: "Matérias que você já viu",
               value: `${readiness.coveragePct}%`,
               to: "/edital",
-              action: "Ver tópicos do edital",
+              action: "Ver o que cai na prova",
             },
             {
-              label: "Precisão em questões",
+              label: "Acertos nas questões",
               value: metrics?.accuracy === null || !metrics ? "—" : `${metrics.accuracy}%`,
               to: "/questoes",
               action: "Treinar questões",
             },
             {
-              label: "Revisões vencidas",
+              label: "Revisões para fazer",
               value: `${metrics?.dueCards ?? 0}`,
               to: "/revisoes",
               action: "Revisar agora",
@@ -138,7 +130,7 @@ export function MentorPage() {
 
       {metricsPending ? (
         <p className="text-sm text-muted-foreground" role="status">
-          Carregando seus indicadores…
+          Carregando seu estudo…
         </p>
       ) : (
         <div className="space-y-4">
@@ -157,7 +149,7 @@ export function MentorPage() {
               </CardHeader>
               <CardContent className="space-y-3 text-sm">
                 <p>
-                  <span className="font-medium">Evidência:</span>{" "}
+                  <span className="font-medium">Por quê:</span>{" "}
                   <span className="text-muted-foreground">{entry.evidence}</span>
                 </p>
                 <p className="text-muted-foreground">{entry.action}</p>
@@ -176,30 +168,6 @@ export function MentorPage() {
           ))}
         </div>
       )}
-
-      <Card>
-        <CardHeader className="pb-2">
-          <CardTitle className="flex items-center gap-2 text-base">
-            <Sparkles className="h-4 w-4 text-primary" /> Conversa com IA generativa
-          </CardTitle>
-        </CardHeader>
-        <CardContent className="text-sm text-muted-foreground">
-          {aiStatus?.enabled ? (
-            <p>
-              Provedor conectado: {aiStatus.providerName}. A conversa fundamentada nos seus dados
-              entra nesta área.
-            </p>
-          ) : (
-            <p>
-              Desligada. Nenhum provedor de IA está configurado no servidor, então o mentor acima
-              roda só com regras determinísticas sobre os seus dados — sem custo por uso e sem
-              enviar seu histórico para fora. Para ligar, o administrador configura{" "}
-              <span className="font-tabular">AI_PROVIDER_API_KEY</span> no servidor e registra um
-              provedor em <span className="font-tabular">src/lib/ai-provider.ts</span>.
-            </p>
-          )}
-        </CardContent>
-      </Card>
     </div>
   );
 }

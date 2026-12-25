@@ -80,7 +80,7 @@ export function StudyHeader({
     <header className="space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <p className="font-tabular text-xs text-primary">CORE PEDAGÓGICO · PRF 2027+</p>
+          <p className="font-tabular text-xs text-primary">SEU ESTUDO · PRF</p>
           <h1 className="mt-2 text-3xl font-bold">{title}</h1>
         </div>
         <div className="flex flex-wrap gap-2">{children}</div>
@@ -89,8 +89,8 @@ export function StudyHeader({
         {[
           { to: "/questoes", label: "Questões", icon: BookOpenCheck },
           { to: "/erros", label: "Erros", icon: CircleAlert },
-          { to: "/flashcards", label: "Flashcards", icon: Layers },
-          { to: "/revisoes", label: "Revisões", icon: RefreshCw },
+          { to: "/flashcards", label: "Cartões de revisão", icon: Layers },
+          { to: "/revisoes", label: "Revisar", icon: RefreshCw },
         ].map((x) => (
           <Button key={x.to} asChild variant={active === x.to ? "secondary" : "ghost"} size="sm">
             <Link to={x.to}>

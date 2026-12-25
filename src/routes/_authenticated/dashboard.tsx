@@ -47,9 +47,9 @@ import { calculateReadinessMetrics, computeNextStrategicAction } from "@/lib/rea
 export const Route = createFileRoute("/_authenticated/dashboard")({
   head: () => ({
     meta: [
-      { title: "Central de Comando — PRF TÁTICO" },
+      { title: "Início — PRF TÁTICO" },
       { name: "description", content: "Painel tático de indicadores reais de preparação PRF." },
-      { property: "og:title", content: "Central de Comando — PRF TÁTICO" },
+      { property: "og:title", content: "Início — PRF TÁTICO" },
       { property: "og:description", content: "Telemetria real da sua preparação para a PRF." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
@@ -194,7 +194,7 @@ function DashboardPage() {
       <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
         <div>
           <p className="text-xs font-medium tracking-wide text-muted-foreground uppercase">
-            Central de Comando · {activeEditalCode}
+            Início · seu estudo para a PRF
           </p>
           <h1 className="font-display mt-1.5 text-xl font-semibold tracking-tight sm:text-2xl">
             Operação de {profile?.full_name?.split(" ")[0] || "Candidato"}
@@ -202,7 +202,7 @@ function DashboardPage() {
         </div>
         <div className="flex flex-wrap items-center gap-2.5">
           <Button asChild variant="outline" size="sm">
-            <Link to="/edital">Abrir Edital</Link>
+            <Link to="/edital">Ver o que cai na prova</Link>
           </Button>
           <LogStudySessionDialog items={items} />
         </div>
@@ -231,7 +231,7 @@ function DashboardPage() {
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <span className="inline-flex items-center gap-2 text-xs font-medium tracking-wide text-muted-foreground uppercase">
                   <Crosshair className="h-3.5 w-3.5 text-primary" />
-                  Próxima Ação Estratégica
+                  Seu estudo de hoje
                 </span>
                 <span className="rounded-full bg-muted px-2.5 py-0.5 text-[11px] font-medium text-muted-foreground">
                   Prioridade {nextAction.priority}
@@ -245,7 +245,7 @@ function DashboardPage() {
                 <Link
                   to="/questoes"
                   search={{ disciplina: nextAction.subject }}
-                  aria-label={`Praticar questões de ${nextAction.subject} no Banco de Questões`}
+                  aria-label={`Praticar questões de ${nextAction.subject} nas Questões`}
                   className="group font-tabular mt-1 inline-flex items-center gap-0.5 rounded text-xs text-muted-foreground transition-colors hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
                 >
                   {nextAction.subject}
@@ -261,7 +261,7 @@ function DashboardPage() {
             <div className="mt-6 flex flex-wrap items-center gap-3">
               <Button asChild size="sm" className="font-semibold">
                 <Link to={nextAction.ctaRoute}>
-                  {nextAction.ctaLabel}
+                  Estudar agora
                   <ArrowRight className="ml-1.5 h-4 w-4" />
                 </Link>
               </Button>
@@ -282,7 +282,7 @@ function DashboardPage() {
           >
             <div className="flex items-center justify-between">
               <span className="text-xs font-medium tracking-wide text-muted-foreground uppercase">
-                Indicador de Prontidão
+                Quanto você já avançou
               </span>
               <Dialog>
                 <DialogTrigger asChild>
@@ -296,47 +296,45 @@ function DashboardPage() {
                 </DialogTrigger>
                 <DialogContent>
                   <DialogHeader>
-                    <DialogTitle className="font-display">
-                      Metodologia Transparente do Indicador
-                    </DialogTitle>
+                    <DialogTitle className="font-display">Como calculamos seu avanço</DialogTitle>
                     <DialogDescription>
-                      Índice operacional (0–100) calculado exclusivamente sobre dados registrados.
-                      Não representa previsão científica ou garantia de aprovação.
+                      Um número de 0 a 100 calculado só com o que você já estudou aqui. Não é
+                      promessa nem garantia de aprovação.
                     </DialogDescription>
                   </DialogHeader>
                   <div className="mt-3 space-y-1 text-sm">
                     {(
                       [
                         {
-                          label: "Cobertura do edital (25%)",
+                          label: "Matérias que você já viu (25%)",
                           value: metrics.readinessComponents.coverageContribution,
                           max: 25,
                           to: "/edital",
-                          action: "Ver tópicos do edital",
+                          action: "Ver o que cai na prova",
                         },
                         {
-                          label: "Domínio efetivo (25%)",
+                          label: "Matérias que já fixou (25%)",
                           value: metrics.readinessComponents.masteryContribution,
                           max: 25,
                           to: "/edital",
-                          action: "Ver tópicos do edital",
+                          action: "Ver o que cai na prova",
                         },
                         {
-                          label: "Taxa de acertos (20%)",
+                          label: "Acertos nas questões (20%)",
                           value: metrics.readinessComponents.accuracyContribution,
                           max: 20,
                           to: "/questoes",
                           action: "Treinar questões",
                         },
                         {
-                          label: "Meta semanal de horas (15%)",
+                          label: "Meta de horas da semana (15%)",
                           value: metrics.readinessComponents.adherenceContribution,
                           max: 15,
                           to: "/perfil",
                           action: "Ajustar sua meta semanal",
                         },
                         {
-                          label: "Consistência semanal (15%)",
+                          label: "Dias de estudo na semana (15%)",
                           value: metrics.readinessComponents.consistencyContribution,
                           max: 15,
                           to: "/revisoes",
@@ -364,7 +362,7 @@ function DashboardPage() {
 
             <Link
               to="/mentor"
-              aria-label={`Indicador de prontidão: ${metrics.readinessScore} de 100. Ver recomendações do Mentor`}
+              aria-label={`Indicador de prontidão: ${metrics.readinessScore} de 100. Ver seu próximo passo`}
               className="group my-4 flex flex-col items-center justify-center rounded-2xl py-2 transition-colors hover:bg-muted/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
             >
               <div className="relative flex h-32 w-32 items-center justify-center">
@@ -401,7 +399,7 @@ function DashboardPage() {
                 </div>
               </div>
               <span className="mt-1 flex items-center gap-1 text-xs font-medium text-primary">
-                Ver recomendações do Mentor
+                Ver seu próximo passo
                 <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
               </span>
             </Link>
@@ -447,7 +445,7 @@ function DashboardPage() {
               className="group block border-border/50 p-5 transition-colors hover:bg-muted/40 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring max-lg:odd:border-r max-sm:not-last:border-b sm:max-lg:[&:nth-child(-n+2)]:border-b lg:not-last:border-r sm:p-6"
             >
               <div className="flex items-center justify-between text-xs text-muted-foreground">
-                <span>Cobertura vs. Domínio</span>
+                <span>Matérias que você já viu × que já fixou</span>
                 <CheckCircle2 className="h-4 w-4 text-muted-foreground/70" />
               </div>
               <p className="font-tabular mt-2.5 text-xl font-semibold tracking-tight">
@@ -462,10 +460,11 @@ function DashboardPage() {
                 {guideInput.totalSubjects} disciplinas tocadas
               </p>
               <p className="mt-3 text-[11px] leading-relaxed text-muted-foreground/80">
-                Cobertura é já ter estudado o tópico; domínio é acertar e revisar até fixar.
+                “Já viu” é ter estudado a matéria; “já fixou” é acertar e revisar até guardar na
+                memória.
               </p>
               <p className="mt-2 flex items-center gap-1 text-xs font-medium text-primary">
-                Ver tópicos do edital
+                Ver o que cai na prova
                 <ChevronRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
               </p>
             </Link>
@@ -502,7 +501,7 @@ function DashboardPage() {
               className="group block border-border/50 p-5 transition-colors hover:bg-muted/40 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring max-lg:odd:border-r max-sm:not-last:border-b sm:max-lg:[&:nth-child(-n+2)]:border-b lg:not-last:border-r sm:p-6"
             >
               <div className="flex items-center justify-between text-xs text-muted-foreground">
-                <span>Consistência & Alertas</span>
+                <span>Seus dias de estudo</span>
                 <Flame className="h-4 w-4 text-muted-foreground/70" />
               </div>
               <p className="font-tabular mt-2.5 text-xl font-semibold tracking-tight">
@@ -527,7 +526,7 @@ function DashboardPage() {
           <div className="grid gap-4 lg:grid-cols-2">
             <section className="rounded-2xl border border-border/60 bg-card p-5 sm:p-6">
               <h3 className="font-display text-sm font-semibold tracking-tight">
-                Evolução de Estudo (Últimos 14 dias)
+                Seus estudos nos últimos 14 dias
               </h3>
               <p className="text-xs text-muted-foreground">
                 Horas efetivamente registradas por dia. Registre sessões para ver sua constância.
@@ -590,7 +589,7 @@ function DashboardPage() {
 
             <section className="rounded-2xl border border-border/60 bg-card p-5 sm:p-6">
               <h3 className="font-display text-sm font-semibold tracking-tight">
-                Cobertura vs. Domínio por Disciplina (%)
+                Matérias que você já viu × que já fixou (%)
               </h3>
               <p className="text-xs text-muted-foreground">
                 Cobertura: tópicos já estudados. Domínio: tópicos fixados com revisão e acertos.
@@ -695,7 +694,7 @@ function DashboardPage() {
             <div className="flex items-center justify-between gap-3">
               <div>
                 <h3 className="font-display text-sm font-semibold tracking-tight">
-                  Sessões Recentes Registradas
+                  Seus últimos estudos
                 </h3>
                 <p className="text-xs text-muted-foreground">
                   Histórico real que alimenta seus indicadores.
@@ -738,7 +737,7 @@ function DashboardPage() {
                         <Link
                           to="/questoes"
                           search={{ disciplina: s.subject_name }}
-                          aria-label={`Praticar questões de ${s.subject_name} no Banco de Questões`}
+                          aria-label={`Praticar questões de ${s.subject_name} nas Questões`}
                           className="group inline-flex items-center gap-0.5 rounded text-sm font-medium text-foreground transition-colors hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
                         >
                           {s.subject_name}

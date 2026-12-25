@@ -6,11 +6,7 @@ export const Route = createFileRoute("/_authenticated/revisoes")({
     typeof search["disciplina"] === "string" && search["disciplina"]
       ? { disciplina: search["disciplina"] }
       : {},
-  head: () =>
-    pedagogyHead(
-      "Revisão Espaçada",
-      "Fila adaptativa de revisões, preferências de retenção e histórico pessoal PRF TÁTICO.",
-    ),
+  head: () => pedagogyHead("Revisar", "Revise no dia certo o que você estudou, para não esquecer."),
   loader: ({ context }) => context.queryClient.ensureQueryData(pedagogyQueryOptions()),
   component: function RevisoesRoute() {
     const { disciplina } = Route.useSearch();

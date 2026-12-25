@@ -47,7 +47,7 @@ export function CardsStudy({
   );
   return (
     <div className="space-y-6">
-      <StudyHeader title="Flashcards" active="/flashcards">
+      <StudyHeader title="Cartões de revisão" active="/flashcards">
         <Button asChild variant="outline">
           <Link to="/revisoes">
             <RefreshCw />
@@ -177,7 +177,7 @@ function CardTile({
           <Link
             to="/questoes"
             search={{ disciplina: c.subject }}
-            aria-label={`Praticar questões de ${c.subject} no Banco de Questões`}
+            aria-label={`Praticar questões de ${c.subject} nas Questões`}
             className="group -mx-1.5 inline-flex cursor-pointer items-center gap-0.5 rounded-md px-1.5 py-1 font-tabular text-xs text-primary transition-colors hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
           >
             {c.subject}

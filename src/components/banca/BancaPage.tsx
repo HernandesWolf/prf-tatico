@@ -37,7 +37,7 @@ export function BancaPage() {
             key={block}
             to="/edital"
             search={{ bloco: `Bloco ${block}` }}
-            aria-label={`Ver o Bloco ${block} no Edital Verticalizado`}
+            aria-label={`Ver o Bloco ${block} em O que cai na prova`}
             className="group block rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
           >
             <Card className="h-full transition-colors group-hover:border-primary/60">
@@ -75,7 +75,7 @@ export function BancaPage() {
               key={entry.subject}
               to="/questoes"
               search={{ disciplina: entry.subject }}
-              aria-label={`Praticar questões de ${entry.subject} no Banco de Questões`}
+              aria-label={`Praticar questões de ${entry.subject} nas Questões`}
               className="group -mx-2 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 rounded-lg px-2 py-1.5 text-sm transition-colors hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
             >
               <div className="min-w-0">

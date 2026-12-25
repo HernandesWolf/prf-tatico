@@ -280,7 +280,7 @@ function BlueprintPanel({ blueprint }: { blueprint: ReturnType<typeof getBluepri
               key={discipline.discipline}
               to="/questoes"
               search={{ disciplina: discipline.discipline }}
-              aria-label={`Praticar questões de ${discipline.discipline} no Banco de Questões`}
+              aria-label={`Praticar questões de ${discipline.discipline} nas Questões`}
               className="group -mx-2 block cursor-pointer rounded-lg px-2 py-2 transition-colors hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
             >
               <div className="flex items-baseline justify-between gap-3 text-sm">

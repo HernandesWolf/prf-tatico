@@ -107,9 +107,7 @@ function ResetPasswordPage() {
             <div className="space-y-3 py-4 text-center">
               <CheckCircle2 className="mx-auto h-10 w-10 text-primary" />
               <h1 className="font-display text-2xl font-bold">Senha redefinida</h1>
-              <p className="text-sm text-muted-foreground">
-                Redirecionando para sua Central de Comando...
-              </p>
+              <p className="text-sm text-muted-foreground">Redirecionando para seu estudo...</p>
             </div>
           ) : !isRecovery ? (
             <div className="space-y-4 py-4 text-center">

@@ -126,7 +126,7 @@ export function IncidenciaPage() {
                       <Link
                         to="/edital"
                         search={{ disciplina: selected.subject }}
-                        aria-label={`Ver ${selected.subject} no Edital Verticalizado`}
+                        aria-label={`Ver ${selected.subject} em O que cai na prova`}
                       >
                         Ver no edital <ArrowRight />
                       </Link>

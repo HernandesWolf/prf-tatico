@@ -29,7 +29,7 @@ export const Route = createFileRoute("/auth")({
       { title: "Acesso à Plataforma — PRF TÁTICO" },
       {
         name: "description",
-        content: "Entre ou crie sua conta no PRF TÁTICO para acessar sua Central de Comando.",
+        content: "Entre ou crie sua conta grátis no PRF TÁTICO e continue de onde parou.",
       },
       { property: "og:title", content: "Acesso à Plataforma — PRF TÁTICO" },
       { property: "og:description", content: "Autenticação segura no PRF TÁTICO." },
@@ -250,16 +250,16 @@ function AuthPage() {
               <div>
                 <h1 className="font-display text-2xl font-bold tracking-tight">
                   {mode === "login"
-                    ? "Entrar na Central de Comando"
+                    ? "Entrar"
                     : mode === "signup"
-                      ? "Criar conta no PRF TÁTICO"
+                      ? "Criar conta grátis"
                       : "Recuperar acesso"}
                 </h1>
                 <p className="mt-1.5 text-sm text-muted-foreground">
                   {mode === "login"
-                    ? "Acesse seu edital verticalizado, sessões e indicadores reais."
+                    ? "Continue de onde parou."
                     : mode === "signup"
-                      ? "Comece sua preparação estratégica com dados persistentes."
+                      ? "Leva menos de 1 minuto."
                       : "Informe seu e-mail para receber o link de redefinição."}
                 </p>
               </div>

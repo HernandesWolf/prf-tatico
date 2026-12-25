@@ -499,7 +499,7 @@ function FocusedSetup({ onStart }: { onStart: (exam: Exam) => void }) {
           to="/questoes"
           className="inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
         >
-          Ver o Banco de Questões
+          Ver as Questões
           <ChevronRight className="h-4 w-4" />
         </Link>
       )}
@@ -1234,7 +1234,7 @@ function Result({ exam, onClose }: { exam: Exam; onClose: () => void }) {
               key={s.subject}
               to="/questoes"
               search={{ disciplina: s.subject }}
-              aria-label={`Praticar questões de ${s.subject} no Banco de Questões`}
+              aria-label={`Praticar questões de ${s.subject} nas Questões`}
               className="group -mx-2 flex flex-wrap items-center justify-between gap-2 rounded-lg px-2 py-3 text-sm transition-colors hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
             >
               <span className="font-medium">{s.subject}</span>

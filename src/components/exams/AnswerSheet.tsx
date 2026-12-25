@@ -80,7 +80,7 @@ export function AnswerSheetPage() {
     <div className="space-y-8">
       <header className="space-y-2">
         <p className="font-tabular text-xs text-primary">PROVAS ANTERIORES</p>
-        <h1 className="text-3xl font-bold">Folha de Respostas</h1>
+        <h1 className="text-3xl font-bold">Folha de respostas</h1>
         <p className="max-w-2xl text-sm text-muted-foreground">
           Abra o caderno oficial, marque Certo ou Errado aqui e receba a correção pelo gabarito
           revisado, com a nota por disciplina. Tudo fica no seu histórico.
@@ -518,7 +518,7 @@ function ResultView({
                       <Link
                         to="/questoes"
                         search={{ disciplina: r.discipline }}
-                        aria-label={`Praticar questões de ${r.discipline} no Banco de Questões`}
+                        aria-label={`Praticar questões de ${r.discipline} nas Questões`}
                         className="group inline-flex items-center gap-1 font-medium hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                       >
                         {r.discipline}

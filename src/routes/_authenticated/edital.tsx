@@ -60,13 +60,13 @@ export const Route = createFileRoute("/_authenticated/edital")({
   }),
   head: () => ({
     meta: [
-      { title: "Edital Verticalizado — PRF TÁTICO" },
+      { title: "O que cai na prova — PRF TÁTICO" },
       {
         name: "description",
         content:
           "Edital verticalizado multi-ciclos (histórico PRF + ciclo 2027+) com progresso real.",
       },
-      { property: "og:title", content: "Edital Verticalizado — PRF TÁTICO" },
+      { property: "og:title", content: "O que cai na prova — PRF TÁTICO" },
       { property: "og:description", content: "Acompanhamento de cobertura, domínio e revisões." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
@@ -289,10 +289,10 @@ function EditalPage() {
       <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
         <div>
           <p className="font-tabular text-xs font-medium tracking-[0.18em] text-primary uppercase">
-            Edital Verticalizado · Multi-Ciclos
+            O que cai na prova
           </p>
           <h1 className="font-display mt-1 text-2xl font-bold tracking-tight sm:text-3xl">
-            Controle Granular do Conteúdo Programático
+            Todas as matérias da prova, uma por uma
           </h1>
         </div>
         <div className="flex flex-wrap items-center gap-2.5">
@@ -488,7 +488,7 @@ function EditalPage() {
                     <Link
                       to="/questoes"
                       search={{ disciplina: group.subject }}
-                      aria-label={`Praticar questões de ${group.subject} no Banco de Questões`}
+                      aria-label={`Praticar questões de ${group.subject} nas Questões`}
                       className="group flex cursor-pointer items-center gap-1 rounded px-1 py-0.5 transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                     >
                       {group.subject}
@@ -503,7 +503,7 @@ function EditalPage() {
                   <Link
                     to="/questoes"
                     search={{ disciplina: group.subject }}
-                    aria-label={`Praticar questões de ${group.subject} no Banco de Questões`}
+                    aria-label={`Praticar questões de ${group.subject} nas Questões`}
                     className="flex cursor-pointer items-center gap-1 rounded px-1 py-1 text-xs font-medium text-primary transition-colors hover:bg-primary/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                   >
                     Praticar questões
@@ -703,7 +703,7 @@ function EditalPage() {
                 <Link
                   to="/questoes"
                   search={{ disciplina: editingItem.subject_name }}
-                  aria-label={`Praticar questões de ${editingItem.subject_name} no Banco de Questões`}
+                  aria-label={`Praticar questões de ${editingItem.subject_name} nas Questões`}
                   className="flex cursor-pointer items-center justify-between gap-2 rounded-lg border border-primary/30 bg-primary/5 px-3 py-2.5 text-sm font-medium text-primary transition-colors hover:bg-primary/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                 >
                   Transformar este tópico em prática: questões de {editingItem.subject_name}

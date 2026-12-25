@@ -6,7 +6,7 @@ import { pedagogyHead } from "@/lib/pedagogy-queries";
 export const Route = createFileRoute("/_authenticated/provas")({
   head: () =>
     pedagogyHead(
-      "Folha de Respostas",
+      "Folha de respostas",
       "Resolva provas anteriores da PRF, marque Certo/Errado e receba a correção pelo gabarito revisado.",
     ),
   loader: ({ context }) => context.queryClient.ensureQueryData(examSheetOverviewQueryOptions()),

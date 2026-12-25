@@ -32,7 +32,7 @@ export const Route = createFileRoute("/_authenticated/onboarding")({
   },
   head: () => ({
     meta: [
-      { title: "Onboarding Estratégico — PRF TÁTICO" },
+      { title: "Meu plano — PRF TÁTICO" },
       {
         name: "description",
         content: "Calibre sua disponibilidade e gere sua estratégia inicial PRF.",
@@ -56,7 +56,7 @@ const WEEK_DAYS = [
   { id: "dom", label: "Dom" },
 ];
 
-const STEP_LABELS = ["Nível e horizonte", "Disponibilidade", "Nível por disciplina", "Estratégia"];
+const STEP_LABELS = ["Como você está hoje", "Seu tempo", "Cada matéria", "Seu plano"];
 
 function OnboardingPage() {
   const { etapa } = Route.useSearch();
@@ -196,7 +196,7 @@ function OnboardingPage() {
       if (error) throw error;
 
       await queryClient.invalidateQueries({ queryKey: queryKeys.profile });
-      toast.success("Estratégia inicial salva com sucesso!");
+      toast.success("Seu plano foi salvo!");
       navigate({ to: "/dashboard" });
     } catch (err) {
       toast.error(err instanceof Error ? err.message : "Erro ao salvar estratégia.");
@@ -220,7 +220,7 @@ function OnboardingPage() {
           Onboarding Estratégico · Etapa {step} de 4
         </p>
         <h1 className="font-display mt-1 text-2xl font-bold tracking-tight sm:text-3xl">
-          Calibragem da sua Preparação PRF
+          Vamos montar seu estudo
         </h1>
         <p className="mt-1 text-sm text-muted-foreground">
           Coletamos apenas o necessário para gerar uma estratégia inicial realista e revisável.
@@ -267,15 +267,15 @@ function OnboardingPage() {
               transition={{ duration: 0.22 }}
               className="space-y-5"
             >
-              <h2 className="font-display text-lg font-semibold">1. Nível e Horizonte de Prova</h2>
+              <h2 className="font-display text-lg font-semibold">1. Como você está hoje?</h2>
 
               <div className="space-y-2">
                 <Label>Nível atual de preparação</Label>
                 <div className="grid gap-2.5 sm:grid-cols-3">
                   {(
                     [
-                      ["iniciante", "Iniciante", "Construindo base teórica"],
-                      ["intermediario", "Intermediário", "Já percorreu parte do edital"],
+                      ["iniciante", "Iniciante", "Estou começando do zero"],
+                      ["intermediario", "Intermediário", "Já estudei um pouco"],
                       ["avancado", "Avançado", "Foco em questões e revisão"],
                     ] as const
                   ).map(([val, title, desc]) => (
@@ -370,10 +370,12 @@ function OnboardingPage() {
               transition={{ duration: 0.22 }}
               className="space-y-5"
             >
-              <h2 className="font-display text-lg font-semibold">2. Disponibilidade Real</h2>
+              <h2 className="font-display text-lg font-semibold">2. Quanto tempo você tem?</h2>
 
               <div className="space-y-1.5">
-                <Label htmlFor="weekly-hours">Meta semanal de horas líquidas (4h a 60h)</Label>
+                <Label htmlFor="weekly-hours">
+                  Quantas horas por semana você consegue estudar? (de 4h a 60h)
+                </Label>
                 <Input
                   id="weekly-hours"
                   type="number"
@@ -541,7 +543,7 @@ function OnboardingPage() {
               <div className="flex items-center gap-2 text-primary">
                 <Sparkles className="h-4 w-4" />
                 <h2 className="font-display text-lg font-semibold text-foreground">
-                  4. Estratégia Inicial Gerada
+                  4. Seu plano está pronto
                 </h2>
               </div>
 
