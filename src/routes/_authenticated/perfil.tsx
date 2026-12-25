@@ -263,7 +263,7 @@ function PerfilPage() {
   return (
     <div className="mx-auto max-w-3xl space-y-6">
       <div>
-        <p className="font-tabular text-xs font-medium tracking-[0.18em] text-primary uppercase">
+        <p className="font-tabular text-[13px] font-semibold tracking-wide text-primary uppercase">
           Minha conta
         </p>
         <h1 className="font-display mt-1 text-2xl font-bold tracking-tight sm:text-3xl">
@@ -275,7 +275,7 @@ function PerfilPage() {
         <p className="text-xs text-muted-foreground">
           Suas metas em um olhar — toque num item para editar o campo correspondente.
         </p>
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+        <div className="grid grid-cols-1 gap-3 min-[420px]:grid-cols-2 sm:grid-cols-3">
           {[
             ["Nome", fullName || "Definir nome", "pf-name"],
             ["Meta semanal", `${weeklyHours || "—"}h por semana`, "pf-hours"],
@@ -305,7 +305,7 @@ function PerfilPage() {
                 {label}
                 <ChevronRight className="h-4 w-4 shrink-0 transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
               </span>
-              <span className="mt-1 line-clamp-2 block text-sm font-semibold">{value}</span>
+              <span className="mt-1 block text-base leading-snug font-semibold break-words">{value}</span>
             </button>
           ))}
         </div>
@@ -313,7 +313,7 @@ function PerfilPage() {
 
       <form
         onSubmit={handleSaveProfile}
-        className="space-y-4 rounded-xl border border-border bg-card p-6"
+        className="space-y-4 rounded-xl border border-border bg-card p-4 sm:p-6"
       >
         <h2 className="font-display text-lg font-semibold">Dados do Candidato e Metas</h2>
         <div className="grid gap-4 sm:grid-cols-2">
@@ -411,7 +411,7 @@ function PerfilPage() {
 
       <form
         onSubmit={handlePasswordChange}
-        className="space-y-4 rounded-xl border border-border bg-card p-6"
+        className="space-y-4 rounded-xl border border-border bg-card p-4 sm:p-6"
       >
         <div className="flex items-center gap-2">
           <KeyRound className="h-4 w-4 text-primary" />
