@@ -166,15 +166,15 @@ export function ReviewsStudy({ initialSubject = "all" }: { initialSubject?: stri
                   aria-label={`Revisar agora: ${c.subject}, ${c.topic || "tema geral"}`}
                   className="group -mx-2 flex w-[calc(100%+1rem)] cursor-pointer flex-wrap items-center justify-between gap-3 rounded-lg px-2 py-4 text-left transition-colors hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                 >
-                  <span className="min-w-0">
-                    <span className="block text-sm font-medium">
+                  <span className="min-w-0 flex-1">
+                    <span className="block text-base leading-snug font-medium break-words">
                       {c.subject} · {c.topic || "Tema geral"}
                     </span>
-                    <span className="mt-1 line-clamp-1 block max-w-xl text-xs text-muted-foreground">
+                    <span className="mt-1 line-clamp-2 block max-w-xl text-sm leading-relaxed text-muted-foreground">
                       {c.front}
                     </span>
                   </span>
-                  <span className="flex items-center gap-1 font-tabular text-xs text-muted-foreground">
+                  <span className="font-tabular flex shrink-0 items-center gap-1 text-sm text-muted-foreground">
                     {formatStudyDate(c.due_at)}
                     <ChevronRight className="h-4 w-4 transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
                   </span>
@@ -193,7 +193,7 @@ export function ReviewsStudy({ initialSubject = "all" }: { initialSubject?: stri
               Encerrar sessão
             </Button>
           </div>
-          <div className="flex min-h-80 flex-col justify-between rounded-lg border border-border bg-card p-6 sm:p-8">
+          <div className="flex min-h-80 flex-col justify-between rounded-lg border border-border bg-card p-5 sm:p-8">
             {revealed ? (
               <p className="whitespace-pre-wrap break-words text-xl leading-relaxed">
                 {current.front}
