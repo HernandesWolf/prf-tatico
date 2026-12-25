@@ -52,7 +52,7 @@ export function TrustAndFaqSections() {
             </p>
             <h2
               id="welcome-title"
-              className="text-3xl leading-tight font-bold tracking-tight sm:text-4xl"
+              className="text-3xl leading-tight font-bold tracking-tight text-balance sm:text-4xl"
             >
               Nunca estudou para concurso? Pode começar daqui.
             </h2>
@@ -83,7 +83,7 @@ export function TrustAndFaqSections() {
             <BookOpenCheck aria-hidden="true" className="h-6 w-6" />
           </div>
           <div className="max-w-3xl">
-            <h2 id="question-trust-title" className="text-2xl font-bold tracking-tight sm:text-3xl">
+            <h2 id="question-trust-title" className="text-2xl font-bold tracking-tight text-balance sm:text-3xl">
               Como funciona uma questão comentada
             </h2>
             <p className="mt-3 text-base leading-relaxed text-slate-300 sm:text-lg">
@@ -104,7 +104,7 @@ export function TrustAndFaqSections() {
           <p className="mb-3 text-sm font-semibold tracking-wide text-amber-400">
             DÚVIDAS FREQUENTES
           </p>
-          <h2 id="faq-title" className="text-3xl font-bold tracking-tight sm:text-4xl">
+          <h2 id="faq-title" className="text-3xl font-bold tracking-tight text-balance sm:text-4xl">
             Perguntas de quem está começando
           </h2>
           <div className="mt-7 divide-y divide-white/15 border-y border-white/15">
@@ -122,7 +122,7 @@ export function TrustAndFaqSections() {
                       onClick={() => setOpenFaq(isOpen ? null : index)}
                       className="flex min-h-16 w-full items-center justify-between gap-4 py-4 text-left text-base font-semibold text-slate-100 transition-colors hover:text-amber-200 focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-4 focus-visible:ring-offset-[#071426] focus-visible:outline-none sm:text-lg"
                     >
-                      <span>{item.question}</span>
+                      <span className="min-w-0 break-words">{item.question}</span>
                       <ChevronDown
                         aria-hidden="true"
                         className={`h-5 w-5 shrink-0 text-amber-400 transition-transform ${isOpen ? "rotate-180" : ""}`}
@@ -132,7 +132,7 @@ export function TrustAndFaqSections() {
                   <div
                     id={answerId}
                     hidden={!isOpen}
-                    className="max-w-2xl pb-5 pr-8 text-base leading-relaxed text-slate-300"
+                    className="max-w-2xl pr-2 pb-5 text-base leading-relaxed text-slate-300 sm:pr-8"
                   >
                     {item.answer}
                   </div>

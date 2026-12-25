@@ -26,7 +26,7 @@ export function StudySelect({
 }) {
   return (
     <div className="min-w-0 space-y-1.5">
-      <label className="text-xs text-muted-foreground">{label}</label>
+      <label className="block text-sm font-medium text-muted-foreground">{label}</label>
       <Select value={value} onValueChange={onChange}>
         <SelectTrigger aria-label={label} className="w-full">
           <SelectValue />
@@ -80,19 +80,19 @@ export function StudyHeader({
     <header className="space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <p className="font-tabular text-xs text-primary">SEU ESTUDO · PRF</p>
+          <p className="font-tabular text-[13px] font-semibold tracking-wide text-primary">SEU ESTUDO · PRF</p>
           <h1 className="mt-2 text-3xl font-bold">{title}</h1>
         </div>
         <div className="flex flex-wrap gap-2">{children}</div>
       </div>
-      <nav className="flex gap-1 overflow-x-auto border-b border-border pb-2">
+      <nav className="flex gap-1 overflow-x-auto border-b border-border pb-2 [&>*]:shrink-0">
         {[
           { to: "/questoes", label: "Questões", icon: BookOpenCheck },
           { to: "/erros", label: "Erros", icon: CircleAlert },
           { to: "/flashcards", label: "Cartões de revisão", icon: Layers },
           { to: "/revisoes", label: "Revisar", icon: RefreshCw },
         ].map((x) => (
-          <Button key={x.to} asChild variant={active === x.to ? "secondary" : "ghost"} size="sm">
+          <Button key={x.to} asChild variant={active === x.to ? "secondary" : "ghost"} size="sm" className="shrink-0 text-[15px]">
             <Link to={x.to}>
               <x.icon />
               {x.label}
@@ -106,7 +106,7 @@ export function StudyHeader({
 export function StudyMetrics() {
   const { data: m, isPending, isError, refetch } = useQuery(pedagogyMetricsQueryOptions());
   return (
-    <div className="grid grid-cols-2 gap-y-4 border-b border-border py-5 sm:grid-cols-4">
+    <div className="grid grid-cols-2 gap-x-3 gap-y-4 border-b border-border py-5 sm:grid-cols-4">
       {isPending ? (
         <p className="col-span-full text-xs text-muted-foreground" role="status">
           Carregando indicadores…
@@ -129,7 +129,7 @@ export function StudyMetrics() {
         ].map(([label, value]) => (
           <div key={String(label)} className="border-l-2 border-primary/30 pl-4">
             <div className="font-tabular text-2xl font-semibold">{value}</div>
-            <p className="mt-1 text-xs text-muted-foreground">{label}</p>
+            <p className="mt-1 text-sm leading-snug text-muted-foreground">{label}</p>
           </div>
         ))
       )}
@@ -148,8 +148,8 @@ export function EmptyStudy({
   return (
     <div className="flex min-h-64 flex-col items-center justify-center gap-3 py-10 text-center">
       <BookOpenCheck className="h-10 w-10 text-primary/50" />
-      <h2 className="text-xl font-semibold">{title}</h2>
-      <p className="max-w-md text-sm text-muted-foreground">{detail}</p>
+      <h2 className="text-xl font-semibold text-balance">{title}</h2>
+      <p className="max-w-md text-base leading-relaxed text-muted-foreground">{detail}</p>
       {children}
     </div>
   );

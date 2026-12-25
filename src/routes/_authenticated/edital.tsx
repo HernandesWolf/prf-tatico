@@ -334,9 +334,9 @@ function EditalPage() {
             Toque em uma matéria para estudar. As que mais caem na prova aparecem primeiro.
           </p>
         </div>
-        <div className="flex flex-wrap items-center gap-2.5">
+        <div className="flex w-full flex-col gap-2.5 sm:w-auto sm:flex-row sm:flex-wrap sm:items-center">
           <Select value={activeCode} onValueChange={setSelectedCode}>
-            <SelectTrigger className="w-[240px]">
+            <SelectTrigger className="w-full sm:w-[240px]">
               <SelectValue placeholder="Selecionar ciclo" />
             </SelectTrigger>
             <SelectContent>
@@ -353,7 +353,7 @@ function EditalPage() {
 
       {/* Reference / Historical Disclaimer */}
       {activeRef && (
-        <div className="flex items-start gap-3 rounded-xl border border-primary/30 bg-primary/5 p-4 text-xs leading-relaxed text-foreground">
+        <div className="flex items-start gap-3 rounded-xl border border-primary/30 bg-primary/5 p-4 text-sm leading-relaxed text-foreground">
           <Info className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
           <div>
             <p className="font-semibold">{activeRef.title}</p>
@@ -536,14 +536,14 @@ function EditalPage() {
                       to="/questoes"
                       search={{ disciplina: group.subject }}
                       aria-label={`Praticar questões de ${group.subject} nas Questões`}
-                      className="group flex cursor-pointer items-center gap-1 rounded px-1 py-0.5 transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                      className="group flex min-w-0 cursor-pointer items-center gap-1 rounded px-1 py-0.5 break-words transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                     >
                       {group.subject}
                       <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
                     </Link>
                   </h2>
                 </div>
-                <div className="flex items-center gap-4 px-1">
+                <div className="flex flex-wrap items-center gap-x-4 gap-y-1 px-1">
                   <span className="text-sm text-muted-foreground">
                     {examQuestionCount(group.subject)
                       ? `${examQuestionCount(group.subject)} questões na prova`
@@ -604,19 +604,19 @@ function EditalPage() {
                       type="button"
                       onClick={() => openItemEditor(item)}
                       aria-label={`Registrar progresso no tópico ${item.topic_code}, ${item.topic_title}`}
-                      className="group flex w-full cursor-pointer flex-col justify-between gap-3 px-5 py-3.5 text-left transition-colors hover:bg-muted/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-inset sm:flex-row sm:items-center"
+                      className="group flex w-full cursor-pointer flex-col justify-between gap-3 px-4 py-3.5 text-left sm:px-5 transition-colors hover:bg-muted/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-inset sm:flex-row sm:items-center"
                     >
                       <div className="min-w-0 flex-1">
                         <div className="flex flex-wrap items-center gap-2">
                           <span className="font-tabular text-xs font-semibold text-primary">
                             {item.topic_code}
                           </span>
-                          <span className="text-sm font-medium text-foreground">
+                          <span className="text-base leading-snug font-medium break-words text-foreground">
                             {item.topic_title}
                           </span>
                         </div>
                         {item.subtopic_title && (
-                          <p className="mt-0.5 text-xs text-muted-foreground">
+                          <p className="mt-0.5 text-sm leading-relaxed text-muted-foreground">
                             {item.subtopic_title}
                           </p>
                         )}

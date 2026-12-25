@@ -130,7 +130,7 @@ export function QuestionsStudy() {
       />
       <section className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
         <div className="space-y-1.5">
-          <label className="text-xs text-muted-foreground" htmlFor="question-search">
+          <label className="block text-sm font-medium text-muted-foreground" htmlFor="question-search">
             Buscar uma questão ou matéria
           </label>
           <Input id="question-search" value={search} onChange={(e) => setSearch(e.target.value)} />
@@ -187,8 +187,8 @@ export function QuestionsStudy() {
         />
         <StudySelect label="Ano" value={year} onChange={setYear} options={yearOptions} />
       </section>
-      <div className="flex items-center justify-between">
-        <span className="font-tabular text-xs text-muted-foreground">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <span className="font-tabular text-sm text-muted-foreground">
           {catalog.isPending
             ? "Carregando catálogo…"
             : catalog.isError
@@ -268,8 +268,8 @@ export function QuestionsStudy() {
                     {String(currentPage * 8 + i + 1).padStart(2, "0")}
                   </span>
                   <span className="min-w-0 flex-1">
-                    <span className="block text-xs text-muted-foreground">{q.subject}</span>
-                    <span className="mt-1 line-clamp-2 text-sm">{q.topic || q.prompt}</span>
+                    <span className="block text-sm text-muted-foreground">{q.subject}</span>
+                    <span className="mt-1 line-clamp-2 text-base leading-snug">{q.topic || q.prompt}</span>
                   </span>
                   <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
                 </Button>
