@@ -17,14 +17,9 @@ import {
 } from "lucide-react";
 import heroHighway from "@/assets/hero-highway.jpg";
 import { BrandMark } from "@/components/BrandMark";
+import { TrustAndFaqSections } from "@/components/home/TrustAndFaqSections";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { Button } from "@/components/ui/button";
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "@/components/ui/accordion";
 import { supabase } from "@/integrations/supabase/client";
 
 export const Route = createFileRoute("/")({
@@ -148,29 +143,6 @@ const METHODOLOGY_STEPS = [
     title: "A gente mostra o próximo passo",
     detail:
       "Você não precisa montar o próprio estudo: a plataforma indica o que fazer agora e explica o porquê.",
-  },
-];
-
-const FAQ_ITEMS = [
-  {
-    q: "O PRF TÁTICO tem vínculo oficial com a Polícia Rodoviária Federal?",
-    a: "Não. O PRF TÁTICO é uma plataforma independente de tecnologia educacional, sem qualquer vínculo institucional, convênio ou endosso da Polícia Rodoviária Federal (PRF) ou de bancas examinadoras.",
-  },
-  {
-    q: "O sistema serve apenas para o edital de 2021 ou também para os concursos de 2027 em diante?",
-    a: "A estrutura prevê múltiplos ciclos e versões de edital. A referência atualmente cadastrada é o edital PRF 2021; novos editais e fontes precisam ser incorporados e validados antes de serem apresentados como conteúdo disponível.",
-  },
-  {
-    q: "O número de avanço garante que vou passar?",
-    a: "Não. Ele só mostra, de 0 a 100, quanto você já caminhou: matérias que já viu (25%), matérias que já fixou (25%), acertos nas questões (20%), meta de horas da semana (15%) e dias de estudo (15%). Aprovação ninguém pode prometer.",
-  },
-  {
-    q: "O que já funciona na plataforma?",
-    a: "Seu estudo de hoje, o que cai na prova, questões comentadas, caderno de erros, cartões de revisão, simulado, folha de respostas, biblioteca, como a banca cobra, redação, teste físico (TAF) e seu próximo passo. Novas questões entram toda semana.",
-  },
-  {
-    q: "As questões são de provas oficiais?",
-    a: "As questões são novas, feitas a partir do texto da lei com ajuda de IA e conferidas antes de publicar. Cada uma mostra a fonte, para você conferir.",
   },
 ];
 
@@ -515,25 +487,7 @@ function Index() {
         </div>
       </section>
 
-      <section id="faq" className="scroll-mt-24 border-b border-border py-20 sm:py-24">
-        <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-          <h2 className="font-display text-3xl font-bold tracking-tight">
-            Perguntas de quem está começando
-          </h2>
-          <Accordion type="single" collapsible className="mt-8">
-            {FAQ_ITEMS.map((item, idx) => (
-              <AccordionItem key={item.q} value={`faq-${idx}`}>
-                <AccordionTrigger className="text-left text-base font-medium">
-                  {item.q}
-                </AccordionTrigger>
-                <AccordionContent className="text-sm leading-relaxed text-muted-foreground">
-                  {item.a}
-                </AccordionContent>
-              </AccordionItem>
-            ))}
-          </Accordion>
-        </div>
-      </section>
+      <TrustAndFaqSections />
 
       <section className="tactical-grid border-b border-border py-20">
         <div className="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
