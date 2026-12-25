@@ -39,7 +39,9 @@ O **PRF TÁTICO** é um projeto independente em desenvolvimento para transformar
 
 O primeiro cenário de aplicação é a preparação para a **Polícia Rodoviária Federal — PRF 2027**. A visão de longo prazo é uma família de plataformas verticais — uma por concurso, sob a mesma marca e o mesmo núcleo — sem precisar recriar o produto a cada novo certame. O PRF TÁTICO é a primeira vertical e a referência de validação.
 
-Mais do que reunir materiais, a plataforma conecta as etapas da preparação: entender o edital, diagnosticar o candidato, organizar o estudo, treinar com questões e simulados, analisar resultados e orientar a próxima ação.
+Mais do que reunir materiais, a plataforma conecta as etapas da preparação: entender o que cai na prova, diagnosticar o candidato, organizar o estudo, treinar com questões e simulados, analisar resultados e orientar a próxima ação.
+
+O público que orienta as decisões de produto é quem tem pouca base de estudo, pouco tempo e pouco dinheiro — muitas vezes estudando num celular simples, com internet fraca, ou num notebook compartilhado. Por isso a regra de experiência é: **a pessoa nunca deve ficar sem saber o que fazer em seguida**. A complexidade (cálculos, prontidão, gráficos) continua existindo por baixo, mas fica atrás de detalhes expansíveis; na frente, linguagem simples, letra grande e um caminho claro — no celular e no notebook, onde tela larga vira respiro, não mais painéis.
 
 > **Princípio central:** cada sessão de estudo deve ter propósito, cada resultado deve gerar evidência e cada recomendação deve ajudar o candidato a tomar uma decisão melhor.
 
@@ -49,18 +51,21 @@ _Atualizado em 25/12/2026, a partir do código da branch `main` e da plataforma 
 
 ### Já implementado
 
-- **Conta e onboarding** — cadastro/login, recuperação de senha, perfil e fluxo inicial de configuração.
-- **Central de comando (dashboard)** — visão da preparação, indicadores e próxima ação.
-- **Edital verticalizado** — disciplinas e tópicos do edital com acompanhamento de cobertura.
-- **Banco de questões** — resolução com histórico, gabarito e explicações. Placar em 25/12/2026: **922 questões publicadas confirmadas**, mais **160 do ciclo de 25/12 publicadas pela automação com execução bem-sucedida** (total esperado de **1.082**, cerca de 15,5% da meta de 7.000). A fábrica produz **4 lotes de 40 por dia**, cada lote passando por conferência na fonte oficial (40/40) e correção cega independente (40/40) antes de entrar; ao chegar à `main`, o lote é publicado automaticamente. Esse número muda a cada novo lote.
+- **Conta e onboarding** — cadastro/login ("Criar conta grátis"), recuperação de senha, perfil e fluxo inicial de configuração em linguagem simples ("Vamos montar seu estudo", incluindo a opção de quem está começando do zero).
+- **Página inicial de confiança** — acolhimento ao iniciante ("Nunca estudou para concurso? Pode começar daqui."), explicação de como funciona uma questão comentada e perguntas frequentes em acordeão acessível. Nenhum preço anunciado nesta fase.
+- **Navegação curta** — seis destinos principais sempre visíveis (**Início, Matérias, Questões, Simulado, Revisar, Minha conta**), com letra maior e alvos de toque generosos; todo o resto (Seu próximo passo, Meu plano, Biblioteca, Redação, Teste físico (TAF), Caderno de Erros, Cartões de revisão, Como a banca cobra, O que mais cai etc.) continua existindo atrás de **Ver mais**, sem nenhuma rota removida.
+- **Início equilibrado** — saudação simples, cartão **"Seu estudo de hoje"** com botão grande **Estudar agora**, três números claros (questões respondidas, dias estudando, revisões esperando), avanço por matéria com barra simples e frase humana, e cartão do próximo simulado sem pressão. Prontidão multidimensional, indicadores e gráficos ficam atrás de **"Ver detalhes do meu avanço"** — continuam lá, só saíram da frente.
+- **Matérias da prova** — lista ordenada pelo **peso de cada matéria na prova da PRF 2021** (Legislação de Trânsito primeiro, com 30 questões), cada uma dizendo quantas questões caem na prova, com barra de avanço e frase humana; os assuntos de cada matéria abrem só ao expandir, e métricas/filtros ficam atrás de "Ver detalhes e filtros".
+- **Minha conta** — ações destrutivas (apagar histórico, excluir conta) separadas visualmente numa **"Área de cuidado"**; ajustes de revisão rotulados como avançados e fora do caminho principal.
+- **Banco de questões** — resolução com histórico, gabarito e explicações. Placar em 25/12/2026: **922 questões publicadas confirmadas**, mais **160 do ciclo de 25/12 publicadas pela automação com execução bem-sucedida** (total esperado de **1.082**, cerca de 15,5% da meta de 7.000). A fábrica produz **4 lotes de 40 por dia**, cada lote passando por conferência na fonte oficial (40/40) e correção cega independente (40/40) antes de entrar; ao chegar à `main`, o lote é publicado automaticamente. Esse número muda a cada novo lote; no ritmo atual, o marco intermediário de **1.400 questões está previsto para 27/12/2026** (previsão de ritmo, não garantia).
 - **Simulado completo** — prova de **120 itens** no formato da banca, com **seleção e troca da língua estrangeira** (inglês/espanhol) sem perder o restante da prova.
-- **Caderno de erros e revisões** — registro de dificuldades, revisão espaçada (FSRS) e flashcards.
-- **Mapa de incidência** — peso por disciplina a partir da incidência real da PRF 2021; a ordem dos tópicos reflete a presença no banco de questões publicado, **não** frequência histórica em prova (isso está declarado na própria página).
-- **Inteligência de banca** — peso por disciplina/bloco, nota de corte, margem de erro e concorrência da PRF 2021, com fonte e amostra (uma prova) explícitas.
+- **Caderno de erros e revisões** — registro de dificuldades, revisão espaçada (FSRS) e cartões de revisão.
+- **O que mais cai** — peso por disciplina a partir da incidência real da PRF 2021; a ordem dos tópicos reflete a presença no banco de questões publicado, **não** frequência histórica em prova (isso está declarado na própria página).
+- **Como a banca cobra** — peso por disciplina/bloco, nota de corte, margem de erro e concorrência da PRF 2021, com fonte e amostra (uma prova) explícitas.
 - **Biblioteca e provas** — materiais e documentos de referência organizados por disciplina.
 - **Redação** — temas de treino autorais (não oficiais), editor com contagem de palavras/linhas, cronômetro, rubrica de autoavaliação e histórico.
-- **TAF** — calculadora de pontuação dos testes físicos a partir da tabela do acervo, por sexo.
-- **Mentor** — recomendações determinísticas e explicáveis a partir dos dados reais do aluno. Conversa com IA generativa só é ativada com provedor configurado no servidor; sem isso, nenhuma chamada externa é feita.
+- **Teste físico (TAF)** — calculadora de pontuação dos testes físicos a partir da tabela do acervo, por sexo.
+- **Seu próximo passo** — recomendações determinísticas e explicáveis a partir dos dados reais do aluno, com o porquê de cada sugestão em linguagem simples. Conversa com IA generativa só é ativada com provedor configurado no servidor; sem isso, nenhuma chamada externa é feita.
 - **Impressão/PDF** — imprimir/salvar como PDF pelo navegador em questões, simulado e folha de respostas, com CSS de impressão sem navegação.
 - **PWA** — manifest instalável, ícones e service worker de cache do app shell.
 - **Páginas institucionais** — termos, privacidade e uso de IA publicados na plataforma.
@@ -72,7 +77,7 @@ _Atualizado em 25/12/2026, a partir do código da branch `main` e da plataforma 
 - PDF gerado no servidor (hoje a impressão é pelo navegador).
 - Mentor com IA generativa conversacional, dependente de provedor e guardrails.
 - Novas verticais de concurso (a arquitetura é pensada para isso, mas só a vertical PRF existe).
-- Comercialização: nenhuma cobrança ou paywall visível nesta fase; qualquer decisão futura será comunicada antes.
+- Comercialização: nenhuma cobrança, paywall ou preço visível nesta fase. A decisão de preço/modelo foi adiada pelo autor para depois do marco de 1.400 questões; qualquer decisão futura será comunicada antes, com valores e condições claros antes de contratar — sem surpresas.
 
 ## 🎯 Experiência do candidato
 
@@ -87,23 +92,23 @@ A jornada que orienta o produto é:
 7. **Medir a evolução** — acompanhar cobertura do edital, retenção, precisão, ritmo e desempenho, com níveis motivadores (Iniciante / Intermediário / Avançado), nunca rótulos que desanimem quem está começando.
 8. **Receber orientação** — contar com um mentor contextual que explique prioridades e sugira ações justificadas.
 
-A tela inicial deve responder a quatro perguntas: **o que estudar, por que isso importa, quanto tempo reservar e como avaliar o resultado.**
+A tela inicial deve responder a quatro perguntas: **o que estudar, por que isso importa, quanto tempo reservar e como avaliar o resultado.** E a navegação inteira segue o princípio de que a pessoa nunca deve ficar sem saber o que fazer em seguida: menu curto, uma ação principal por tela e detalhes técnicos só para quem pedir.
 
 ## 🧩 Módulos do produto
 
 | Módulo | Responsabilidade |
 |---|---|
-| **Central de Comando** | Visão da preparação, indicadores, prioridades e próxima ação recomendada. |
-| **Edital Verticalizado** | Disciplinas, tópicos, subtópicos e acompanhamento da cobertura do edital. |
-| **Planejamento Inteligente** | Ciclos, metas, disponibilidade, distribuição de tempo e ajustes de rota. |
+| **Início** | Estudo de hoje, botão de ação principal, números claros e avanço por matéria; indicadores e gráficos atrás de detalhes. |
+| **Matérias da Prova** | Matérias ordenadas pelo peso na prova, com avanço do aluno; assuntos e tópicos ao expandir. |
+| **Meu Plano** | Ciclos, metas, disponibilidade, distribuição de tempo e ajustes de rota. |
 | **Biblioteca** | Editais, retificações, provas, gabaritos, legislação e materiais com origem identificada. |
 | **Banco de Questões** | Questões oficiais, licenciadas e autorais claramente identificadas, com histórico e explicações. |
 | **Simulados** | Provas completas ou personalizadas, com regras configuráveis e correção rastreável. |
-| **Mapa de Incidência** | Peso das disciplinas e presença de tópicos, com a base de cálculo declarada na página. |
+| **O Que Mais Cai** | Peso das disciplinas e presença de tópicos, com a base de cálculo declarada na página. |
 | **PDFs e Impressão** | Cadernos de questões, folhas de resposta, gabaritos e relatórios em formatos imprimíveis. |
 | **Revisão e Caderno de Erros** | Revisões espaçadas, registro de dificuldades e retomada direcionada. |
-| **Inteligência de Banca** | Análises de provas e padrões observados, sempre acompanhados de amostra e nível de confiança. |
-| **Mentor e Coach de Prova** | Explicações, recomendações e orientação contextual apoiadas nos dados permitidos do candidato. |
+| **Como a Banca Cobra** | Análises de provas e padrões observados, sempre acompanhados de amostra e nível de confiança. |
+| **Seu Próximo Passo** | Recomendações explicáveis e orientação contextual apoiadas nos dados permitidos do candidato. |
 | **Acompanhamento** | Histórico, métricas de evolução e recomendações explicáveis. |
 
 ### Princípios pedagógicos e de confiabilidade
@@ -114,7 +119,8 @@ A tela inicial deve responder a quatro perguntas: **o que estudar, por que isso 
 - **Simulado reproduzível:** uma tentativa iniciada deve manter o conjunto de questões e as regras aplicadas.
 - **Recomendação explicável:** apresentar a evidência que motivou uma prioridade, sem prometer previsão de prova.
 - **IA sob controle:** a IA auxilia a aprendizagem; regras de pontuação, autorização e integridade permanecem determinísticas e auditáveis.
-- **Linguagem motivadora:** níveis de domínio (Iniciante / Intermediário / Avançado), nunca "ponto fraco" — a plataforma também é responsável pelo estado emocional de quem estuda.
+- **Linguagem simples e motivadora:** português direto, sem jargão na frente do aluno, e níveis de domínio (Iniciante / Intermediário / Avançado), nunca "ponto fraco" — a plataforma também é responsável pelo estado emocional de quem estuda.
+- **Simplicidade com substância:** menu curto e uma ação principal por tela, sem esvaziar o produto; a complexidade fica atrás de "Ver mais"/"Ver detalhes", acessível a quem quiser.
 - **Direitos respeitados:** disponibilizar arquivos somente quando houver autorização de uso e redistribuição; nos demais casos, referenciar a fonte legítima.
 
 ## 🏗️ Arquitetura em alto nível
@@ -252,7 +258,7 @@ Registre falhas e resultados reais: a existência de um script não significa qu
 
 ## 🗺️ Roadmap de evolução
 
-O foco em andamento é a experiência completa da **PRF 2021/2027**: edital verticalizado, banco de questões em volume, resolução com caderno de erros, simulado sob regras CEBRASPE e painel diário. As fases abaixo são a direção de evolução — roadmap é direção de trabalho, não relatório de funcionalidades concluídas. O detalhamento vivo está em [`roadmap.md`](roadmap.md).
+O foco em andamento é a experiência completa da **PRF 2021/2027**: matérias por peso na prova, banco de questões em volume (rumo às 7.000), resolução com caderno de erros, simulado sob regras CEBRASPE e estudo diário guiado em linguagem simples. As fases abaixo são a direção de evolução — roadmap é direção de trabalho, não relatório de funcionalidades concluídas. O detalhamento vivo está em [`roadmap.md`](roadmap.md).
 
 | Fase | Prioridade | Direção |
 |---|---|---|
