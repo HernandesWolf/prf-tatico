@@ -25,17 +25,17 @@ import { supabase } from "@/integrations/supabase/client";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "PRF TÁTICO — Estude para a PRF um pouco todo dia" },
+      { title: "PRF TÁTICO — Sua preparação para a PRF, diariamente, de onde você estiver" },
       {
         name: "description",
         content:
-          "Estude para o concurso da PRF direto do celular: questões comentadas, revisão e simulado, um pouco todo dia.",
+          "Sua preparação para a PRF, diariamente, de onde você estiver: questões comentadas, revisão e simulado, no celular ou no computador.",
       },
-      { property: "og:title", content: "PRF TÁTICO — Estude para a PRF um pouco todo dia" },
+      { property: "og:title", content: "PRF TÁTICO — Sua preparação para a PRF, diariamente, de onde você estiver" },
       {
         property: "og:description",
         content:
-          "Questões comentadas, revisão e simulado para o concurso da PRF, direto do celular.",
+          "Questões comentadas, revisão e simulado para o concurso da PRF, no celular ou no computador.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://prf-tatico.vercel.app/" },
@@ -132,7 +132,7 @@ const METHODOLOGY_STEPS = [
     step: "03",
     to: "/dashboard" as const,
     cta: "Ver meu estudo",
-    title: "Estude um pouco todo dia",
+    title: "Estude diariamente",
     detail:
       "Cada estudo que você faz conta na hora: seus dias da semana, seus acertos e o próximo passo ficam sempre à vista.",
   },
@@ -255,12 +255,12 @@ function Index() {
               Para quem vai fazer o concurso da PRF
             </p>
             <h1 className="font-display text-4xl leading-[1.08] font-bold tracking-tight text-foreground text-balance sm:text-6xl lg:text-7xl">
-              Estude para a <span className="text-primary">PRF</span> um pouco todo dia, direto do
-              celular.
+              Sua preparação para a <span className="text-primary">PRF</span>, diariamente, de onde
+              você estiver
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground sm:text-xl">
-              A gente monta seu estudo do dia: questões, revisão e simulado na ordem certa. Você só
-              aperta um botão e estuda.
+              A gente monta seu estudo do dia: questões, revisão e simulado na ordem certa, no celular
+              ou no computador. Você só aperta um botão e estuda.
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-3.5">
               <Button asChild size="lg" className="h-12 px-7 text-base font-semibold">
@@ -358,7 +358,7 @@ function Index() {
                 Como funciona
               </h2>
               <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-                Estudar muito de uma vez só não é o que aprova. O que funciona é um pouco todo dia,
+                Estudar muito de uma vez só não é o que aprova. O que funciona é estudar diariamente,
                 nas matérias certas, revisando o que você errou.
               </p>
               <div className="mt-6 space-y-2.5 text-sm text-foreground">
@@ -492,7 +492,7 @@ function Index() {
       <section className="tactical-grid border-b border-border py-20">
         <div className="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
           <h2 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">
-            Comece hoje, um pouco de cada vez
+            Comece hoje e estude diariamente
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-base text-muted-foreground">
             Crie sua conta grátis, responda poucas perguntas e faça seu primeiro estudo ainda hoje.

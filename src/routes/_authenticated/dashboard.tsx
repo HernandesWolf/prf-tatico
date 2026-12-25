@@ -196,7 +196,7 @@ function DashboardPage() {
           Olá{firstName ? `, ${firstName}` : ""}. Você está no caminho.
         </h1>
         <p className="mt-1 text-base text-muted-foreground">
-          Um pouco todo dia, na ordem certa. A gente mostra o próximo passo.
+          Diariamente, na ordem certa. A gente mostra o próximo passo.
         </p>
       </div>
 
