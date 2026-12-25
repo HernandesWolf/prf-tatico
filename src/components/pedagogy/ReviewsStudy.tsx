@@ -110,14 +110,14 @@ export function ReviewsStudy({ initialSubject = "all" }: { initialSubject?: stri
         <button
           type="button"
           onClick={() => setSettingsOpen(true)}
-          aria-label="Editar o limite de cartões por sessão nas preferências de revisão"
+          aria-label="Abrir os ajustes avançados de revisão"
           className={metricButtonClass}
         >
           <span className="font-tabular flex items-center gap-1 text-3xl text-primary">
             {profile?.review_daily_limit ?? 20}
             <ChevronRight className="h-5 w-5 text-muted-foreground transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
           </span>
-          <span className="mt-1 block text-xs text-muted-foreground">Cartões de cada vez</span>
+          <span className="mt-1 block text-xs text-muted-foreground">Cartões de cada vez · ajustes avançados</span>
         </button>
       </div>
       {session === null ? (
