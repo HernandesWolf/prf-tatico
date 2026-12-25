@@ -8,10 +8,10 @@ import {
 } from "@tanstack/react-router";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useState } from "react";
-import { BarChart3, BookOpen, LogOut, Menu, ShieldCheck, X } from "lucide-react";
+import { BarChart3, BookOpen, ChevronDown, LogOut, Menu, ShieldCheck, X } from "lucide-react";
 import { BrandMark } from "@/components/BrandMark";
 import { QuickSearch } from "@/components/QuickSearch";
-import { NAV_GROUPS } from "@/lib/navigation";
+import { NAV_MORE_GROUPS, NAV_PRIMARY } from "@/lib/navigation";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { Button } from "@/components/ui/button";
 import { supabase } from "@/integrations/supabase/client";
@@ -40,6 +40,11 @@ function AuthenticatedLayout() {
   const navigate = useNavigate();
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [moreOpen, setMoreOpen] = useState(false);
+  const inMoreSection = NAV_MORE_GROUPS.some((group) =>
+    group.items.some((item) => item.to === pathname),
+  );
+  const showMore = moreOpen || inMoreSection;
   const { data: profile } = useQuery(profileQueryOptions());
   const { data: editorialRoles = [] } = useQuery({
     queryKey: ["current-user-editorial-roles"],
@@ -87,60 +92,93 @@ function AuthenticatedLayout() {
         </div>
 
         <div className="min-h-0 flex-1 overflow-y-auto px-3 py-4">
-          {withSearch && <QuickSearch />}
-          <nav aria-label="Navegação principal" className="mt-4 space-y-4">
-            {NAV_GROUPS.map((group) => (
-              <div key={group.label} className="space-y-0.5">
-                <p className="font-tabular px-2.5 pb-1 text-[10px] font-semibold tracking-[0.18em] text-muted-foreground uppercase">
-                  {group.label}
-                </p>
-                {group.items.map((item) => (
+          <nav aria-label="Navegação principal" className="space-y-1">
+            {NAV_PRIMARY.map((item) => (
+              <Link
+                key={item.to}
+                to={item.to}
+                onClick={() => setMobileOpen(false)}
+                className={cn(
+                  "flex min-h-12 items-center gap-3 rounded-xl px-3 py-3 text-base font-medium transition-colors",
+                  pathname === item.to
+                    ? "bg-primary/15 text-primary"
+                    : "text-sidebar-foreground/85 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground",
+                )}
+              >
+                <item.icon className="h-5 w-5 shrink-0" />
+                <span>{item.label}</span>
+              </Link>
+            ))}
+
+            <button
+              type="button"
+              onClick={() => setMoreOpen((value) => !value)}
+              aria-expanded={showMore}
+              className="flex min-h-12 w-full items-center gap-3 rounded-xl px-3 py-3 text-base font-medium text-sidebar-foreground/85 transition-colors hover:bg-sidebar-accent hover:text-sidebar-accent-foreground"
+            >
+              <ChevronDown
+                className={cn("h-5 w-5 shrink-0 transition-transform", showMore && "rotate-180")}
+              />
+              <span>Ver mais</span>
+            </button>
+
+            {showMore && (
+              <div className="space-y-4 pt-1">
+                {withSearch && <QuickSearch />}
+                {NAV_MORE_GROUPS.map((group) => (
+                  <div key={group.label} className="space-y-0.5">
+                    <p className="px-3 pb-1 text-[13px] font-semibold text-muted-foreground">
+                      {group.label}
+                    </p>
+                    {group.items.map((item) => (
+                      <Link
+                        key={item.to}
+                        to={item.to}
+                        onClick={() => setMobileOpen(false)}
+                        className={cn(
+                          "flex min-h-11 items-center gap-3 rounded-lg px-3 py-2.5 text-[15px] font-medium transition-colors",
+                          pathname === item.to
+                            ? "bg-primary/15 text-primary"
+                            : "text-sidebar-foreground/80 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground",
+                        )}
+                      >
+                        <item.icon className="h-4 w-4 shrink-0" />
+                        <span>{item.label}</span>
+                      </Link>
+                    ))}
+                  </div>
+                ))}
+                {isAdmin && (
                   <Link
-                    key={item.to}
-                    to={item.to}
+                    to="/audiencia"
                     onClick={() => setMobileOpen(false)}
                     className={cn(
-                      "flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors",
-                      pathname === item.to
+                      "flex min-h-11 items-center gap-3 rounded-lg px-3 py-2.5 text-[15px] font-medium transition-colors",
+                      pathname === "/audiencia"
                         ? "bg-primary/15 text-primary"
                         : "text-sidebar-foreground/80 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground",
                     )}
                   >
-                    <item.icon className="h-4 w-4 shrink-0" />
-                    <span>{item.label}</span>
+                    <BarChart3 className="h-4 w-4 shrink-0" />
+                    <span>Audiência</span>
                   </Link>
-                ))}
+                )}
+                {canManageEditorial && (
+                  <Link
+                    to="/editorial"
+                    onClick={() => setMobileOpen(false)}
+                    className={cn(
+                      "flex min-h-11 items-center gap-3 rounded-lg px-3 py-2.5 text-[15px] font-medium transition-colors",
+                      pathname === "/editorial"
+                        ? "bg-primary/15 text-primary"
+                        : "text-sidebar-foreground/80 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground",
+                    )}
+                  >
+                    <ShieldCheck className="h-4 w-4 shrink-0" />
+                    <span>Central Editorial</span>
+                  </Link>
+                )}
               </div>
-            ))}
-            {isAdmin && (
-              <Link
-                to="/audiencia"
-                onClick={() => setMobileOpen(false)}
-                className={cn(
-                  "flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition-colors",
-                  pathname === "/audiencia"
-                    ? "bg-primary/15 text-primary"
-                    : "text-sidebar-foreground/80 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground",
-                )}
-              >
-                <BarChart3 className="h-4 w-4 shrink-0" />
-                <span>Audiência</span>
-              </Link>
-            )}
-            {canManageEditorial && (
-              <Link
-                to="/editorial"
-                onClick={() => setMobileOpen(false)}
-                className={cn(
-                  "flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition-colors",
-                  pathname === "/editorial"
-                    ? "bg-primary/15 text-primary"
-                    : "text-sidebar-foreground/80 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground",
-                )}
-              >
-                <ShieldCheck className="h-4 w-4 shrink-0" />
-                <span>Central Editorial</span>
-              </Link>
             )}
           </nav>
         </div>
@@ -151,10 +189,7 @@ function AuthenticatedLayout() {
           <p className="truncate text-xs font-semibold text-foreground">
             {profile?.full_name || "Candidato"}
           </p>
-          <p className="font-tabular truncate text-[11px] text-muted-foreground">
-            {profile?.active_edital_code || "PRF-2027-BASE"} · {profile?.weekly_hours_goal ?? 20}
-            h/sem
-          </p>
+          <p className="truncate text-[13px] text-muted-foreground">Seu estudo para a PRF</p>
         </div>
         <div className="flex items-center gap-2">
           <Button
@@ -207,7 +242,7 @@ function AuthenticatedLayout() {
           <ThemeToggle />
         </header>
 
-        <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-6 sm:px-6 lg:px-8 lg:py-8">
+        <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-6 sm:px-6 lg:px-8 lg:py-10">
           <Outlet />
         </main>
 

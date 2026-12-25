@@ -75,6 +75,42 @@ export const Route = createFileRoute("/_authenticated/edital")({
   component: EditalPage,
 });
 
+/**
+ * Quantas questões de cada matéria caíram na prova da PRF 2021 (120 no total).
+ * Serve para ordenar a lista pelo que mais pesa e explicar isso em português
+ * simples. Chaves normalizadas sem acento para casar com os nomes do edital.
+ */
+const EXAM_QUESTION_COUNT: Record<string, number> = {
+  "legislacao de transito": 30,
+  "lingua portuguesa": 18,
+  "lingua estrangeira": 8,
+  ingles: 8,
+  espanhol: 8,
+  informatica: 7,
+  "direito administrativo": 7,
+  "direito constitucional": 7,
+  "raciocinio logico": 6,
+  "raciocinio logico-matematico": 6,
+  "etica e cidadania": 6,
+  etica: 6,
+  "legislacao especial": 6,
+  fisica: 5,
+  geopolítica: 5,
+  geopolitica: 5,
+  "direito penal": 5,
+  "direito processual penal": 5,
+  "direitos humanos": 5,
+};
+
+function examQuestionCount(subject: string): number | null {
+  const key = subject
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim();
+  return EXAM_QUESTION_COUNT[key] ?? null;
+}
+
 const STATUS_META: Record<EditalItemStatus, { label: string; badgeClass: string }> = {
   nao_iniciado: {
     label: "Não iniciado",
@@ -205,7 +241,10 @@ function EditalPage() {
       existing.items.push(item);
       map.set(key, existing);
     }
-    return Array.from(map.values());
+    // Matérias que mais caem na prova aparecem primeiro.
+    return Array.from(map.values()).sort(
+      (a, b) => (examQuestionCount(b.subject) ?? 0) - (examQuestionCount(a.subject) ?? 0),
+    );
   }, [filteredItems]);
 
   function openItemEditor(item: EditalItemRecord) {
@@ -288,12 +327,12 @@ function EditalPage() {
     <div className="space-y-6">
       <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
         <div>
-          <p className="font-tabular text-xs font-medium tracking-[0.18em] text-primary uppercase">
-            O que cai na prova
-          </p>
-          <h1 className="font-display mt-1 text-2xl font-bold tracking-tight sm:text-3xl">
-            Todas as matérias da prova, uma por uma
+          <h1 className="font-display text-2xl font-bold tracking-tight sm:text-3xl">
+            Matérias da prova
           </h1>
+          <p className="mt-1 text-base text-muted-foreground">
+            Toque em uma matéria para estudar. As que mais caem na prova aparecem primeiro.
+          </p>
         </div>
         <div className="flex flex-wrap items-center gap-2.5">
           <Select value={activeCode} onValueChange={setSelectedCode}>
@@ -323,7 +362,12 @@ function EditalPage() {
         </div>
       )}
 
-      {/* Separate Metrics Strip */}
+      <details className="group rounded-xl border border-border bg-card">
+        <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between px-4 py-3 text-base font-semibold [&::-webkit-details-marker]:hidden">
+          Ver detalhes e filtros
+          <ChevronRight className="h-5 w-5 transition-transform group-open:rotate-90" />
+        </summary>
+        <div className="space-y-4 px-4 pb-4">
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         <button
           type="button"
@@ -445,6 +489,9 @@ function EditalPage() {
         </Select>
       </div>
 
+        </div>
+      </details>
+
       {/* Grouped Syllabus */}
       {grouped.length === 0 ? (
         <div className="rounded-xl border border-dashed border-border p-10 text-center text-sm text-muted-foreground">
@@ -497,8 +544,10 @@ function EditalPage() {
                   </h2>
                 </div>
                 <div className="flex items-center gap-4 px-1">
-                  <span className="font-tabular text-xs text-muted-foreground">
-                    {group.items.length} tópico(s)
+                  <span className="text-sm text-muted-foreground">
+                    {examQuestionCount(group.subject)
+                      ? `${examQuestionCount(group.subject)} questões na prova`
+                      : `${group.items.length} assuntos`}
                   </span>
                   <Link
                     to="/questoes"
@@ -512,6 +561,33 @@ function EditalPage() {
                 </div>
               </div>
 
+              {(() => {
+                const covered = group.items.filter((item) => {
+                  const st = progressMap.get(item.id)?.status ?? "nao_iniciado";
+                  return st === "estudado" || st === "revisado" || st === "dominado";
+                }).length;
+                const pct = group.items.length
+                  ? Math.round((covered / group.items.length) * 100)
+                  : 0;
+                return (
+                  <div className="border-b border-border px-4 py-3 sm:px-5">
+                    <div className="h-2.5 overflow-hidden rounded-full bg-muted" aria-hidden="true">
+                      <div className="h-full rounded-full bg-primary" style={{ width: `${pct}%` }} />
+                    </div>
+                    <p className="mt-2 text-sm text-muted-foreground">
+                      {covered === 0
+                        ? "Você ainda não começou aqui. Comece pelo básico, um assunto de cada vez."
+                        : `Você já viu ${covered} de ${group.items.length} assuntos. Continue no seu ritmo.`}
+                    </p>
+                  </div>
+                );
+              })()}
+
+              <details className="group/topics">
+                <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between px-4 py-3 text-base font-medium text-primary [&::-webkit-details-marker]:hidden sm:px-5">
+                  Ver os assuntos desta matéria
+                  <ChevronRight className="h-5 w-5 transition-transform group-open/topics:rotate-90" />
+                </summary>
               <div className="divide-y divide-border/60">
                 {group.items.map((item) => {
                   const p = progressMap.get(item.id);
@@ -571,6 +647,7 @@ function EditalPage() {
                   );
                 })}
               </div>
+              </details>
             </section>
           ))}
         </div>

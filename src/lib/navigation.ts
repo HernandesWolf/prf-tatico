@@ -17,47 +17,55 @@ import {
   Timer,
 } from "lucide-react";
 
-/** Fonte única do menu lateral e da busca rápida (Ctrl+K). */
-export const NAV_GROUPS = [
+/**
+ * Navegação da Onda B: seis destinos principais sempre visíveis.
+ * Todo o restante continua existindo atrás de "Ver mais" — nada foi removido,
+ * só deixou de competir pela atenção de quem está começando.
+ */
+export const NAV_PRIMARY = [
+  { to: "/dashboard", label: "Início", icon: Gauge },
+  { to: "/edital", label: "Matérias", icon: FileCheck2 },
+  { to: "/questoes", label: "Questões", icon: BookOpen },
+  { to: "/simulado", label: "Simulado", icon: Timer },
+  { to: "/revisoes", label: "Revisar", icon: RefreshCw },
+  { to: "/perfil", label: "Minha conta", icon: Settings },
+] as const;
+
+export const NAV_MORE_GROUPS = [
   {
-    label: "Hoje",
+    label: "Seu caminho",
     items: [
-      { to: "/dashboard", label: "Início", icon: Gauge },
       { to: "/mentor", label: "Seu próximo passo", icon: Bot },
-    ],
-  },
-  {
-    label: "Estudar",
-    items: [
-      { to: "/edital", label: "O que cai na prova", icon: FileCheck2 },
+      { to: "/onboarding", label: "Meu plano", icon: Compass },
       { to: "/biblioteca", label: "Biblioteca", icon: Library },
     ],
   },
   {
-    label: "Treinar",
+    label: "Treinar mais",
     items: [
-      { to: "/questoes", label: "Questões", icon: BookOpen },
-      { to: "/simulado", label: "Simulado", icon: Timer },
       { to: "/provas", label: "Folha de respostas", icon: ClipboardCheck },
       { to: "/redacao", label: "Redação", icon: PenLine },
       { to: "/taf", label: "Teste físico (TAF)", icon: Dumbbell },
     ],
   },
   {
-    label: "Revisar",
+    label: "Revisar mais",
     items: [
       { to: "/erros", label: "Caderno de Erros", icon: CircleAlert },
       { to: "/flashcards", label: "Cartões de revisão", icon: Layers },
-      { to: "/revisoes", label: "Revisar", icon: RefreshCw },
     ],
   },
   {
-    label: "Planejar",
+    label: "Entender a prova",
     items: [
       { to: "/banca", label: "Como a banca cobra", icon: BarChart3 },
       { to: "/incidencia", label: "O que mais cai", icon: Target },
-      { to: "/onboarding", label: "Meu plano", icon: Compass },
-      { to: "/perfil", label: "Minha conta", icon: Settings },
     ],
   },
+] as const;
+
+/** Fonte completa para a busca rápida (Ctrl+K): principais + "Ver mais". */
+export const NAV_GROUPS = [
+  { label: "Principal", items: NAV_PRIMARY },
+  ...NAV_MORE_GROUPS,
 ] as const;

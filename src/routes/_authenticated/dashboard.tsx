@@ -191,21 +191,13 @@ function DashboardPage() {
   return (
     <div className="space-y-8 sm:space-y-10">
       {/* Header */}
-      <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
-        <div>
-          <p className="text-xs font-medium tracking-wide text-muted-foreground uppercase">
-            Início · seu estudo para a PRF
-          </p>
-          <h1 className="font-display mt-1.5 text-xl font-semibold tracking-tight sm:text-2xl">
-            Operação de {profile?.full_name?.split(" ")[0] || "Candidato"}
-          </h1>
-        </div>
-        <div className="flex flex-wrap items-center gap-2.5">
-          <Button asChild variant="outline" size="sm">
-            <Link to="/edital">Ver o que cai na prova</Link>
-          </Button>
-          <LogStudySessionDialog items={items} />
-        </div>
+      <div>
+        <h1 className="font-display text-2xl font-semibold tracking-tight sm:text-3xl">
+          Olá{firstName ? `, ${firstName}` : ""}. Você está no caminho.
+        </h1>
+        <p className="mt-1 text-base text-muted-foreground">
+          Um pouco todo dia, na ordem certa. A gente mostra o próximo passo.
+        </p>
       </div>
 
       {stage !== "ativo" && (
@@ -216,16 +208,14 @@ function DashboardPage() {
         />
       )}
 
-      {stage !== "novo" && <PedagogyDashboard />}
 
       {/* Next Strategic Action + Readiness Gauge */}
       {stage !== "novo" && (
-        <div className="grid gap-4 lg:grid-cols-12">
-          <motion.section
+        <motion.section
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.35 }}
-            className="flex flex-col justify-between rounded-2xl border border-primary/25 bg-primary/[0.03] p-6 sm:p-7 lg:col-span-8"
+            className="flex flex-col justify-between rounded-2xl border border-primary/25 bg-primary/[0.03] p-6 sm:p-8"
           >
             <div>
               <div className="flex flex-wrap items-center justify-between gap-2">
@@ -233,12 +223,9 @@ function DashboardPage() {
                   <Crosshair className="h-3.5 w-3.5 text-primary" />
                   Seu estudo de hoje
                 </span>
-                <span className="rounded-full bg-muted px-2.5 py-0.5 text-[11px] font-medium text-muted-foreground">
-                  Prioridade {nextAction.priority}
-                </span>
               </div>
 
-              <h2 className="font-display mt-3 text-lg font-semibold tracking-tight text-foreground sm:text-xl">
+              <h2 className="font-display mt-3 text-xl font-semibold tracking-tight text-foreground sm:text-2xl">
                 {nextAction.title}
               </h2>
               {nextAction.subject && (
@@ -253,16 +240,16 @@ function DashboardPage() {
                   <ChevronRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
                 </Link>
               )}
-              <p className="mt-2.5 max-w-prose text-sm leading-relaxed text-muted-foreground">
+              <p className="mt-2.5 max-w-prose text-base leading-relaxed text-muted-foreground">
                 {nextAction.justification}
               </p>
             </div>
 
             <div className="mt-6 flex flex-wrap items-center gap-3">
-              <Button asChild size="sm" className="font-semibold">
+              <Button asChild size="lg" className="h-14 w-full text-lg font-bold sm:w-auto sm:px-10">
                 <Link to={nextAction.ctaRoute}>
                   Estudar agora
-                  <ArrowRight className="ml-1.5 h-4 w-4" />
+                  <ArrowRight className="ml-2 h-5 w-5" />
                 </Link>
               </Button>
               <LogStudySessionDialog
@@ -272,13 +259,85 @@ function DashboardPage() {
                 triggerVariant="outline"
               />
             </div>
-          </motion.section>
+        </motion.section>
+      )}
 
+      {stage !== "novo" && (
+        <>
+          <section aria-label="Seu estudo em números" className="grid gap-3 sm:grid-cols-3">
+            <Link to="/questoes" className="rounded-2xl border border-border/60 bg-card p-5 transition-colors hover:bg-muted/40">
+              <p className="font-tabular text-3xl font-bold">{metrics.totalQuestions}</p>
+              <p className="mt-1 text-[15px] text-muted-foreground">questões respondidas</p>
+            </Link>
+            <Link to="/revisoes" className="rounded-2xl border border-border/60 bg-card p-5 transition-colors hover:bg-muted/40">
+              <p className="font-tabular text-3xl font-bold">{metrics.activeDaysLast7} {metrics.activeDaysLast7 === 1 ? "dia" : "dias"}</p>
+              <p className="mt-1 text-[15px] text-muted-foreground">estudando nos últimos 7 dias</p>
+            </Link>
+            <Link to="/revisoes" className="rounded-2xl border border-border/60 bg-card p-5 transition-colors hover:bg-muted/40">
+              <p className="font-tabular text-3xl font-bold">{metrics.dueReviewsCount}</p>
+              <p className="mt-1 text-[15px] text-muted-foreground">revisões esperando por você</p>
+            </Link>
+          </section>
+
+          <section aria-label="Como você está nas matérias" className="space-y-3">
+            <div className="flex flex-wrap items-end justify-between gap-2">
+              <h2 className="font-display text-xl font-semibold tracking-tight">Como você está nas matérias</h2>
+              <Link to="/edital" className="inline-flex items-center gap-1 text-[15px] font-medium text-primary hover:underline">
+                Ver todas as matérias <ChevronRight className="h-4 w-4" />
+              </Link>
+            </div>
+            {metrics.subjectBreakdowns.slice(0, 4).map((subject) => (
+              <Link
+                key={subject.subject}
+                to="/questoes"
+                search={{ disciplina: subject.subject }}
+                aria-label={`Estudar ${subject.subject}: você já viu ${subject.coveragePct}% dos assuntos`}
+                className="block rounded-2xl border border-border/60 bg-card p-5 transition-colors hover:bg-muted/40"
+              >
+                <div className="flex flex-wrap items-baseline justify-between gap-2">
+                  <span className="text-lg font-semibold">{subject.subject}</span>
+                  <span className="text-[15px] text-muted-foreground">
+                    {subject.questionsAnswered > 0
+                      ? `${subject.questionsAnswered} questões respondidas`
+                      : "Comece pelo básico"}
+                  </span>
+                </div>
+                <div className="mt-3 h-2.5 overflow-hidden rounded-full bg-muted" aria-hidden="true">
+                  <div className="h-full rounded-full bg-primary" style={{ width: `${subject.coveragePct}%` }} />
+                </div>
+                <p className="mt-2 text-[15px] text-muted-foreground">
+                  {subject.coveragePct === 0
+                    ? "Você ainda não começou aqui. Um assunto de cada vez."
+                    : subject.coveragePct >= 50
+                      ? "Você já avançou bem aqui. Continue."
+                      : "Bom começo. Continue no seu ritmo."}
+                </p>
+              </Link>
+            ))}
+          </section>
+
+          <section className="rounded-2xl border border-border/60 bg-card p-6">
+            <h2 className="font-display text-xl font-semibold tracking-tight">Próximo simulado</h2>
+            <p className="mt-2 max-w-prose text-base leading-relaxed text-muted-foreground">
+              Prova completa com 120 questões, no formato da PRF. Quando você estiver pronto, sem pressa.
+            </p>
+            <Button asChild variant="outline" size="lg" className="mt-4 h-12 text-base font-semibold">
+              <Link to="/simulado">Ver o simulado</Link>
+            </Button>
+          </section>
+
+          <details className="group rounded-2xl border border-border/60 bg-card">
+            <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between px-6 py-4 text-lg font-semibold [&::-webkit-details-marker]:hidden">
+              Ver detalhes do meu avanço
+              <ChevronRight className="h-5 w-5 transition-transform group-open:rotate-90" />
+            </summary>
+            <div className="space-y-6 px-4 pb-6 sm:px-6">
+              <PedagogyDashboard />
           <motion.section
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.35, delay: 0.06 }}
-            className="flex flex-col justify-between rounded-2xl border border-border/60 bg-card p-6 sm:p-7 lg:col-span-4"
+            className="flex flex-col justify-between rounded-2xl border border-border/60 bg-card p-6 sm:p-7"
           >
             <div className="flex items-center justify-between">
               <span className="text-xs font-medium tracking-wide text-muted-foreground uppercase">
@@ -408,11 +467,7 @@ function DashboardPage() {
               {METRIC_EXPLANATIONS.prontidao.text}
             </p>
           </motion.section>
-        </div>
-      )}
 
-      {stage !== "novo" && (
-        <>
           {/* KPI Strip */}
           <section className="grid overflow-hidden rounded-2xl border border-border/60 bg-card sm:grid-cols-2 lg:grid-cols-4">
             <a
@@ -782,6 +837,8 @@ function DashboardPage() {
               </div>
             )}
           </section>
+            </div>
+          </details>
         </>
       )}
     </div>
