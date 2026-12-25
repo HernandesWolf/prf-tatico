@@ -295,7 +295,7 @@ function DashboardPage() {
                 className="block rounded-2xl border border-border/60 bg-card p-5 transition-colors hover:bg-muted/40"
               >
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <span className="text-lg font-semibold">{subject.subject}</span>
+                  <span className="min-w-0 text-lg font-semibold break-words">{subject.subject}</span>
                   <span className="text-[15px] text-muted-foreground">
                     {subject.questionsAnswered > 0
                       ? `${subject.questionsAnswered} questões respondidas`
@@ -327,8 +327,8 @@ function DashboardPage() {
           </section>
 
           <details className="group rounded-2xl border border-border/60 bg-card">
-            <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between px-6 py-4 text-lg font-semibold [&::-webkit-details-marker]:hidden">
-              Ver detalhes do meu avanço
+            <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-3 px-4 py-4 text-left text-lg font-semibold sm:px-6 [&::-webkit-details-marker]:hidden">
+              <span className="min-w-0">Ver detalhes do meu avanço</span>
               <ChevronRight className="h-5 w-5 transition-transform group-open:rotate-90" />
             </summary>
             <div className="space-y-6 px-4 pb-6 sm:px-6">
@@ -407,7 +407,7 @@ function DashboardPage() {
                         aria-label={`${row.label}: ${row.value} de ${row.max}. ${row.action}`}
                         className="group -mx-2 flex items-center justify-between gap-3 rounded-lg border-b border-border/60 px-2 py-2 transition-colors hover:bg-muted/50 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring"
                       >
-                        <span className="text-muted-foreground">{row.label}</span>
+                        <span className="min-w-0 text-muted-foreground">{row.label}</span>
                         <span className="font-tabular flex items-center gap-1 font-semibold text-foreground">
                           {row.value} / {row.max}
                           <ChevronRight className="h-4 w-4 text-muted-foreground transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
@@ -473,7 +473,7 @@ function DashboardPage() {
             <a
               href="#sessoes-recentes"
               aria-label={`Horas de estudo nos últimos 7 dias: ${formatHours(metrics.weeklyStudyMinutes)}. Ver sessões registradas`}
-              className="group block border-border/50 p-5 transition-colors hover:bg-muted/40 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring max-lg:odd:border-r max-sm:not-last:border-b sm:max-lg:[&:nth-child(-n+2)]:border-b lg:not-last:border-r sm:p-6"
+              className="group block border-border/50 p-5 transition-colors hover:bg-muted/40 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring sm:max-lg:odd:border-r max-sm:not-last:border-b sm:max-lg:[&:nth-child(-n+2)]:border-b lg:not-last:border-r sm:p-6"
             >
               <div className="flex items-center justify-between text-xs text-muted-foreground">
                 <span>Horas (7 dias)</span>
@@ -497,7 +497,7 @@ function DashboardPage() {
             <Link
               to="/edital"
               aria-label={`Cobertura ${metrics.coveragePct}%, domínio ${metrics.masteryPct}%. Ver cobertura por tópico no edital`}
-              className="group block border-border/50 p-5 transition-colors hover:bg-muted/40 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring max-lg:odd:border-r max-sm:not-last:border-b sm:max-lg:[&:nth-child(-n+2)]:border-b lg:not-last:border-r sm:p-6"
+              className="group block border-border/50 p-5 transition-colors hover:bg-muted/40 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring sm:max-lg:odd:border-r max-sm:not-last:border-b sm:max-lg:[&:nth-child(-n+2)]:border-b lg:not-last:border-r sm:p-6"
             >
               <div className="flex items-center justify-between text-xs text-muted-foreground">
                 <span>Matérias que você já viu × que já fixou</span>
@@ -527,7 +527,7 @@ function DashboardPage() {
             <Link
               to="/questoes"
               aria-label={`Questões e acertos: ${metrics.totalCorrect} acertos em ${metrics.totalQuestions} questões. Resolver questões`}
-              className="group block border-border/50 p-5 transition-colors hover:bg-muted/40 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring max-lg:odd:border-r max-sm:not-last:border-b sm:max-lg:[&:nth-child(-n+2)]:border-b lg:not-last:border-r sm:p-6"
+              className="group block border-border/50 p-5 transition-colors hover:bg-muted/40 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring sm:max-lg:odd:border-r max-sm:not-last:border-b sm:max-lg:[&:nth-child(-n+2)]:border-b lg:not-last:border-r sm:p-6"
             >
               <div className="flex items-center justify-between text-xs text-muted-foreground">
                 <span>Questões & Acertos</span>
@@ -553,7 +553,7 @@ function DashboardPage() {
             <Link
               to="/revisoes"
               aria-label={`Consistência: ${metrics.activeDaysLast7} dias ativos, ${metrics.dueReviewsCount} revisões vencidas. Ver revisões`}
-              className="group block border-border/50 p-5 transition-colors hover:bg-muted/40 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring max-lg:odd:border-r max-sm:not-last:border-b sm:max-lg:[&:nth-child(-n+2)]:border-b lg:not-last:border-r sm:p-6"
+              className="group block border-border/50 p-5 transition-colors hover:bg-muted/40 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring sm:max-lg:odd:border-r max-sm:not-last:border-b sm:max-lg:[&:nth-child(-n+2)]:border-b lg:not-last:border-r sm:p-6"
             >
               <div className="flex items-center justify-between text-xs text-muted-foreground">
                 <span>Seus dias de estudo</span>
@@ -803,7 +803,7 @@ function DashboardPage() {
                         </span>
                       </div>
                       {s.notes && (
-                        <p className="mt-0.5 truncate text-xs text-muted-foreground">{s.notes}</p>
+                        <p className="mt-0.5 line-clamp-2 text-sm leading-snug text-muted-foreground">{s.notes}</p>
                       )}
                     </div>
                     <div className="flex items-center gap-4 text-xs">
