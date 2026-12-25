@@ -1,0 +1,75 @@
+name: Publish questions
+
+# Publica automaticamente os lotes verificados que chegam na main.
+# A chave-mestra vive só nos secrets do GitHub (Settings > Secrets and
+# variables > Actions): SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY e
+# REVIEWED_BY_EMAIL. Nunca commitar esses valores.
+# O script é idempotente: questões já publicadas são puladas, então
+# rodar de novo (workflow_dispatch) é seguro e serve de backfill.
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'data/content/drafts/*.json'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-questions
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    name: Publish verified question drafts
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+      REVIEWED_BY_EMAIL: ${{ secrets.REVIEWED_BY_EMAIL }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Check secrets are configured
+        run: |
+          missing=0
+          for name in SUPABASE_URL SUPABASE_SERVICE_ROLE_KEY REVIEWED_BY_EMAIL; do
+            if [ -z "${!name}" ]; then
+              echo "::error::Secret $name não configurado em Settings > Secrets and variables > Actions."
+              missing=1
+            fi
+          done
+          exit $missing
+
+      - name: Select draft files to publish
+        id: drafts
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "${{ github.event.before }}" = "0000000000000000000000000000000000000000" ]; then
+            files=$(ls data/content/drafts/*.json)
+          else
+            files=$(git diff --name-only --diff-filter=AM "${{ github.event.before }}" "${{ github.sha }}" -- 'data/content/drafts/*.json')
+          fi
+          if [ -z "$files" ]; then
+            echo "Nenhum lote novo neste push."
+            echo "files=" >> "$GITHUB_OUTPUT"
+          else
+            echo "Lotes a publicar:"
+            echo "$files"
+            echo "files=$(echo "$files" | tr '\n' ' ')" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Publish drafts to Supabase
+        if: steps.drafts.outputs.files != ''
+        run: node scripts/publish-question-drafts.mjs ${{ steps.drafts.outputs.files }} --reviewed-by-email="$REVIEWED_BY_EMAIL"
