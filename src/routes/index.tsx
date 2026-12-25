@@ -153,22 +153,6 @@ const METHODOLOGY_STEPS = [
 
 const FAQ_ITEMS = [
   {
-    q: "Nunca estudei para concurso. Posso começar?",
-    a: "Sim. Você pode começar mesmo sem experiência, pelo básico, um assunto de cada vez e no seu ritmo. A plataforma mostra o próximo passo para você não ficar perdido.",
-  },
-  {
-    q: "Preciso estudar várias horas por dia?",
-    a: "Não necessariamente. Estudar um pouco todo dia, com constância, vale mais do que tentar tudo de uma vez. Você organiza conforme o tempo que tem.",
-  },
-  {
-    q: "Preciso ter computador para estudar?",
-    a: "Não. A plataforma foi feita para estudar pelo celular, direto do navegador. Se você tiver computador, também funciona.",
-  },
-  {
-    q: "Como vou saber se estou aprendendo?",
-    a: "Você responde questões e lê a explicação de cada uma. Assim vê o que já entendeu, o que revisar e quanto já avançou nas matérias.",
-  },
-  {
     q: "O PRF TÁTICO tem vínculo oficial com a Polícia Rodoviária Federal?",
     a: "Não. O PRF TÁTICO é uma plataforma independente de tecnologia educacional, sem qualquer vínculo institucional, convênio ou endosso da Polícia Rodoviária Federal (PRF) ou de bancas examinadoras.",
   },
@@ -528,55 +512,6 @@ function Index() {
               </div>
             </div>
           </div>
-        </div>
-      </section>
-
-      <section className="scroll-mt-24 border-b border-border py-16 sm:py-20">
-        <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-          <h2 className="font-display text-3xl font-bold tracking-tight">
-            Nunca estudou para concurso? Pode começar daqui.
-          </h2>
-          <p className="mt-3 text-lg leading-relaxed text-muted-foreground">
-            Você não precisa saber tudo para dar o primeiro passo.
-          </p>
-          <ul className="mt-6 space-y-3 text-lg leading-relaxed">
-            <li>Comece pelo básico, mesmo que esteja começando do zero.</li>
-            <li>Estude no seu ritmo e aproveite o tempo que tiver.</li>
-            <li>Aprenda com questões e explicações, uma de cada vez.</li>
-            <li>Conheça os custos antes de contratar qualquer plano.</li>
-          </ul>
-          <p className="mt-6 text-lg font-medium">O importante é começar. Um assunto de cada vez.</p>
-        </div>
-      </section>
-
-      <section className="scroll-mt-24 border-b border-border py-16 sm:py-20">
-        <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-          <h2 className="font-display text-3xl font-bold tracking-tight">
-            Veja como funciona uma questão comentada
-          </h2>
-          <p className="mt-3 text-lg leading-relaxed text-muted-foreground">
-            Não basta marcar uma alternativa. É importante entender por que ela está certa ou
-            errada. Cada questão mostra a fonte conferida e uma explicação para você compreender o
-            assunto.
-          </p>
-          <p className="mt-3 text-lg leading-relaxed text-muted-foreground">
-            As questões são novas, feitas a partir do texto da lei com ajuda de IA, e passam por
-            conferência da fonte e do gabarito antes de serem publicadas. Nada é apresentado como
-            questão oficial de prova.
-          </p>
-        </div>
-      </section>
-
-      <section className="scroll-mt-24 border-b border-border py-16 sm:py-20">
-        <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-          <h2 className="font-display text-3xl font-bold tracking-tight">
-            Estudar não deve pesar no seu bolso
-          </h2>
-          <p className="mt-3 text-lg leading-relaxed text-muted-foreground">
-            Você pode criar sua conta grátis e conhecer a plataforma. Se houver plano pago, os
-            valores, limites e condições são apresentados antes da contratação, em português
-            claro. Sem cobranças escondidas ou surpresas.
-          </p>
         </div>
       </section>
 
