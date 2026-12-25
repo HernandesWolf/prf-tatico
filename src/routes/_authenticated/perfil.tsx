@@ -448,9 +448,16 @@ function PerfilPage() {
         </div>
       </form>
 
-      <section className="space-y-4 rounded-xl border border-border bg-card p-6">
+      <div className="pt-6">
+        <h2 className="font-display text-lg font-semibold">Área de cuidado</h2>
+        <p className="mt-1 text-sm text-muted-foreground">
+          As ações abaixo apagam dados e não podem ser desfeitas. Só use se tiver certeza.
+        </p>
+      </div>
+
+      <section className="space-y-4 rounded-xl border border-destructive/40 bg-card p-6">
         <div className="flex items-center gap-2">
-          <Eraser className="h-4 w-4 text-primary" />
+          <Eraser className="h-4 w-4 text-destructive" />
           <h2 className="font-display text-lg font-semibold">Apagar meu histórico</h2>
         </div>
         <p className="text-sm text-muted-foreground">
@@ -506,9 +513,9 @@ function PerfilPage() {
         </AlertDialog>
       </section>
 
-      <section className="space-y-4 rounded-xl border border-border bg-card p-6">
+      <section className="space-y-4 rounded-xl border border-destructive/40 bg-card p-6">
         <div className="flex items-center gap-2">
-          <ShieldAlert className="h-4 w-4 text-primary" />
+          <ShieldAlert className="h-4 w-4 text-destructive" />
           <h2 className="font-display text-lg font-semibold">Privacidade e Dados (LGPD)</h2>
         </div>
         <p className="text-sm text-muted-foreground">
