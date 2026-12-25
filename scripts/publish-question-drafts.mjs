@@ -13,10 +13,21 @@
  * Sem argumentos publica os lotes verificados 003 (CTB) e 004 (CP).
  * Idempotente: questões já publicadas com o mesmo enunciado são puladas.
  * A chave service role nunca deve ser commitada nem exposta no cliente.
+ *
+ * Portão de validação: antes de qualquer conexão ou escrita, os lotes alvo
+ * passam pela MESMA validação estrutural do CI (content:check-drafts,
+ * módulo scripts/lib/question-drafts-validation.mjs), incluindo
+ * duplicidade de enunciado contra o restante do catálogo versionado.
+ * Se qualquer lote falhar, nada é publicado (tudo ou nada) e o processo
+ * sai com código != 0 — mesmo que o lote tenha chegado à main fora de PR.
  */
-import { existsSync, readFileSync } from "node:fs";
-import { dirname, join } from "node:path";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { basename, dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import {
+  normalizePrompt,
+  validateQuestionFiles,
+} from "./lib/question-drafts-validation.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const args = process.argv.slice(2);
@@ -43,40 +54,58 @@ const targets =
         "data/content/drafts/lote-004-cp-verificado.json",
       ];
 
-const REQUIRED = [
-  "prompt",
-  "options",
-  "correct_index",
-  "explanation",
-  "subject",
-  "topic",
-  "source",
-  "origin_type",
-  "rights",
-  "rights_evidence",
-];
+function readDraftFile(path, label) {
+  try {
+    return JSON.parse(readFileSync(path, "utf8"));
+  } catch (error) {
+    throw new Error(`${label}: JSON inválido — ${error.message}`);
+  }
+}
+
+/**
+ * Enunciados do restante do catálogo versionado (data/content/drafts),
+ * excluindo os próprios arquivos alvo, para detectar duplicidade contra
+ * lotes já existentes sem revalidar a estrutura deles.
+ */
+function catalogPromptsExcluding(targetPaths) {
+  const directory = join(root, "data/content/drafts");
+  const existing = new Map();
+  if (!existsSync(directory)) return existing;
+  for (const file of readdirSync(directory).filter((name) => name.endsWith(".json")).sort()) {
+    const path = join(directory, file);
+    if (targetPaths.has(path)) continue;
+    const questions = readDraftFile(path, file);
+    if (!Array.isArray(questions)) continue;
+    questions.forEach((question, index) => {
+      if (typeof question?.prompt === "string" && question.prompt.trim()) {
+        const normalized = normalizePrompt(question.prompt);
+        if (!existing.has(normalized)) existing.set(normalized, `${file}[${index + 1}]`);
+      }
+    });
+  }
+  return existing;
+}
 
 function loadQuestions() {
-  const questions = [];
-  for (const file of targets) {
-    const data = JSON.parse(readFileSync(join(root, file), "utf8"));
-    if (!Array.isArray(data)) throw new Error(`${file}: esperado array de questões`);
-    for (const [i, q] of data.entries()) {
-      for (const field of REQUIRED) {
-        if (q[field] === undefined || q[field] === null || q[field] === "") {
-          throw new Error(`${file}[${i}]: campo obrigatório ausente: ${field}`);
-        }
-      }
-      if (!Array.isArray(q.options) || q.correct_index >= q.options.length) {
-        throw new Error(`${file}[${i}]: correct_index fora das options`);
-      }
-      questions.push({ file, q });
-    }
-    console.log(`${file}: ${data.length} questões validadas`);
+  const entries = targets.map((file) => {
+    const path = resolve(root, file);
+    return { file: basename(path), label: file, path, questions: readDraftFile(path, file) };
+  });
+
+  const { errors } = validateQuestionFiles(entries, {
+    existingPrompts: catalogPromptsExcluding(new Set(entries.map(({ path }) => path))),
+  });
+  if (errors.length) {
+    throw new Error(
+      `Validação estrutural falhou (${errors.length} problema(s)) — nada foi publicado:\n` +
+        errors.map((error) => `- ${error}`).join("\n"),
+    );
   }
-  const prompts = questions.map(({ q }) => q.prompt);
-  if (new Set(prompts).size !== prompts.length) {
-    throw new Error("Enunciados duplicados dentro dos lotes");
+
+  const questions = [];
+  for (const { file, label, questions: data } of entries) {
+    for (const q of data) questions.push({ file, q });
+    console.log(`${label}: ${data.length} questões validadas`);
   }
   return questions;
 }

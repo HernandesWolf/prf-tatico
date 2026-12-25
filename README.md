@@ -45,14 +45,14 @@ Mais do que reunir materiais, a plataforma conecta as etapas da preparação: en
 
 ## 📍 Estado atual
 
-_Atualizado em 14/12/2026, a partir do código da branch `main` e da plataforma ao vivo._
+_Atualizado em 25/12/2026, a partir do código da branch `main` e da plataforma ao vivo._
 
 ### Já implementado
 
 - **Conta e onboarding** — cadastro/login, recuperação de senha, perfil e fluxo inicial de configuração.
 - **Central de comando (dashboard)** — visão da preparação, indicadores e próxima ação.
 - **Edital verticalizado** — disciplinas e tópicos do edital com acompanhamento de cobertura.
-- **Banco de questões** — resolução com histórico, gabarito e explicações; em 14/12/2026 eram **532 questões compartilhadas publicadas**, crescendo lote a lote com revisão de qualidade. Esse número muda a cada novo lote.
+- **Banco de questões** — resolução com histórico, gabarito e explicações. Placar em 25/12/2026: **922 questões publicadas confirmadas**, mais **160 do ciclo de 25/12 publicadas pela automação com execução bem-sucedida** (total esperado de **1.082**, cerca de 15,5% da meta de 7.000). A fábrica produz **4 lotes de 40 por dia**, cada lote passando por conferência na fonte oficial (40/40) e correção cega independente (40/40) antes de entrar; ao chegar à `main`, o lote é publicado automaticamente. Esse número muda a cada novo lote.
 - **Simulado completo** — prova de **120 itens** no formato da banca, com **seleção e troca da língua estrangeira** (inglês/espanhol) sem perder o restante da prova.
 - **Caderno de erros e revisões** — registro de dificuldades, revisão espaçada (FSRS) e flashcards.
 - **Mapa de incidência** — peso por disciplina a partir da incidência real da PRF 2021; a ordem dos tópicos reflete a presença no banco de questões publicado, **não** frequência histórica em prova (isso está declarado na própria página).
@@ -67,7 +67,7 @@ _Atualizado em 14/12/2026, a partir do código da branch `main` e da plataforma 
 
 ### Ainda em construção (não é produto completo)
 
-- **Volume do banco de questões:** a meta de completude é de **500+ questões por disciplina** nas 14 disciplinas — hoje o banco está muito abaixo disso e cresce em lotes revisados. Não trate a plataforma como cursinho completo ainda.
+- **Volume do banco de questões:** a meta de completude é de **500+ questões por disciplina** nas 14 disciplinas (**7.000+** no total, com marco intermediário de **1.400**) — hoje o banco está abaixo disso e cresce em lotes revisados, 160 questões por dia. Não trate a plataforma como cursinho completo ainda.
 - Estudo offline com sincronização (o PWA atual cobre o app shell, não os dados de estudo).
 - PDF gerado no servidor (hoje a impressão é pelo navegador).
 - Mentor com IA generativa conversacional, dependente de provedor e guardrails.
@@ -236,7 +236,7 @@ Scripts conferidos no `package.json`:
 | `bun run content:publish` | Publica lotes de questões aprovados. |
 | `bun run catalog:check-links` | Verifica links do catálogo por meio do script dedicado. |
 
-O CI ([Quality](.github/workflows/quality.yml)) roda em pull requests e pushes para `main`/`feat/**`/`fix/**`: validação do catálogo de questões, lint, type-check, testes unitários e build de produção. Há também o workflow [Database tests](.github/workflows/database-tests.yml).
+O CI ([Quality](.github/workflows/quality.yml)) roda em pull requests e pushes para `main`/`feat/**`/`fix/**`: validação do catálogo de questões, lint, type-check, testes unitários e build de produção. Há também o workflow [Database tests](.github/workflows/database-tests.yml). Lotes verificados que chegam à `main` são publicados automaticamente pelo workflow [Publish questions](.github/workflows/publish-questions.yml); o script de publicação roda a mesma validação estrutural do CI antes de qualquer escrita no banco e falha fechado — se qualquer lote violar as regras, nada é publicado.
 
 ### Verificações recomendadas
 
