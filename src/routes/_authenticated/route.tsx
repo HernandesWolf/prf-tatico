@@ -106,7 +106,7 @@ function AuthenticatedLayout() {
                 )}
               >
                 <item.icon className="h-5 w-5 shrink-0" />
-                <span>{item.label}</span>
+                <span className="min-w-0 break-words">{item.label}</span>
               </Link>
             ))}
 
@@ -127,7 +127,7 @@ function AuthenticatedLayout() {
                 {withSearch && <QuickSearch />}
                 {NAV_MORE_GROUPS.map((group) => (
                   <div key={group.label} className="space-y-0.5">
-                    <p className="px-3 pb-1 text-[13px] font-semibold text-muted-foreground">
+                    <p className="px-3 pt-1 pb-1.5 text-sm font-bold tracking-wide text-muted-foreground uppercase">
                       {group.label}
                     </p>
                     {group.items.map((item) => (
@@ -136,14 +136,14 @@ function AuthenticatedLayout() {
                         to={item.to}
                         onClick={() => setMobileOpen(false)}
                         className={cn(
-                          "flex min-h-11 items-center gap-3 rounded-lg px-3 py-2.5 text-[15px] font-medium transition-colors",
+                          "flex min-h-11 items-center gap-3 rounded-lg px-3 py-2.5 text-base font-medium transition-colors",
                           pathname === item.to
                             ? "bg-primary/15 text-primary"
                             : "text-sidebar-foreground/80 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground",
                         )}
                       >
-                        <item.icon className="h-4 w-4 shrink-0" />
-                        <span>{item.label}</span>
+                        <item.icon className="h-5 w-5 shrink-0" />
+                        <span className="min-w-0 break-words">{item.label}</span>
                       </Link>
                     ))}
                   </div>
@@ -153,7 +153,7 @@ function AuthenticatedLayout() {
                     to="/audiencia"
                     onClick={() => setMobileOpen(false)}
                     className={cn(
-                      "flex min-h-11 items-center gap-3 rounded-lg px-3 py-2.5 text-[15px] font-medium transition-colors",
+                      "flex min-h-11 items-center gap-3 rounded-lg px-3 py-2.5 text-base font-medium transition-colors",
                       pathname === "/audiencia"
                         ? "bg-primary/15 text-primary"
                         : "text-sidebar-foreground/80 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground",
@@ -168,7 +168,7 @@ function AuthenticatedLayout() {
                     to="/editorial"
                     onClick={() => setMobileOpen(false)}
                     className={cn(
-                      "flex min-h-11 items-center gap-3 rounded-lg px-3 py-2.5 text-[15px] font-medium transition-colors",
+                      "flex min-h-11 items-center gap-3 rounded-lg px-3 py-2.5 text-base font-medium transition-colors",
                       pathname === "/editorial"
                         ? "bg-primary/15 text-primary"
                         : "text-sidebar-foreground/80 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground",
@@ -186,10 +186,10 @@ function AuthenticatedLayout() {
 
       <div className="border-t border-sidebar-border p-4">
         <div className="mb-3 rounded-lg bg-sidebar-accent/70 px-3 py-2.5">
-          <p className="truncate text-xs font-semibold text-foreground">
+          <p className="text-sm leading-snug font-semibold break-words text-foreground">
             {profile?.full_name || "Candidato"}
           </p>
-          <p className="truncate text-[13px] text-muted-foreground">Seu estudo para a PRF</p>
+          <p className="text-sm text-muted-foreground">Seu estudo para a PRF</p>
         </div>
         <div className="flex items-center gap-2">
           <Button
@@ -197,7 +197,7 @@ function AuthenticatedLayout() {
             variant="ghost"
             size="sm"
             onClick={handleSignOut}
-            className="flex-1 justify-start gap-2 text-xs text-muted-foreground hover:text-destructive"
+            className="flex-1 justify-start gap-2 text-sm text-muted-foreground hover:text-destructive"
           >
             <LogOut className="h-3.5 w-3.5" />
             Sair da conta
@@ -246,7 +246,7 @@ function AuthenticatedLayout() {
           <Outlet />
         </main>
 
-        <footer className="border-t border-border/60 px-6 py-3 text-center text-[11px] text-muted-foreground">
+        <footer className="border-t border-border/60 px-4 py-3 text-center text-[13px] leading-relaxed text-muted-foreground">
           <span className="inline-flex items-center gap-1.5">
             <BookOpen className="h-3 w-3 text-primary" />
             PRF TÁTICO — Plataforma independente sem vínculo oficial com a Polícia Rodoviária
