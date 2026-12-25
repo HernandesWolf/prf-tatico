@@ -1,0 +1,1122 @@
+[
+  {
+    "prompt": "Na frase “Os agentes fiscalizaram os veículos retidos no pátio”, o verbo está no plural porque concorda com o sujeito “os agentes”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o verbo concorda em número e pessoa com o núcleo do sujeito. Análise: sujeito “os agentes” (3ª pessoa do plural) exige “fiscalizaram”, também no plural; “os veículos retidos no pátio” é o objeto direto e não comanda a concordância.",
+    "subject": "Língua Portuguesa",
+    "topic": "Concordância verbal",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Concordância verbal"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Está correto o emprego do acento grave em “O condutor foi autuado à partir das informações do radar”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: não ocorre crase antes de verbo, pois crase é a contração da preposição “a” com artigo definido feminino (a/as) ou com demonstrativo iniciado por a, e antes de verbo não há artigo. Análise: em “a partir”, o “a” é apenas preposição; a forma correta é “a partir”, sem acento grave.",
+    "subject": "Língua Portuguesa",
+    "topic": "Regência e crase",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Regência e crase"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Não se admite ultrapassagem neste trecho”, a próclise do pronome “se” está correta, pois a palavra negativa “não” atrai o pronome para antes do verbo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: palavras de sentido negativo (não, nunca, jamais, ninguém) são atrativas e exigem próclise. Análise: o “não” que antecede o verbo atrai o pronome átono “se” para a posição anterior a “admite”; a ênclise (“não admite-se”) violaria a norma-padrão.",
+    "subject": "Língua Portuguesa",
+    "topic": "Pronomes",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Pronomes"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Está correta a concordância nominal em “As candidatas estavam meias cansadas após a prova”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: “meio”, quando significa “um pouco, mais ou menos”, é advérbio de intensidade e permanece invariável. Análise: em “meio cansadas”, o termo modifica o adjetivo “cansadas”; a forma correta é “meio cansadas”, sem flexão de gênero ou número.",
+    "subject": "Língua Portuguesa",
+    "topic": "Concordância nominal",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Concordância nominal"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Os agentes, durante a madrugada, fiscalizaram os veículos de carga”, as vírgulas isolam corretamente o adjunto adverbial deslocado “durante a madrugada”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o adjunto adverbial deslocado de sua posição habitual, intercalado entre sujeito e verbo, é isolado por vírgulas. Análise: “durante a madrugada” é adjunto adverbial de tempo interposto entre “os agentes” e “fiscalizaram”; as duas vírgulas marcam corretamente esse deslocamento.",
+    "subject": "Língua Portuguesa",
+    "topic": "Pontuação",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Pontuação"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Fazem três anos que o trecho foi duplicado”, o verbo “fazer” está corretamente empregado no plural, em concordância com “três anos”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o verbo “fazer”, indicando tempo decorrido, é impessoal e fica sempre na 3ª pessoa do singular, sem sujeito. Análise: a forma correta é “Faz três anos que o trecho foi duplicado”; “três anos” não é sujeito, mas complemento da expressão temporal.",
+    "subject": "Língua Portuguesa",
+    "topic": "Concordância verbal",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Concordância verbal"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Os agentes recolheram o veículo ao pátio”, o termo “ao pátio” exerce a função de objeto direto do verbo “recolheram”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o objeto direto é o termo que completa o sentido do verbo transitivo direto sem preposição. Análise: quem recolhe, recolhe algo — “o veículo” é o objeto direto; “ao pátio” indica o lugar de destino, exercendo função de adjunto adverbial de lugar.",
+    "subject": "Língua Portuguesa",
+    "topic": "Sintaxe",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Sintaxe"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “A equipe retornou à base no início da noite”, o acento grave está correto, pois há contração da preposição “a”, exigida por “retornar”, com o artigo definido “a” que acompanha “base”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: ocorre crase quando a preposição “a”, regida pelo verbo, se funde ao artigo definido feminino do termo seguinte. Análise: quem retorna, retorna a algum lugar (preposição “a”) e “base” está determinada pelo artigo “a”; a fusão dos dois resulta em “à base”.",
+    "subject": "Língua Portuguesa",
+    "topic": "Regência e crase",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Regência e crase"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "A frase “Somente os veículos autorizados podem acessar a área restrita” pode ser reescrita como “Apenas os veículos autorizados podem acessar a área restrita” sem alteração de sentido.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: “somente” e “apenas” são advérbios sinônimos de exclusão. Análise: nas duas versões, o acesso à área restrita fica limitado exclusivamente aos veículos autorizados; a troca do advérbio não altera quem pode acessar nem a condição imposta.",
+    "subject": "Língua Portuguesa",
+    "topic": "Semântica e reescritura",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Semântica e reescritura"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Está correta a colocação pronominal em “Me entregaram o documento no posto de fiscalização”, segundo a norma-padrão escrita.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a norma-padrão não admite iniciar frase com pronome pessoal oblíquo átono. Análise: sem palavra atrativa, o pronome deve ficar depois do verbo, em ênclise: “Entregaram-me o documento no posto de fiscalização”.",
+    "subject": "Língua Portuguesa",
+    "topic": "Pronomes",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Pronomes"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Os relatórios foram entregues em anexo”, a expressão “em anexo” permanece invariável, sem concordar com “relatórios”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a locução “em anexo” é invariável. Análise: diferentemente do adjetivo “anexo” isolado, que concorda com o substantivo (“relatórios anexos”), a expressão “em anexo” funciona como locução adverbial e não sofre flexão, mesmo com sujeito no plural.",
+    "subject": "Língua Portuguesa",
+    "topic": "Concordância nominal",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Concordância nominal"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “O agente e o motorista assinaram o termo de compromisso”, o verbo no plural concorda com o sujeito composto anteposto.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: com sujeito composto anteposto ao verbo, a concordância se faz no plural. Análise: o sujeito é formado por dois núcleos (“o agente” e “o motorista”), ambos antes do verbo; por isso, “assinaram” está corretamente no plural.",
+    "subject": "Língua Portuguesa",
+    "topic": "Concordância verbal",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Concordância verbal"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Está correta a pontuação em “O condutor que avançou o sinal, foi autuado pelos agentes”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: não se separa, por vírgula, o sujeito do verbo. Análise: o sujeito é “o condutor que avançou o sinal” e o verbo é “foi autuado”; a vírgula entre eles é indevida. A pontuação correta é “O condutor que avançou o sinal foi autuado pelos agentes”.",
+    "subject": "Língua Portuguesa",
+    "topic": "Pontuação",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Pontuação"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Está correta a regência em “O motorista desobedeceu o sinal vermelho do semáforo”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: “desobedecer” é verbo transitivo indireto e exige a preposição “a”. Análise: quem desobedece, desobedece a algo; a forma correta é “O motorista desobedeceu ao sinal vermelho do semáforo”, com a contração “ao” (a + o).",
+    "subject": "Língua Portuguesa",
+    "topic": "Regência e crase",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Regência e crase"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "A frase “O veículo foi recolhido pelos agentes” está na voz passiva analítica, e “pelos agentes” exerce a função de agente da passiva.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a voz passiva analítica é formada pelo verbo “ser” mais o particípio do verbo principal. Análise: “foi recolhido” é a locução passiva, “o veículo” é o sujeito paciente e “pelos agentes” indica quem praticou a ação, ou seja, o agente da passiva.",
+    "subject": "Língua Portuguesa",
+    "topic": "Sintaxe",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Sintaxe"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “O veículo, cujo licenciamento estava vencido, foi recolhido ao pátio”, o pronome relativo “cujo” está corretamente empregado, indicando posse e concordando com “licenciamento”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: “cujo” é pronome relativo que expressa posse e concorda em gênero e número com o substantivo que o segue (a coisa possuída). Análise: o licenciamento pertence ao veículo; “cujo” está no masculino singular por concordar com “licenciamento”, e não com “veículo”.",
+    "subject": "Língua Portuguesa",
+    "topic": "Pronomes",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Pronomes"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Está correta a concordância verbal em “Ocorreu, durante a operação, duas interdições na pista”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o verbo concorda com o sujeito, ainda que ele esteja posposto. Análise: o sujeito de “ocorrer” é “duas interdições”, no plural; a forma correta é “Ocorreram, durante a operação, duas interdições na pista”.",
+    "subject": "Língua Portuguesa",
+    "topic": "Concordância verbal",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Concordância verbal"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Está correta a concordância nominal em “É proibido a entrada de veículos pesados neste pátio”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: quando o substantivo está determinado pelo artigo definido, o adjetivo “proibido” concorda com ele em gênero e número. Análise: “a entrada” é feminino singular e vem com artigo; a forma correta é “É proibida a entrada de veículos pesados neste pátio”.",
+    "subject": "Língua Portuguesa",
+    "topic": "Concordância nominal",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Concordância nominal"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Os agentes assistiram ao treinamento de primeiros socorros”, o verbo “assistir”, com sentido de presenciar, está corretamente empregado como transitivo indireto, com a preposição “a”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: “assistir” no sentido de presenciar, estar presente, é transitivo indireto e rege a preposição “a”. Análise: os agentes presenciaram o treinamento, logo “assistiram ao treinamento” (a + o), com a preposição exigida pela regência do verbo nesse sentido.",
+    "subject": "Língua Portuguesa",
+    "topic": "Regência e crase",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Regência e crase"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Brasília, capital do país, sediou o encontro de segurança viária”, as vírgulas isolam corretamente o aposto explicativo “capital do país”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o aposto explicativo, que esclarece ou caracteriza o termo anterior, é isolado por vírgulas. Análise: “capital do país” explica quem é “Brasília” e pode ser retirado sem prejuízo da estrutura da frase; as vírgulas estão corretamente empregadas.",
+    "subject": "Língua Portuguesa",
+    "topic": "Pontuação",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Pontuação"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "A reescritura de “O agente não apenas orientou os motoristas, mas também registrou as ocorrências” como “O agente orientou os motoristas, mas não registrou as ocorrências” mantém o sentido original.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a estrutura “não apenas... mas também” expressa adição, indicando que as duas ações ocorreram. Análise: na reescritura, “mas não registrou” nega a segunda ação e introduz oposição, invertendo o sentido; portanto, não há manutenção do sentido original.",
+    "subject": "Língua Portuguesa",
+    "topic": "Semântica e reescritura",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Semântica e reescritura"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Alugam-se salas comerciais no centro”, o verbo está no plural porque “salas comerciais” é o sujeito paciente da voz passiva sintética.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: na voz passiva sintética (verbo transitivo direto + “se”), o verbo concorda com o sujeito paciente. Análise: “salas comerciais”, no plural, é o sujeito de “alugam-se” — equivalente a “salas comerciais são alugadas” —, o que justifica o verbo no plural.",
+    "subject": "Língua Portuguesa",
+    "topic": "Concordância verbal",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Concordância verbal"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Está correto o emprego do pronome relativo em “O documento que o agente se referiu foi anexado ao processo”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o verbo “referir-se” rege a preposição “a”, e essa preposição deve acompanhar o pronome relativo. Análise: quem se refere, refere-se a algo; a forma correta é “O documento a que o agente se referiu foi anexado ao processo” (ou “ao qual”).",
+    "subject": "Língua Portuguesa",
+    "topic": "Pronomes",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Pronomes"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Está correta a regência em “Prefiro viajar de madrugada do que enfrentar o congestionamento da manhã”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o verbo “preferir” constrói-se com a preposição “a” para introduzir o termo preterido, e não com “do que”. Análise: a forma correta é “Prefiro viajar de madrugada a enfrentar o congestionamento da manhã”, pois quem prefere, prefere uma coisa a outra.",
+    "subject": "Língua Portuguesa",
+    "topic": "Regência e crase",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Regência e crase"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Embora estivesse chovendo, a operação foi mantida”, a oração “Embora estivesse chovendo” é subordinada adverbial causal.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a conjunção “embora” introduz oração subordinada adverbial concessiva, que expressa um fato que não impede a realização do fato principal. Análise: a chuva poderia impedir a operação, mas ela foi mantida — há concessão, e não causa; oração causal seria introduzida por “porque”, “como”, “já que”.",
+    "subject": "Língua Portuguesa",
+    "topic": "Sintaxe",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Sintaxe"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “As viaturas novas foram entregues aos postos”, o adjetivo “novas” concorda em gênero e número com o substantivo “viaturas”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o adjetivo concorda em gênero e número com o substantivo a que se refere. Análise: “viaturas” é feminino plural, e o adjetivo que a caracteriza flexiona-se da mesma forma: “novas”.",
+    "subject": "Língua Portuguesa",
+    "topic": "Concordância nominal",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Concordância nominal"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Está correta a concordância verbal em “Precisam-se de fiscais para a operação de fiscalização”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: com verbo transitivo indireto acompanhado de “se” (índice de indeterminação do sujeito), o verbo permanece na 3ª pessoa do singular. Análise: “precisar de” é transitivo indireto e não há sujeito determinado; a forma correta é “Precisa-se de fiscais para a operação de fiscalização”.",
+    "subject": "Língua Portuguesa",
+    "topic": "Concordância verbal",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Concordância verbal"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Está correta a pontuação em “A equipe verificou os pneus, os freios e, a iluminação do veículo”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: não se usa vírgula antes da conjunção “e” que liga o último elemento de uma enumeração de termos com a mesma função sintática. Análise: “os pneus”, “os freios” e “a iluminação” são objetos diretos enumerados; a forma correta é “verificou os pneus, os freios e a iluminação do veículo”, sem vírgula após o “e”.",
+    "subject": "Língua Portuguesa",
+    "topic": "Pontuação",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Pontuação"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “O relatório faz referência às infrações registradas no trecho”, o acento grave está correto, pois “referência” exige a preposição “a”, que se contrai com o artigo definido “as” de “infrações”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: ocorre crase quando a preposição “a”, exigida pelo termo regente, se funde ao artigo definido feminino do termo regido. Análise: quem faz referência, faz referência a algo (preposição “a”) e “infrações” está determinada pelo artigo “as”; a fusão resulta em “às infrações”.",
+    "subject": "Língua Portuguesa",
+    "topic": "Regência e crase",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Regência e crase"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Este relatório, que tenho em mãos, será enviado hoje; aquele, arquivado na semana passada, já foi analisado”, os demonstrativos “este” e “aquele” indicam, respectivamente, proximidade e distância em relação a quem fala.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: “este” indica o que está próximo de quem fala, e “aquele”, o que está distante de quem fala e de quem ouve. Análise: o relatório em mãos do emissor é designado por “este”, enquanto o arquivado, afastado dele, é designado por “aquele”; o emprego está correto.",
+    "subject": "Língua Portuguesa",
+    "topic": "Pronomes",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Pronomes"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Está correto o acento grave em “A operação de fiscalização ocorreu de segunda à sexta-feira”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: na correlação “de... a”, se não há artigo antes do primeiro termo, também não há crase antes do segundo. Análise: diz-se “de segunda” (sem artigo), logo o termo seguinte recebe apenas a preposição “a”: “de segunda a sexta-feira”, sem acento grave.",
+    "subject": "Língua Portuguesa",
+    "topic": "Regência e crase",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Regência e crase"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Fui eu que assinei o relatório da operação”, a concordância do verbo “assinei” com o antecedente “eu” está correta.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: com o pronome relativo “que”, o verbo concorda com o antecedente do pronome. Análise: o antecedente de “que” é “eu” (1ª pessoa do singular), por isso o verbo assume a forma “assinei”; a concordância está correta.",
+    "subject": "Língua Portuguesa",
+    "topic": "Concordância verbal",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Concordância verbal"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Segue anexo as cópias dos documentos”, a concordância de “anexo” está correta, pois esse termo é invariável.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: “anexo”, empregado como adjetivo, concorda em gênero e número com o substantivo a que se refere; invariável é apenas a locução “em anexo”. Análise: “cópias” é feminino plural, logo a forma correta é “Seguem anexas as cópias dos documentos”.",
+    "subject": "Língua Portuguesa",
+    "topic": "Concordância nominal",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Concordância nominal"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “O trecho foi liberado, mas o tráfego continuou lento”, a conjunção “mas” liga duas orações coordenadas e expressa ideia de oposição.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: “mas” é conjunção coordenativa adversativa. Análise: as orações “o trecho foi liberado” e “o tráfego continuou lento” são sintaticamente independentes (coordenadas) e a segunda contrasta com a expectativa criada pela primeira, o que caracteriza a relação de oposição.",
+    "subject": "Língua Portuguesa",
+    "topic": "Sintaxe",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Sintaxe"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "As frases “O condutor foi autuado porque excedeu o limite de velocidade” e “O condutor excedeu o limite de velocidade; por isso, foi autuado” expressam a mesma relação de causa e consequência.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: nas duas frases, o excesso de velocidade é a causa e a autuação é a consequência. Análise: na primeira, a relação é marcada pela conjunção causal “porque”; na segunda, pela expressão conclusiva “por isso”, que retoma a causa já apresentada. A relação lógica é a mesma.",
+    "subject": "Língua Portuguesa",
+    "topic": "Semântica e reescritura",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Semântica e reescritura"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Está correta a colocação pronominal em “Entregarei-lhe o auto de infração amanhã”, segundo a norma-padrão.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: com verbos no futuro do presente ou no futuro do pretérito, sem palavra atrativa, a norma-padrão exige a mesóclise, com o pronome no interior do verbo. Análise: a forma correta é “Entregar-lhe-ei o auto de infração amanhã”; a ênclise (“entregarei-lhe”) não é admitida com o futuro.",
+    "subject": "Língua Portuguesa",
+    "topic": "Pronomes",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Pronomes"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Os motoristas, que estavam sem cinto de segurança, foram orientados pelos agentes”, as vírgulas indicam que a oração “que estavam sem cinto de segurança” tem valor explicativo, referindo-se a todos os motoristas mencionados.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a oração subordinada adjetiva explicativa é isolada por vírgulas e acrescenta uma informação sobre todo o antecedente. Análise: com as vírgulas, entende-se que todos os motoristas mencionados estavam sem cinto; sem elas, a oração seria restritiva, referindo-se apenas a parte deles.",
+    "subject": "Língua Portuguesa",
+    "topic": "Pontuação",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Pontuação"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Está correta a concordância verbal em “Os Estados Unidos anunciou novas medidas de segurança viária”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: nomes próprios de lugar no plural, quando acompanhados de artigo definido no plural, levam o verbo ao plural. Análise: com o artigo “os”, o sujeito “Os Estados Unidos” exige verbo no plural: “Os Estados Unidos anunciaram novas medidas de segurança viária”.",
+    "subject": "Língua Portuguesa",
+    "topic": "Concordância verbal",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Concordância verbal"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “O agente procedeu à fiscalização dos documentos”, o verbo “proceder”, com sentido de dar início, rege a preposição “a”, e o acento grave resulta da contração dessa preposição com o artigo definido de “fiscalização”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: “proceder”, no sentido de dar início a algo, é transitivo indireto e rege a preposição “a”. Análise: quem procede, procede a algo; como “fiscalização” está determinada pelo artigo “a”, a preposição e o artigo se fundem, gerando a crase em “à fiscalização”.",
+    "subject": "Língua Portuguesa",
+    "topic": "Regência e crase",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Regência e crase"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “A fiscalização dos veículos pesados começou ao amanhecer”, o sujeito da oração é “dos veículos pesados”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o sujeito é o termo sobre o qual se declara algo e com o qual o verbo concorda. Análise: quem começou foi “a fiscalização” — esse é o sujeito, com núcleo “fiscalização”; “dos veículos pesados” é adjunto adnominal que especifica o substantivo, e não o sujeito.",
+    "subject": "Língua Portuguesa",
+    "topic": "Sintaxe",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Sintaxe"
+    ],
+    "law_ref": null
+  }
+]

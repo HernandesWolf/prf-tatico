@@ -1,0 +1,1322 @@
+[
+  {
+    "prompt": "Da revisão de processo administrativo de que resulte sanção pode decorrer o agravamento da penalidade aplicada.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 65, parágrafo único, da Lei n.º 9.784/1999 veda o agravamento.",
+    "subject": "Direito Administrativo",
+    "topic": "Revisão do processo administrativo",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 9.784, de 29 de janeiro de 1999, art. 65, parágrafo único.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 9.784/1999",
+      "art. 65, parágrafo único"
+    ],
+    "law_ref": {
+      "law": "lei9784",
+      "article": "art. 65, parágrafo único",
+      "quote": "Da revisão do processo não poderá resultar agravamento da sanção."
+    }
+  },
+  {
+    "prompt": "As sanções civis, penais e administrativas aplicáveis ao servidor federal podem cumular-se, sendo independentes entre si.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 125 da Lei n.º 8.112/1990.",
+    "subject": "Direito Administrativo",
+    "topic": "Responsabilidade do servidor",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 8.112, de 11 de dezembro de 1990, art. 125.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 8.112/1990",
+      "art. 125"
+    ],
+    "law_ref": {
+      "law": "lei8112",
+      "article": "art. 125",
+      "quote": "As sanções civis, penais e administrativas poderão cumular-se, sendo independentes entre si."
+    }
+  },
+  {
+    "prompt": "Facilitar a indevida incorporação ao patrimônio particular de bens integrantes do acervo patrimonial de entidade protegida pela Lei de Improbidade é ato que causa lesão ao erário.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 10, I, da Lei n.º 8.429/1992, com redação da Lei n.º 14.230/2021.",
+    "subject": "Direito Administrativo",
+    "topic": "Improbidade administrativa",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 8.429, de 2 de junho de 1992, art. 10, I.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 8.429/1992",
+      "art. 10, I"
+    ],
+    "law_ref": {
+      "law": "lei8429",
+      "article": "art. 10, I",
+      "quote": "facilitar ou concorrer, por qualquer forma, para a indevida incorporação ao patrimônio particular, de pessoa física ou jurídica, de bens, de rendas, de verbas ou de valores integrantes do acervo patrimonial das entidades referidas no art. 1º desta Lei;"
+    }
+  },
+  {
+    "prompt": "Ao servidor federal é proibido receber propina, comissão, presente ou vantagem de qualquer espécie em razão de suas atribuições.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: proibição do art. 117, XII, da Lei n.º 8.112/1990.",
+    "subject": "Direito Administrativo",
+    "topic": "Proibições ao servidor",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 8.112, de 11 de dezembro de 1990, art. 117, XII.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 8.112/1990",
+      "art. 117, XII"
+    ],
+    "law_ref": {
+      "law": "lei8112",
+      "article": "art. 117, XII",
+      "quote": "XII - receber propina, comissão, presente ou vantagem de qualquer espécie, em razão de suas atribuições;"
+    }
+  },
+  {
+    "prompt": "A investidura em cargo em comissão declarado em lei de livre nomeação e exoneração depende de aprovação prévia em concurso público.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 37, II, da Constituição ressalva as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração.",
+    "subject": "Direito Administrativo",
+    "topic": "Concurso público",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição da República Federativa do Brasil de 1988, art. 37, II.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/1988",
+      "art. 37, II"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 37, II",
+      "quote": "a investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, de acordo com a natureza e a complexidade do cargo ou emprego, na forma prevista em lei, ressalvadas as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração;"
+    }
+  },
+  {
+    "prompt": "É dever do servidor federal cumprir as ordens superiores, ainda que manifestamente ilegais.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 116, IV, da Lei n.º 8.112/1990 excetua as ordens manifestamente ilegais.",
+    "subject": "Direito Administrativo",
+    "topic": "Deveres do servidor",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 8.112, de 11 de dezembro de 1990, art. 116, IV.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 8.112/1990",
+      "art. 116, IV"
+    ],
+    "law_ref": {
+      "law": "lei8112",
+      "article": "art. 116, IV",
+      "quote": "IV - cumprir as ordens superiores, exceto quando manifestamente ilegais;"
+    }
+  },
+  {
+    "prompt": "Na dispensa por emergência ou calamidade pública, as parcelas de obras e serviços devem poder ser concluídas no prazo máximo de um ano, vedadas a prorrogação do contrato e a recontratação de empresa já contratada com esse fundamento.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: limites do art. 75, VIII, da Lei n.º 14.133/2021.",
+    "subject": "Direito Administrativo",
+    "topic": "Contratação direta",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 14.133, de 1º de abril de 2021, art. 75, VIII.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 14.133/2021",
+      "art. 75, VIII"
+    ],
+    "law_ref": {
+      "law": "lei14133",
+      "article": "art. 75, VIII",
+      "quote": "nos casos de emergência ou de calamidade pública, quando caracterizada urgência de atendimento de situação que possa ocasionar prejuízo ou comprometer a continuidade dos serviços públicos ou a segurança de pessoas, obras, serviços, equipamentos e outros bens, públicos ou particulares, e somente para aquisição dos bens necessários ao atendimento da situação emergencial ou calamitosa e para as parcelas de obras e serviços que possam ser concluídas no prazo máximo de 1 (um) ano, contado da data de ocorrência da emergência ou da calamidade, vedadas a prorrogação dos respectivos contratos e a recontratação de empresa já contratada com base no disposto neste inciso;"
+    }
+  },
+  {
+    "prompt": "Entre os requisitos básicos para investidura em cargo público federal está a idade mínima de dezoito anos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o requisito do art. 5º, V, da Lei n.º 8.112/1990.",
+    "subject": "Direito Administrativo",
+    "topic": "Provimento de cargo público",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 8.112, de 11 de dezembro de 1990, art. 5º, V.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 8.112/1990",
+      "art. 5º, V"
+    ],
+    "law_ref": {
+      "law": "lei8112",
+      "article": "art. 5º, V",
+      "quote": "V - a idade mínima de dezoito anos;"
+    }
+  },
+  {
+    "prompt": "Salvo disposição legal específica, é de dez dias o prazo para interposição de recurso administrativo federal.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 59, caput, da Lei n.º 9.784/1999.",
+    "subject": "Direito Administrativo",
+    "topic": "Recurso administrativo",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 9.784, de 29 de janeiro de 1999, art. 59, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 9.784/1999",
+      "art. 59, caput"
+    ],
+    "law_ref": {
+      "law": "lei9784",
+      "article": "art. 59, caput",
+      "quote": "Salvo disposição legal específica, é de dez dias o prazo para interposição de recurso administrativo, contado a partir da ciência ou divulgação oficial da decisão recorrida."
+    }
+  },
+  {
+    "prompt": "Remoção é o deslocamento do cargo de provimento efetivo, ocupado ou vago, para outro órgão ou entidade do mesmo Poder.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: remoção é deslocamento do servidor no âmbito do mesmo quadro (art. 36); a descrição do enunciado corresponde à redistribuição.",
+    "subject": "Direito Administrativo",
+    "topic": "Remoção e redistribuição",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 8.112, de 11 de dezembro de 1990, art. 36, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 8.112/1990",
+      "art. 36, caput"
+    ],
+    "law_ref": {
+      "law": "lei8112",
+      "article": "art. 36, caput",
+      "quote": "Remoção é o deslocamento do servidor, a pedido ou de ofício, no âmbito do mesmo quadro, com ou sem mudança de sede."
+    }
+  },
+  {
+    "prompt": "Entre as penalidades disciplinares previstas na Lei n.º 8.112/1990 está a multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o rol do art. 127 não inclui multa; inclui advertência, suspensão, demissão, cassação de aposentadoria ou disponibilidade e destituição de cargo em comissão ou de função comissionada.",
+    "subject": "Direito Administrativo",
+    "topic": "Penalidades disciplinares",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 8.112, de 11 de dezembro de 1990, art. 127.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 8.112/1990",
+      "art. 127"
+    ],
+    "law_ref": {
+      "law": "lei8112",
+      "article": "art. 127",
+      "quote": "São penalidades disciplinares: I - advertência; II - suspensão; III - demissão; IV - cassação de aposentadoria ou disponibilidade; V - destituição de cargo em comissão; VI - destituição de função comissionada."
+    }
+  },
+  {
+    "prompt": "Entre as licenças que podem ser concedidas ao servidor federal está a licença para capacitação.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: previsão do art. 81, V, da Lei n.º 8.112/1990.",
+    "subject": "Direito Administrativo",
+    "topic": "Licenças",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 8.112, de 11 de dezembro de 1990, art. 81, V.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 8.112/1990",
+      "art. 81, V"
+    ],
+    "law_ref": {
+      "law": "lei8112",
+      "article": "art. 81, V",
+      "quote": "V - para capacitação;"
+    }
+  },
+  {
+    "prompt": "O servidor federal faz jus a trinta dias de férias, acumuláveis até o máximo de três períodos, no caso de necessidade do serviço.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 77 da Lei n.º 8.112/1990 limita a acumulação a dois períodos.",
+    "subject": "Direito Administrativo",
+    "topic": "Férias",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 8.112, de 11 de dezembro de 1990, art. 77, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 8.112/1990",
+      "art. 77, caput"
+    ],
+    "law_ref": {
+      "law": "lei8112",
+      "article": "art. 77, caput",
+      "quote": "O servidor fará jus a trinta dias de férias, que podem ser acumuladas, até o máximo de dois períodos, no caso de necessidade do serviço"
+    }
+  },
+  {
+    "prompt": "A prescrição das infrações administrativas previstas na Lei n.º 14.133/2021 ocorre em três anos, contados da ciência da infração pela Administração.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 158, § 4º, fixa prescrição em cinco anos.",
+    "subject": "Direito Administrativo",
+    "topic": "Sanções em licitações e contratos",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 14.133, de 1º de abril de 2021, art. 158, § 4º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 14.133/2021",
+      "art. 158, § 4º"
+    ],
+    "law_ref": {
+      "law": "lei14133",
+      "article": "art. 158, § 4º",
+      "quote": "A prescrição ocorrerá em 5 (cinco) anos, contados da ciência da infração pela Administração"
+    }
+  },
+  {
+    "prompt": "A publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deve ter caráter educativo, informativo ou de orientação social, sem nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 37, § 1º, da Constituição.",
+    "subject": "Direito Administrativo",
+    "topic": "Publicidade administrativa",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Constituição da República Federativa do Brasil de 1988, art. 37, § 1º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CF/1988",
+      "art. 37, § 1º"
+    ],
+    "law_ref": {
+      "law": "cf88",
+      "article": "art. 37, § 1º",
+      "quote": "A publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deverá ter caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos."
+    }
+  },
+  {
+    "prompt": "É dispensável a licitação nos casos de guerra, estado de defesa, estado de sítio, intervenção federal ou grave perturbação da ordem.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: hipótese do art. 75, VII, da Lei n.º 14.133/2021.",
+    "subject": "Direito Administrativo",
+    "topic": "Contratação direta",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 14.133, de 1º de abril de 2021, art. 75, VII.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 14.133/2021",
+      "art. 75, VII"
+    ],
+    "law_ref": {
+      "law": "lei14133",
+      "article": "art. 75, VII",
+      "quote": "nos casos de guerra, estado de defesa, estado de sítio, intervenção federal ou de grave perturbação da ordem;"
+    }
+  },
+  {
+    "prompt": "O concurso público federal tem validade de até dois anos, prorrogável duas vezes, por igual período.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 12 da Lei n.º 8.112/1990 admite prorrogação uma única vez.",
+    "subject": "Direito Administrativo",
+    "topic": "Concurso público",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 8.112, de 11 de dezembro de 1990, art. 12, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 8.112/1990",
+      "art. 12, caput"
+    ],
+    "law_ref": {
+      "law": "lei8112",
+      "article": "art. 12, caput",
+      "quote": "O concurso público terá validade de até 2 (dois ) anos, podendo ser prorrogado uma única vez, por igual período."
+    }
+  },
+  {
+    "prompt": "Para a reabilitação de licitante ou contratado declarado inidôneo, basta o transcurso do prazo mínimo de um ano da aplicação da penalidade, atendidos os demais requisitos legais.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 163, III, da Lei n.º 14.133/2021 exige três anos no caso de declaração de inidoneidade; um ano é o prazo do impedimento.",
+    "subject": "Direito Administrativo",
+    "topic": "Sanções em licitações e contratos",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 14.133, de 1º de abril de 2021, art. 163, III.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 14.133/2021",
+      "art. 163, III"
+    ],
+    "law_ref": {
+      "law": "lei14133",
+      "article": "art. 163, III",
+      "quote": "transcurso do prazo mínimo de 1 (um) ano da aplicação da penalidade, no caso de impedimento de licitar e contratar, ou de 3 (três) anos da aplicação da penalidade, no caso de declaração de inidoneidade;"
+    }
+  },
+  {
+    "prompt": "O mero exercício da função ou o desempenho de competências públicas, sem comprovação de ato doloso com fim ilícito, afasta a responsabilidade por ato de improbidade administrativa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 1º, § 3º, da Lei n.º 8.429/1992, com redação da Lei n.º 14.230/2021.",
+    "subject": "Direito Administrativo",
+    "topic": "Improbidade administrativa",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 8.429, de 2 de junho de 1992, art. 1º, § 3º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 8.429/1992",
+      "art. 1º, § 3º"
+    ],
+    "law_ref": {
+      "law": "lei8429",
+      "article": "art. 1º, § 3º",
+      "quote": "O mero exercício da função ou desempenho de competências públicas, sem comprovação de ato doloso com fim ilícito, afasta a responsabilidade por ato de improbidade administrativa."
+    }
+  },
+  {
+    "prompt": "Entre as sanções administrativas previstas na Lei n.º 14.133/2021 está a suspensão temporária de participação em licitação por até dois anos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o rol do art. 156 é advertência, multa, impedimento de licitar e contratar e declaração de inidoneidade.",
+    "subject": "Direito Administrativo",
+    "topic": "Sanções em licitações e contratos",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 14.133, de 1º de abril de 2021, art. 156, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 14.133/2021",
+      "art. 156, caput"
+    ],
+    "law_ref": {
+      "law": "lei14133",
+      "article": "art. 156, caput",
+      "quote": "Serão aplicadas ao responsável pelas infrações administrativas previstas nesta Lei as seguintes sanções: I - advertência; II - multa; III - impedimento de licitar e contratar; IV - declaração de inidoneidade para licitar ou contratar."
+    }
+  },
+  {
+    "prompt": "No processo administrativo federal, é permitida a aplicação retroativa de nova interpretação da norma administrativa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 2º, parágrafo único, XIII, da Lei n.º 9.784/1999 veda a aplicação retroativa de nova interpretação.",
+    "subject": "Direito Administrativo",
+    "topic": "Processo administrativo",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 9.784, de 29 de janeiro de 1999, art. 2º, parágrafo único, XIII.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 9.784/1999",
+      "art. 2º, parágrafo único, XIII"
+    ],
+    "law_ref": {
+      "law": "lei9784",
+      "article": "art. 2º, parágrafo único, XIII",
+      "quote": "interpretação da norma administrativa da forma que melhor garanta o atendimento do fim público a que se dirige, vedada aplicação retroativa de nova interpretação."
+    }
+  },
+  {
+    "prompt": "A multa prevista na Lei n.º 14.133/2021 não pode ser inferior a 0,5% nem superior a 30% do valor do contrato licitado ou celebrado com contratação direta.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: limites do art. 156, § 3º, da Lei n.º 14.133/2021.",
+    "subject": "Direito Administrativo",
+    "topic": "Sanções em licitações e contratos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 14.133, de 1º de abril de 2021, art. 156, § 3º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 14.133/2021",
+      "art. 156, § 3º"
+    ],
+    "law_ref": {
+      "law": "lei14133",
+      "article": "art. 156, § 3º",
+      "quote": "não poderá ser inferior a 0,5% (cinco décimos por cento) nem superior a 30% (trinta por cento) do valor do contrato licitado ou celebrado com contratação direta"
+    }
+  },
+  {
+    "prompt": "A vacância do cargo público federal pode decorrer, entre outras hipóteses, de exoneração, demissão e promoção.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: são hipóteses do art. 33, I a III, da Lei n.º 8.112/1990.",
+    "subject": "Direito Administrativo",
+    "topic": "Vacância",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 8.112, de 11 de dezembro de 1990, art. 33, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 8.112/1990",
+      "art. 33, caput"
+    ],
+    "law_ref": {
+      "law": "lei8112",
+      "article": "art. 33, caput",
+      "quote": "A vacância do cargo público decorrerá de: I - exoneração; II - demissão; III - promoção;"
+    }
+  },
+  {
+    "prompt": "Receber presente de quem tenha interesse que possa ser atingido por ação decorrente das atribuições do agente público não se enquadra entre os atos de improbidade que importam enriquecimento ilícito.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a conduta é descrita no art. 9º, I, da Lei n.º 8.429/1992.",
+    "subject": "Direito Administrativo",
+    "topic": "Improbidade administrativa",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 8.429, de 2 de junho de 1992, art. 9º, I.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 8.429/1992",
+      "art. 9º, I"
+    ],
+    "law_ref": {
+      "law": "lei8429",
+      "article": "art. 9º, I",
+      "quote": "receber, para si ou para outrem, dinheiro, bem móvel ou imóvel, ou qualquer outra vantagem econômica, direta ou indireta, a título de comissão, percentagem, gratificação ou presente de quem tenha interesse, direto ou indireto, que possa ser atingido ou amparado por ação ou omissão decorrente das atribuições do agente público;"
+    }
+  },
+  {
+    "prompt": "Configura improbidade a ação decorrente de divergência interpretativa da lei baseada em jurisprudência não pacificada, ainda que posteriormente não prevaleça.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 1º, § 8º, da Lei n.º 8.429/1992 dispõe que tal divergência não configura improbidade.",
+    "subject": "Direito Administrativo",
+    "topic": "Improbidade administrativa",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 8.429, de 2 de junho de 1992, art. 1º, § 8º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 8.429/1992",
+      "art. 1º, § 8º"
+    ],
+    "law_ref": {
+      "law": "lei8429",
+      "article": "art. 1º, § 8º",
+      "quote": "Não configura improbidade a ação ou omissão decorrente de divergência interpretativa da lei, baseada em jurisprudência, ainda que não pacificada, mesmo que não venha a ser posteriormente prevalecente nas decisões dos órgãos de controle ou dos tribunais do Poder Judiciário."
+    }
+  },
+  {
+    "prompt": "O abandono de cargo é hipótese de aplicação da penalidade de demissão ao servidor federal.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 132, II, da Lei n.º 8.112/1990.",
+    "subject": "Direito Administrativo",
+    "topic": "Penalidades disciplinares",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 8.112, de 11 de dezembro de 1990, art. 132, II.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 8.112/1990",
+      "art. 132, II"
+    ],
+    "law_ref": {
+      "law": "lei8112",
+      "article": "art. 132, II",
+      "quote": "Art. 132. A demissão será aplicada nos seguintes casos: II - abandono de cargo;"
+    }
+  },
+  {
+    "prompt": "Recusar-se a fornecer informação requerida nos termos da Lei de Acesso à Informação não constitui conduta ilícita do agente público.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: é conduta ilícita prevista no art. 32, I, da Lei n.º 12.527/2011.",
+    "subject": "Direito Administrativo",
+    "topic": "Acesso à informação",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 12.527, de 18 de novembro de 2011, art. 32, I.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 12.527/2011",
+      "art. 32, I"
+    ],
+    "law_ref": {
+      "law": "lei12527",
+      "article": "art. 32, I",
+      "quote": "recusar-se a fornecer informação requerida nos termos desta Lei, retardar deliberadamente o seu fornecimento ou fornecê-la intencionalmente de forma incorreta, incompleta ou imprecisa;"
+    }
+  },
+  {
+    "prompt": "Inexistindo disposição específica, os atos do processo administrativo federal devem ser praticados no prazo de dez dias, salvo motivo de força maior.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o prazo geral do art. 24 da Lei n.º 9.784/1999 é de cinco dias.",
+    "subject": "Direito Administrativo",
+    "topic": "Atos do processo administrativo",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 9.784, de 29 de janeiro de 1999, art. 24, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 9.784/1999",
+      "art. 24, caput"
+    ],
+    "law_ref": {
+      "law": "lei9784",
+      "article": "art. 24, caput",
+      "quote": "Inexistindo disposição específica, os atos do órgão ou autoridade responsável pelo processo e dos administrados que dele participem devem ser praticados no prazo de cinco dias, salvo motivo de força maior."
+    }
+  },
+  {
+    "prompt": "São inadmissíveis no processo administrativo federal as provas obtidas por meios ilícitos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 30 da Lei n.º 9.784/1999.",
+    "subject": "Direito Administrativo",
+    "topic": "Instrução do processo administrativo",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 9.784, de 29 de janeiro de 1999, art. 30.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 9.784/1999",
+      "art. 30"
+    ],
+    "law_ref": {
+      "law": "lei9784",
+      "article": "art. 30",
+      "quote": "São inadmissíveis no processo administrativo as provas obtidas por meios ilícitos."
+    }
+  },
+  {
+    "prompt": "É inexigível a licitação para contratação de serviços de publicidade e divulgação com profissionais ou empresas de notória especialização.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 74, III, da Lei n.º 14.133/2021 veda a inexigibilidade para serviços de publicidade e divulgação.",
+    "subject": "Direito Administrativo",
+    "topic": "Contratação direta",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 14.133, de 1º de abril de 2021, art. 74, III.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 14.133/2021",
+      "art. 74, III"
+    ],
+    "law_ref": {
+      "law": "lei14133",
+      "article": "art. 74, III",
+      "quote": "contratação dos seguintes serviços técnicos especializados de natureza predominantemente intelectual com profissionais ou empresas de notória especialização, vedada a inexigibilidade para serviços de publicidade e divulgação:"
+    }
+  },
+  {
+    "prompt": "Na hipótese de ato de improbidade que atenta contra os princípios da administração pública, as sanções incluem perda da função pública e suspensão dos direitos políticos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: no texto vigente, o art. 12, III, da Lei n.º 8.429/1992 prevê multa civil de até vinte e quatro vezes a remuneração e proibição de contratar por até quatro anos, sem perda da função ou suspensão de direitos políticos.",
+    "subject": "Direito Administrativo",
+    "topic": "Improbidade administrativa",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 8.429, de 2 de junho de 1992, art. 12, III.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 8.429/1992",
+      "art. 12, III"
+    ],
+    "law_ref": {
+      "law": "lei8429",
+      "article": "art. 12, III",
+      "quote": "na hipótese do art. 11 desta Lei, pagamento de multa civil de até 24 (vinte e quatro) vezes o valor da remuneração percebida pelo agente e proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo não superior a 4 (quatro) anos;"
+    }
+  },
+  {
+    "prompt": "É inexigível a licitação para contratação de profissional do setor artístico consagrado pela crítica especializada ou pela opinião pública, diretamente ou por meio de empresário exclusivo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: hipótese do art. 74, II, da Lei n.º 14.133/2021.",
+    "subject": "Direito Administrativo",
+    "topic": "Contratação direta",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 14.133, de 1º de abril de 2021, art. 74, II.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 14.133/2021",
+      "art. 74, II"
+    ],
+    "law_ref": {
+      "law": "lei14133",
+      "article": "art. 74, II",
+      "quote": "contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública;"
+    }
+  },
+  {
+    "prompt": "O prazo para conclusão do processo disciplinar federal não excederá sessenta dias, admitida prorrogação por igual prazo quando as circunstâncias o exigirem.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o prazo do art. 152 da Lei n.º 8.112/1990.",
+    "subject": "Direito Administrativo",
+    "topic": "Processo administrativo disciplinar",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 8.112, de 11 de dezembro de 1990, art. 152, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 8.112/1990",
+      "art. 152, caput"
+    ],
+    "law_ref": {
+      "law": "lei8112",
+      "article": "art. 152, caput",
+      "quote": "O prazo para a conclusão do processo disciplinar não excederá 60 (sessenta) dias, contados da data de publicação do ato que constituir a comissão, admitida a sua prorrogação por igual prazo, quando as circunstâncias o exigirem."
+    }
+  },
+  {
+    "prompt": "Para fins de improbidade por violação a princípios, a nomeação de parente para cargo em comissão só é tipificada quando o parentesco é de até o segundo grau.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 11, XI, da Lei n.º 8.429/1992 alcança parente até o terceiro grau, inclusive.",
+    "subject": "Direito Administrativo",
+    "topic": "Improbidade administrativa",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 8.429, de 2 de junho de 1992, art. 11, XI.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 8.429/1992",
+      "art. 11, XI"
+    ],
+    "law_ref": {
+      "law": "lei8429",
+      "article": "art. 11, XI",
+      "quote": "nomear cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, inclusive, da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção, chefia ou assessoramento, para o exercício de cargo em comissão ou de confiança ou, ainda, de função gratificada na administração pública direta e indireta em qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios, compreendido o ajuste mediante designações recíprocas;"
+    }
+  },
+  {
+    "prompt": "Na hipótese de enriquecimento ilícito, a suspensão dos direitos políticos pode chegar a até catorze anos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 12, I, da Lei n.º 8.429/1992, com redação da Lei n.º 14.230/2021.",
+    "subject": "Direito Administrativo",
+    "topic": "Improbidade administrativa",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 8.429, de 2 de junho de 1992, art. 12, I.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 8.429/1992",
+      "art. 12, I"
+    ],
+    "law_ref": {
+      "law": "lei8429",
+      "article": "art. 12, I",
+      "quote": "na hipótese do art. 9º desta Lei, perda dos bens ou valores acrescidos ilicitamente ao patrimônio, perda da função pública, suspensão dos direitos políticos até 14 (catorze) anos, pagamento de multa civil equivalente ao valor do acréscimo patrimonial e proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo não superior a 14 (catorze) anos;"
+    }
+  },
+  {
+    "prompt": "O sucessor ou herdeiro de quem causar dano ao erário está sujeito apenas à obrigação de repará-lo até o limite do valor da herança ou do patrimônio transferido.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 8º da Lei n.º 8.429/1992, com redação da Lei n.º 14.230/2021.",
+    "subject": "Direito Administrativo",
+    "topic": "Improbidade administrativa",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 8.429, de 2 de junho de 1992, art. 8º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 8.429/1992",
+      "art. 8º"
+    ],
+    "law_ref": {
+      "law": "lei8429",
+      "article": "art. 8º",
+      "quote": "O sucessor ou o herdeiro daquele que causar dano ao erário ou que se enriquecer ilicitamente estão sujeitos apenas à obrigação de repará-lo até o limite do valor da herança ou do patrimônio transferido."
+    }
+  },
+  {
+    "prompt": "Concluída a instrução, a Administração tem prazo de até sessenta dias para decidir o processo administrativo, vedada qualquer prorrogação.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 49 da Lei n.º 9.784/1999 fixa trinta dias, prorrogáveis por igual período mediante motivação expressa.",
+    "subject": "Direito Administrativo",
+    "topic": "Dever de decidir",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 9.784, de 29 de janeiro de 1999, art. 49.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 9.784/1999",
+      "art. 49"
+    ],
+    "law_ref": {
+      "law": "lei9784",
+      "article": "art. 49",
+      "quote": "Concluída a instrução de processo administrativo, a Administração tem o prazo de até trinta dias para decidir, salvo prorrogação por igual período expressamente motivada."
+    }
+  },
+  {
+    "prompt": "O administrado tem direito de fazer-se assistir, facultativamente, por advogado, salvo quando obrigatória a representação por força de lei.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 3º, IV, da Lei n.º 9.784/1999.",
+    "subject": "Direito Administrativo",
+    "topic": "Direitos do administrado",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 9.784, de 29 de janeiro de 1999, art. 3º, IV.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 9.784/1999",
+      "art. 3º, IV"
+    ],
+    "law_ref": {
+      "law": "lei9784",
+      "article": "art. 3º, IV",
+      "quote": "fazer-se assistir, facultativamente, por advogado, salvo quando obrigatória a representação, por força de lei."
+    }
+  },
+  {
+    "prompt": "Como medida cautelar, o afastamento preventivo do servidor no processo disciplinar pode durar até sessenta dias, com prejuízo da remuneração.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 147 da Lei n.º 8.112/1990 prevê afastamento de até sessenta dias sem prejuízo da remuneração.",
+    "subject": "Direito Administrativo",
+    "topic": "Processo administrativo disciplinar",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 8.112, de 11 de dezembro de 1990, art. 147, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 8.112/1990",
+      "art. 147, caput"
+    ],
+    "law_ref": {
+      "law": "lei8112",
+      "article": "art. 147, caput",
+      "quote": "a autoridade instauradora do processo disciplinar poderá determinar o seu afastamento do exercício do cargo, pelo prazo de até 60 (sessenta) dias, sem prejuízo da remuneração."
+    }
+  },
+  {
+    "prompt": "As informações pessoais relativas à intimidade, vida privada, honra e imagem têm acesso restrito pelo prazo máximo de cem anos a contar da data de sua produção.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: art. 31, § 1º, I, da Lei n.º 12.527/2011.",
+    "subject": "Direito Administrativo",
+    "topic": "Acesso à informação",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei nº 12.527, de 18 de novembro de 2011, art. 31, § 1º, I.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Lei 12.527/2011",
+      "art. 31, § 1º, I"
+    ],
+    "law_ref": {
+      "law": "lei12527",
+      "article": "art. 31, § 1º, I",
+      "quote": "terão seu acesso restrito, independentemente de classificação de sigilo e pelo prazo máximo de 100 (cem) anos a contar da sua data de produção, a agentes públicos legalmente autorizados e à pessoa a que elas se referirem; e"
+    }
+  }
+]

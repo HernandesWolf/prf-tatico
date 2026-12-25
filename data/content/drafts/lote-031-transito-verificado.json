@@ -1,0 +1,1322 @@
+[
+  {
+    "prompt": "A aplicação das penalidades previstas no CTB não elide as punições originárias de ilícitos penais decorrentes de crimes de trânsito.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o art. 256, § 1º, do CTB.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Penalidades",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 256.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 256"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 256",
+      "quote": "A aplicação das penalidades previstas neste Código não elide as punições originárias de ilícitos penais decorrentes de crimes de trânsito"
+    }
+  },
+  {
+    "prompt": "A gravação dos caracteres de identificação no chassi ou no monobloco deve identificar o veículo, seu fabricante e suas características, além do ano de fabricação, que pode ser alterado pelo proprietário.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o ano de fabricação não poderá ser alterado (art. 114, § 1º).",
+    "subject": "Legislação de Trânsito",
+    "topic": "Identificação do veículo",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 114.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 114"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 114",
+      "quote": "identificar o veículo, seu fabricante e as suas características, além do ano de fabricação, que não poderá ser alterado"
+    }
+  },
+  {
+    "prompt": "Compete ao órgão máximo executivo de trânsito da União organizar e manter o RENACH, de veículos automotores, e o RENAVAM, de carteiras de habilitação.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: RENACH é o Registro Nacional de Carteiras de Habilitação e RENAVAM o Registro Nacional de Veículos Automotores (art. 19, VIII e IX).",
+    "subject": "Legislação de Trânsito",
+    "topic": "Registros nacionais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 19.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 19"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 19",
+      "quote": "organizar e manter o Registro Nacional de Carteiras de Habilitação - RENACH"
+    }
+  },
+  {
+    "prompt": "Fazer falsa declaração de domicílio para fins de registro, licenciamento ou habilitação é infração gravíssima, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o art. 242 prevê infração gravíssima e penalidade de multa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Falsa declaração de domicílio",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 242.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 242"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 242",
+      "quote": "Fazer falsa declaração de domicílio para fins de registro, licenciamento ou habilitação: Infração - gravíssima"
+    }
+  },
+  {
+    "prompt": "Compete à Polícia Rodoviária Federal, no âmbito das rodovias e estradas federais, realizar o patrulhamento ostensivo, executando operações relacionadas com a segurança pública.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o art. 20, II, do CTB.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Competências da PRF",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 20.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 20"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 20",
+      "quote": "Compete à Polícia Rodoviária Federal, no âmbito das rodovias e estradas federais"
+    }
+  },
+  {
+    "prompt": "O mandato dos membros do CETRAN e do CONTRANDIFE é de quatro anos, admitida a recondução.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o mandato é de dois anos, admitida a recondução (art. 15, § 3º).",
+    "subject": "Legislação de Trânsito",
+    "topic": "CETRAN e CONTRANDIFE",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 15.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 15"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 15",
+      "quote": "O mandato dos membros do CETRAN e do CONTRANDIFE é de dois anos, admitida a recondução"
+    }
+  },
+  {
+    "prompt": "O proprietário pode, sem prévia autorização da autoridade competente, fazer ou ordenar que sejam feitas no veículo modificações de suas características de fábrica.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 98 exige prévia autorização da autoridade competente.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Modificação do veículo",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 98.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 98"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 98",
+      "quote": "Nenhum proprietário ou responsável poderá, sem prévia autorização da autoridade competente, fazer ou ordenar que sejam feitas no veículo modificações de suas características de fábrica"
+    }
+  },
+  {
+    "prompt": "O veículo apreendido ou removido a qualquer título e não reclamado por seu proprietário dentro do prazo de sessenta dias, contado da data de recolhimento, será avaliado e levado a leilão, preferencialmente por meio eletrônico.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o caput do art. 328, na redação da Lei nº 13.160/2015.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Leilão de veículo apreendido",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 328.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 328"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 328",
+      "quote": "não reclamado por seu proprietário dentro do prazo de sessenta dias, contado da data de recolhimento, será avaliado e levado a leilão"
+    }
+  },
+  {
+    "prompt": "Para os efeitos do CTB, as praias abertas à circulação pública e as vias e áreas de estacionamento de estabelecimentos privados de uso coletivo não são consideradas vias terrestres.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o parágrafo único do art. 2º considera vias terrestres as praias abertas à circulação pública e as vias e áreas de estacionamento de estabelecimentos privados de uso coletivo.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Vias terrestres",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 2º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 2º"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 2º",
+      "quote": "são consideradas vias terrestres as praias abertas à circulação pública, as vias internas pertencentes aos condomínios constituídos por unidades autônomas e as vias e áreas de estacionamento de estabelecimentos privados de uso coletivo"
+    }
+  },
+  {
+    "prompt": "Quanto à categoria, os veículos classificam-se em oficial, particular, de aluguel, de aprendizagem e de competição.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: competição é classificação quanto à espécie (art. 96, II, d); as categorias do art. 96, III, não incluem a de competição.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Classificação dos veículos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 96.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 96"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 96",
+      "quote": "III - quanto à categoria: a) oficial;"
+    }
+  },
+  {
+    "prompt": "Deixar de sinalizar obstáculo à livre circulação e à segurança de veículos e pedestres, ou obstaculizar a via indevidamente, é infração gravíssima, punida com multa agravada em até cinco vezes, conforme o risco à segurança.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o art. 246 do CTB.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Obstáculo na via",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 246.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 246"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 246",
+      "quote": "obstaculizar a via indevidamente: Infração - gravíssima; Penalidade - multa, agravada em até cinco vezes"
+    }
+  },
+  {
+    "prompt": "Conduzir motocicleta, motoneta ou ciclomotor transportando criança menor de dez anos de idade é infração gravíssima, punida com multa e suspensão do direito de dirigir, com retenção do veículo até regularização e recolhimento do documento de habilitação.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o art. 244, V, na redação da Lei nº 14.071/2020.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Motocicletas e criança",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 244.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 244"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 244",
+      "quote": "transportando criança menor de 10 (dez) anos de idade ou que não tenha, nas circunstâncias, condições de cuidar da própria segurança"
+    }
+  },
+  {
+    "prompt": "Todo veículo automotor, articulado, reboque ou semirreboque deve ser registrado perante o órgão executivo de trânsito do Município de domicílio ou residência de seu proprietário.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o registro é perante o órgão executivo de trânsito do Estado ou do Distrito Federal, no Município de domicílio ou residência do proprietário (art. 120).",
+    "subject": "Legislação de Trânsito",
+    "topic": "Registro de veículos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 120.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 120"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 120",
+      "quote": "deve ser registrado perante o órgão executivo de trânsito do Estado ou do Distrito Federal, no Município de domicílio ou residência de seu proprietário"
+    }
+  },
+  {
+    "prompt": "É proibido ao pedestre permanecer ou andar nas pistas de rolamento, exceto para cruzá-las onde for permitido, sendo a infração leve, punida com multa em cinquenta por cento do valor da infração de natureza leve.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o art. 254, I, do CTB.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Infrações do pedestre",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 254.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 254"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 254",
+      "quote": "permanecer ou andar nas pistas de rolamento, exceto para cruzá-las onde for permitido"
+    }
+  },
+  {
+    "prompt": "Inovar artificiosamente, em caso de sinistro automobilístico com vítima, o estado de lugar, de coisa ou de pessoa, a fim de induzir a erro o agente policial, o perito ou o juiz, é crime punido com reclusão de dois a quatro anos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 312 prevê detenção de seis meses a um ano, ou multa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Crimes de trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 312.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 312"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 312",
+      "quote": "Inovar artificiosamente, em caso de sinistro automobilístico com vítima, na pendência do respectivo procedimento policial preparatório, inquérito policial ou processo penal, o estado de lugar, de coisa ou de pessoa, a fim de induzir a erro o agente policial, o perito ou o juiz"
+    }
+  },
+  {
+    "prompt": "O CONTRAN compõe o Sistema Nacional de Trânsito como seu coordenador e órgão máximo normativo e consultivo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o art. 7º, I, do CTB.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Sistema Nacional de Trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 7º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 7º"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 7º",
+      "quote": "o Conselho Nacional de Trânsito - CONTRAN, coordenador do Sistema e órgão máximo normativo e consultivo"
+    }
+  },
+  {
+    "prompt": "As propostas de normas regulamentares do CONTRAN devem ser submetidas a prévia consulta pública, pela rede mundial de computadores, por período mínimo de trinta dias, antes do exame da matéria pelo Conselho.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é a exigência do art. 12, § 1º, do CTB.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Competências do CONTRAN",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 12.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 12"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 12",
+      "quote": "serão submetidas a prévia consulta pública, por meio da rede mundial de computadores, pelo período mínimo de 30 (trinta) dias"
+    }
+  },
+  {
+    "prompt": "Expirado o prazo para o novo proprietário providenciar o novo Certificado de Registro de Veículo, o antigo proprietário deve encaminhar ao órgão executivo de trânsito cópia autenticada do comprovante de transferência no prazo de trinta dias, sob pena de responsabilidade solidária pelas penalidades.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o prazo do antigo proprietário é de sessenta dias, conforme o art. 134 na redação da Lei nº 14.071/2020.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Transferência de propriedade",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 134.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 134"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 134",
+      "quote": "o antigo proprietário deverá encaminhar ao órgão executivo de trânsito do Estado ou do Distrito Federal, no prazo de 60 (sessenta) dias, cópia autenticada do comprovante de transferência de propriedade"
+    }
+  },
+  {
+    "prompt": "Não sendo imediata a identificação do infrator, o principal condutor ou o proprietário do veículo tem o prazo de trinta dias, contado da notificação da autuação, para apresentá-lo, sob pena de ser considerado responsável pela infração.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o art. 257, § 7º, na redação da Lei nº 14.071/2020.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Identificação do infrator",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 257.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 257"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 257",
+      "quote": "o principal condutor ou o proprietário do veículo terá o prazo de 30 (trinta) dias, contado da notificação da autuação, para apresentá-lo"
+    }
+  },
+  {
+    "prompt": "Permitir, confiar ou entregar a direção de veículo automotor a pessoa não habilitada é crime punido com detenção de um a três anos, sem previsão de multa alternativa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 310 prevê detenção de seis meses a um ano, ou multa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Crimes de trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 310.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 310"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 310",
+      "quote": "Permitir, confiar ou entregar a direção de veículo automotor a pessoa não habilitada"
+    }
+  },
+  {
+    "prompt": "As repartições de trânsito conservarão por, no mínimo, dois anos os documentos relativos à habilitação de condutores, ao registro e ao licenciamento de veículos e aos autos de infração de trânsito.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o prazo mínimo é de cinco anos, conforme o art. 325 na redação da Lei nº 13.281/2016.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Guarda de documentos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 325.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 325"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 325",
+      "quote": "As repartições de trânsito conservarão por, no mínimo, 5 (cinco) anos os documentos relativos à habilitação de condutores, ao registro e ao licenciamento de veículos e aos autos de infração de trânsito"
+    }
+  },
+  {
+    "prompt": "Dirigir com apenas uma das mãos segurando ou manuseando telefone celular caracteriza infração gravíssima.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o parágrafo único do art. 252 do CTB.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Telefone celular",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 252.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 252"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 252",
+      "quote": "caracterizar-se-á como infração gravíssima no caso de o condutor estar segurando ou manuseando telefone celular"
+    }
+  },
+  {
+    "prompt": "Somente pode transitar pelas vias terrestres o veículo cujo peso e dimensões atenderem aos limites estabelecidos pelo CETRAN.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: os limites são estabelecidos pelo CONTRAN, conforme o art. 99.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Peso e dimensões",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 99.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 99"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 99",
+      "quote": "Somente poderá transitar pelas vias terrestres o veículo cujo peso e dimensões atenderem aos limites estabelecidos pelo CONTRAN"
+    }
+  },
+  {
+    "prompt": "Todo veículo automotor, articulado, reboque ou semirreboque, para transitar na via, deve ser licenciado anualmente pelo órgão executivo de trânsito do Estado ou do Distrito Federal onde estiver registrado.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o caput do art. 130, na redação da Lei nº 14.599/2023.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Licenciamento",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 130.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 130"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 130",
+      "quote": "para transitar na via, deverá ser licenciado anualmente pelo órgão executivo de trânsito do Estado, ou do Distrito Federal, onde estiver registrado o veículo"
+    }
+  },
+  {
+    "prompt": "O trânsito em condições seguras é um direito de todos e dever dos órgãos e entidades componentes do Sistema Nacional de Trânsito, cabendo-lhes, no âmbito de suas competências, adotar medidas destinadas a assegurar esse direito.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o teor do art. 1º, § 2º, do CTB.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Disposições preliminares",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 1º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 1º"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 1º",
+      "quote": "O trânsito, em condições seguras, é um direito de todos e dever dos órgãos e entidades componentes do Sistema Nacional de Trânsito"
+    }
+  },
+  {
+    "prompt": "É equipamento obrigatório o registrador instantâneo inalterável de velocidade e tempo para os veículos de transporte de passageiros com mais de vinte lugares e os de carga com peso bruto total superior a quatro mil, quinhentos e trinta e seis quilogramas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 105, II, refere-se a veículos de transporte de passageiros com mais de dez lugares.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Equipamentos obrigatórios",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 105.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 105"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 105",
+      "quote": "os de transporte de passageiros com mais de dez lugares e os de carga com peso bruto total superior a quatro mil, quinhentos e trinta e seis quilogramas, equipamento registrador instantâneo inalterável de velocidade e tempo"
+    }
+  },
+  {
+    "prompt": "Compete ao CETRAN julgar os recursos interpostos contra decisões das JARI.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o art. 14, V, a, do CTB.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Competências do CETRAN",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 14.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 14"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 14",
+      "quote": "julgar os recursos interpostos contra decisões: a) das JARI"
+    }
+  },
+  {
+    "prompt": "Os órgãos e entidades executivos do Sistema Nacional de Trânsito podem celebrar convênio delegando as atividades previstas no CTB, com vistas à maior eficiência e à segurança para os usuários da via.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o caput do art. 25 do CTB.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Convênios no SNT",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 25.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 25"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 25",
+      "quote": "poderão celebrar convênio delegando as atividades previstas neste Código, com vistas à maior eficiência e à segurança para os usuários da via"
+    }
+  },
+  {
+    "prompt": "Utilizar a via para depósito de mercadorias, materiais ou equipamentos, sem autorização do órgão ou entidade de trânsito com circunscrição sobre a via, é infração leve, punida com multa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: é infração grave, punida com multa e remoção da mercadoria ou do material (art. 245).",
+    "subject": "Legislação de Trânsito",
+    "topic": "Depósito na via",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 245.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 245"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 245",
+      "quote": "Utilizar a via para depósito de mercadorias, materiais ou equipamentos, sem autorização do órgão ou entidade de trânsito com circunscrição sobre a via: Infração - grave"
+    }
+  },
+  {
+    "prompt": "Compete aos órgãos e entidades executivos de trânsito dos Municípios, no âmbito de sua circunscrição, implantar, manter e operar sistema de estacionamento rotativo pago nas vias.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o art. 24, X, do CTB.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Competências dos Municípios",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 24.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 24"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 24",
+      "quote": "implantar, manter e operar sistema de estacionamento rotativo pago nas vias"
+    }
+  },
+  {
+    "prompt": "Usar qualquer veículo para, deliberadamente, interromper, restringir ou perturbar a circulação na via sem autorização do órgão ou entidade de trânsito com circunscrição sobre ela é infração gravíssima, punida com multa de vinte vezes e suspensão do direito de dirigir por doze meses, com remoção do veículo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o art. 253-A, na redação da Lei nº 13.281/2016.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Interrupção deliberada da circulação",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 253-A.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 253-A"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 253-A",
+      "quote": "Usar qualquer veículo para, deliberadamente, interromper, restringir ou perturbar a circulação na via sem autorização do órgão ou entidade de trânsito com circunscrição sobre ela"
+    }
+  },
+  {
+    "prompt": "Junto a cada órgão ou entidade executivos de trânsito ou rodoviário funcionarão JARI, órgãos singulares responsáveis pelo julgamento dos recursos interpostos contra penalidades por eles impostas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: as JARI são órgãos colegiados, conforme o art. 16.",
+    "subject": "Legislação de Trânsito",
+    "topic": "JARI",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 16.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 16"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 16",
+      "quote": "funcionarão Juntas Administrativas de Recursos de Infrações - JARI, órgãos colegiados responsáveis pelo julgamento dos recursos interpostos contra penalidades por eles impostas"
+    }
+  },
+  {
+    "prompt": "Transportar em veículo destinado ao transporte de passageiros carga excedente em desacordo com o estabelecido no CTB é infração grave, punida com multa e retenção para o transbordo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o art. 248 do CTB.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Carga em veículo de passageiros",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 248.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 248"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 248",
+      "quote": "Transportar em veículo destinado ao transporte de passageiros carga excedente em desacordo com o estabelecido no art. 109: Infração - grave"
+    }
+  },
+  {
+    "prompt": "Trafegar em velocidade incompatível com a segurança nas proximidades de escolas, gerando perigo de dano, é crime punido com detenção de dois a quatro anos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 311 prevê detenção de seis meses a um ano, ou multa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Crimes de trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 311.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 311"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 311",
+      "quote": "Trafegar em velocidade incompatível com a segurança nas proximidades de escolas, hospitais, estações de embarque e desembarque de passageiros"
+    }
+  },
+  {
+    "prompt": "Os veículos de duas ou três rodas são dispensados da placa traseira.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 115, § 6º, dispensa os veículos de duas ou três rodas da placa dianteira.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Identificação do veículo",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 115.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 115"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 115",
+      "quote": "Os veículos de duas ou três rodas são dispensados da placa dianteira"
+    }
+  },
+  {
+    "prompt": "Ao veículo utilizado no transporte de carga que não se enquadre nos limites de peso e dimensões estabelecidos pelo CONTRAN pode ser concedida autorização especial de trânsito, com prazo certo, válida para cada viagem ou por período.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o caput do art. 101, na redação da Lei nº 14.071/2020.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Autorização especial de trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 101.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 101"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 101",
+      "quote": "poderá ser concedida, pela autoridade com circunscrição sobre a via, autorização especial de trânsito, com prazo certo, válida para cada viagem ou por período"
+    }
+  },
+  {
+    "prompt": "A receita arrecadada com a cobrança das multas de trânsito pode ser aplicada em qualquer despesa pública, sem destinação exclusiva prevista no CTB.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 320 impõe aplicação exclusiva nas finalidades que enumera, como sinalização, fiscalização e educação de trânsito.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Receita das multas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 320.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 320"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 320",
+      "quote": "A receita arrecadada com a cobrança das multas de trânsito será aplicada, exclusivamente, em sinalização"
+    }
+  },
+  {
+    "prompt": "A Semana Nacional de Trânsito é comemorada anualmente no período compreendido entre 18 e 25 de outubro.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o período é de 18 a 25 de setembro, conforme o art. 326.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Semana Nacional de Trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 326.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 326"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 326",
+      "quote": "A Semana Nacional de Trânsito será comemorada anualmente no período compreendido entre 18 e 25 de setembro"
+    }
+  },
+  {
+    "prompt": "Os valores das multas constantes do CTB podem ser corrigidos monetariamente pelo CONTRAN, respeitado o limite da variação do IPCA no exercício anterior, e os novos valores devem ser divulgados com, no mínimo, noventa dias de antecedência de sua aplicação.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: é o art. 319-A e seu parágrafo único.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Correção dos valores das multas",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 319-A.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 319-A"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 319-A",
+      "quote": "Os valores de multas constantes deste Código poderão ser corrigidos monetariamente pelo Contran, respeitado o limite da variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA) no exercício anterior"
+    }
+  },
+  {
+    "prompt": "Obra ou evento que possa perturbar ou interromper a livre circulação de veículos e pedestres pode ser iniciado sem permissão prévia do órgão ou entidade de trânsito com circunscrição sobre a via, desde que seja sinalizado pelo responsável.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o art. 95 exige permissão prévia do órgão ou entidade de trânsito com circunscrição sobre a via.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Engenharia de tráfego",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 95.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-25: trecho literal conferido no texto oficial do Planalto; segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 95"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 95",
+      "quote": "Nenhuma obra ou evento que possa perturbar ou interromper a livre circulação de veículos e pedestres, ou colocar em risco sua segurança, será iniciada sem permissão prévia do órgão ou entidade de trânsito com circunscrição sobre a via"
+    }
+  }
+]
