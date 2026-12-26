@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useServerFn } from "@tanstack/react-start";
 import { Link, useSearch } from "@tanstack/react-router";
-import { ArrowRight, Check, ChevronLeft, ChevronRight, Clock, Star, RotateCcw } from "lucide-react";
+import { ArrowRight, Check, ChevronLeft, ChevronRight, Clock, Star, RotateCcw, SlidersHorizontal } from "lucide-react";
 import { z } from "zod";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
@@ -47,6 +47,7 @@ export function QuestionsStudy() {
   const [selectedId, setSelectedId] = useState("");
   const [page, setPage] = useState(0);
   const [favoriteBusy, setFavoriteBusy] = useState(false);
+  const [filtersOpen, setFiltersOpen] = useState(false);
   useEffect(() => {
     const timer = setTimeout(() => setDebouncedSearch(search.trim()), 250);
     return () => clearTimeout(timer);
@@ -124,11 +125,27 @@ export function QuestionsStudy() {
       <StudyHeader title="Questões" active="/questoes">
         <PrintButton label="Imprimir caderno / PDF" />
       </StudyHeader>
-      <ClickableMetrics
-        onShowAll={() => setStatus("all")}
-        onStrengthen={() => setStatus("wrong")}
-      />
-      <section className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
+      <Button
+        type="button"
+        variant="outline"
+        aria-expanded={filtersOpen}
+        aria-controls="question-filters"
+        onClick={() => setFiltersOpen((open) => !open)}
+        className="h-12 w-full justify-center gap-2 text-base font-semibold md:hidden"
+      >
+        <SlidersHorizontal className="h-5 w-5" />
+        {filtersOpen ? "Fechar filtros" : "Filtrar"}
+      </Button>
+      <div className="flex flex-col gap-5">
+        <div
+          id="question-filters"
+          className={cn("order-2 space-y-4", filtersOpen ? "block" : "hidden md:block")}
+        >
+          <ClickableMetrics
+            onShowAll={() => setStatus("all")}
+            onStrengthen={() => setStatus("wrong")}
+          />
+          <section className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
         <div className="space-y-1.5">
           <label className="block text-sm font-medium text-muted-foreground" htmlFor="question-search">
             Buscar uma questão ou matéria
@@ -186,8 +203,8 @@ export function QuestionsStudy() {
           ]}
         />
         <StudySelect label="Ano" value={year} onChange={setYear} options={yearOptions} />
-      </section>
-      <div className="flex flex-wrap items-center justify-between gap-2">
+          </section>
+          <div className="flex flex-wrap items-center justify-between gap-2">
         <span className="font-tabular text-sm text-muted-foreground">
           {catalog.isPending
             ? "Carregando catálogo…"
@@ -198,8 +215,10 @@ export function QuestionsStudy() {
         <Button variant="ghost" size="sm" onClick={clear}>
           <RotateCcw />
           Limpar filtros
-        </Button>
-      </div>
+          </Button>
+          </div>
+        </div>
+        <div className="order-1">
       {catalog.isError ? (
         <EmptyStudy
           title="Não foi possível carregar o catálogo"
@@ -250,7 +269,7 @@ export function QuestionsStudy() {
         </EmptyStudy>
       ) : (
         <div className="grid gap-6 xl:grid-cols-[260px_minmax(0,1fr)]">
-          <aside className="space-y-1">
+          <aside className={cn("order-2 space-y-1", filtersOpen ? "block" : "hidden xl:block")}>
             <div className="divide-y divide-border">
               {items.map((q, i) => (
                 <Button
@@ -299,9 +318,9 @@ export function QuestionsStudy() {
               </Button>
             </div>
           </aside>
-          <div className="min-w-0">
+          <div className="order-1 min-w-0">
             <div className="mb-3 flex items-start justify-between gap-2">
-              <div className="flex flex-wrap items-center gap-1.5 text-xs">
+              <div className="flex flex-wrap items-center gap-1.5 text-sm">
                 <FilterChip
                   label={selected.board}
                   ariaLabel={`Filtrar questões da banca ${selected.board}`}
@@ -370,6 +389,8 @@ export function QuestionsStudy() {
           </div>
         </div>
       )}
+        </div>
+      </div>
     </div>
   );
 }
@@ -445,14 +466,14 @@ function QuestionSolver({
   }
   return (
     <section className="space-y-5">
-      <div className="rounded-lg border border-border bg-card p-5 sm:p-7">
+      <div className="rounded-lg border border-border bg-card p-4 sm:p-7">
         <div className="mb-5 flex items-center gap-2 text-xs text-muted-foreground">
           <Clock className="h-3.5 w-3.5" />
           <span className="font-tabular">
             {Math.floor(elapsed / 60)}:{String(elapsed % 60).padStart(2, "0")}
           </span>
         </div>
-        <p className="whitespace-pre-wrap break-words text-lg leading-relaxed">{q.prompt}</p>
+        <p className="whitespace-pre-wrap break-normal hyphens-none text-lg leading-relaxed [overflow-wrap:break-word]">{q.prompt}</p>
         <RadioGroup
           className="mt-6 gap-3"
           value={selection}
@@ -465,13 +486,13 @@ function QuestionSolver({
               key={i}
               htmlFor={`answer-${q.id}-${i}`}
               className={cn(
-                "flex min-h-12 cursor-pointer items-center gap-3 rounded-md border border-border p-3 text-sm transition-colors hover:border-primary/50 hover:bg-muted/40 focus-within:ring-2 focus-within:ring-primary",
+                "flex min-h-14 cursor-pointer items-center gap-3 rounded-md border border-border p-3 text-base leading-relaxed transition-colors hover:border-primary/50 hover:bg-muted/40 focus-within:ring-2 focus-within:ring-primary",
                 selection === String(i) && "border-primary bg-primary/10",
                 result !== null && answerKey?.correct_index === i && "border-success text-success",
               )}
             >
               <RadioGroupItem id={`answer-${q.id}-${i}`} value={String(i)} />
-              <span className="break-words">
+              <span className="break-normal hyphens-none [overflow-wrap:break-word]">
                 {q.question_type === "multipla_escolha" ? `${String.fromCharCode(65 + i)}. ` : ""}
                 {option}
               </span>
@@ -479,7 +500,7 @@ function QuestionSolver({
           ))}
         </RadioGroup>
         {result === null ? (
-          <div className="mt-6 flex flex-wrap items-end justify-between gap-3">
+          <div className="mt-6 flex flex-col items-stretch gap-3 sm:flex-row sm:items-end sm:justify-between">
             <StudySelect
               label="Confiança (opcional)"
               value={confidence}
@@ -491,7 +512,7 @@ function QuestionSolver({
                 { value: "3", label: "Alta" },
               ]}
             />
-            <Button onClick={answer} disabled={selection === "" || busy}>
+            <Button className="h-12 w-full text-base font-semibold sm:w-auto" onClick={answer} disabled={selection === "" || busy}>
               <Check />
               {busy ? "Registrando…" : "Confirmar resposta"}
             </Button>
@@ -506,7 +527,7 @@ function QuestionSolver({
             <p className="font-medium">
               Gabarito: {answerKey ? q.options[answerKey.correct_index] : "—"}
             </p>
-            <p className="whitespace-pre-wrap break-words text-sm leading-relaxed text-muted-foreground">
+            <p className="whitespace-pre-wrap break-normal hyphens-none text-sm leading-relaxed text-muted-foreground [overflow-wrap:break-word]">
               {answerKey?.explanation ?? "Explicação indisponível."}
             </p>
             <div className="flex flex-wrap gap-2">
@@ -518,7 +539,7 @@ function QuestionSolver({
             </div>
           </div>
         )}
-        <p className="mt-6 break-words border-t border-border pt-3 text-xs text-muted-foreground">
+        <p className="mt-6 break-normal hyphens-none border-t border-border pt-3 text-sm leading-relaxed text-muted-foreground [overflow-wrap:break-word]">
           Fonte: {q.source} ·{" "}
           {q.rights === "propria"
             ? "Questão própria"
@@ -528,9 +549,9 @@ function QuestionSolver({
         </p>
       </div>
       <div>
-        <h3 className="text-sm font-semibold">Histórico desta questão</h3>
+        <h3 className="text-base font-semibold">Histórico desta questão</h3>
         {!attempts.length ? (
-          <p className="mt-2 text-xs text-muted-foreground">Ainda sem respostas registradas.</p>
+          <p className="mt-2 text-sm text-muted-foreground">Ainda sem respostas registradas.</p>
         ) : (
           <div className="mt-2 divide-y divide-border">
             {attempts.map((a) => (
