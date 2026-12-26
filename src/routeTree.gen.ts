@@ -23,6 +23,7 @@ import { Route as AuthenticatedDashboardRouteImport } from './routes/_authentica
 import { Route as AuthenticatedEditalRouteImport } from './routes/_authenticated/edital'
 import { Route as AuthenticatedEditorialRouteImport } from './routes/_authenticated/editorial'
 import { Route as AuthenticatedErrosRouteImport } from './routes/_authenticated/erros'
+import { Route as AuthenticatedEstudarRouteImport } from './routes/_authenticated/estudar'
 import { Route as AuthenticatedFlashcardsRouteImport } from './routes/_authenticated/flashcards'
 import { Route as AuthenticatedIncidenciaRouteImport } from './routes/_authenticated/incidencia'
 import { Route as AuthenticatedMentorRouteImport } from './routes/_authenticated/mentor'
@@ -104,6 +105,11 @@ const AuthenticatedErrosRoute = AuthenticatedErrosRouteImport.update({
   path: '/erros',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
+const AuthenticatedEstudarRoute = AuthenticatedEstudarRouteImport.update({
+  id: '/estudar',
+  path: '/estudar',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
 const AuthenticatedFlashcardsRoute = AuthenticatedFlashcardsRouteImport.update({
   id: '/flashcards',
   path: '/flashcards',
@@ -174,6 +180,7 @@ export interface FileRoutesByFullPath {
   '/edital': typeof AuthenticatedEditalRoute
   '/editorial': typeof AuthenticatedEditorialRoute
   '/erros': typeof AuthenticatedErrosRoute
+  '/estudar': typeof AuthenticatedEstudarRoute
   '/flashcards': typeof AuthenticatedFlashcardsRoute
   '/incidencia': typeof AuthenticatedIncidenciaRoute
   '/mentor': typeof AuthenticatedMentorRoute
@@ -200,6 +207,7 @@ export interface FileRoutesByTo {
   '/edital': typeof AuthenticatedEditalRoute
   '/editorial': typeof AuthenticatedEditorialRoute
   '/erros': typeof AuthenticatedErrosRoute
+  '/estudar': typeof AuthenticatedEstudarRoute
   '/flashcards': typeof AuthenticatedFlashcardsRoute
   '/incidencia': typeof AuthenticatedIncidenciaRoute
   '/mentor': typeof AuthenticatedMentorRoute
@@ -228,6 +236,7 @@ export interface FileRoutesById {
   '/_authenticated/edital': typeof AuthenticatedEditalRoute
   '/_authenticated/editorial': typeof AuthenticatedEditorialRoute
   '/_authenticated/erros': typeof AuthenticatedErrosRoute
+  '/_authenticated/estudar': typeof AuthenticatedEstudarRoute
   '/_authenticated/flashcards': typeof AuthenticatedFlashcardsRoute
   '/_authenticated/incidencia': typeof AuthenticatedIncidenciaRoute
   '/_authenticated/mentor': typeof AuthenticatedMentorRoute
@@ -256,6 +265,7 @@ export interface FileRouteTypes {
     | '/edital'
     | '/editorial'
     | '/erros'
+    | '/estudar'
     | '/flashcards'
     | '/incidencia'
     | '/mentor'
@@ -282,6 +292,7 @@ export interface FileRouteTypes {
     | '/edital'
     | '/editorial'
     | '/erros'
+    | '/estudar'
     | '/flashcards'
     | '/incidencia'
     | '/mentor'
@@ -309,6 +320,7 @@ export interface FileRouteTypes {
     | '/_authenticated/edital'
     | '/_authenticated/editorial'
     | '/_authenticated/erros'
+    | '/_authenticated/estudar'
     | '/_authenticated/flashcards'
     | '/_authenticated/incidencia'
     | '/_authenticated/mentor'
@@ -432,6 +444,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedErrosRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
+    '/_authenticated/estudar': {
+      id: '/_authenticated/estudar'
+      path: '/estudar'
+      fullPath: '/estudar'
+      preLoaderRoute: typeof AuthenticatedEstudarRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
     '/_authenticated/flashcards': {
       id: '/_authenticated/flashcards'
       path: '/flashcards'
@@ -520,6 +539,7 @@ interface AuthenticatedRouteRouteChildren {
   AuthenticatedEditalRoute: typeof AuthenticatedEditalRoute
   AuthenticatedEditorialRoute: typeof AuthenticatedEditorialRoute
   AuthenticatedErrosRoute: typeof AuthenticatedErrosRoute
+  AuthenticatedEstudarRoute: typeof AuthenticatedEstudarRoute
   AuthenticatedFlashcardsRoute: typeof AuthenticatedFlashcardsRoute
   AuthenticatedIncidenciaRoute: typeof AuthenticatedIncidenciaRoute
   AuthenticatedMentorRoute: typeof AuthenticatedMentorRoute
@@ -541,6 +561,7 @@ const AuthenticatedRouteRouteChildren: AuthenticatedRouteRouteChildren = {
   AuthenticatedEditalRoute: AuthenticatedEditalRoute,
   AuthenticatedEditorialRoute: AuthenticatedEditorialRoute,
   AuthenticatedErrosRoute: AuthenticatedErrosRoute,
+  AuthenticatedEstudarRoute: AuthenticatedEstudarRoute,
   AuthenticatedFlashcardsRoute: AuthenticatedFlashcardsRoute,
   AuthenticatedIncidenciaRoute: AuthenticatedIncidenciaRoute,
   AuthenticatedMentorRoute: AuthenticatedMentorRoute,

@@ -196,8 +196,10 @@ function OnboardingPage() {
       if (error) throw error;
 
       await queryClient.invalidateQueries({ queryKey: queryKeys.profile });
-      toast.success("Seu plano foi salvo!");
-      navigate({ to: "/dashboard" });
+      // No primeiro plano não há aviso: ele cobriria os botões da sessão no celular.
+      if (profile?.onboarding_completed) toast.success("Seu plano foi salvo!");
+      // Primeiro plano: direto para a sessão curta. Ajustes voltam ao Início.
+      navigate({ to: profile?.onboarding_completed ? "/dashboard" : "/estudar" });
     } catch (err) {
       toast.error(err instanceof Error ? err.message : "Erro ao salvar estratégia.");
     } finally {
