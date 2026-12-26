@@ -1,0 +1,1322 @@
+[
+  {
+    "prompt": "Os sinais de trânsito classificam-se em verticais, horizontais, dispositivos de sinalização auxiliar, luminosos, sonoros e gestos do agente de trânsito e do condutor.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. O art. 87 do CTB lista exatamente essas seis classes de sinais de trânsito. Os gestos do agente de trânsito e do condutor integram a classificação.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Sinalização de trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 87.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 87"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 87",
+      "quote": "Os sinais de trânsito classificam-se em: I - verticais; II - horizontais; III - dispositivos de sinalização auxiliar; IV - luminosos; V - sonoros; VI - gestos do agente de trânsito e do condutor"
+    }
+  },
+  {
+    "prompt": "Veículos novos classificados na categoria particular, com capacidade para até sete passageiros, estão isentos da inspeção veicular durante cinco anos a partir do primeiro licenciamento, desde que mantenham as características originais de fábrica e não se envolvam em sinistro com danos de média ou grande monta.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 104, § 6º, do CTB fixa a isenção em 3 (três) anos a partir do primeiro licenciamento, e não em cinco anos. As demais condições do enunciado correspondem à lei.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Segurança dos veículos",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 104.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 104"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 104",
+      "quote": "Estarão isentos da inspeção de que trata o caput deste artigo, durante 3 (três) anos a partir do primeiro licenciamento, os veículos novos classificados na categoria particular, com capacidade para até 7 (sete) passageiros, desde que mantenham suas características originais de fábrica e não se envolvam em sinistro de trânsito com danos de média ou grande monta"
+    }
+  },
+  {
+    "prompt": "No âmbito da educação para o trânsito, cabe ao Ministério da Saúde, mediante proposta do Contran, estabelecer campanha nacional para esclarecer condutas a serem seguidas nos primeiros socorros em caso de sinistros de trânsito.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. O art. 77 do CTB atribui essa campanha nacional ao Ministério da Saúde, mediante proposta do Contran. O objeto da campanha é esclarecer as condutas de primeiros socorros em sinistros de trânsito, exatamente como afirma o enunciado.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Educação para o trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 77.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 77"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 77",
+      "quote": "No âmbito da educação para o trânsito, caberá ao Ministério da Saúde, mediante proposta do Contran, estabelecer campanha nacional para esclarecer condutas a serem seguidas nos primeiros socorros em caso de sinistros de trânsito"
+    }
+  },
+  {
+    "prompt": "Veículos de propriedade da União, dos Estados e do Distrito Federal, devidamente registrados e licenciados, podem usar placas particulares em qualquer serviço oficial.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 116 do CTB só permite placas particulares quando os veículos forem estritamente usados em serviço reservado de caráter policial. O uso em qualquer serviço oficial não é admitido.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Identificação do veículo",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 116.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 116"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 116",
+      "quote": "Os veículos de propriedade da União, dos Estados e do Distrito Federal, devidamente registrados e licenciados, ou aqueles sob posse dos órgãos de segurança pública, somente quando estritamente usados em serviço reservado de caráter policial, poderão usar placas particulares, obedecidos os critérios e os limites estabelecidos pela legislação que regula o uso de veículo oficial"
+    }
+  },
+  {
+    "prompt": "Cabe ao órgão executivo rodoviário estadual fixar os requisitos mínimos e a forma de proteção das cargas, de acordo com a sua natureza, para evitar o derramamento sobre a via.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O parágrafo único do art. 102 do CTB atribui ao CONTRAN fixar os requisitos mínimos e a forma de proteção das cargas, conforme sua natureza. O enunciado troca o órgão competente.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Veículos de carga",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 102.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 102"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 102",
+      "quote": "O CONTRAN fixará os requisitos mínimos e a forma de proteção das cargas de que trata este artigo, de acordo com a sua natureza"
+    }
+  },
+  {
+    "prompt": "O registro e o licenciamento dos veículos de propulsão humana e dos veículos de tração animal obedecem à regulamentação estabelecida em legislação municipal do domicílio ou residência de seus proprietários.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. É a regra vigente do art. 129 do CTB para veículos de propulsão humana e de tração animal. A regulamentação é da legislação municipal do domicílio ou residência dos proprietários.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Registro de veículos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 129.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 129"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 129",
+      "quote": "O registro e o licenciamento dos veículos de propulsão humana e dos veículos de tração animal obedecerão à regulamentação estabelecida em legislação municipal do domicílio ou residência de seus proprietários"
+    }
+  },
+  {
+    "prompt": "A afixação de publicidade ou de quaisquer legendas ou símbolos ao longo das vias condiciona-se à prévia aprovação do órgão ou entidade com circunscrição sobre a via.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. O art. 83 do CTB condiciona essa afixação à prévia aprovação do órgão ou entidade com circunscrição sobre a via. Sem essa aprovação, a publicidade ao longo da via não pode ser afixada.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Sinalização de trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 83.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 83"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 83",
+      "quote": "A afixação de publicidade ou de quaisquer legendas ou símbolos ao longo das vias condiciona-se à prévia aprovação do órgão ou entidade com circunscrição sobre a via"
+    }
+  },
+  {
+    "prompt": "Registrado o veículo, o Certificado de Registro de Veículo será expedido somente em meio físico, vedada a expedição em meio digital.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 121 do CTB prevê a expedição do CRV em meio físico e/ou digital, à escolha do proprietário. O enunciado veda indevidamente o meio digital.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Registro de veículos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 121.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 121"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 121",
+      "quote": "Registrado o veículo, expedir-se-á o Certificado de Registro de Veículo (CRV), em meio físico e/ou digital, à escolha do proprietário, de acordo com os modelos e com as especificações estabelecidos pelo Contran, com as características e as condições de invulnerabilidade à falsificação e à adulteração"
+    }
+  },
+  {
+    "prompt": "Qualquer obstáculo à livre circulação e à segurança de veículos e pedestres, tanto na via quanto na calçada, caso não possa ser retirado, deve ser devida e imediatamente sinalizado.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. É a regra do art. 94 do CTB para obstáculos na via ou na calçada que não possam ser retirados. Nessa hipótese, a sinalização devida e imediata é obrigatória.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Engenharia de tráfego",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 94.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 94"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 94",
+      "quote": "Qualquer obstáculo à livre circulação e à segurança de veículos e pedestres, tanto na via quanto na calçada, caso não possa ser retirado, deve ser devida e imediatamente sinalizado"
+    }
+  },
+  {
+    "prompt": "A autorização precária para transporte de passageiros em veículo de carga ou misto, onde não houver linha regular de ônibus, não pode exceder doze meses.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. O parágrafo único do art. 108 do CTB limita essa autorização a doze meses. Findo o prazo, a autoridade pública responsável deve implantar o serviço regular de transporte coletivo de passageiros.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Segurança dos veículos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 108.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 108"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 108",
+      "quote": "A autorização citada no caput não poderá exceder a doze meses, prazo a partir do qual a autoridade pública responsável deverá implantar o serviço regular de transporte coletivo de passageiros, em conformidade com a legislação pertinente e com os dispositivos deste Código"
+    }
+  },
+  {
+    "prompt": "É permitido o uso de cortinas ou persianas fechadas em veículo em movimento, ainda que ele não possua espelhos retrovisores em ambos os lados.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 111, II, do CTB veda cortinas, persianas fechadas ou similares em veículos em movimento, salvo nos que possuam espelhos retrovisores em ambos os lados. Sem os dois retrovisores, o uso é vedado.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Segurança dos veículos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 111.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 111"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 111",
+      "quote": "o uso de cortinas, persianas fechadas ou similares nos veículos em movimento, salvo nos que possuam espelhos retrovisores em ambos os lados"
+    }
+  },
+  {
+    "prompt": "As informações sobre chassi, monobloco, agregados e características originais de veículo nacional devem ser prestadas ao RENAVAM pelo fabricante ou montadora, antes da comercialização.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. O art. 125, I, do CTB atribui ao fabricante ou montadora prestar essas informações ao RENAVAM antes da comercialização do veículo nacional. O enunciado reproduz essa regra.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Registro de veículos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 125.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 125"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 125",
+      "quote": "pelo fabricante ou montadora, antes da comercialização, no caso de veículo nacional"
+    }
+  },
+  {
+    "prompt": "O Contran pode autorizar, em caráter experimental e por período prefixado, a utilização de sinalização e equipamentos não previstos no CTB.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. Na redação vigente do art. 80, § 2º, do CTB, quem pode autorizar experimentalmente sinalização e equipamentos não previstos no Código é o órgão máximo executivo de trânsito da União. O enunciado troca o órgão competente.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Sinalização de trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 80.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 80"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 80",
+      "quote": "O órgão máximo executivo de trânsito da União poderá autorizar, em caráter experimental e por período prefixado, a utilização de sinalização e equipamentos não previstos neste Código"
+    }
+  },
+  {
+    "prompt": "O porte do Certificado de Licenciamento Anual é sempre obrigatório, sem dispensa, ainda que, no momento da fiscalização, seja possível acessar o sistema informatizado para verificar se o veículo está licenciado.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O parágrafo único do art. 133 do CTB dispensa o porte quando, no momento da fiscalização, for possível acessar o sistema informatizado para verificar o licenciamento. O enunciado nega essa dispensa.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Licenciamento",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 133.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 133"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 133",
+      "quote": "O porte será dispensado quando, no momento da fiscalização, for possível ter acesso ao devido sistema informatizado para verificar se o veículo está licenciado"
+    }
+  },
+  {
+    "prompt": "Quando se tratar de blindagem de veículo, não será exigido qualquer outro documento ou autorização para o registro ou o licenciamento.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. É o que dispõe o parágrafo único do art. 106 do CTB para a blindagem de veículo. Nessa hipótese, não se exige outro documento ou autorização para registro ou licenciamento.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Segurança dos veículos",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 106.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 106"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 106",
+      "quote": "Quando se tratar de blindagem de veículo, não será exigido qualquer outro documento ou autorização para o registro ou o licenciamento"
+    }
+  },
+  {
+    "prompt": "A circulação de veículo em trânsito entre o Brasil e países com os quais exista acordo ou tratado internacional rege-se exclusivamente pelo CTB, afastadas as convenções e acordos internacionais ratificados.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 118 do CTB determina que essa circulação se rege pelas disposições do Código e pelas convenções e acordos internacionais ratificados. O enunciado exclui indevidamente as normas internacionais.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Veículos em circulação internacional",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 118.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 118"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 118",
+      "quote": "A circulação de veículo no território nacional, independentemente de sua origem, em trânsito entre o Brasil e os países com os quais exista acordo ou tratado internacional, reger-se-á pelas disposições deste Código, pelas convenções e acordos internacionais ratificados"
+    }
+  },
+  {
+    "prompt": "O CONTRAN estabelecerá as normas e regulamentos a serem adotados em todo o território nacional quando da implementação das soluções adotadas pela Engenharia de Tráfego.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. O art. 91 do CTB atribui ao CONTRAN estabelecer essas normas e regulamentos para todo o território nacional. Também lhe cabe fixar padrões para todos os órgãos e entidades do Sistema Nacional de Trânsito.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Engenharia de tráfego",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 91.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 91"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 91",
+      "quote": "O CONTRAN estabelecerá as normas e regulamentos a serem adotados em todo o território nacional quando da implementação das soluções adotadas pela Engenharia de Tráfego, assim como padrões a serem praticados por todos os órgãos e entidades do Sistema Nacional de Trânsito"
+    }
+  },
+  {
+    "prompt": "A existência de débitos fiscais ou de multas de trânsito e ambientais vinculadas ao veículo impede a baixa do seu registro.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 126, § 2º, do CTB dispõe expressamente que esses débitos não impedem a baixa do registro. O enunciado inverte a regra legal.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Registro de veículos",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 126.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 126"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 126",
+      "quote": "A existência de débitos fiscais ou de multas de trânsito e ambientais vinculadas ao veículo não impede a baixa do registro"
+    }
+  },
+  {
+    "prompt": "Os locais destinados pelo órgão ou entidade de trânsito com circunscrição sobre a via à travessia de pedestres devem ser sinalizados com faixas pintadas ou demarcadas no leito da via.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. É o que determina o art. 85 do CTB para os locais de travessia de pedestres. A sinalização deve ser feita com faixas pintadas ou demarcadas no leito da via.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Sinalização de trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 85.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 85"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 85",
+      "quote": "Os locais destinados pelo órgão ou entidade de trânsito com circunscrição sobre a via à travessia de pedestres deverão ser sinalizados com faixas pintadas ou demarcadas no leito da via"
+    }
+  },
+  {
+    "prompt": "Importadores, montadoras, encarroçadoras e fabricantes de veículos e autopeças são responsáveis civil e criminalmente por danos causados aos usuários, a terceiros e ao meio ambiente, decorrentes de falhas de projetos e da qualidade dos materiais e equipamentos utilizados na fabricação.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. O art. 113 do CTB impõe responsabilidade civil e criminal a importadores, montadoras, encarroçadoras e fabricantes de veículos e autopeças. Ela alcança danos a usuários, terceiros e meio ambiente decorrentes dessas falhas.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Segurança dos veículos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 113.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 113"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 113",
+      "quote": "Os importadores, as montadoras, as encarroçadoras e fabricantes de veículos e autopeças são responsáveis civil e criminalmente por danos causados aos usuários, a terceiros, e ao meio ambiente, decorrentes de falhas oriundas de projetos e da qualidade dos materiais e equipamentos utilizados na sua fabricação"
+    }
+  },
+  {
+    "prompt": "Os órgãos e entidades executivos de trânsito podem firmar convênio com os órgãos de educação da União, dos Estados, do Distrito Federal e dos Municípios, objetivando o cumprimento das obrigações de educação para o trânsito estabelecidas no CTB.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. O art. 79 do CTB autoriza expressamente esses convênios com órgãos de educação de todos os entes federativos. A finalidade é cumprir as obrigações do capítulo da educação para o trânsito.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Educação para o trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 79.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 79"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 79",
+      "quote": "Os órgãos e entidades executivos de trânsito poderão firmar convênio com os órgãos de educação da União, dos Estados, do Distrito Federal e dos Municípios, objetivando o cumprimento das obrigações estabelecidas neste capítulo"
+    }
+  },
+  {
+    "prompt": "Para a expedição do Certificado de Registro de Veículo, o órgão executivo de trânsito consultará o cadastro do RENAVAM.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. O art. 122 do CTB determina essa consulta ao cadastro do RENAVAM para a expedição do CRV. O órgão também exige os documentos listados no dispositivo.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Registro de veículos",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 122.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 122"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 122",
+      "quote": "Para a expedição do Certificado de Registro de Veículo o órgão executivo de trânsito consultará o cadastro do RENAVAM e exigirá do proprietário os seguintes documentos"
+    }
+  },
+  {
+    "prompt": "Via pavimentada pode ser entregue após sua construção, ou reaberta ao trânsito após obras, ainda sem sinalização vertical e horizontal, desde que a reabertura seja urgente.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 88 do CTB veda a entrega ou reabertura de via pavimentada enquanto ela não estiver devidamente sinalizada, vertical e horizontalmente. Não há exceção por urgência.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Sinalização de trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 88.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 88"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 88",
+      "quote": "Nenhuma via pavimentada poderá ser entregue após sua construção, ou reaberta ao trânsito após a realização de obras ou de manutenção, enquanto não estiver devidamente sinalizada, vertical e horizontalmente, de forma a garantir as condições adequadas de segurança na circulação"
+    }
+  },
+  {
+    "prompt": "O primeiro licenciamento do veículo será feito trinta dias após o seu registro.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 131, § 1º, do CTB determina que o primeiro licenciamento seja feito simultaneamente ao registro. Não há prazo de trinta dias.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Licenciamento",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 131.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 131"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 131",
+      "quote": "O primeiro licenciamento será feito simultaneamente ao registro"
+    }
+  },
+  {
+    "prompt": "O veículo só pode transitar pela via quando atendidos os requisitos e condições de segurança estabelecidos no CTB e em normas do CONTRAN.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. O art. 103 do CTB condiciona a circulação do veículo ao atendimento dos requisitos e condições de segurança do Código e das normas do CONTRAN. Sem isso, o veículo não pode transitar pela via.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Segurança dos veículos",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 103.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 103"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 103",
+      "quote": "O veículo só poderá transitar pela via quando atendidos os requisitos e condições de segurança estabelecidos neste Código e em normas do CONTRAN"
+    }
+  },
+  {
+    "prompt": "Veículos de transporte de carga e coletivos de passageiros devem conter, em local facilmente visível, inscrição indicativa de sua tara, do peso bruto total, do peso bruto total combinado ou capacidade máxima de tração e de sua lotação.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. É a exigência do art. 117 do CTB, que ainda veda o uso em desacordo com a classificação do veículo. A inscrição deve ficar em local facilmente visível.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Identificação do veículo",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 117.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 117"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 117",
+      "quote": "Os veículos de transporte de carga e os coletivos de passageiros deverão conter, em local facilmente visível, a inscrição indicativa de sua tara, do peso bruto total (PBT), do peso bruto total combinado (PBTC) ou capacidade máxima de tração (CMT) e de sua lotação, vedado o uso em desacordo com sua classificação"
+    }
+  },
+  {
+    "prompt": "É permitido afixar publicidade sobre a sinalização de trânsito, desde que ela não cubra a mensagem da sinalização.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 82 do CTB proíbe afixar sobre a sinalização e seus suportes, ou junto a ambos, qualquer publicidade, inscrições, legendas e símbolos estranhos à mensagem. Não há exceção para publicidade que não cubra a mensagem.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Sinalização de trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 82.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 82"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 82",
+      "quote": "É proibido afixar sobre a sinalização de trânsito e respectivos suportes, ou junto a ambos, qualquer tipo de publicidade, inscrições, legendas e símbolos que não se relacionem com a mensagem da sinalização"
+    }
+  },
+  {
+    "prompt": "Pode ser expedido novo Certificado de Registro de Veículo ainda que haja débitos fiscais e de multas de trânsito e ambientais vinculados ao veículo, se a responsabilidade pelas infrações for de terceiro.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 128 do CTB veda a expedição de novo CRV enquanto houver esses débitos vinculados ao veículo. A vedação vale independentemente da responsabilidade pelas infrações cometidas.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Registro de veículos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 128.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 128"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 128",
+      "quote": "Não será expedido novo Certificado de Registro de Veículo enquanto houver débitos fiscais e de multas de trânsito e ambientais, vinculadas ao veículo, independentemente da responsabilidade pelas infrações cometidas"
+    }
+  },
+  {
+    "prompt": "O transporte de carga em veículos destinados ao transporte de passageiros é livre, desde que não exceda a lotação do veículo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 109 do CTB só permite esse transporte de acordo com as normas estabelecidas pelo CONTRAN. Não há liberdade condicionada apenas à lotação.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Segurança dos veículos",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 109.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 109"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 109",
+      "quote": "O transporte de carga em veículos destinados ao transporte de passageiros só pode ser realizado de acordo com as normas estabelecidas pelo CONTRAN"
+    }
+  },
+  {
+    "prompt": "Projeto de edificação que possa transformar-se em polo atrativo de trânsito pode ser aprovado sem prévia anuência do órgão ou entidade com circunscrição sobre a via, desde que preveja área para estacionamento.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 93 do CTB veda a aprovação sem prévia anuência do órgão ou entidade com circunscrição sobre a via e sem área para estacionamento e indicação das vias de acesso adequadas. Prever estacionamento não dispensa a anuência.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Engenharia de tráfego",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 93.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 93"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 93",
+      "quote": "Nenhum projeto de edificação que possa transformar-se em pólo atrativo de trânsito poderá ser aprovado sem prévia anuência do órgão ou entidade com circunscrição sobre a via e sem que do projeto conste área para estacionamento e indicação das vias de acesso adequadas"
+    }
+  },
+  {
+    "prompt": "Veículo licenciado no exterior não pode sair do território nacional sem prévio pagamento ou depósito, judicial ou administrativo, dos valores das infrações de trânsito cometidas e do ressarcimento de danos ao patrimônio público ou de particulares, independentemente da fase do processo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. É a regra do art. 119, § 1º, do CTB para veículos licenciados no exterior. A exigência vale independentemente da fase do processo administrativo ou judicial.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Veículos em circulação internacional",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 119.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 119"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 119",
+      "quote": "Os veículos licenciados no exterior não poderão sair do território nacional sem o prévio pagamento ou o depósito, judicial ou administrativo, dos valores correspondentes às infrações de trânsito cometidas e ao ressarcimento de danos que tiverem causado ao patrimônio público ou de particulares, independentemente da fase do processo administrativo ou judicial envolvendo a questão"
+    }
+  },
+  {
+    "prompt": "O órgão ou entidade de trânsito com circunscrição sobre a via pode retirar elemento que prejudique a visibilidade da sinalização viária, com ônus para o próprio órgão.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 84 do CTB permite a retirada ou a determinação de retirada imediata, mas com ônus para quem colocou o elemento prejudicial. O enunciado erra ao atribuir o ônus ao órgão de trânsito.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Sinalização de trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 84.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 84"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 84",
+      "quote": "O órgão ou entidade de trânsito com circunscrição sobre a via poderá retirar ou determinar a imediata retirada de qualquer elemento que prejudique a visibilidade da sinalização viária e a segurança do trânsito, com ônus para quem o tenha colocado"
+    }
+  },
+  {
+    "prompt": "O órgão executivo de trânsito competente só efetuará a baixa do registro do veículo após prévia consulta ao cadastro do RENAVAM.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. O art. 127 do CTB condiciona a baixa do registro à prévia consulta ao cadastro do RENAVAM. Efetuada a baixa, ela deve ser comunicada de imediato ao RENAVAM.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Registro de veículos",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 127.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 127"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 127",
+      "quote": "O órgão executivo de trânsito competente só efetuará a baixa do registro após prévia consulta ao cadastro do RENAVAM"
+    }
+  },
+  {
+    "prompt": "O veículo que tiver alterada qualquer de suas características para competição ou finalidade análoga só pode circular nas vias públicas com licença especial da autoridade de trânsito, em itinerário e horário fixados.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. É a exigência do art. 110 do CTB para veículos alterados para competição ou finalidade análoga. A circulação em vias públicas depende de licença especial, com itinerário e horário fixados.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Segurança dos veículos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 110.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 110"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 110",
+      "quote": "O veículo que tiver alterada qualquer de suas características para competição ou finalidade análoga só poderá circular nas vias públicas com licença especial da autoridade de trânsito, em itinerário e horário fixados"
+    }
+  },
+  {
+    "prompt": "Será repassado mensalmente ao Coordenador do Sistema Nacional de Trânsito montante equivalente a até dez por cento do total dos valores arrecadados destinados à Seguridade Social dos prêmios do SPVAT, para aplicação nos programas de prevenção de sinistros e na divulgação do SPVAT.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O parágrafo único do art. 78 do CTB fixa o repasse em até 5% (cinco por cento), e não em até dez por cento. O destino indicado está correto, mas o percentual decisivo foi alterado.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Educação para o trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 78.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 78"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 78",
+      "quote": "Será repassado, mensalmente, ao Coordenador do Sistema Nacional de Trânsito, para aplicação nos programas de que trata o caput deste artigo e na divulgação do SPVAT, o montante equivalente a até 5% (cinco por cento) do total dos valores arrecadados destinados à Seguridade Social dos prêmios do Seguro Obrigatório para Proteção de Vítimas de Acidentes de Trânsito (SPVAT)"
+    }
+  },
+  {
+    "prompt": "Para a expedição do novo Certificado de Registro de Veículo, é dispensado o comprovante de quitação de débitos relativos a tributos, encargos e multas de trânsito vinculados ao veículo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 124, VIII, do CTB exige esse comprovante de quitação, independentemente da responsabilidade pelas infrações cometidas. O enunciado dispensa indevidamente o documento.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Registro de veículos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 124.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 124"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 124",
+      "quote": "comprovante de quitação de débitos relativos a tributos, encargos e multas de trânsito vinculados ao veículo, independentemente da responsabilidade pelas infrações cometidas"
+    }
+  },
+  {
+    "prompt": "Os locais destinados a postos de gasolina, oficinas, estacionamentos ou garagens de uso coletivo devem ter entradas e saídas devidamente identificadas, na forma regulamentada pelo órgão executivo municipal de trânsito.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 86 do CTB exige a identificação das entradas e saídas desses locais, mas na forma regulamentada pelo CONTRAN. O enunciado troca o órgão regulamentador.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Sinalização de trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 86.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 86"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 86",
+      "quote": "Os locais destinados a postos de gasolina, oficinas, estacionamentos ou garagens de uso coletivo deverão ter suas entradas e saídas devidamente identificadas, na forma regulamentada pelo CONTRAN"
+    }
+  },
+  {
+    "prompt": "Os veículos novos não estão sujeitos ao licenciamento e terão sua circulação regulada pelo CONTRAN durante o trajeto entre a fábrica e o Município de destino.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. É a regra do art. 132 do CTB para veículos novos no trajeto entre a fábrica e o Município de destino. Nesse trajeto, eles não estão sujeitos ao licenciamento.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Licenciamento",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 132.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 132"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 132",
+      "quote": "Os veículos novos não estão sujeitos ao licenciamento e terão sua circulação regulada pelo CONTRAN durante o trajeto entre a fábrica e o Município de destino"
+    }
+  },
+  {
+    "prompt": "Nas vias públicas e nos imóveis, é proibido colocar luzes, publicidade, inscrições, vegetação e mobiliário que possam gerar confusão, interferir na visibilidade da sinalização e comprometer a segurança do trânsito.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. É a proibição literal do art. 81 do CTB, aplicável tanto às vias públicas quanto aos imóveis. O critério é o potencial de confusão, de interferência na visibilidade da sinalização ou de comprometimento da segurança.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Sinalização de trânsito",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 81.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 81"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 81",
+      "quote": "Nas vias públicas e nos imóveis é proibido colocar luzes, publicidade, inscrições, vegetação e mobiliário que possam gerar confusão, interferir na visibilidade da sinalização e comprometer a segurança do trânsito"
+    }
+  },
+  {
+    "prompt": "Os veículos de aluguel destinados ao transporte individual ou coletivo de passageiros devem satisfazer apenas às exigências do CTB, dispensadas as condições técnicas e os requisitos de segurança, higiene e conforto do poder competente.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 107 do CTB exige, além das exigências do Código, as condições técnicas e os requisitos de segurança, higiene e conforto estabelecidos pelo poder competente. O enunciado indevidamente dispensa essas exigências.",
+    "subject": "Legislação de Trânsito",
+    "topic": "Segurança dos veículos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial: Lei 9.503/1997 (CTB), art. 107.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l9503.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial do Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CTB",
+      "art. 107"
+    ],
+    "law_ref": {
+      "law": "ctb",
+      "article": "art. 107",
+      "quote": "Os veículos de aluguel, destinados ao transporte individual ou coletivo de passageiros, deverão satisfazer, além das exigências previstas neste Código, às condições técnicas e aos requisitos de segurança, higiene e conforto estabelecidos pelo poder competente para autorizar, permitir ou conceder a exploração dessa atividade"
+    }
+  }
+]

@@ -1,0 +1,1122 @@
+[
+  {
+    "prompt": "Na frase “O candidato estava muito tranquilo durante a entrevista”, a palavra “muito” é advérbio de intensidade que modifica o adjetivo “tranquilo”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o advérbio modifica verbo, adjetivo ou outro advérbio, indicando uma circunstância. Análise passo a passo: “tranquilo” é adjetivo que qualifica o candidato; “muito” não qualifica um substantivo, mas intensifica essa qualidade, logo é advérbio de intensidade e permanece invariável.",
+    "subject": "Língua Portuguesa",
+    "topic": "Classes gramaticais — advérbio",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Classes gramaticais — advérbio"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “A supervisora chamou o agente e o orientou sobre o procedimento”, o segundo “o”, em “o orientou”, é artigo definido que acompanha o substantivo “orientou”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: artigo definido acompanha substantivo, como o primeiro “o”, que acompanha “agente”. Análise: “orientou” é verbo, e o “o” colocado antes dele é pronome pessoal oblíquo átono, com função de objeto direto, pois retoma “o agente” (orientou quem? o agente).",
+    "subject": "Língua Portuguesa",
+    "topic": "Classes gramaticais — pronome oblíquo",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Classes gramaticais — pronome oblíquo"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Um cardume atravessou o rio ao amanhecer”, “cardume” é substantivo coletivo que designa um conjunto de peixes.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: substantivo coletivo é aquele que, mesmo no singular, designa um conjunto de seres da mesma espécie. Análise: “cardume” nomeia o conjunto de peixes como uma unidade, por isso o verbo “atravessou” concorda com ele no singular.",
+    "subject": "Língua Portuguesa",
+    "topic": "Classes gramaticais — substantivo coletivo",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Classes gramaticais — substantivo coletivo"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Apesar da chuva, a equipe manteve o treinamento”, a expressão “apesar de” introduz ideia de causa, equivalente a “porque choveu”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: “apesar de” é locução prepositiva de valor concessivo, pois apresenta um obstáculo que não impediu a ação. Análise: a chuva poderia ter cancelado o treinamento, mas ele foi mantido; causa seria expressa por “porque choveu” ou “devido à chuva”, que explicariam o motivo, e não um fato contrário vencido.",
+    "subject": "Língua Portuguesa",
+    "topic": "Classes gramaticais — locução prepositiva",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Classes gramaticais — locução prepositiva"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “O terceiro colocado recebeu uma medalha”, “terceiro” é numeral cardinal, pois indica a quantidade de colocados premiados.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: numeral cardinal indica quantidade (um, dois, três), ao passo que o ordinal indica posição em uma sequência. Análise: “terceiro” não conta quantos foram premiados, mas marca o lugar ocupado pelo colocado na classificação, logo é numeral ordinal.",
+    "subject": "Língua Portuguesa",
+    "topic": "Classes gramaticais — numeral",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Classes gramaticais — numeral"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Quando cheguei à estação, o trem já tinha partido”, a forma “tinha partido” indica uma ação passada anterior a outra também passada.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: “tinha partido” é o pretérito mais-que-perfeito composto, formado por “tinha” mais o particípio, e marca anterioridade em relação a outro fato passado. Análise: há dois fatos no passado, a partida do trem e a minha chegada; a partida ocorreu antes, por isso recebe o mais-que-perfeito.",
+    "subject": "Língua Portuguesa",
+    "topic": "Verbos — tempos verbais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Verbos — tempos verbais"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “É necessário que todos entreguem os documentos hoje”, o verbo “entreguem” está no presente do indicativo, pois expressa um fato certo e já realizado.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: “entreguem” está no presente do subjuntivo, modo usado para fatos desejados, possíveis ou dependentes de outra ideia. Análise: a expressão “é necessário que” exige o subjuntivo na oração seguinte, porque a entrega ainda não se realizou; no presente do indicativo, a forma seria “entregam”.",
+    "subject": "Língua Portuguesa",
+    "topic": "Verbos — modos verbais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Verbos — modos verbais"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Eu ajudaria você, se tivesse tempo”, a forma “ajudaria” expressa uma ação hipotética, condicionada à existência de tempo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o futuro do pretérito do indicativo, combinado com o imperfeito do subjuntivo, expressa fato hipotético dependente de uma condição. Análise: “se tivesse tempo” apresenta a condição irreal no momento da fala, e “ajudaria” apresenta a consequência que só ocorreria se a condição se cumprisse.",
+    "subject": "Língua Portuguesa",
+    "topic": "Verbos — tempos e modos",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Verbos — tempos e modos"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Está correta, segundo a norma-padrão escrita, a forma imperativa negativa dirigida a “você” em “Não faz isso durante a prova”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o imperativo negativo é formado a partir do presente do subjuntivo, e não do indicativo. Análise: para “você”, a forma adequada é “não faça isso”; “não faças” seria a forma dirigida a “tu”, e “faz” corresponde ao presente do indicativo ou ao imperativo afirmativo de “tu”.",
+    "subject": "Língua Portuguesa",
+    "topic": "Verbos — imperativo",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Verbos — imperativo"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “O ciclista se machucou na queda”, a voz verbal é reflexiva, pois o sujeito pratica e sofre a ação expressa pelo verbo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: na voz reflexiva, o sujeito é ao mesmo tempo agente e paciente da ação, e o pronome “se” indica que a ação recai sobre o próprio sujeito. Análise: quem se machucou foi o ciclista, e foi ele mesmo quem sofreu o machucado, sem a participação de outro agente.",
+    "subject": "Língua Portuguesa",
+    "topic": "Vozes verbais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Vozes verbais"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Ela entrou na sala sorrindo”, a forma “sorrindo” é gerúndio e indica uma ação que ocorre simultaneamente à ação de entrar.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o gerúndio, terminado em “-ndo”, apresenta a ação como um processo em curso. Análise: ela não entrou primeiro e sorriu depois; o sorriso acompanhava o ato de entrar, o que caracteriza a simultaneidade típica do gerúndio nessa construção.",
+    "subject": "Língua Portuguesa",
+    "topic": "Formas nominais — gerúndio",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Formas nominais — gerúndio"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “O relatório foi aceitado pela comissão”, o particípio “aceitado” está corretamente empregado com o verbo “ser”, sendo incorreta a forma “aceito” nessa construção.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: “aceitar” é verbo abundante, com dois particípios: o regular “aceitado” e o irregular “aceito”. Análise: com os auxiliares “ter” e “haver”, usa-se o regular (tinha aceitado); com “ser” e “estar”, usa-se o irregular, de modo que o correto é “o relatório foi aceito pela comissão”.",
+    "subject": "Língua Portuguesa",
+    "topic": "Formas nominais — particípio",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Formas nominais — particípio"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Trouxe os formulários para os candidatos preencherem”, a forma “preencherem” é infinitivo pessoal flexionado, com sujeito próprio “os candidatos”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o infinitivo pessoal flexiona-se em pessoa e número quando tem sujeito próprio, diferente do sujeito da oração principal. Análise: quem trouxe os formulários fui eu, mas quem vai preenchê-los são os candidatos, terceira pessoa do plural, o que justifica a terminação “-em” em “preencherem”.",
+    "subject": "Língua Portuguesa",
+    "topic": "Formas nominais — infinitivo pessoal",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Formas nominais — infinitivo pessoal"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Feche a janela, pois está ventando muito”, a oração introduzida por “pois” é coordenada sindética conclusiva.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: nessa posição, após o verbo da oração anterior, “pois” introduz oração coordenada sindética explicativa, que justifica a ordem dada. Análise: o vento forte é a razão do pedido de fechar a janela; ideia de conclusão seria expressa por “logo” ou “portanto”, que apresentam um resultado, e não uma justificativa.",
+    "subject": "Língua Portuguesa",
+    "topic": "Orações coordenadas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Orações coordenadas"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Ora ele estuda pela manhã, ora estuda à noite”, as orações coordenadas expressam alternância de ações.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a correlação “ora... ora” é marca típica das orações coordenadas sindéticas alternativas, que apresentam fatos que se alternam. Análise: estudar pela manhã e estudar à noite não ocorrem ao mesmo tempo nem se opõem; são possibilidades que se revezam na rotina dele.",
+    "subject": "Língua Portuguesa",
+    "topic": "Orações coordenadas",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Orações coordenadas"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Chegou, cumprimentou os colegas, sentou-se”, as orações são coordenadas sindéticas porque estão ligadas por vírgulas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: oração coordenada sindética é a que se liga à anterior por meio de uma conjunção coordenativa, e não por vírgula. Análise: como as três orações estão apenas justapostas, separadas por vírgulas e sem conjunção, elas são coordenadas assindéticas.",
+    "subject": "Língua Portuguesa",
+    "topic": "Orações coordenadas",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Orações coordenadas"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “O professor pediu que os alunos revisassem o texto”, a oração “que os alunos revisassem o texto” funciona como objeto direto do verbo “pediu”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: oração subordinada substantiva objetiva direta exerce, em relação ao verbo da oração principal, a função de objeto direto. Análise: perguntando “o professor pediu o quê?”, a resposta é toda a oração introduzida pela conjunção integrante “que”, que poderia ser substituída por “isso”.",
+    "subject": "Língua Portuguesa",
+    "topic": "Orações subordinadas substantivas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Orações subordinadas substantivas"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “É importante que você descanse antes da prova”, a oração “que você descanse antes da prova” funciona como objeto direto da forma verbal “é”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o verbo “ser”, nessa construção, é verbo de ligação e não admite objeto direto. Análise: perguntando “o que é importante?”, a resposta é a oração “que você descanse antes da prova”, que funciona, portanto, como sujeito da oração principal, sendo classificada como subordinada substantiva subjetiva.",
+    "subject": "Língua Portuguesa",
+    "topic": "Orações subordinadas substantivas",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Orações subordinadas substantivas"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Quando o sino tocou, os candidatos entraram na sala”, a oração iniciada por “quando” indica o momento em que ocorreu a ação principal.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a conjunção “quando” introduz oração subordinada adverbial temporal, que situa no tempo o fato da oração principal. Análise: a entrada dos candidatos ocorreu no momento em que o sino tocou, de modo que a primeira oração funciona como um adjunto adverbial de tempo de “entraram”.",
+    "subject": "Língua Portuguesa",
+    "topic": "Orações subordinadas adverbiais",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Orações subordinadas adverbiais"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Ele saiu mais cedo para que chegasse a tempo ao compromisso”, a oração “para que chegasse a tempo ao compromisso” expressa a causa da saída antecipada.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a locução conjuntiva “para que”, seguida de verbo no subjuntivo, introduz oração subordinada adverbial final, que indica objetivo ou finalidade. Análise: chegar a tempo era a meta pretendida com a saída antecipada, e não um fato anterior que a tenha causado; causa seria expressa, por exemplo, por “porque o trânsito estava lento”.",
+    "subject": "Língua Portuguesa",
+    "topic": "Orações subordinadas adverbiais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Orações subordinadas adverbiais"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Se o tempo melhorar, faremos a trilha no sábado”, a oração iniciada por “se” apresenta a condição para a realização da ação principal.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a conjunção “se” introduz oração subordinada adverbial condicional, que apresenta a hipótese da qual depende o fato principal. Análise: a trilha só será feita caso o tempo melhore; sem essa condição, a ação principal não se realiza.",
+    "subject": "Língua Portuguesa",
+    "topic": "Orações subordinadas adverbiais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Orações subordinadas adverbiais"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Tenho certeza de que a equipe concluirá o trabalho”, a oração “de que a equipe concluirá o trabalho” completa o sentido do substantivo “certeza”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a oração subordinada substantiva completiva nominal completa o sentido de um nome, geralmente um substantivo abstrato, por meio de preposição. Análise: o objeto direto de “tenho” é “certeza”, e a oração iniciada por “de que” completa esse substantivo, indicando o conteúdo da certeza.",
+    "subject": "Língua Portuguesa",
+    "topic": "Orações subordinadas substantivas",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Orações subordinadas substantivas"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Terminada a reunião, todos deixaram o auditório”, a expressão “Terminada a reunião” é uma oração reduzida de gerúndio com valor de finalidade.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: “terminada” é forma de particípio, e não de gerúndio, de modo que a expressão é oração reduzida de particípio. Análise: ela equivale a “depois que a reunião terminou”, apresentando valor temporal, e não finalidade, que indicaria um objetivo a ser alcançado.",
+    "subject": "Língua Portuguesa",
+    "topic": "Orações reduzidas",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Orações reduzidas"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Ao abrir a porta, ela percebeu o bilhete sobre a mesa”, a expressão “Ao abrir a porta” é uma oração reduzida de infinitivo com valor temporal.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: oração reduzida é aquela sem conjunção e com o verbo em forma nominal, como o infinitivo “abrir”. Análise: a construção “ao” mais infinitivo equivale a “quando abriu a porta”, situando no tempo o momento em que ela percebeu o bilhete.",
+    "subject": "Língua Portuguesa",
+    "topic": "Orações reduzidas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Orações reduzidas"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Comentaram o resultado durante o intervalo”, o sujeito é oculto e corresponde ao pronome “nós”, recuperável pela desinência do verbo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o verbo “comentaram” está na terceira pessoa do plural sem referente identificável no contexto, o que caracteriza sujeito indeterminado. Análise: não se sabe quem comentou o resultado; sujeito oculto é aquele que, embora não expresso, pode ser identificado pela desinência verbal ou pelo contexto, como em “chegamos cedo”, em que o sujeito é “nós”.",
+    "subject": "Língua Portuguesa",
+    "topic": "Funções sintáticas — sujeito",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Funções sintáticas — sujeito"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Choveu intensamente durante a madrugada”, o sujeito é “a madrugada”, pois é esse termo que pratica a ação de chover.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: verbos que indicam fenômenos da natureza, como “chover”, são impessoais e formam orações sem sujeito. Análise: “durante a madrugada” apenas indica o tempo em que a chuva ocorreu, exercendo função de adjunto adverbial, e não de sujeito.",
+    "subject": "Língua Portuguesa",
+    "topic": "Funções sintáticas — oração sem sujeito",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Funções sintáticas — oração sem sujeito"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Os candidatos estavam confiantes antes da prova”, o predicado é nominal, formado pelo verbo de ligação “estavam” e pelo predicativo do sujeito “confiantes”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: no predicado nominal, o núcleo da informação é um nome que atribui uma qualidade ou estado ao sujeito, ligado a ele por um verbo de ligação. Análise: “estavam” não expressa ação, apenas liga o sujeito “os candidatos” à característica “confiantes”, que é o predicativo do sujeito.",
+    "subject": "Língua Portuguesa",
+    "topic": "Funções sintáticas — predicado",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Funções sintáticas — predicado"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “O atleta chegou exausto ao final da corrida”, o predicado é apenas nominal, pois “exausto” é a única informação relevante sobre o sujeito.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o predicado é verbo-nominal, pois apresenta dois núcleos: um verbo que expressa ação e um predicativo que caracteriza o sujeito. Análise: “chegou” informa a ação realizada pelo atleta, e “exausto” informa o estado em que ele se encontrava ao chegar, de modo que nenhuma das duas informações pode ser descartada.",
+    "subject": "Língua Portuguesa",
+    "topic": "Funções sintáticas — predicado",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Funções sintáticas — predicado"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “O amor à leitura transformou sua rotina”, o termo “à leitura” é complemento nominal do substantivo “amor”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o complemento nominal completa o sentido de um nome, geralmente um substantivo abstrato, por meio de preposição, indicando o alvo ou o paciente da ideia expressa. Análise: “amor” é substantivo abstrato que pede um complemento que indique o objeto desse sentimento, função exercida por “à leitura”.",
+    "subject": "Língua Portuguesa",
+    "topic": "Funções sintáticas — complemento nominal",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Funções sintáticas — complemento nominal"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Meu caderno novo ficou sobre a mesa”, os termos “meu” e “novo” exercem a função de complemento nominal do substantivo “caderno”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: “meu” e “novo” são adjuntos adnominais, pois determinam e caracterizam o substantivo “caderno” diretamente, sem preposição. Análise: o complemento nominal, ao contrário, completa o sentido de nomes abstratos, adjetivos ou advérbios por meio de preposição, como em “amor à leitura”.",
+    "subject": "Língua Portuguesa",
+    "topic": "Funções sintáticas — adjunto adnominal",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Funções sintáticas — adjunto adnominal"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “O rio São Francisco atravessa vários estados brasileiros”, o termo “São Francisco” é aposto especificativo que individualiza o substantivo “rio”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o aposto especificativo, geralmente um nome próprio ligado a um substantivo comum sem vírgulas, individualiza esse substantivo. Análise: entre todos os rios, “São Francisco” especifica de qual rio se fala, diferentemente do aposto explicativo, que vem isolado por vírgulas e acrescenta uma explicação.",
+    "subject": "Língua Portuguesa",
+    "topic": "Funções sintáticas — aposto",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Funções sintáticas — aposto"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Colegas, prestem atenção às orientações”, o termo “colegas” é o sujeito da oração, pois é a ele que a ordem se dirige.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: “colegas” é vocativo, termo usado para chamar ou interpelar o interlocutor, isolado por vírgula e fora da estrutura sujeito-predicado. Análise: o sujeito da forma verbal “prestem” é desinencial, correspondente a “vocês”, e o vocativo não concorda com o verbo nem exerce função sintática dentro da oração.",
+    "subject": "Língua Portuguesa",
+    "topic": "Funções sintáticas — vocativo",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Funções sintáticas — vocativo"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Considero este método eficaz para revisar o conteúdo”, o adjetivo “eficaz” é predicativo do objeto “este método”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: o predicativo do objeto atribui uma qualidade ao objeto direto por meio de um verbo transitivo direto predicativo, como “considerar”, “julgar” e “achar”. Análise: o objeto direto é “este método”, e “eficaz” expressa a qualidade que eu atribuo a esse método, e não uma característica minha.",
+    "subject": "Língua Portuguesa",
+    "topic": "Funções sintáticas — predicativo do objeto",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Funções sintáticas — predicativo do objeto"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “A bibliotecária entregou o livro ao aluno”, o verbo “entregou” é transitivo direto apenas, pois “ao aluno” é adjunto adverbial de lugar.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: “entregar” é verbo transitivo direto e indireto, também chamado bitransitivo, pois pede dois complementos. Análise: “o livro” é o objeto direto, aquilo que foi entregue, e “ao aluno” é o objeto indireto, o destinatário da entrega, e não um lugar onde a ação ocorreu.",
+    "subject": "Língua Portuguesa",
+    "topic": "Transitividade verbal",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Transitividade verbal"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Ana entregou o relatório a Carlos e, em seguida, ela retornou à sala de reuniões”, o pronome “ela” retoma “Ana”, garantindo a coesão referencial do texto.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: a coesão referencial ocorre quando um elemento do texto retoma outro já mencionado, evitando repetições desnecessárias. Análise: “ela”, pronome feminino singular, retoma “Ana”, único antecedente feminino da frase, e permite identificar quem retornou à sala de reuniões.",
+    "subject": "Língua Portuguesa",
+    "topic": "Coesão e referência pronominal",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Coesão e referência pronominal"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “João avisou a Pedro que ele havia sido aprovado”, o pronome “ele” refere-se inequivocamente a Pedro, sem possibilidade de ambiguidade.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: o pronome “ele” pode retomar tanto “João” quanto “Pedro”, pois ambos são masculinos e singulares, o que gera ambiguidade. Análise: para eliminar a dupla interpretação, seria preciso repetir o nome pretendido ou reestruturar a frase, por exemplo: “João avisou a Pedro: você foi aprovado”.",
+    "subject": "Língua Portuguesa",
+    "topic": "Coesão e ambiguidade",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Coesão e ambiguidade"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "As frases “Ele bateu a cabeça na porta” e “Ela ficou na cabeça da fila” ilustram a polissemia da palavra “cabeça”, empregada com sentidos diferentes conforme o contexto.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: polissemia é a propriedade de uma mesma palavra apresentar vários sentidos relacionados entre si. Análise: em “bateu a cabeça”, o sentido é o da parte do corpo; em “cabeça da fila”, o sentido se estende, por semelhança de posição, à parte inicial da fila.",
+    "subject": "Língua Portuguesa",
+    "topic": "Semântica — polissemia",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Semântica — polissemia"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “Ele tem um coração de pedra e nunca se comove com o sofrimento alheio”, a expressão “coração de pedra” está empregada em sentido denotativo, literal.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: a expressão está empregada em sentido conotativo, figurado, pois ninguém tem literalmente um coração feito de pedra. Análise: trata-se de uma metáfora que caracteriza a pessoa como insensível e incapaz de se comover, sentido confirmado pela segunda parte da frase.",
+    "subject": "Língua Portuguesa",
+    "topic": "Semântica — sentido figurado",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Semântica — sentido figurado"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "Na frase “O diretor autorizou a saída dos alunos”, a substituição do verbo “autorizou” por “permitiu” mantém o sentido essencial da frase.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: sinônimos são palavras de sentidos iguais ou muito próximos, que podem se substituir em determinados contextos sem alterar o sentido essencial. Análise: nesse contexto, “autorizar” e “permitir” expressam a mesma ideia de conceder permissão, embora a sinonímia perfeita, válida em todos os contextos, seja rara na língua.",
+    "subject": "Língua Portuguesa",
+    "topic": "Semântica — sinonímia",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Semântica — sinonímia"
+    ],
+    "law_ref": null
+  },
+  {
+    "prompt": "A frase “Se você estudar com constância, será aprovado” pode ser reescrita, sem alteração de sentido, como “Se você não estudar com constância, não será aprovado”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: negar a condição e a consequência não produz uma frase equivalente, pois o estudo constante é apresentado como caminho suficiente, e não como única possibilidade de aprovação. Análise: pela frase original, quem não estudar com constância ainda poderia ser aprovado por outros meios; a reescritura elimina essa possibilidade e, portanto, altera o sentido.",
+    "subject": "Língua Portuguesa",
+    "topic": "Reescritura e sentido",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA; regra de gramática normativa conferida e resolução registrada na explicação.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; método de verificação de disciplina não-jurídica: regra gramatical normativa + resolução registrada na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Reescritura e sentido"
+    ],
+    "law_ref": null
+  }
+]
