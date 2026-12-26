@@ -1,0 +1,1082 @@
+[
+  {
+    "prompt": "Text: “The city replaced thirty diesel buses with electric ones last year. Since then, noise on the main avenue has fallen, although ticket prices have remained the same.”\n\nAccording to the text, ticket prices increased after the electric buses arrived.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: O texto diz que o ruído caiu, mas que os preços das passagens permaneceram os mesmos. Logo, afirmar que eles aumentaram contradiz o trecho citado. O trecho decisivo é “ticket prices have remained the same”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “A small factory collects used plastic bottles from local schools and turns them into school desks. Last year, it produced two thousand desks from recycled material.”\n\nAccording to the text, the factory produced two thousand desks from recycled material last year.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: A afirmação reproduz exatamente o dado do texto sobre a produção do ano passado. O trecho citado confirma o número e a origem reciclada do material. O trecho decisivo é “it produced two thousand desks from recycled material”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “Many employees at the company now work from home two days a week. Because fewer people use the office at the same time, the firm moved to a smaller building.”\n\nThe text suggests that remote work allowed the company to move to a smaller building.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: O texto liga a mudança para um prédio menor ao fato de menos pessoas usarem o escritório ao mesmo tempo. Portanto, a inferência está correta. O trecho decisivo é “the firm moved to a smaller building”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “After months without rain, the reservoir that supplies the town fell to forty percent of its capacity. The mayor asked residents to save water at home.”\n\nAccording to the text, the reservoir rose to ninety percent of its capacity.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: O texto afirma que o reservatório caiu para quarenta por cento da capacidade. A afirmação troca o número e o sentido, por isso é falsa. O trecho decisivo é “fell to forty percent of its capacity”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “The health clinic will open on Saturday mornings to vaccinate children whose parents work during the week. No appointment is needed, but parents must bring the child's vaccination card.”\n\nAccording to the text, parents must bring the child's vaccination card to the clinic.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Embora não seja necessário agendar, o texto exige a apresentação da caderneta de vacinação da criança. A afirmação está de acordo com o trecho citado. O trecho decisivo é “parents must bring the child's vaccination card”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “Eight hundred people enrolled in the free online course, but only two hundred finished all the lessons. The organizers plan to send weekly reminders to reduce dropouts.”\n\nAccording to the text, most of the people who enrolled finished all the lessons.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: De oitocentos inscritos, apenas duzentos concluíram todas as aulas, ou seja, uma minoria. Afirmar que a maioria concluiu contradiz o texto. O trecho decisivo é “only two hundred finished all the lessons”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “Before the dry season, firefighters cleared dry branches and grass near the forest road. This strip without vegetation helps stop small fires from spreading to the trees.”\n\nAccording to the text, clearing dry vegetation near the road helps stop small fires from spreading.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: O texto explica que a faixa sem vegetação ajuda a impedir que pequenos incêndios se espalhem para as árvores. A afirmação resume corretamente essa ideia. O trecho decisivo é “helps stop small fires from spreading to the trees”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “The morning train arrived forty minutes late because of a signal failure near the station. Passengers were informed by loudspeaker and received free coffee while they waited.”\n\nAccording to the text, the train was late because of heavy snow on the tracks.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: A causa do atraso indicada no texto é uma falha de sinalização perto da estação, não neve nos trilhos. Por isso, a afirmação é falsa. O trecho decisivo é “because of a signal failure near the station”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “The neighbourhood library now lends tools as well as books. Residents can borrow a drill or a ladder for three days by showing an identity card.”\n\nIn the text, residents can borrow a drill from the library for three days.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: O texto afirma que os moradores podem pegar emprestadas ferramentas como uma furadeira por três dias. A afirmação está correta. O trecho decisivo é “borrow a drill or a ladder for three days”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “The family installed solar panels on the roof of their house. The panels generate more electricity in summer, when the days are longer, than in winter.”\n\nAccording to the text, the solar panels generate more electricity in winter than in summer.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: O texto diz que os painéis geram mais eletricidade no verão, quando os dias são mais longos. A afirmação inverte as estações e, portanto, é falsa. O trecho decisivo é “generate more electricity in summer”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “In the hospital, nurses wash their hands before and after examining each patient. This simple habit greatly reduces the spread of infections between wards.”\n\nThe text presents hand washing as a habit that reduces the spread of infections.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: O texto atribui à lavagem das mãos a redução da propagação de infecções entre as enfermarias. Logo, a afirmação está certa. O trecho decisivo é “greatly reduces the spread of infections”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “Engineers closed the highway bridge for two days to inspect its cables. The painting of the structure, originally planned for this week, was postponed to next month.”\n\nAccording to the text, the bridge was closed this week so that it could be painted.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: A ponte foi fechada para inspeção dos cabos, e a pintura foi adiada para o mês seguinte. Afirmar que o fechamento foi para pintar contradiz o texto. O trecho decisivo é “closed the highway bridge for two days to inspect its cables”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “Farmers planted rows of native trees along the river bank. The roots hold the soil in place and prevent erosion during heavy floods.”\n\nAccording to the text, the roots of the trees help prevent erosion of the river bank.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: O texto afirma que as raízes seguram o solo e evitam a erosão durante enchentes fortes. A afirmação reproduz essa função corretamente. O trecho decisivo é “prevent erosion during heavy floods”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “The new phone model has a larger battery than the previous one. In tests, it lasted two hours longer before needing to be recharged.”\n\nAccording to the text, the new phone's battery lasted less time than the previous model's.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Nos testes, a bateria do novo modelo durou duas horas a mais que a do anterior. Dizer que durou menos inverte o dado do texto. O trecho decisivo é “it lasted two hours longer”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “Students who read for twenty minutes every day improved their vocabulary over the school year. Their teacher noticed that they also wrote longer and clearer compositions.”\n\nAccording to the text, daily reading was associated with an improvement in the students' vocabulary.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: O texto relaciona a leitura diária de vinte minutos à melhora do vocabulário dos alunos. A afirmação está de acordo com o trecho citado. O trecho decisivo é “improved their vocabulary over the school year”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “After installing new filters, the factory reduced its smoke emissions by forty percent in one year. Neighbours say the air in the district is now cleaner.”\n\nAccording to the text, the factory reduced its smoke emissions by ten percent.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: A redução informada no texto é de quarenta por cento em um ano, não de dez por cento. A troca do número torna a afirmação falsa. O trecho decisivo é “reduced its smoke emissions by forty percent”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “Police officers rescued a dog that was trapped on the roof of a flooded house. They used a small boat to reach the animal and returned it to its owner.”\n\nAccording to the text, the officers used a small boat to reach the trapped dog.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: O texto diz que os policiais usaram um pequeno barco para chegar ao cachorro preso no telhado. A afirmação está correta. O trecho decisivo é “They used a small boat to reach the animal”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “The museum offers free entry on Tuesdays for students and retired people. On Sundays, however, all visitors must pay the full price of the ticket.”\n\nAccording to the text, entry to the museum is free for everyone on Sundays.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: A gratuidade vale às terças para estudantes e aposentados; aos domingos, todos pagam o preço integral. A afirmação contradiz o texto. O trecho decisivo é “all visitors must pay the full price”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “During the heat wave, doctors advise people to drink water frequently and avoid exercising at midday. Elderly people and small children need special attention on very hot days.”\n\nAccording to the text, people should avoid exercising at midday during the heat wave.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Entre as recomendações médicas citadas está evitar exercícios ao meio-dia durante a onda de calor. A afirmação está certa. O trecho decisivo é “avoid exercising at midday”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Text: “In the mountain region, drones now carry medicine to villages that are hard to reach by road. The aircraft are small and cannot transport people.”\n\nAccording to the text, the drones are used to transport passengers to the villages.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Os drones transportam medicamentos e, segundo o texto, não podem transportar pessoas. Afirmar que levam passageiros é falso. O trecho decisivo é “cannot transport people”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Inglês",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Inglês"
+    ]
+  },
+  {
+    "prompt": "Texto: “El sábado pasado, doscientos voluntarios limpiaron las orillas del río y recogieron tres toneladas de basura. La alcaldía prometió instalar más contenedores en la zona.”\n\nSegún el texto, los voluntarios recogieron tres toneladas de basura en las orillas del río.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: O texto informa que os voluntários recolheram três toneladas de lixo nas margens do rio. A afirmação reproduz esse dado corretamente. O trecho decisivo é “recogieron tres toneladas de basura”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “El tren nocturno sale de la capital a las diez y media de la noche y llega a la costa a las seis de la mañana. Durante el viaje, los pasajeros pueden dormir en literas.”\n\nSegún el texto, el tren nocturno sale de la capital a las ocho y media de la noche.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: O horário de saída indicado é dez e meia da noite, não oito e meia. A troca do número torna a afirmação falsa. O trecho decisivo é “sale de la capital a las diez y media de la noche”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “En la escuela del barrio, los alumnos cultivan verduras en una huerta detrás del gimnasio. Lo que cosechan se usa en el comedor escolar durante la semana.”\n\nSegún el texto, las verduras de la huerta se utilizan en el comedor de la escuela.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: O texto afirma que o que os alunos colhem na horta é usado no refeitório escolar. Logo, a afirmação está certa. O trecho decisivo é “se usa en el comedor escolar”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “El hospital inauguró una nueva sala de urgencias con el doble de camas que la anterior. Desde entonces, el tiempo de espera de los pacientes se redujo a la mitad.”\n\nSegún el texto, el tiempo de espera de los pacientes aumentó después de la inauguración.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Com a nova sala, o tempo de espera caiu pela metade, e não aumentou. A afirmação inverte o resultado descrito. O trecho decisivo é “el tiempo de espera de los pacientes se redujo a la mitad”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “El parque eólico construido en la colina produce electricidad para cinco mil hogares de la región. Sus turbinas funcionan incluso con vientos moderados.”\n\nSegún el texto, el parque eólico abastece de electricidad a cinco mil hogares.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: O texto diz que o parque eólico produz eletricidade para cinco mil lares da região. A afirmação está de acordo com o trecho. O trecho decisivo é “produce electricidad para cinco mil hogares”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “El curso gratuito de idiomas ofrece clases los martes y los jueves por la tarde. Los alumnos que faltan a tres clases seguidas pierden su plaza.”\n\nSegún el texto, las clases del curso de idiomas son los lunes y los miércoles.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: As aulas acontecem às terças e quintas à tarde, não às segundas e quartas. Por isso, a afirmação é falsa. O trecho decisivo é “clases los martes y los jueves”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “Antes del verano, los bomberos revisan los hidrantes de todos los barrios de la ciudad. Si un hidrante está dañado, lo reparan en menos de una semana.”\n\nSegún el texto, los bomberos reparan un hidrante dañado en menos de una semana.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: O texto afirma que um hidrante danificado é consertado em menos de uma semana. A afirmação reproduz esse prazo corretamente. O trecho decisivo é “lo reparan en menos de una semana”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “Aunque la harina subió de precio este año, la panadería del barrio mantuvo el precio del pan. El dueño explicó que prefiere ganar menos antes que perder clientes.”\n\nSegún el texto, la panadería aumentó el precio del pan este año.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Apesar da alta da farinha, a padaria manteve o preço do pão. Afirmar que ela aumentou o preço contradiz o texto. O trecho decisivo é “mantuvo el precio del pan”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “La biblioteca municipal permite descargar libros digitales sin salir de casa. Cada lector puede tener hasta tres libros prestados al mismo tiempo durante quince días.”\n\nSegún el texto, cada lector puede tener hasta tres libros digitales prestados a la vez.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: O limite informado é de três livros emprestados simultaneamente por leitor. A afirmação está correta. O trecho decisivo é “hasta tres libros prestados al mismo tiempo”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “Las lluvias de abril llenaron el embalse que abastece a la ciudad. Gracias a eso, las autoridades cancelaron las restricciones de agua previstas para el verano.”\n\nSegún el texto, las autoridades mantuvieron las restricciones de agua para el verano.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Como o reservatório encheu, as autoridades cancelaram as restrições previstas. Dizer que as mantiveram é falso. O trecho decisivo é “cancelaron las restricciones de agua”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “Los agricultores de la zona riegan sus cultivos por goteo, gota a gota junto a cada planta. Con este sistema gastan mucha menos agua que con el riego tradicional.”\n\nSegún el texto, el riego por goteo permite gastar menos agua que el riego tradicional.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: O texto compara os sistemas e afirma que o gotejamento gasta muito menos água. A afirmação resume corretamente essa comparação. O trecho decisivo é “gastan mucha menos agua que con el riego tradicional”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “El avión despegó con dos horas de retraso debido a la niebla en el aeropuerto. A pesar de eso, llegó a su destino solo media hora tarde.”\n\nSegún el texto, el avión despegó a la hora prevista, sin ningún retraso.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: A decolagem atrasou duas horas por causa da neblina. Afirmar que não houve atraso contradiz o texto. O trecho decisivo é “despegó con dos horas de retraso”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “Un grupo de ancianos camina cada mañana por el parque durante cuarenta minutos. Dicen que el ejercicio les ayuda a dormir mejor por la noche.”\n\nSegún el texto, los ancianos afirman que caminar les ayuda a dormir mejor.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Os idosos dizem que o exercício matinal os ajuda a dormir melhor à noite. A afirmação está de acordo com o texto. O trecho decisivo é “les ayuda a dormir mejor por la noche”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “La fábrica de muebles contrató a quince jóvenes del barrio este mes. Todos recibirán formación gratuita durante los primeros tres meses de trabajo.”\n\nSegún el texto, la fábrica contrató a cincuenta jóvenes este mes.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: O número de jovens contratados é quinze, não cinquenta. A troca do número torna a afirmação falsa. O trecho decisivo é “contrató a quince jóvenes”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “Un nuevo puente peatonal une los dos barrios separados por la avenida. Ahora los vecinos cruzan sin esperar el semáforo y tardan la mitad de tiempo.”\n\nSegún el texto, el puente peatonal une dos barrios separados por la avenida.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: O texto apresenta a passarela como ligação entre os dois bairros separados pela avenida. A afirmação está certa. O trecho decisivo é “une los dos barrios separados por la avenida”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “El museo de historia cierra los lunes para mantenimiento. Los demás días abre a las nueve de la mañana y cierra a las seis de la tarde.”\n\nSegún el texto, el museo de historia abre todos los días de la semana.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: O museu fecha às segundas-feiras para manutenção, logo não abre todos os dias. A afirmação é falsa. O trecho decisivo é “cierra los lunes”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “Agentes de tráfico entregaron chalecos reflectantes a los repartidores que trabajan de noche. Con el chaleco, los conductores pueden verlos desde más lejos.”\n\nSegún el texto, los chalecos reflectantes ayudan a que los conductores vean a los repartidores desde más lejos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: O texto explica que, com o colete refletivo, os condutores enxergam os entregadores de mais longe. A afirmação está correta. O trecho decisivo é “pueden verlos desde más lejos”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “La temperatura en la ciudad subió hasta los treinta y cinco grados este fin de semana. Las fuentes de las plazas se llenaron de niños que buscaban refrescarse.”\n\nSegún el texto, la temperatura bajó a cinco grados este fin de semana.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: A temperatura subiu até trinta e cinco graus, e não caiu para cinco. A afirmação troca o número e o sentido. O trecho decisivo é “subió hasta los treinta y cinco grados”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “La universidad ofrece becas completas a estudiantes de zonas rurales. Además de la matrícula, la beca cubre el alojamiento y la comida durante el curso.”\n\nSegún el texto, la beca cubre también el alojamiento y la comida de los estudiantes.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo: Além da matrícula, a bolsa cobre moradia e alimentação durante o curso. A afirmação reproduz corretamente essa informação. O trecho decisivo é “la beca cubre el alojamiento y la comida”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  },
+  {
+    "prompt": "Texto: “Después de la limpieza del río, volvieron los peces que habían desaparecido años atrás. Los pescadores de la zona celebran la recuperación del agua.”\n\nSegún el texto, los peces desaparecieron del río después de la limpieza.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado: Após a limpeza, os peixes voltaram ao rio, e não desapareceram. A afirmação inverte o fato descrito. O trecho decisivo é “volvieron los peces”.",
+    "subject": "Língua Estrangeira",
+    "topic": "Espanhol",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA (inteligência artificial); sem reprodução de prova ou material de terceiros.",
+    "source_url": null,
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA. Texto original escrito para a plataforma; afirmação conferida literalmente contra o texto-base, com trecho decisivo citado na explanation. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "Espanhol"
+    ]
+  }
+]

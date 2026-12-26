@@ -1,0 +1,1322 @@
+[
+  {
+    "prompt": "Será admitida ação privada nos crimes de ação pública, se esta não for intentada no prazo legal, cabendo ao Ministério Público aditar a queixa, repudiá-la e oferecer denúncia substitutiva.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. O art. 29 do CPP admite a ação privada subsidiária quando a ação pública não é intentada no prazo legal. Nessa hipótese, o Ministério Público pode aditar a queixa, repudiá-la e oferecer denúncia substitutiva, além de intervir no processo.",
+    "subject": "Direito Processual Penal",
+    "topic": "Ação penal privada subsidiária",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 29.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 29"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 29",
+      "quote": "Será admitida ação privada nos crimes de ação pública, se esta não for intentada no prazo legal, cabendo ao Ministério Público aditar a queixa, repudiá-la e oferecer denúncia substitutiva"
+    }
+  },
+  {
+    "prompt": "No caso de morte do ofendido ou quando declarado ausente por decisão judicial, o direito de oferecer queixa ou prosseguir na ação passará somente ao cônjuge e ao ascendente.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 31 do CPP prevê a passagem desse direito ao cônjuge, ascendente, descendente ou irmão. O enunciado erra ao restringir os legitimados ao cônjuge e ao ascendente, excluindo descendente e irmão.",
+    "subject": "Direito Processual Penal",
+    "topic": "Ação penal privada",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 31.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 31"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 31",
+      "quote": "No caso de morte do ofendido ou quando declarado ausente por decisão judicial, o direito de oferecer queixa ou prosseguir na ação passará ao cônjuge, ascendente, descendente ou irmão."
+    }
+  },
+  {
+    "prompt": "Será prova suficiente de pobreza, para fins de nomeação de advogado nos crimes de ação privada, o atestado da autoridade policial em cuja circunscrição residir o ofendido.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. O art. 32, § 2º, do CPP considera prova suficiente de pobreza o atestado da autoridade policial da circunscrição de residência do ofendido. Comprovada a pobreza, o juiz nomeará advogado para promover a ação penal.",
+    "subject": "Direito Processual Penal",
+    "topic": "Ação penal privada",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 32, § 2º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 32, § 2º"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 32, § 2º",
+      "quote": "Será prova suficiente de pobreza o atestado da autoridade policial em cuja circunscrição residir o ofendido."
+    }
+  },
+  {
+    "prompt": "Salvo disposição em contrário, o ofendido, ou seu representante legal, decairá no direito de queixa ou de representação se não o exercer dentro do prazo de três meses, contado do dia em que vier a saber quem é o autor do crime.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 38, caput, do CPP fixa o prazo decadencial em seis meses, e não em três. O termo inicial é o dia em que o ofendido ou seu representante souber quem é o autor do crime.",
+    "subject": "Direito Processual Penal",
+    "topic": "Decadência",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 38, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 38, caput"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 38, caput",
+      "quote": "decairá no direito de queixa ou de representação, se não o exercer dentro do prazo de seis meses, contado do dia em que vier a saber quem é o autor do crime"
+    }
+  },
+  {
+    "prompt": "Nos crimes praticados no âmbito de violência doméstica e familiar contra a mulher, a ofendida decairá do direito de queixa ou de representação se não o exercer no prazo de 12 (doze) meses, contado do dia em que vier a saber quem é o autor do crime.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. O art. 38, § 2º, do CPP, na redação vigente, estabelece prazo de 12 meses para esses crimes. O prazo conta-se do dia em que a ofendida souber quem é o autor, ou do esgotamento do prazo da denúncia no caso do art. 29.",
+    "subject": "Direito Processual Penal",
+    "topic": "Decadência",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 38, § 2º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 38, § 2º"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 38, § 2º",
+      "quote": "Nos crimes praticados no âmbito de violência doméstica e familiar contra a mulher, a ofendida decairá do direito de queixa ou de representação se não o exercer no prazo de 12 (doze) meses, contado do dia em que vier a saber quem é o autor do crime"
+    }
+  },
+  {
+    "prompt": "O Ministério Público poderá desistir da ação penal quando entender inconveniente o seu prosseguimento.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 42 do CPP é expresso ao vedar a desistência da ação penal pelo Ministério Público. Trata-se de manifestação da indisponibilidade da ação penal pública.",
+    "subject": "Direito Processual Penal",
+    "topic": "Ação penal pública",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 42.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 42"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 42",
+      "quote": "O Ministério Público não poderá desistir da ação penal."
+    }
+  },
+  {
+    "prompt": "A denúncia ou queixa conterá a exposição do fato criminoso, com todas as suas circunstâncias, a qualificação do acusado ou esclarecimentos pelos quais se possa identificá-lo, a classificação do crime e, quando necessário, o rol das testemunhas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. O enunciado reproduz os requisitos do art. 41 do CPP para a denúncia ou queixa. O rol de testemunhas só é exigido quando necessário.",
+    "subject": "Direito Processual Penal",
+    "topic": "Denúncia e queixa",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 41.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 41"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 41",
+      "quote": "A denúncia ou queixa conterá a exposição do fato criminoso, com todas as suas circunstâncias, a qualificação do acusado ou esclarecimentos pelos quais se possa identificá-lo, a classificação do crime e, quando necessário, o rol das testemunhas."
+    }
+  },
+  {
+    "prompt": "O prazo para oferecimento da denúncia, estando o réu preso, será de 15 dias, contado da data em que o órgão do Ministério Público receber os autos do inquérito policial, e de 5 dias, se o réu estiver solto ou afiançado.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 46, caput, do CPP inverte os prazos indicados no enunciado: são 5 dias com o réu preso e 15 dias se ele estiver solto ou afiançado. A contagem começa do recebimento dos autos do inquérito pelo Ministério Público.",
+    "subject": "Direito Processual Penal",
+    "topic": "Denúncia e queixa",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 46, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 46, caput"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 46, caput",
+      "quote": "O prazo para oferecimento da denúncia, estando o réu preso, será de 5 dias, contado da data em que o órgão do Ministério Público receber os autos do inquérito policial, e de 15 dias, se o réu estiver solto ou afiançado."
+    }
+  },
+  {
+    "prompt": "A queixa poderá ser dada por procurador com poderes especiais, devendo constar do instrumento do mandato o nome do querelante e a menção do fato criminoso, salvo quando tais esclarecimentos dependerem de diligências que devem ser previamente requeridas no juízo criminal.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. É o que dispõe o art. 44 do CPP sobre a queixa oferecida por procurador. Exigem-se poderes especiais e, em regra, o nome do querelante e a menção do fato criminoso no mandato.",
+    "subject": "Direito Processual Penal",
+    "topic": "Ação penal privada",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 44.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 44"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 44",
+      "quote": "A queixa poderá ser dada por procurador com poderes especiais, devendo constar do instrumento do mandato o nome do querelante e a menção do fato criminoso, salvo quando tais esclarecimentos dependerem de diligências que devem ser previamente requeridas no juízo criminal."
+    }
+  },
+  {
+    "prompt": "A renúncia ao exercício do direito de queixa, em relação a um dos autores do crime, não se estenderá aos demais autores.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 49 do CPP dispõe que a renúncia em relação a um dos autores do crime a todos se estenderá. É consequência da indivisibilidade da ação penal privada.",
+    "subject": "Direito Processual Penal",
+    "topic": "Renúncia ao direito de queixa",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 49.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 49"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 49",
+      "quote": "A renúncia ao exercício do direito de queixa, em relação a um dos autores do crime, a todos se estenderá."
+    }
+  },
+  {
+    "prompt": "A queixa contra qualquer dos autores do crime obrigará ao processo de todos, e o Ministério Público velará pela sua indivisibilidade.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. O art. 48 do CPP consagra a indivisibilidade da ação penal privada. Oferecida queixa contra um autor, todos devem ser processados, cabendo ao Ministério Público velar por isso.",
+    "subject": "Direito Processual Penal",
+    "topic": "Ação penal privada",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 48.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 48"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 48",
+      "quote": "A queixa contra qualquer dos autores do crime obrigará ao processo de todos, e o Ministério Público velará pela sua indivisibilidade."
+    }
+  },
+  {
+    "prompt": "A renúncia tácita e o perdão tácito somente poderão ser provados por documento escrito assinado pelo ofendido.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 57 do CPP admite todos os meios de prova para a renúncia tácita e o perdão tácito. O enunciado erra ao restringir a comprovação a documento escrito assinado.",
+    "subject": "Direito Processual Penal",
+    "topic": "Renúncia e perdão",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 57.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 57"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 57",
+      "quote": "A renúncia tácita e o perdão tácito admitirão todos os meios de prova."
+    }
+  },
+  {
+    "prompt": "O perdão concedido a um dos querelados aproveitará a todos, sem que produza, todavia, efeito em relação ao que o recusar.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. É a regra do art. 51 do CPP sobre a extensão do perdão entre querelados. A única ressalva é o querelado que recusar o perdão, em relação ao qual ele não produz efeito.",
+    "subject": "Direito Processual Penal",
+    "topic": "Perdão do ofendido",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 51.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 51"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 51",
+      "quote": "O perdão concedido a um dos querelados aproveitará a todos, sem que produza, todavia, efeito em relação ao que o recusar."
+    }
+  },
+  {
+    "prompt": "No caso de morte do acusado, o juiz declarará extinta a punibilidade independentemente da certidão de óbito, desde que ouvido o Ministério Público.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 62 do CPP exige a vista da certidão de óbito, além da oitiva do Ministério Público, para a declaração de extinção da punibilidade. O enunciado erra ao dispensar a certidão.",
+    "subject": "Direito Processual Penal",
+    "topic": "Extinção da punibilidade",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 62.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 62"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 62",
+      "quote": "No caso de morte do acusado, o juiz somente à vista da certidão de óbito, e depois de ouvido o Ministério Público, declarará extinta a punibilidade."
+    }
+  },
+  {
+    "prompt": "Nos casos em que somente se procede mediante queixa, considerar-se-á perempta a ação penal quando, iniciada esta, o querelante deixar de promover o andamento do processo durante 30 dias seguidos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. É a hipótese de perempção do art. 60, I, do CPP. A inércia do querelante por 30 dias seguidos no andamento do processo extingue a ação penal privada.",
+    "subject": "Direito Processual Penal",
+    "topic": "Perempção",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 60, I.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 60, I"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 60, I",
+      "quote": "quando, iniciada esta, o querelante deixar de promover o andamento do processo durante 30 dias seguidos;"
+    }
+  },
+  {
+    "prompt": "Nos crimes de estelionato praticados mediante depósito, emissão de cheques sem suficiente provisão de fundos ou transferência de valores, a competência será definida pelo local do domicílio do réu.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 70, § 4º, do CPP define a competência pelo local do domicílio da vítima nessas hipóteses de estelionato. Havendo pluralidade de vítimas, a competência firma-se pela prevenção.",
+    "subject": "Direito Processual Penal",
+    "topic": "Competência pelo lugar da infração",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 70, § 4º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 70, § 4º"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 70, § 4º",
+      "quote": "a competência será definida pelo local do domicílio da vítima, e, em caso de pluralidade de vítimas, a competência firmar-se-á pela prevenção."
+    }
+  },
+  {
+    "prompt": "A competência será, de regra, determinada pelo lugar em que se consumar a infração, ou, no caso de tentativa, pelo lugar em que for praticado o último ato de execução.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. O enunciado reproduz a regra geral do art. 70, caput, do CPP. Na tentativa, prevalece o lugar do último ato de execução.",
+    "subject": "Direito Processual Penal",
+    "topic": "Competência pelo lugar da infração",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 70, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 70, caput"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 70, caput",
+      "quote": "A competência será, de regra, determinada pelo lugar em que se consumar a infração, ou, no caso de tentativa, pelo lugar em que for praticado o último ato de execução."
+    }
+  },
+  {
+    "prompt": "Nos casos de exclusiva ação privada, conhecido o lugar da infração, o querelante não poderá preferir o foro de domicílio ou da residência do réu.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 73 do CPP permite ao querelante, nos casos de exclusiva ação privada, preferir o foro do domicílio ou da residência do réu. Isso vale ainda quando conhecido o lugar da infração.",
+    "subject": "Direito Processual Penal",
+    "topic": "Competência pelo domicílio ou residência do réu",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 73.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 73"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 73",
+      "quote": "Nos casos de exclusiva ação privada, o querelante poderá preferir o foro de domicílio ou da residência do réu, ainda quando conhecido o lugar da infração."
+    }
+  },
+  {
+    "prompt": "Se o réu não tiver residência certa ou for ignorado o seu paradeiro, será competente o juiz que primeiro tomar conhecimento do fato.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. É a regra do art. 72, § 2º, do CPP para o réu sem residência certa ou de paradeiro ignorado. A competência é do juiz que primeiro tomar conhecimento do fato.",
+    "subject": "Direito Processual Penal",
+    "topic": "Competência pelo domicílio ou residência do réu",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 72, § 2º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 72, § 2º"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 72, § 2º",
+      "quote": "Se o réu não tiver residência certa ou for ignorado o seu paradeiro, será competente o juiz que primeiro tomar conhecimento do fato."
+    }
+  },
+  {
+    "prompt": "Não haverá conexão quando a prova de uma infração ou de qualquer de suas circunstâncias elementares influir na prova de outra infração.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 76, III, do CPP prevê exatamente essa hipótese como caso de conexão probatória. Se a prova de uma infração influir na de outra, a competência será determinada pela conexão.",
+    "subject": "Direito Processual Penal",
+    "topic": "Competência por conexão ou continência",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 76, III.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 76, III"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 76, III",
+      "quote": "quando a prova de uma infração ou de qualquer de suas circunstâncias elementares influir na prova de outra infração."
+    }
+  },
+  {
+    "prompt": "A distribuição realizada para o efeito da concessão de fiança ou da decretação de prisão preventiva ou de qualquer diligência anterior à denúncia ou queixa prevenirá a da ação penal.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. É o que estabelece o art. 75, parágrafo único, do CPP. A distribuição prévia para fiança, prisão preventiva ou diligência anterior à denúncia ou queixa previne a competência para a ação penal.",
+    "subject": "Direito Processual Penal",
+    "topic": "Competência por distribuição",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 75, parágrafo único.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 75, parágrafo único"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 75, parágrafo único",
+      "quote": "A distribuição realizada para o efeito da concessão de fiança ou da decretação de prisão preventiva ou de qualquer diligência anterior à denúncia ou queixa prevenirá a da ação penal."
+    }
+  },
+  {
+    "prompt": "A conexão e a continência não importarão, em nenhuma hipótese, unidade de processo e julgamento.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 79, caput, do CPP estabelece que a conexão e a continência importarão unidade de processo e julgamento. Há apenas ressalvas expressas, como o concurso entre jurisdição comum e militar.",
+    "subject": "Direito Processual Penal",
+    "topic": "Competência por conexão ou continência",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 79, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 79, caput"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 79, caput",
+      "quote": "A conexão e a continência importarão unidade de processo e julgamento, salvo:"
+    }
+  },
+  {
+    "prompt": "Na determinação da competência por conexão ou continência, no concurso entre a jurisdição comum e a especial, prevalecerá a especial.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. É a regra do art. 78, IV, do CPP. No concurso entre jurisdição comum e especial, prevalece a jurisdição especial.",
+    "subject": "Direito Processual Penal",
+    "topic": "Competência por conexão ou continência",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 78, IV.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 78, IV"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 78, IV",
+      "quote": "no concurso entre a jurisdição comum e a especial, prevalecerá esta."
+    }
+  },
+  {
+    "prompt": "No processo por crimes praticados fora do território brasileiro, será sempre competente o juízo da Capital da República, ainda que o acusado tenha residido no Brasil.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 88 do CPP prevê, em primeiro lugar, a competência do juízo da Capital do Estado onde o acusado houver por último residido. Só se ele nunca tiver residido no Brasil é que será competente o juízo da Capital da República.",
+    "subject": "Direito Processual Penal",
+    "topic": "Competência — disposições especiais",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 88.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 88"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 88",
+      "quote": "No processo por crimes praticados fora do território brasileiro, será competente o juízo da Capital do Estado onde houver por último residido o acusado."
+    }
+  },
+  {
+    "prompt": "Verificar-se-á a competência por prevenção toda vez que, concorrendo dois ou mais juízes igualmente competentes ou com jurisdição cumulativa, um deles tiver antecedido aos outros na prática de algum ato do processo ou de medida a este relativa, ainda que anterior ao oferecimento da denúncia ou da queixa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. O enunciado reproduz a definição de prevenção do art. 83 do CPP. Basta a antecedência na prática de ato do processo ou medida relativa, mesmo antes da denúncia ou queixa.",
+    "subject": "Direito Processual Penal",
+    "topic": "Competência por prevenção",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 83.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 83"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 83",
+      "quote": "Verificar-se-á a competência por prevenção toda vez que, concorrendo dois ou mais juízes igualmente competentes ou com jurisdição cumulativa, um deles tiver antecedido aos outros na prática de algum ato do processo ou de medida a este relativa, ainda que anterior ao oferecimento da denúncia ou da queixa"
+    }
+  },
+  {
+    "prompt": "Do despacho que denegar a suspensão do processo por questão prejudicial caberá recurso.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 93, § 2º, do CPP dispõe que do despacho que denegar a suspensão não caberá recurso. O enunciado afirma o contrário do texto legal.",
+    "subject": "Direito Processual Penal",
+    "topic": "Questões prejudiciais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 93, § 2º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 93, § 2º"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 93, § 2º",
+      "quote": "Do despacho que denegar a suspensão não caberá recurso."
+    }
+  },
+  {
+    "prompt": "Se a decisão sobre a existência da infração depender da solução de controvérsia, que o juiz repute séria e fundada, sobre o estado civil das pessoas, o curso da ação penal ficará suspenso até que no juízo cível seja a controvérsia dirimida por sentença passada em julgado, sem prejuízo da inquirição das testemunhas e de outras provas de natureza urgente.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. É a questão prejudicial obrigatória do art. 92, caput, do CPP, relativa ao estado civil das pessoas. A suspensão não impede a inquirição de testemunhas e outras provas urgentes.",
+    "subject": "Direito Processual Penal",
+    "topic": "Questões prejudiciais",
+    "question_type": "certo_errado",
+    "difficulty": "dificil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 92, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 92, caput"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 92, caput",
+      "quote": "Se a decisão sobre a existência da infração depender da solução de controvérsia, que o juiz repute séria e fundada, sobre o estado civil das pessoas, o curso da ação penal ficará suspenso até que no juízo cível seja a controvérsia dirimida por sentença passada em julgado, sem prejuízo, entretanto, da inquirição das testemunhas e de outras provas de natureza urgente."
+    }
+  },
+  {
+    "prompt": "A arguição de suspeição será posterior a qualquer outra exceção, ainda que fundada em motivo preexistente.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 96 do CPP determina que a arguição de suspeição precederá a qualquer outra. A única exceção é a suspeição fundada em motivo superveniente.",
+    "subject": "Direito Processual Penal",
+    "topic": "Exceções",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 96.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 96"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 96",
+      "quote": "A argüição de suspeição precederá a qualquer outra, salvo quando fundada em motivo superveniente."
+    }
+  },
+  {
+    "prompt": "Caberá o sequestro dos bens imóveis adquiridos pelo indiciado com os proventos da infração, ainda que já tenham sido transferidos a terceiro.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. É a hipótese de sequestro do art. 125 do CPP. A transferência dos bens imóveis a terceiro não impede a medida, desde que adquiridos com os proventos da infração.",
+    "subject": "Direito Processual Penal",
+    "topic": "Medidas assecuratórias",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 125.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 125"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 125",
+      "quote": "Caberá o seqüestro dos bens imóveis, adquiridos pelo indiciado com os proventos da infração, ainda que já tenham sido transferidos a terceiro."
+    }
+  },
+  {
+    "prompt": "A exceção de incompetência do juízo somente poderá ser oposta por escrito, no prazo de defesa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 108, caput, do CPP admite a oposição verbal ou por escrito da exceção de incompetência. O prazo é o de defesa, mas a forma não é exclusivamente escrita.",
+    "subject": "Direito Processual Penal",
+    "topic": "Exceções",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 108, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 108, caput"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 108, caput",
+      "quote": "A exceção de incompetência do juízo poderá ser oposta, verbalmente ou por escrito, no prazo de defesa."
+    }
+  },
+  {
+    "prompt": "Sobre o pedido de restituição de coisas apreendidas não será ouvido o Ministério Público.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 120, § 3º, do CPP determina que sobre o pedido de restituição será sempre ouvido o Ministério Público. O enunciado nega essa oitiva obrigatória.",
+    "subject": "Direito Processual Penal",
+    "topic": "Restituição das coisas apreendidas",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 120, § 3º.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 120, § 3º"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 120, § 3º",
+      "quote": "Sobre o pedido de restituição será sempre ouvido o Ministério Público."
+    }
+  },
+  {
+    "prompt": "Para a decretação do sequestro, será necessária prova plena da proveniência ilícita dos bens, não bastando indícios.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 126 do CPP exige apenas indícios veementes da proveniência ilícita dos bens para a decretação do sequestro. Não se requer prova plena nessa fase.",
+    "subject": "Direito Processual Penal",
+    "topic": "Medidas assecuratórias",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 126.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 126"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 126",
+      "quote": "Para a decretação do seqüestro, bastará a existência de indícios veementes da proveniência ilícita dos bens."
+    }
+  },
+  {
+    "prompt": "O juiz formará sua convicção pela livre apreciação da prova produzida em contraditório judicial, não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. É a regra do art. 155, caput, do CPP, na redação vigente. A decisão não pode se fundamentar exclusivamente em elementos da investigação, salvo provas cautelares, não repetíveis e antecipadas.",
+    "subject": "Direito Processual Penal",
+    "topic": "Prova — disposições gerais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 155, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 155, caput"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 155, caput",
+      "quote": "O juiz formará sua convicção pela livre apreciação da prova produzida em contraditório judicial, não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas."
+    }
+  },
+  {
+    "prompt": "As provas ilícitas, assim entendidas as obtidas em violação a normas constitucionais ou legais, são admissíveis e poderão permanecer no processo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 157, caput, do CPP declara inadmissíveis as provas ilícitas, determinando seu desentranhamento do processo. O enunciado afirma o oposto da regra legal.",
+    "subject": "Direito Processual Penal",
+    "topic": "Prova — disposições gerais",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 157, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 157, caput"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 157, caput",
+      "quote": "São inadmissíveis, devendo ser desentranhadas do processo, as provas ilícitas, assim entendidas as obtidas em violação a normas constitucionais ou legais."
+    }
+  },
+  {
+    "prompt": "O exame de corpo de delito e outras perícias serão realizados por perito oficial, portador de diploma de curso superior.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. É a redação vigente do art. 159, caput, do CPP. A regra é a realização por perito oficial com diploma de curso superior.",
+    "subject": "Direito Processual Penal",
+    "topic": "Exame de corpo de delito e perícias",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 159, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 159, caput"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 159, caput",
+      "quote": "O exame de corpo de delito e outras perícias serão realizados por perito oficial, portador de diploma de curso superior."
+    }
+  },
+  {
+    "prompt": "Quando a infração deixar vestígios, a confissão do acusado poderá suprir a falta do exame de corpo de delito, direto ou indireto.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 158, caput, do CPP torna indispensável o exame de corpo de delito quando a infração deixar vestígios. A confissão do acusado não pode supri-lo.",
+    "subject": "Direito Processual Penal",
+    "topic": "Exame de corpo de delito e perícias",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 158, caput.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 158, caput"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 158, caput",
+      "quote": "Quando a infração deixar vestígios, será indispensável o exame de corpo de delito, direto ou indireto, não podendo supri-lo a confissão do acusado."
+    }
+  },
+  {
+    "prompt": "O silêncio do acusado, que não importará em confissão, não poderá ser interpretado em prejuízo da defesa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. É o que dispõe o art. 186, parágrafo único, do CPP. O exercício do direito ao silêncio não importa confissão nem pode prejudicar a defesa.",
+    "subject": "Direito Processual Penal",
+    "topic": "Interrogatório do acusado",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 186, parágrafo único.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 186, parágrafo único"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 186, parágrafo único",
+      "quote": "O silêncio, que não importará em confissão, não poderá ser interpretado em prejuízo da defesa."
+    }
+  },
+  {
+    "prompt": "O juiz ficará adstrito ao laudo pericial, não podendo rejeitá-lo no todo ou em parte.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 1,
+    "explanation": "Errado. O art. 182 do CPP dispõe que o juiz não ficará adstrito ao laudo, podendo aceitá-lo ou rejeitá-lo, no todo ou em parte. O enunciado inverte a regra do livre convencimento quanto à perícia.",
+    "subject": "Direito Processual Penal",
+    "topic": "Exame de corpo de delito e perícias",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 182.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 182"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 182",
+      "quote": "O juiz não ficará adstrito ao laudo, podendo aceitá-lo ou rejeitá-lo, no todo ou em parte."
+    }
+  },
+  {
+    "prompt": "Havendo mais de um acusado, eles serão interrogados separadamente.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. É a regra do art. 191 do CPP, na redação vigente. Cada acusado é interrogado separadamente dos demais.",
+    "subject": "Direito Processual Penal",
+    "topic": "Interrogatório do acusado",
+    "question_type": "certo_errado",
+    "difficulty": "facil",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 191.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 191"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 191",
+      "quote": "Havendo mais de um acusado, serão interrogados separadamente."
+    }
+  },
+  {
+    "prompt": "A todo tempo o juiz poderá proceder a novo interrogatório, de ofício ou a pedido fundamentado de qualquer das partes.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "correct_index": 0,
+    "explanation": "Certo. É o que prevê o art. 196 do CPP, na redação vigente. O novo interrogatório pode ocorrer a todo tempo, de ofício ou a pedido fundamentado de qualquer das partes.",
+    "subject": "Direito Processual Penal",
+    "topic": "Interrogatório do acusado",
+    "question_type": "certo_errado",
+    "difficulty": "media",
+    "board": "PRF TÁTICO — Inédita (IA verificada)",
+    "exam_year": null,
+    "source": "Questão inédita gerada com IA e verificada contra o texto oficial vigente: Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941), art. 196.",
+    "source_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "origin_type": "ai_generated",
+    "rights": "propria",
+    "rights_evidence": "Enunciado inédito gerado com IA; fundamento em texto de lei (domínio público). Verificação em 2026-12-26: trecho literal conferido no texto oficial vigente do CPP no Planalto. Segunda correção cega independente concordante 40/40 (verificador distinto do produtor, sem acesso ao gabarito). Sem revisão humana individual.",
+    "license_name": null,
+    "edital_code": "PRF-2027-BASE",
+    "edital_item_id": null,
+    "tags": [
+      "ia-verificada",
+      "CPP",
+      "art. 196"
+    ],
+    "law_ref": {
+      "law": "cpp",
+      "article": "art. 196",
+      "quote": "A todo tempo o juiz poderá proceder a novo interrogatório de ofício ou a pedido fundamentado de qualquer das partes."
+    }
+  }
+]
