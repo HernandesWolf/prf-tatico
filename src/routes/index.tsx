@@ -205,11 +205,6 @@ function Index() {
               </>
             ) : (
               <>
-                <Button asChild variant="ghost" size="sm">
-                  <Link to="/auth" search={{ mode: "login", redirect: undefined }}>
-                    Entrar
-                  </Link>
-                </Button>
                 <Button asChild size="sm">
                   <Link to="/auth" search={{ mode: "signup", redirect: undefined }}>
                     Criar conta grátis
@@ -330,14 +325,26 @@ function Index() {
                   </div>
                   <div className="mt-5 flex flex-wrap gap-x-4 gap-y-2 border-t border-border/60 pt-4">
                     {pillar.links.map((link) => (
-                      <Link
-                        key={link.to}
-                        to={link.to}
-                        className="inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline"
-                      >
-                        {link.label}
-                        <ArrowRight className="h-3.5 w-3.5" />
-                      </Link>
+                      isSignedIn ? (
+                        <Link
+                          key={link.to}
+                          to={link.to}
+                          className="inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline"
+                        >
+                          {link.label}
+                          <ArrowRight className="h-3.5 w-3.5" />
+                        </Link>
+                      ) : (
+                        <Link
+                          key={link.to}
+                          to="/auth"
+                          search={{ mode: "signup", redirect: undefined }}
+                          className="inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline"
+                        >
+                          {link.label}
+                          <ArrowRight className="h-3.5 w-3.5" />
+                        </Link>
+                      )
                     ))}
                   </div>
                 </motion.div>
@@ -379,25 +386,48 @@ function Index() {
 
             <div className="grid gap-5 sm:grid-cols-2 lg:col-span-8">
               {METHODOLOGY_STEPS.map((item) => (
-                <Link
-                  key={item.step}
-                  to={item.to}
-                  className="group block rounded-xl border border-border bg-card p-6 transition-colors hover:border-primary/50"
-                >
-                  <span className="font-tabular text-xs font-semibold tracking-widest text-primary">
-                    ETAPA {item.step}
-                  </span>
-                  <h3 className="font-display mt-2 text-lg font-semibold text-foreground">
-                    {item.title}
-                  </h3>
-                  <p className="mt-2 text-[15px] leading-relaxed text-muted-foreground">
-                    {item.detail}
-                  </p>
-                  <span className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary group-hover:underline">
-                    {item.cta}
-                    <ArrowRight className="h-3.5 w-3.5" />
-                  </span>
-                </Link>
+                isSignedIn ? (
+                  <Link
+                    key={item.step}
+                    to={item.to}
+                    className="group block rounded-xl border border-border bg-card p-6 transition-colors hover:border-primary/50"
+                  >
+                    <span className="font-tabular text-xs font-semibold tracking-widest text-primary">
+                      ETAPA {item.step}
+                    </span>
+                    <h3 className="font-display mt-2 text-lg font-semibold text-foreground">
+                      {item.title}
+                    </h3>
+                    <p className="mt-2 text-[15px] leading-relaxed text-muted-foreground">
+                      {item.detail}
+                    </p>
+                    <span className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary group-hover:underline">
+                      {item.cta}
+                      <ArrowRight className="h-3.5 w-3.5" />
+                    </span>
+                  </Link>
+                ) : (
+                  <Link
+                    key={item.step}
+                    to="/auth"
+                    search={{ mode: "signup", redirect: undefined }}
+                    className="group block rounded-xl border border-border bg-card p-6 transition-colors hover:border-primary/50"
+                  >
+                    <span className="font-tabular text-xs font-semibold tracking-widest text-primary">
+                      ETAPA {item.step}
+                    </span>
+                    <h3 className="font-display mt-2 text-lg font-semibold text-foreground">
+                      {item.title}
+                    </h3>
+                    <p className="mt-2 text-[15px] leading-relaxed text-muted-foreground">
+                      {item.detail}
+                    </p>
+                    <span className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary group-hover:underline">
+                      {item.cta}
+                      <ArrowRight className="h-3.5 w-3.5" />
+                    </span>
+                  </Link>
+                )
               ))}
             </div>
           </div>
@@ -449,16 +479,22 @@ function Index() {
                   </span>
                 </div>
                 <h3 className="font-display mt-2 text-xl font-semibold">
-                  Livros e leis da fonte oficial
+                  Provas e leis oficiais
                 </h3>
                 <p className="mt-2 text-[15px] leading-relaxed text-muted-foreground">
                   Provas anteriores, gabaritos e as leis que caem na prova, sempre com link para a
                   fonte oficial.
                 </p>
                 <Button asChild variant="link" className="mt-3 px-0">
-                  <Link to="/biblioteca">
-                    Abrir biblioteca <ArrowRight className="ml-1 h-3.5 w-3.5" />
-                  </Link>
+                  {isSignedIn ? (
+                    <Link to="/biblioteca">
+                      Abrir biblioteca <ArrowRight className="ml-1 h-3.5 w-3.5" />
+                    </Link>
+                  ) : (
+                    <Link to="/auth" search={{ mode: "signup", redirect: undefined }}>
+                      Criar conta grátis <ArrowRight className="ml-1 h-3.5 w-3.5" />
+                    </Link>
+                  )}
                 </Button>
               </div>
 
@@ -477,9 +513,15 @@ function Index() {
                   passo e explica o porquê.
                 </p>
                 <Button asChild variant="link" className="mt-3 px-0">
-                  <Link to="/uso-de-ia">
-                    Como usamos IA <ArrowRight className="ml-1 h-3.5 w-3.5" />
-                  </Link>
+                  {isSignedIn ? (
+                    <Link to="/uso-de-ia">
+                      Como usamos IA <ArrowRight className="ml-1 h-3.5 w-3.5" />
+                    </Link>
+                  ) : (
+                    <Link to="/auth" search={{ mode: "signup", redirect: undefined }}>
+                      Criar conta grátis <ArrowRight className="ml-1 h-3.5 w-3.5" />
+                    </Link>
+                  )}
                 </Button>
               </div>
             </div>
