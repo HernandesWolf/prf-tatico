@@ -324,183 +324,196 @@ function EditalPage() {
   }
 
   return (
-    <div className="space-y-6">
-      <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-        <div>
-          <h1 className="font-display text-2xl font-bold tracking-tight sm:text-3xl">
-            Matérias da prova
-          </h1>
-          <p className="mt-1 text-base text-muted-foreground">
-            Toque em uma matéria para estudar. As que mais caem na prova aparecem primeiro.
-          </p>
-        </div>
-        <div className="flex w-full flex-col gap-2.5 sm:w-auto sm:flex-row sm:flex-wrap sm:items-center">
+    <div className="mx-auto w-full max-w-5xl space-y-5">
+      <header className="space-y-2">
+        <p className="text-sm font-semibold text-primary">SEU GUIA DE ESTUDOS</p>
+        <h1 className="font-display text-2xl font-bold tracking-tight sm:text-3xl">
+          O que cai na prova
+        </h1>
+        <p className="max-w-2xl text-base leading-relaxed text-muted-foreground">
+          Veja todas as matérias e os assuntos que você precisa estudar. Escolha uma matéria e
+          avance um assunto de cada vez.
+        </p>
+      </header>
+
+      <section className="grid gap-3 rounded-xl border border-border bg-card p-4 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-end sm:p-5">
+        <div className="min-w-0 space-y-2">
+          <Label htmlFor="edital-cycle" className="text-sm font-semibold">Concurso</Label>
           <Select value={activeCode} onValueChange={setSelectedCode}>
-            <SelectTrigger className="w-full sm:w-[240px]">
-              <SelectValue placeholder="Selecionar ciclo" />
+            <SelectTrigger id="edital-cycle" className="h-12 w-full">
+              <SelectValue placeholder="Escolha o edital" />
             </SelectTrigger>
             <SelectContent>
               {references.map((ref) => (
                 <SelectItem key={ref.code} value={ref.code}>
-                  {ref.code} ({ref.year})
+                  {ref.title} ({ref.year})
                 </SelectItem>
               ))}
             </SelectContent>
           </Select>
-          <LogStudySessionDialog items={items} triggerLabel="Registrar Sessão" />
         </div>
-      </div>
+        <div className="w-full sm:w-auto">
+          <LogStudySessionDialog items={items} triggerLabel="Registrar estudo" />
+        </div>
+      </section>
 
-      {/* Reference / Historical Disclaimer */}
       {activeRef && (
-        <div className="flex items-start gap-3 rounded-xl border border-primary/30 bg-primary/5 p-4 text-sm leading-relaxed text-foreground">
-          <Info className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-          <div>
-            <p className="font-semibold">{activeRef.title}</p>
-            <p className="mt-0.5 text-muted-foreground">{activeRef.disclaimer}</p>
+        <section className="flex items-start gap-3 rounded-xl border border-primary/25 bg-primary/5 p-4">
+          <Info className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+          <div className="min-w-0 space-y-1">
+            <h2 className="font-semibold leading-snug">{activeRef.title}</h2>
+            <p className="text-sm leading-relaxed text-muted-foreground">{activeRef.disclaimer}</p>
           </div>
-        </div>
+        </section>
       )}
 
-      <details className="group rounded-xl border border-border bg-card">
-        <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between px-4 py-3 text-base font-semibold [&::-webkit-details-marker]:hidden">
-          Ver detalhes e filtros
-          <ChevronRight className="h-5 w-5 transition-transform group-open:rotate-90" />
-        </summary>
-        <div className="space-y-4 px-4 pb-4">
-      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-        <button
-          type="button"
-          onClick={() => setStatusFilter(statusFilter === "estudado" ? "all" : "estudado")}
-          aria-pressed={statusFilter === "estudado"}
-          aria-label="Filtrar o edital por cobertura (tópicos estudados ou além) — toque de novo para limpar o filtro"
-          className="group cursor-pointer rounded-xl border border-border bg-card p-4 text-left transition-colors hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary aria-pressed:border-primary"
+      <section className="space-y-3 rounded-xl border border-border bg-card p-4 sm:p-5">
+        <div className="flex flex-wrap items-end justify-between gap-2">
+          <div>
+            <h2 className="text-lg font-semibold">Seu avanço</h2>
+            <p className="mt-1 text-sm text-muted-foreground">
+              {summary.covered} de {summary.total} assuntos já estudados
+            </p>
+          </div>
+          <p className="font-tabular text-2xl font-bold text-primary">{summary.coveragePct}%</p>
+        </div>
+        <div
+          className="h-3 overflow-hidden rounded-full bg-muted"
+          role="progressbar"
+          aria-label="Progresso dos assuntos estudados"
+          aria-valuemin={0}
+          aria-valuemax={100}
+          aria-valuenow={summary.coveragePct}
         >
-          <span className="block text-xs text-muted-foreground">Cobertura (Estudado+)</span>
-          <p className="font-tabular mt-1 text-2xl font-bold">{summary.coveragePct}%</p>
-          <span className="text-[11px] text-muted-foreground">
-            {summary.covered} de {summary.total} tópicos
-          </span>
-          <span className="mt-2 flex items-center gap-1 text-[11px] font-medium text-primary">
-            {statusFilter === "estudado" ? "Limpar filtro" : "Ver esses tópicos"}
-            <ChevronRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" />
-          </span>
-        </button>
-        <button
-          type="button"
-          onClick={() => setStatusFilter(statusFilter === "dominado" ? "all" : "dominado")}
-          aria-pressed={statusFilter === "dominado"}
-          aria-label="Filtrar o edital por domínio efetivo (tópicos dominados) — toque de novo para limpar o filtro"
-          className="group cursor-pointer rounded-xl border border-border bg-card p-4 text-left transition-colors hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary aria-pressed:border-primary"
-        >
-          <span className="block text-xs text-muted-foreground">Domínio Efetivo</span>
-          <p className="font-tabular mt-1 text-2xl font-bold text-success">{summary.masteryPct}%</p>
-          <span className="text-[11px] text-muted-foreground">
-            {summary.mastered} tópicos dominados
-          </span>
-          <span className="mt-2 flex items-center gap-1 text-[11px] font-medium text-primary">
-            {statusFilter === "dominado" ? "Limpar filtro" : "Ver suas conquistas"}
-            <ChevronRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" />
-          </span>
-        </button>
-        <button
-          type="button"
-          onClick={() => setStatusFilter(statusFilter === "vulneravel" ? "all" : "vulneravel")}
-          aria-pressed={statusFilter === "vulneravel"}
-          aria-label="Filtrar o edital por itens para fortalecer — toque de novo para limpar o filtro"
-          className="group cursor-pointer rounded-xl border border-border bg-card p-4 text-left transition-colors hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary aria-pressed:border-primary"
-        >
-          <span className="block text-xs text-muted-foreground">Itens para Fortalecer</span>
-          <p className="font-tabular mt-1 text-2xl font-bold text-destructive">
-            {summary.vulnerable}
-          </p>
-          <span className="text-[11px] text-muted-foreground">Prioridade máxima de reforço</span>
-          <span className="mt-2 flex items-center gap-1 text-[11px] font-medium text-primary">
-            {statusFilter === "vulneravel" ? "Limpar filtro" : "Fortalecer agora"}
-            <ChevronRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" />
-          </span>
-        </button>
-        <Link
-          to="/revisoes"
-          aria-label="Abrir as revisões agendadas até hoje"
-          className="group cursor-pointer rounded-xl border border-border bg-card p-4 transition-colors hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-        >
-          <span className="text-xs text-muted-foreground">Revisões Vencidas</span>
-          <p className="font-tabular mt-1 text-2xl font-bold text-primary">{summary.dueReviews}</p>
-          <span className="text-[11px] text-muted-foreground">Agendadas até hoje</span>
-          <span className="mt-2 flex items-center gap-1 text-[11px] font-medium text-primary">
-            Revisar agora
-            <ArrowRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" />
-          </span>
-        </Link>
-      </div>
-
-      {/* Filters */}
-      <div className="grid gap-3 rounded-xl border border-border bg-card p-4 sm:grid-cols-2 lg:grid-cols-4">
-        <div className="relative">
-          <Search className="pointer-events-none absolute top-2.5 left-3 h-4 w-4 text-muted-foreground" />
-          <Input
-            value={search}
-            onChange={(e) => setSearch(e.target.value)}
-            placeholder="Buscar código ou tópico..."
-            className="pl-9"
+          <div
+            className="h-full rounded-full bg-primary transition-[width]"
+            style={{ width: `${summary.coveragePct}%` }}
           />
         </div>
+        <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
+          <span className="text-muted-foreground">
+            {summary.total - summary.covered} assuntos ainda não estudados
+          </span>
+          <Link
+            to="/revisoes"
+            className="inline-flex min-h-10 items-center gap-2 rounded-lg px-3 font-semibold text-primary transition-colors hover:bg-primary/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+          >
+            Revisões de hoje: {summary.dueReviews}
+            <ArrowRight className="h-4 w-4" />
+          </Link>
+        </div>
+      </section>
 
-        <Select value={blockFilter} onValueChange={setBlockFilter}>
-          <SelectTrigger>
-            <Filter className="mr-2 h-3.5 w-3.5 text-muted-foreground" />
-            <SelectValue placeholder="Bloco" />
-          </SelectTrigger>
-          <SelectContent>
-            <SelectItem value="all">Todos os blocos</SelectItem>
-            <SelectItem value="Bloco I">Bloco I</SelectItem>
-            <SelectItem value="Bloco II">Bloco II (Trânsito)</SelectItem>
-            <SelectItem value="Bloco III">Bloco III (Direito)</SelectItem>
-          </SelectContent>
-        </Select>
+      <details className="group rounded-xl border border-border bg-card">
+        <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 px-4 py-3 font-semibold [&::-webkit-details-marker]:hidden">
+          Ver outros números e filtros
+          <ChevronRight className="h-5 w-5 shrink-0 transition-transform group-open:rotate-90" />
+        </summary>
+        <div className="space-y-4 border-t border-border p-4">
+          <div className="grid gap-3 sm:grid-cols-3">
+            <button
+              type="button"
+              onClick={() => setStatusFilter(statusFilter === "dominado" ? "all" : "dominado")}
+              aria-pressed={statusFilter === "dominado"}
+              className="min-h-20 rounded-lg border border-border p-3 text-left transition-colors hover:border-primary/50 aria-pressed:border-primary aria-pressed:bg-primary/5"
+            >
+              <span className="block text-sm text-muted-foreground">Assuntos que você domina</span>
+              <span className="mt-1 block text-xl font-bold text-success">{summary.mastered}</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => setStatusFilter(statusFilter === "vulneravel" ? "all" : "vulneravel")}
+              aria-pressed={statusFilter === "vulneravel"}
+              className="min-h-20 rounded-lg border border-border p-3 text-left transition-colors hover:border-primary/50 aria-pressed:border-primary aria-pressed:bg-primary/5"
+            >
+              <span className="block text-sm text-muted-foreground">Assuntos para reforçar</span>
+              <span className="mt-1 block text-xl font-bold">{summary.vulnerable}</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => setStatusFilter(statusFilter === "estudado" ? "all" : "estudado")}
+              aria-pressed={statusFilter === "estudado"}
+              className="min-h-20 rounded-lg border border-border p-3 text-left transition-colors hover:border-primary/50 aria-pressed:border-primary aria-pressed:bg-primary/5"
+            >
+              <span className="block text-sm text-muted-foreground">Assuntos já estudados</span>
+              <span className="mt-1 block text-xl font-bold">{summary.covered}</span>
+            </button>
+          </div>
 
-        <Select value={subjectFilter} onValueChange={setSubjectFilter}>
-          <SelectTrigger>
-            <SelectValue placeholder="Disciplina" />
-          </SelectTrigger>
-          <SelectContent>
-            <SelectItem value="all">Todas as disciplinas</SelectItem>
-            {subjects.map((s) => (
-              <SelectItem key={s} value={s}>
-                {s}
-              </SelectItem>
-            ))}
-          </SelectContent>
-        </Select>
-
-        <Select value={statusFilter} onValueChange={setStatusFilter}>
-          <SelectTrigger>
-            <SelectValue placeholder="Status" />
-          </SelectTrigger>
-          <SelectContent>
-            <SelectItem value="all">Todos os status</SelectItem>
-            <SelectItem value="nao_iniciado">Não iniciado</SelectItem>
-            <SelectItem value="estudado">Estudado</SelectItem>
-            <SelectItem value="revisado">Revisado</SelectItem>
-            <SelectItem value="dominado">Dominado</SelectItem>
-            <SelectItem value="vulneravel">Em construção</SelectItem>
-          </SelectContent>
-        </Select>
-      </div>
-
+          <div className="grid gap-3 sm:grid-cols-2">
+            <div className="relative">
+              <Search className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
+              <Input
+                value={search}
+                onChange={(e) => setSearch(e.target.value)}
+                placeholder="Buscar matéria ou assunto"
+                aria-label="Buscar matéria ou assunto"
+                className="h-12 pl-10"
+              />
+            </div>
+            <Select value={blockFilter} onValueChange={setBlockFilter}>
+              <SelectTrigger className="h-12">
+                <Filter className="mr-2 h-4 w-4 text-muted-foreground" />
+                <SelectValue placeholder="Escolher bloco" />
+              </SelectTrigger>
+              <SelectContent>
+                <SelectItem value="all">Todos os blocos</SelectItem>
+                <SelectItem value="Bloco I">Bloco I</SelectItem>
+                <SelectItem value="Bloco II">Bloco II — Trânsito</SelectItem>
+                <SelectItem value="Bloco III">Bloco III — Direito</SelectItem>
+              </SelectContent>
+            </Select>
+            <Select value={subjectFilter} onValueChange={setSubjectFilter}>
+              <SelectTrigger className="h-12">
+                <SelectValue placeholder="Escolher matéria" />
+              </SelectTrigger>
+              <SelectContent>
+                <SelectItem value="all">Todas as matérias</SelectItem>
+                {subjects.map((subject) => (
+                  <SelectItem key={subject} value={subject}>{subject}</SelectItem>
+                ))}
+              </SelectContent>
+            </Select>
+            <Select value={statusFilter} onValueChange={setStatusFilter}>
+              <SelectTrigger className="h-12">
+                <SelectValue placeholder="Como está seu estudo?" />
+              </SelectTrigger>
+              <SelectContent>
+                <SelectItem value="all">Todos os assuntos</SelectItem>
+                <SelectItem value="nao_iniciado">Ainda não comecei</SelectItem>
+                <SelectItem value="estudado">Já estudei</SelectItem>
+                <SelectItem value="revisado">Já revisei</SelectItem>
+                <SelectItem value="dominado">Já domino</SelectItem>
+                <SelectItem value="vulneravel">Preciso reforçar</SelectItem>
+              </SelectContent>
+            </Select>
+          </div>
+          {(search || blockFilter !== "all" || subjectFilter !== "all" || statusFilter !== "all") && (
+            <Button
+              type="button"
+              variant="outline"
+              className="min-h-11 w-full sm:w-auto"
+              onClick={() => {
+                setSearch("");
+                setBlockFilter("all");
+                setSubjectFilter("all");
+                setStatusFilter("all");
+              }}
+            >
+              Limpar filtros
+            </Button>
+          )}
         </div>
       </details>
 
-      {/* Grouped Syllabus */}
       {grouped.length === 0 ? (
-        <div className="rounded-xl border border-dashed border-border p-10 text-center text-sm text-muted-foreground">
-          <p>Nenhum item do edital corresponde aos filtros selecionados.</p>
+        <div className="rounded-xl border border-dashed border-border p-8 text-center">
+          <p className="text-base font-medium">Não encontramos assuntos com esses filtros.</p>
+          <p className="mt-1 text-sm text-muted-foreground">Limpe os filtros para ver todo o conteúdo.</p>
           <Button
             type="button"
             variant="secondary"
-            size="sm"
-            className="mt-4"
+            className="mt-4 min-h-11 w-full sm:w-auto"
             onClick={() => {
               setSearch("");
               setBlockFilter("all");
@@ -508,145 +521,117 @@ function EditalPage() {
               setStatusFilter("all");
             }}
           >
-            Limpar filtros e ver o edital inteiro
+            Mostrar todos os assuntos
           </Button>
         </div>
       ) : (
-        <div className="space-y-5">
+        <div className="space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h2 className="text-lg font-semibold">Matérias para estudar</h2>
+            <span className="text-sm text-muted-foreground">{grouped.length} matérias</span>
+          </div>
           {grouped.map((group) => (
             <section
               key={`${group.block}-${group.subject}`}
-              className="rounded-xl border border-border bg-card"
+              className="overflow-hidden rounded-xl border border-border bg-card"
             >
-              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-border px-3 py-2 sm:px-4">
-                <div className="min-w-0">
-                  <button
-                    type="button"
-                    onClick={() =>
-                      setBlockFilter(blockFilter === group.block ? "all" : group.block)
-                    }
-                    aria-pressed={blockFilter === group.block}
-                    aria-label={`Filtrar o edital pelo ${group.block} (toque de novo para ver todos os blocos)`}
-                    className="font-tabular cursor-pointer rounded px-1 py-0.5 text-[11px] font-semibold tracking-wider text-primary uppercase transition-colors hover:bg-primary/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-                  >
-                    {group.block}
-                  </button>
-                  <h2 className="font-display text-base font-semibold text-foreground">
-                    <Link
-                      to="/questoes"
-                      search={{ disciplina: group.subject }}
-                      aria-label={`Praticar questões de ${group.subject} nas Questões`}
-                      className="group flex min-w-0 cursor-pointer items-center gap-1 rounded px-1 py-0.5 break-words transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-                    >
+              <div className="space-y-3 p-4 sm:p-5">
+                <div className="flex flex-wrap items-start justify-between gap-3">
+                  <div className="min-w-0 flex-1">
+                    <p className="text-sm font-medium text-primary">{group.block}</p>
+                    <h3 className="mt-1 text-lg font-semibold leading-snug [overflow-wrap:break-word]">
                       {group.subject}
-                      <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
-                    </Link>
-                  </h2>
-                </div>
-                <div className="flex flex-wrap items-center gap-x-4 gap-y-1 px-1">
-                  <span className="text-sm text-muted-foreground">
-                    {examQuestionCount(group.subject)
-                      ? `${examQuestionCount(group.subject)} questões na prova`
-                      : `${group.items.length} assuntos`}
-                  </span>
+                    </h3>
+                    <p className="mt-1 text-sm text-muted-foreground">
+                      {group.items.length} assuntos para estudar
+                      {examQuestionCount(group.subject)
+                        ? ` · ${examQuestionCount(group.subject)} questões na prova de 2021`
+                        : ""}
+                    </p>
+                  </div>
                   <Link
                     to="/questoes"
                     search={{ disciplina: group.subject }}
-                    aria-label={`Praticar questões de ${group.subject} nas Questões`}
-                    className="flex cursor-pointer items-center gap-1 rounded px-1 py-1 text-xs font-medium text-primary transition-colors hover:bg-primary/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                    aria-label={`Praticar questões de ${group.subject}`}
+                    className="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
                   >
-                    Praticar questões
-                    <ArrowRight className="h-3.5 w-3.5" />
+                    Estudar
+                    <ArrowRight className="h-4 w-4" />
                   </Link>
                 </div>
+                {(() => {
+                  const covered = group.items.filter((item) => {
+                    const status = progressMap.get(item.id)?.status ?? "nao_iniciado";
+                    return status === "estudado" || status === "revisado" || status === "dominado";
+                  }).length;
+                  const pct = group.items.length ? Math.round((covered / group.items.length) * 100) : 0;
+                  return (
+                    <div className="space-y-1.5">
+                      <div className="h-2 overflow-hidden rounded-full bg-muted" aria-hidden="true">
+                        <div className="h-full rounded-full bg-primary" style={{ width: `${pct}%` }} />
+                      </div>
+                      <p className="text-sm text-muted-foreground">
+                        {covered} de {group.items.length} assuntos estudados
+                      </p>
+                    </div>
+                  );
+                })()}
               </div>
 
-              {(() => {
-                const covered = group.items.filter((item) => {
-                  const st = progressMap.get(item.id)?.status ?? "nao_iniciado";
-                  return st === "estudado" || st === "revisado" || st === "dominado";
-                }).length;
-                const pct = group.items.length
-                  ? Math.round((covered / group.items.length) * 100)
-                  : 0;
-                return (
-                  <div className="border-b border-border px-4 py-3 sm:px-5">
-                    <div className="h-2.5 overflow-hidden rounded-full bg-muted" aria-hidden="true">
-                      <div className="h-full rounded-full bg-primary" style={{ width: `${pct}%` }} />
-                    </div>
-                    <p className="mt-2 text-sm text-muted-foreground">
-                      {covered === 0
-                        ? "Você ainda não começou aqui. Comece pelo básico, um assunto de cada vez."
-                        : `Você já viu ${covered} de ${group.items.length} assuntos. Continue no seu ritmo.`}
-                    </p>
-                  </div>
-                );
-              })()}
-
-              <details className="group/topics">
-                <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between px-4 py-3 text-base font-medium text-primary [&::-webkit-details-marker]:hidden sm:px-5">
-                  Ver os assuntos desta matéria
-                  <ChevronRight className="h-5 w-5 transition-transform group-open/topics:rotate-90" />
+              <details className="group/topics border-t border-border">
+                <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 px-4 py-3 font-semibold text-primary sm:px-5 [&::-webkit-details-marker]:hidden">
+                  Ver assuntos desta matéria
+                  <ChevronRight className="h-5 w-5 shrink-0 transition-transform group-open/topics:rotate-90" />
                 </summary>
-              <div className="divide-y divide-border/60">
-                {group.items.map((item) => {
-                  const p = progressMap.get(item.id);
-                  const status: EditalItemStatus = p?.status ?? "nao_iniciado";
-                  const meta = STATUS_META[status];
-                  const acc =
-                    p && p.questions_answered > 0
-                      ? Math.round((p.questions_correct / p.questions_answered) * 100)
-                      : null;
+                <div className="divide-y divide-border/60">
+                  {group.items.map((item) => {
+                    const progress = progressMap.get(item.id);
+                    const status: EditalItemStatus = progress?.status ?? "nao_iniciado";
+                    const meta = STATUS_META[status];
+                    const accuracy =
+                      progress && progress.questions_answered > 0
+                        ? Math.round((progress.questions_correct / progress.questions_answered) * 100)
+                        : null;
 
-                  return (
-                    <button
-                      key={item.id}
-                      type="button"
-                      onClick={() => openItemEditor(item)}
-                      aria-label={`Registrar progresso no tópico ${item.topic_code}, ${item.topic_title}`}
-                      className="group flex w-full cursor-pointer flex-col justify-between gap-3 px-4 py-3.5 text-left sm:px-5 transition-colors hover:bg-muted/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-inset sm:flex-row sm:items-center"
-                    >
-                      <div className="min-w-0 flex-1">
-                        <div className="flex flex-wrap items-center gap-2">
-                          <span className="font-tabular text-xs font-semibold text-primary">
-                            {item.topic_code}
-                          </span>
-                          <span className="text-base leading-snug font-medium break-words text-foreground">
+                    return (
+                      <button
+                        key={item.id}
+                        type="button"
+                        onClick={() => openItemEditor(item)}
+                        aria-label={`Registrar progresso no assunto ${item.topic_code}, ${item.topic_title}`}
+                        className="flex min-h-16 w-full cursor-pointer flex-col items-start justify-between gap-2 px-4 py-3 text-left transition-colors hover:bg-muted/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-inset sm:flex-row sm:items-center sm:px-5"
+                      >
+                        <span className="min-w-0 w-full">
+                          <span className="block text-xs font-semibold text-primary">{item.topic_code}</span>
+                          <span className="mt-1 block text-base font-medium leading-snug [overflow-wrap:break-word]">
                             {item.topic_title}
                           </span>
-                        </div>
-                        {item.subtopic_title && (
-                          <p className="mt-0.5 text-sm leading-relaxed text-muted-foreground">
-                            {item.subtopic_title}
-                          </p>
-                        )}
-                      </div>
-
-                      <div className="flex flex-wrap items-center gap-3">
-                        {p && p.study_minutes > 0 && (
-                          <span className="font-tabular text-xs text-muted-foreground">
-                            {Math.round((p.study_minutes / 60) * 10) / 10}h
-                          </span>
-                        )}
-                        {acc !== null && (
-                          <span className="font-tabular text-xs text-muted-foreground">
-                            {acc}% ({p?.questions_answered}q)
-                          </span>
-                        )}
-                        <span
-                          className={cn(
-                            "font-tabular rounded-full px-2.5 py-0.5 text-[11px] font-medium",
-                            meta.badgeClass,
+                          {item.subtopic_title && (
+                            <span className="mt-1 block text-sm leading-relaxed text-muted-foreground [overflow-wrap:break-word]">
+                              {item.subtopic_title}
+                            </span>
                           )}
-                        >
-                          {meta.label}
                         </span>
-                        <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
-                      </div>
-                    </button>
-                  );
-                })}
-              </div>
+                        <span className="flex w-full flex-wrap items-center gap-2 sm:w-auto sm:shrink-0 sm:justify-end">
+                          {progress && progress.study_minutes > 0 && (
+                            <span className="text-sm text-muted-foreground">
+                              {Math.round((progress.study_minutes / 60) * 10) / 10}h de estudo
+                            </span>
+                          )}
+                          {accuracy !== null && (
+                            <span className="text-sm text-muted-foreground">
+                              {accuracy}% de acertos
+                            </span>
+                          )}
+                          <span className={cn("rounded-full px-3 py-1 text-sm font-medium", meta.badgeClass)}>
+                            {meta.label}
+                          </span>
+                          <ChevronRight className="ml-auto h-4 w-4 shrink-0 text-muted-foreground sm:ml-0" />
+                        </span>
+                      </button>
+                    );
+                  })}
+                </div>
               </details>
             </section>
           ))}
