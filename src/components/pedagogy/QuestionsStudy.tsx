@@ -2,7 +2,16 @@ import { useEffect, useState } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useServerFn } from "@tanstack/react-start";
 import { Link, useSearch } from "@tanstack/react-router";
-import { ArrowRight, Check, ChevronLeft, ChevronRight, Clock, Star, RotateCcw, SlidersHorizontal } from "lucide-react";
+import {
+  ArrowRight,
+  Check,
+  ChevronLeft,
+  ChevronRight,
+  Clock,
+  RotateCcw,
+  SlidersHorizontal,
+  Star,
+} from "lucide-react";
 import { z } from "zod";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
@@ -272,7 +281,7 @@ export function QuestionsStudy() {
                     q.id === selected.id && "border-l-2 border-primary bg-secondary",
                   )}
                 >
-                  <span className="font-tabular shrink-0 text-xs text-primary">
+                  <span className="font-tabular shrink-0 text-sm text-primary">
                     {String(currentPage * 8 + i + 1).padStart(2, "0")}
                   </span>
                   <span className="min-w-0 flex-1">
@@ -293,7 +302,7 @@ export function QuestionsStudy() {
               >
                 <ChevronLeft />
               </Button>
-              <span className="font-tabular text-xs">
+              <span className="font-tabular text-sm">
                 {currentPage + 1} / {Math.max(1, Math.ceil(total / 8))}
               </span>
               <Button
@@ -467,7 +476,7 @@ function QuestionSolver({
   return (
     <section className="space-y-5">
       <div className="rounded-lg border border-border bg-card p-4 sm:p-7">
-        <div className="mb-5 flex items-center gap-2 text-xs text-muted-foreground">
+        <div className="mb-5 flex items-center gap-2 text-sm text-muted-foreground">
           <Clock className="h-3.5 w-3.5" />
           <span className="font-tabular">
             {Math.floor(elapsed / 60)}:{String(elapsed % 60).padStart(2, "0")}
@@ -553,7 +562,7 @@ function QuestionSolver({
         {!attempts.length ? (
           <p className="mt-2 text-sm text-muted-foreground">Ainda sem respostas registradas.</p>
         ) : (
-          <div className="mt-2 divide-y divide-border">
+          <div className="mt-2 divide-y divide-border text-sm">
             {attempts.map((a) => (
               <div key={a.id} className="flex flex-wrap justify-between gap-2 py-3 text-xs">
                 <span>{formatStudyDate(a.created_at)}</span>
@@ -633,7 +642,7 @@ function ClickableMetrics({
     );
   }
   const cellClass =
-    "group block cursor-pointer rounded-lg border-l-2 border-primary/30 px-4 py-2 text-left transition-colors hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary";
+    "group block cursor-pointer rounded-lg border-l-2 border-primary/30 px-4 py-2 text-left text-sm transition-colors hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary";
   return (
     <div className="grid grid-cols-2 gap-2 border-b border-border py-4 sm:grid-cols-4">
       <button
@@ -643,11 +652,11 @@ function ClickableMetrics({
         className={cellClass}
       >
         <span className="font-tabular block text-2xl font-semibold">{m.answered}</span>
-        <span className="mt-1 flex items-center gap-1 text-xs text-muted-foreground">
+        <span className="mt-1 flex items-center gap-1 text-sm text-muted-foreground">
           Respondidas
           <ChevronRight className="h-3 w-3 transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
         </span>
-        <span className="text-[11px] font-medium text-primary">Ver o banco inteiro</span>
+        <span className="text-sm font-medium text-primary">Ver o banco inteiro</span>
       </button>
       <button
         type="button"
@@ -658,27 +667,27 @@ function ClickableMetrics({
         <span className="font-tabular block text-2xl font-semibold">
           {m.accuracy === null ? "—" : `${m.accuracy}%`}
         </span>
-        <span className="mt-1 flex items-center gap-1 text-xs text-muted-foreground">
+        <span className="mt-1 flex items-center gap-1 text-sm text-muted-foreground">
           Acertos
           <ChevronRight className="h-3 w-3 transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
         </span>
-        <span className="text-[11px] font-medium text-primary">Fortalecer no banco</span>
+        <span className="text-sm font-medium text-primary">Fortalecer no banco</span>
       </button>
       <Link to="/erros" aria-label="Abrir o Caderno de Erros para revisar" className={cellClass}>
         <span className="font-tabular block text-2xl font-semibold">{m.openErrors}</span>
-        <span className="mt-1 flex items-center gap-1 text-xs text-muted-foreground">
+        <span className="mt-1 flex items-center gap-1 text-sm text-muted-foreground">
           Para revisar
           <ArrowRight className="h-3 w-3 transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
         </span>
-        <span className="text-[11px] font-medium text-primary">Abrir caderno de erros</span>
+        <span className="text-sm font-medium text-primary">Abrir caderno de erros</span>
       </Link>
       <Link to="/revisoes" aria-label="Abrir as revisões pendentes" className={cellClass}>
         <span className="font-tabular block text-2xl font-semibold">{m.dueCards}</span>
-        <span className="mt-1 flex items-center gap-1 text-xs text-muted-foreground">
+        <span className="mt-1 flex items-center gap-1 text-sm text-muted-foreground">
           Revisões pendentes
           <ArrowRight className="h-3 w-3 transition-all group-hover:translate-x-0.5 group-hover:text-primary" />
         </span>
-        <span className="text-[11px] font-medium text-primary">Revisar agora</span>
+        <span className="text-sm font-medium text-primary">Revisar agora</span>
       </Link>
     </div>
   );
