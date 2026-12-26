@@ -8,7 +8,6 @@ import {
   CheckCircle2,
   ChevronRight,
   Clock,
-  Crosshair,
   Flame,
   Info,
   Loader2,
@@ -20,6 +19,7 @@ import { toast } from "sonner";
 import { GettingStartedPanel } from "@/components/dashboard/GettingStartedPanel";
 import { LogStudySessionDialog } from "@/components/LogStudySessionDialog";
 import { PedagogyDashboard } from "@/components/pedagogy/PedagogyDashboard";
+import { TodayCard } from "@/components/study/TodayCard";
 import { Button } from "@/components/ui/button";
 import {
   Dialog,
@@ -200,67 +200,7 @@ function DashboardPage() {
         </p>
       </div>
 
-      {stage !== "ativo" && (
-        <GettingStartedPanel
-          firstName={firstName}
-          steps={checklist}
-          variant={stage === "novo" ? "full" : "compact"}
-        />
-      )}
-
-
-      {/* Next Strategic Action + Readiness Gauge */}
-      {stage !== "novo" && (
-        <motion.section
-            initial={{ opacity: 0, y: 10 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.35 }}
-            className="flex flex-col justify-between rounded-2xl border border-primary/25 bg-primary/[0.03] p-6 sm:p-8"
-          >
-            <div>
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <span className="inline-flex items-center gap-2 text-xs font-medium tracking-wide text-muted-foreground uppercase">
-                  <Crosshair className="h-3.5 w-3.5 text-primary" />
-                  Seu estudo de hoje
-                </span>
-              </div>
-
-              <h2 className="font-display mt-3 text-xl font-semibold tracking-tight text-foreground sm:text-2xl">
-                {nextAction.title}
-              </h2>
-              {nextAction.subject && (
-                <Link
-                  to="/questoes"
-                  search={{ disciplina: nextAction.subject }}
-                  aria-label={`Praticar questões de ${nextAction.subject} nas Questões`}
-                  className="group font-tabular mt-1 inline-flex items-center gap-0.5 rounded text-xs text-muted-foreground transition-colors hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-                >
-                  {nextAction.subject}
-                  {nextAction.topicCode ? ` · ${nextAction.topicCode}` : ""}
-                  <ChevronRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
-                </Link>
-              )}
-              <p className="mt-2.5 max-w-prose text-base leading-relaxed text-muted-foreground">
-                {nextAction.justification}
-              </p>
-            </div>
-
-            <div className="mt-6 flex flex-wrap items-center gap-3">
-              <Button asChild size="lg" className="h-14 w-full text-lg font-bold sm:w-auto sm:px-10">
-                <Link to={nextAction.ctaRoute}>
-                  Estudar agora
-                  <ArrowRight className="ml-2 h-5 w-5" />
-                </Link>
-              </Button>
-              <LogStudySessionDialog
-                items={items}
-                defaultSubject={nextAction.subject}
-                triggerLabel="Registrar estudo agora"
-                triggerVariant="outline"
-              />
-            </div>
-        </motion.section>
-      )}
+      <TodayCard needsPlan={!profile?.onboarding_completed} />
 
       {stage !== "novo" && (
         <>
@@ -332,6 +272,12 @@ function DashboardPage() {
               <ChevronRight className="h-5 w-5 transition-transform group-open:rotate-90" />
             </summary>
             <div className="space-y-6 px-4 pb-6 sm:px-6">
+              <LogStudySessionDialog
+                items={items}
+                defaultSubject={nextAction.subject}
+                triggerLabel="Registrar estudo agora"
+                triggerVariant="outline"
+              />
               <PedagogyDashboard />
           <motion.section
             initial={{ opacity: 0, y: 10 }}
@@ -840,6 +786,19 @@ function DashboardPage() {
             </div>
           </details>
         </>
+      )}
+
+      {stage !== "ativo" && (
+        <details className="rounded-2xl border border-border/60 bg-card">
+          <summary className="flex min-h-14 cursor-pointer items-center px-4 text-base font-semibold sm:px-6">
+            Ver primeiros passos
+          </summary>
+          <GettingStartedPanel
+            firstName={firstName}
+            steps={checklist}
+            variant={stage === "novo" ? "full" : "compact"}
+          />
+        </details>
       )}
     </div>
   );

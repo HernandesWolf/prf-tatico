@@ -246,7 +246,7 @@ function AuthenticatedLayout() {
           <Outlet />
         </main>
 
-        <footer className="border-t border-border/60 px-4 py-3 text-center text-[13px] leading-relaxed text-muted-foreground">
+        <footer className="border-t border-border/60 px-4 py-3 text-center text-sm leading-relaxed text-muted-foreground">
           <span className="inline-flex items-center gap-1.5">
             <BookOpen className="h-3 w-3 text-primary" />
             PRF TÁTICO — Plataforma independente sem vínculo oficial com a Polícia Rodoviária
