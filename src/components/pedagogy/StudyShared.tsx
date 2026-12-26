@@ -71,10 +71,12 @@ export function StudyHeader({
   title,
   active,
   children,
+  mobileNavOpen,
 }: {
   title: string;
   active: string;
   children?: ReactNode;
+  mobileNavOpen?: boolean;
 }) {
   return (
     <header className="space-y-5">
@@ -85,7 +87,10 @@ export function StudyHeader({
         </div>
         <div className="flex flex-wrap gap-2">{children}</div>
       </div>
-      <nav className="flex gap-1 overflow-x-auto border-b border-border pb-2 [&>*]:shrink-0">
+      <nav
+        id="study-navigation"
+        className={`${mobileNavOpen === undefined || mobileNavOpen ? "flex" : "hidden md:flex"} gap-1 overflow-x-auto border-b border-border pb-2 [&>*]:shrink-0`}
+      >
         {[
           { to: "/questoes", label: "Questões", icon: BookOpenCheck },
           { to: "/erros", label: "Erros", icon: CircleAlert },

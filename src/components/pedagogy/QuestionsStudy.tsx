@@ -122,24 +122,13 @@ export function QuestionsStudy() {
   ];
   return (
     <div className="space-y-5">
-      <StudyHeader title="Questões" active="/questoes">
+      <StudyHeader title="Questões" active="/questoes" mobileNavOpen={filtersOpen}>
         <PrintButton label="Imprimir caderno / PDF" />
       </StudyHeader>
-      <Button
-        type="button"
-        variant="outline"
-        aria-expanded={filtersOpen}
-        aria-controls="question-filters"
-        onClick={() => setFiltersOpen((open) => !open)}
-        className="h-12 w-full justify-center gap-2 text-base font-semibold md:hidden"
-      >
-        <SlidersHorizontal className="h-5 w-5" />
-        {filtersOpen ? "Fechar filtros" : "Filtrar"}
-      </Button>
       <div className="flex flex-col gap-5">
         <div
           id="question-filters"
-          className={cn("order-2 space-y-4", filtersOpen ? "block" : "hidden md:block")}
+          className={cn("order-3 space-y-4 md:order-1", filtersOpen ? "block" : "hidden md:block")}
         >
           <ClickableMetrics
             onShowAll={() => setStatus("all")}
@@ -218,7 +207,7 @@ export function QuestionsStudy() {
           </Button>
           </div>
         </div>
-        <div className="order-1">
+        <div className="order-1 md:order-2">
       {catalog.isError ? (
         <EmptyStudy
           title="Não foi possível carregar o catálogo"
@@ -269,7 +258,7 @@ export function QuestionsStudy() {
         </EmptyStudy>
       ) : (
         <div className="grid gap-6 xl:grid-cols-[260px_minmax(0,1fr)]">
-          <aside className={cn("order-2 space-y-1", filtersOpen ? "block" : "hidden xl:block")}>
+          <aside className={cn("order-2 space-y-1", filtersOpen ? "block" : "hidden md:block")}>
             <div className="divide-y divide-border">
               {items.map((q, i) => (
                 <Button
@@ -390,6 +379,17 @@ export function QuestionsStudy() {
         </div>
       )}
         </div>
+        <Button
+          type="button"
+          variant="outline"
+          aria-expanded={filtersOpen}
+          aria-controls="question-filters study-navigation"
+          onClick={() => setFiltersOpen((open) => !open)}
+          className="order-2 h-12 w-full justify-center gap-2 text-base font-semibold md:hidden"
+        >
+          <SlidersHorizontal className="h-5 w-5" />
+          {filtersOpen ? "Fechar filtros" : "Filtrar"}
+        </Button>
       </div>
     </div>
   );
