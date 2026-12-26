@@ -352,7 +352,7 @@ function EditalPage() {
             </SelectContent>
           </Select>
         </div>
-        <div className="w-full sm:w-auto">
+        <div className="w-full sm:w-auto [&>button]:h-12 [&>button]:w-full sm:[&>button]:w-auto">
           <LogStudySessionDialog items={items} triggerLabel="Registrar estudo" />
         </div>
       </section>
@@ -392,7 +392,7 @@ function EditalPage() {
         </div>
         <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
           <span className="text-muted-foreground">
-            {summary.total - summary.covered} assuntos ainda não estudados
+            {summary.total - summary.covered} assuntos para estudar ou reforçar
           </span>
           <Link
             to="/revisoes"
@@ -429,15 +429,10 @@ function EditalPage() {
               <span className="block text-sm text-muted-foreground">Assuntos para reforçar</span>
               <span className="mt-1 block text-xl font-bold">{summary.vulnerable}</span>
             </button>
-            <button
-              type="button"
-              onClick={() => setStatusFilter(statusFilter === "estudado" ? "all" : "estudado")}
-              aria-pressed={statusFilter === "estudado"}
-              className="min-h-20 rounded-lg border border-border p-3 text-left transition-colors hover:border-primary/50 aria-pressed:border-primary aria-pressed:bg-primary/5"
-            >
-              <span className="block text-sm text-muted-foreground">Assuntos já estudados</span>
+            <div className="min-h-20 rounded-lg border border-border p-3">
+              <span className="block text-sm text-muted-foreground">Assuntos estudados ou revistos</span>
               <span className="mt-1 block text-xl font-bold">{summary.covered}</span>
-            </button>
+            </div>
           </div>
 
           <div className="grid gap-3 sm:grid-cols-2">
